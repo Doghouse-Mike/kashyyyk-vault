@@ -1,0 +1,29 @@
+---
+title: "Merith"
+source: "https://starwars.fandom.com/wiki/Merith"
+revision: 14204856
+archived: 2026-12-02
+categories:
+  - "[[Category - Alderaanians]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pirates]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Merith** was an [[Alderaanian - Legends|Alderaanian]] individual, who served aboard the [[Alderaanian gunship]] [[Aegis (Alderaanian gunship)|*Aegis*]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. After the [[Destruction of Alderaan - Legends|destruction of Alderaan]]. the crew of the gunship, including Merith, became [[Pirate - Legends|pirates]], under the command of [[Captain - Legends|Captain]] [[Caline Metara]]. After Metara's death, Merith and the rest of the Aegis crew helped the rebels, and above all Princess [[Leia Organa Solo - Legends|Leia Organa]], in their plan to board the [[Galactic Empire - Legends|Imperial]] freighter *Darsumae* and free the [[Alliance to Restore the Republic - Legends|Rebel]] hostages captured by [[Commander - Legends|Commander]] [[Degoren]].[^Razor-s-Edge-1]
+
+## Appearances
+
+- *[[Razor's Edge]]* (and [[Razor's Edge (audiobook)|audiobook]]) (First appearance)
+
+## Notes and references
+
+[^Razor-s-Edge-1]: *[[Razor's Edge]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Merith)

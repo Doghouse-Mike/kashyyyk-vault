@@ -1,0 +1,28 @@
+---
+title: "Modified Technology Systems"
+source: "https://starwars.fandom.com/wiki/Modified_Technology_Systems"
+revision: 15804119
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Technology companies]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Modified Technology Systems** was a company operating in the [[Cularin system - Legends|Cularin system]] in the [[Time - Legends|times]] before the [[Clone Wars - Legends|Clone Wars]]. It provided some local fantasy sets of [[Genarius]] with the atrezzo they needed.
+
+In [[31 BBY - Legends|31 BBY]], prestigious scientist Dr. [[Shilaea Motacc]] joined rival company [[Usable Resource Location, Recovery, and Development Corporation]] (U.R.L.R.D.) instead of Modified Technology Systems. Certain members of Modified Technology Systems decided to kidnap Motacc and force her to work for them, without paying her any money. U.R.L.R.D. gave Dr. Motacc a vacation in [[Rorkee]], a city of Genarius famous because of its reproduction of the [[Dorumaa Excavation]]. Modified Technology Systems staged a falsely-accidental cave-in during Motacc's visit and abducted her.
+
+Motacc was caged in a small place, where a hooded figure tried to threaten her. People outside the crime believed her to have died, except because of persistent rumors in the city.
+
+However, Motacc's manager at U.R.L.R.D., [[Karae Nalvas|Fesvk Wefos]], suspected dirty play and sent an independent team to investigate. Wefos's team found and rescued Motacc, returning her to U.R.L.R.D. later — however, the implication of Modified Technology Systems was not discovered.
+
+## Behind the scenes
+
+Modified Technology Systems is mentioned only in "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]", the first adventure of the [[Clouds of Genarius trilogy]]. The third adventure, "[[Clouds of Genarius - Into the Storm Clouds|Clouds of Genarius: Into the Storm Clouds]]", suggests that Motacc recognized some of her workmates in U.R.L.R.D. as the people behind their kidnapping.
+
+## Appearances
+
+- "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

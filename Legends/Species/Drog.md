@@ -1,0 +1,24 @@
+---
+title: "Drog"
+source: "https://starwars.fandom.com/wiki/Drog"
+revision: 14903013
+archived: 2026-12-02
+categories:
+  - "[[Category - Beetles]]"
+  - "[[Category - Creatures of S'krrr]]"
+  - "[[Category - Herbivorous creatures]]"
+  - "[[Category - Herd and pack creatures]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Saprophagous creatures]]"
+  - "[[Category - Species of undefined sentience]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+**Drogs** were a [[Species - Legends|species]] of large black beetle native to the [[Planet - Legends|planet]] [[S'krrr]]. Drogs could eat and digest almost anything. They usually ate [[Plant - Legends|plants]], but would also scavenge corpses. They usually traveled in large swarms. Although they destroyed many plants, they were also the main pollinators on the planet. They will even scavenge for food, and have few natural enemies. Their only natural predators were the bat-like creatures known as [[Shreev|shreevs]]. [[S'krrr (species)|S'krrr]] gardeners worked to maintain a balanced population of shreevs and drogs. Drogs reproduce prolifically, so shreevs are needed to control the drog population. It was discovered that if one put two drogs in a container, in less than a standard day the drogs in the container would number more than ten. Many claimed the S'krrr were descended from the drogs, although no evidence of this was ever discovered. A cult of S'krrr worshiped the drogs because they believed this.
+
+## Appearances
+
+- *[[Galaxy of Fear - The Swarm|Galaxy of Fear: The Swarm]]* (First appearance)
+- *[[Galaxy of Fear - The Doomsday Ship|Galaxy of Fear: The Doomsday Ship]]* (Indirect mention only)

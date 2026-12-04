@@ -1,0 +1,25 @@
+---
+title: "Transfer tube"
+aliases:
+  - "Interdeck transfer tube"
+source: "https://starwars.fandom.com/wiki/Transfer_tube"
+revision: 13917199
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Turbolifts]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **transfer tube** was used on large [[Starship - Legends|starships]] to travel between multiple decks. It was similar to a [[Turbolift - Legends|turbolift]], but passengers would be floated through the tubes using [[Repulsorlift - Legends|repulsorlifts]], but not cars. Lift tubes would bring passengers up and drop shafts would lower them down.
+
+The *[[Queen of Empire]]* had transfer tubes onboard. [[Reck Desh]] forced [[Han Solo - Legends|Han Solo]] to walk into a deactivated drop shaft, but as Solo did so he grabbed [[Droma]]'s tail, and pulled himself back up when Desh and the [[Peace Brigade]] were gone.
+
+## Appearances
+
+- *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*

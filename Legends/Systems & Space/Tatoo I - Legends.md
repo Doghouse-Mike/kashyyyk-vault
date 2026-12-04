@@ -1,0 +1,132 @@
+---
+title: "Tatoo I/Legends"
+aliases:
+  - "Tatoo I/Legends"
+source: "https://starwars.fandom.com/wiki/Tatoo_I/Legends"
+revision: 15771823
+archived: 2026-12-03
+categories:
+  - "[[Category - Binary stars]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square R-16]]"
+  - "[[Category - Stars in the Outer Rim Territories]]"
+  - "[[Category - Stars in the Slice]]"
+  - "[[Category - Tatoo system locations]]"
+counterpart: "[[Tatoo I]]"
+sector:
+  - "[[Arkanis sector - Legends]]"
+system:
+  - "[[Tatoo system - Legends]]"
+grid_square: "R-16"
+class:
+  - "G1"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Tatoo I|Canon]]
+
+> [!infobox|star] Tatoo I
+> ![Tatooine3|250](https://static.wikia.nocookie.net/starwars/images/1/18/Tatooine3.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region(s) | [[Outer Rim Territories - Legends\|Outer Rim Territories]][^Atlas-1] |
+> | Sector | [[Arkanis sector - Legends\|Arkanis sector]][^Atlas-1] |
+> | System | [[Tatoo system - Legends\|Tatoo system]][^Atlas-1] |
+> | Grid square | R-16 |
+> | **Physical information** | |
+> | Class | [[Star - Legends#Types of stars\|G1]][^EP4NOVEL-2] |
+
+> "*And this is no place to be without* transportation *once those twin suns really start cookin'!*"
+>
+> ―Han Solo
+>
+
+**Tatoo I**, also known as **G1**, was one of the [[Star - Legends|stars]] at the heart of the [[Tatoo system - Legends|Tatoo system]]. A [[Binary star system - Legends|binary star]], its partner was [[Tatoo II - Legends|Tatoo II]].
+
+## Description
+
+Tatoo I was a [[Star - Legends#Types of stars|G1-type]] main sequence [[Binary star system - Legends|binary]] [[Star - Legends|star]], sister of G2-type [[Tatoo II - Legends|Tatoo II]]. They formed the [[Tatoo system - Legends|Tatoo system]] with the [[Planet - Legends|planets]] [[Tatooine - Legends|Tatooine]], [[Ohann]], and [[Adriana]]. The system lay at the crossroads of the [[Triellus Trade Route - Legends|Triellus Trade Route]] and the [[Old Corellian Run]] in the [[Arkanis sector - Legends|Arkanis sector]] of the [[The Slice - Legends|the Slice's]] [[Outer Rim Territories - Legends|Outer Rim]] segment.[^Atlas-1] In [[Huttese - Legends|Huttese]], the dominant [[Language - Legends|language]] on Tatooine, the twin suns were known as "Gi Dopa Gasha."[^DMSC-4]
+
+Tatoo I was formed when a [[Hydrogen - Legends|hydrogen]] molecular cloud collapsed. Throughout most of its life, energy was produced by nuclear fusion, which converted hydrogen into [[Helium - Legends|helium]]. Each second, millions of metric tons of hydrogen were converted into energy within the Tatoo I's core, producing neutrinos and solar radiation. It had a lifespan of roughly ten billion years as a main sequence star.[^Atlas-1] Tatoo I did not have enough mass to explode as a supernova. At the end of their lifespan, stars of its kind entered a [[Red giant - Legends|red giant]] phase, their outer layers expanding as the hydrogen [[Fuel - Legends|fuel]] in the core was consumed and the core contracted and heated up.
+
+### Culture
+
+Children on Tatooine would tell stories of huge, powerful [[Sun-dragon - Legends|dragons]] that lived inside the two great suns that shone down upon them. Smaller cousins of these dragons were said to live in the [[Fusion furnace - Legends|fusion furnaces]] that powered many types of machinery and vehicles.[^EP3NOVEL-5]
+
+As a [[Slavery - Legends|slave]] boy, [[Anakin Skywalker - Legends|Anakin Skywalker]] would climb to the roof of his hovel at night, lie back, and imagine he was as far from Tatooine as possible. A [[Standard decade - Legends|decade]] later, in [[23 BBY - Legends|23 BBY]], an 18-year-old Skywalker [[Mission to Fondor (Separatist Crisis)|found himself]] in the [[Fondor system - Legends|Fondor system]], 40,000 [[Light-year - Legends|light-years]] away from the hovel's roof, gazing up at the binary stars that he knew to be Tatoo I and Tatoo II—the twin suns of his home planet—and he imagined the day when he would return to Tatooine and free his enslaved mother, [[Shmi Skywalker Lars - Legends|Shmi]].[^Star-Wars-Adventures-2-The-Cavern-of-Screaming-Skulls-6]
+
+## History
+
+> *See also: [[Tatoo system - Legends#History|History of the Tatoo system]]*
+>
+
+![Anakin Skywalker, Ahsoka Tano and R2-D2 trek across the Dune Sea in front of Tatoo I and II|250](https://static.wikia.nocookie.net/starwars/images/8/8c/Dune_Sea_trek_TCW.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Anakin Skywalker, Ahsoka Tano and R2-D2 trek across the Dune Sea in front of Tatoo I and II
+
+Anakin Skywalker, Ahsoka Tano and R2-D2 trek across the Dune Sea in front of Tatoo I and II
+
+Some early explorers thought the first planet of the system to be a third star, because of its blazing light reflected by its sodium-rich deserts.[^EP4NOVEL-2]
+
+Tatooine had a strong presence in [[The Force - Legends|the Force]], which led the [[Infinite Empire - Legends|Infinite Empire]] of the [[Rakata - Legends|Rakata]] to the star system of Tatoo I. The collapse of their empire in [[25,200 BBY]] caused the system to be left alone for some millennia.
+
+The [[Galactic Republic - Legends|Galactic Republic]] explored the segment of the Slice in which Tatoo I was located during the [[Great Manifest Period - Legends|Great Manifest Period]] and the [[Indecta Era]]. By [[1004 BBY]], the nearby region belonged to the [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]], including [[Hutt Space - Legends|Hutt Space]], a large region of the known galaxy controlled by the [[Hutt - Legends|Hutt]] species. After the [[Seventh Battle of Ruusan]] in [[1000 BBY - Legends|1000 BBY]], the region remained in Hutt control until the reign of the [[Galactic Empire - Legends|Galactic Empire]].
+
+During the [[Galactic Civil War - Legends|Galactic Civil War]], the system changed hand several times: its region was taken from the [[New Republic - Legends|New Republic]] by the Empire during the [[Thrawn campaign]], but was left after the [[Grand Admiral - Legends|Grand Admiral's]] death. Later, the space around Tatoo I was controlled by the [[Galactic Federation of Free Alliances|Galactic Alliance]], until the [[Sith–Imperial War]] [[127 ABY|127]]–[[130 ABY]], when the [[Fel Empire]] conquered much of the known galaxy, but was quickly replaced by [[Darth Krayt]]'s [[Darth Krayt's Galactic Empire|Sith Empire]].[^Atlas-1]
+
+## Behind the scenes
+
+Tatoo I was created for [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], but technically it appeared first in the [[Star Wars - A New Hope (novelization)|novelization]] of the film in [[December]] [[1976]], half a year before the premiere.
+
+Although the famous binary sunset scenes both depicted the two suns as being of similar size, other sources show one sun significantly larger than the other. No explanation for this has been given.
+
+## Appearances
+
+| - *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* - *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* - *[[Star Wars - The Old Republic - Galactic Strongholds\|Star Wars: The Old Republic: Galactic Strongholds]]* - *[[Episode I Adventures 5 - The Ghostling Children\|Episode I Adventures 5: The Ghostling Children]]* - *[[Episode I Adventures 6 - The Hunt for Anakin Skywalker\|Episode I Adventures 6: The Hunt for Anakin Skywalker]]* - *[[Episode I Adventures 7 - Capture Arawynne\|Episode I Adventures 7: Capture Arawynne]]* - *[[Episode I Adventures 8 - Trouble on Tatooine\|Episode I Adventures 8: Trouble on Tatooine]]* - [[Star Wars - Episode I The Phantom Menace\|*Star Wars*: Episode I *The Phantom Menace*]] - [[Star Wars - Episode I The Phantom Menace (novelization)\|*Star Wars*: Episode I *The Phantom Menace* novelization]] (and [[Star Wars - Episode I The Phantom Menace (unabridged audiobook)\|unabridged audiobook]]) - *[[Episode I - Anakin Skywalker\|Episode I: Anakin Skywalker]]* - [[Star Wars (1998) 7\|*Star Wars* (1998) 7]] - [[Star Wars (1998) 8\|*Star Wars* (1998) 8]] - [[Star Wars (1998) 9\|*Star Wars* (1998) 9]] - [[Star Wars (1998) 11\|*Star Wars* (1998) 11]] - [[Star Wars (1998) 12\|*Star Wars* (1998) 12]] - *[[Star Wars Adventures 2 - The Cavern of Screaming Skulls\|Star Wars Adventures 2: The Cavern of Screaming Skulls]]* - [[Star Wars - Episode II Attack of the Clones\|*Star Wars*: Episode II *Attack of the Clones*]] - [[Star Wars - The Clone Wars (film)\|*Star Wars: The Clone Wars* film]] - [[Star Wars - The Clone Wars (novelization)\|*Star Wars: The Clone Wars* novelization]] (and [[Star Wars - The Clone Wars (audiobook)\|audiobook]]) - [[Star Wars - The Clone Wars (junior novelization)\|*Star Wars: The Clone Wars* junior novelization]] - *[[The Clone Wars - Decide Your Destiny - Tethan Battle Adventure\|The Clone Wars: Decide Your Destiny: Tethan Battle Adventure]]* - *[[Boba Fett - A New Threat\|Boba Fett: A New Threat]]* - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] - [[Star Wars - Revenge of the Sith (novelization)\|*Star Wars: Revenge of the Sith* novelization]] (and [[Star Wars - Revenge of the Sith (unabridged audiobook)\|unabridged audiobook]]) - *[[Dark Lord - The Rise of Darth Vader\|Dark Lord: The Rise of Darth Vader]]* (and [[Dark Lord - The Rise of Darth Vader (unabridged audiobook)\|unabridged audiobook]]) (Mentioned only) - "[[The Last One Standing]]" — [[Legacy of the Jedi - Secrets of the Jedi omnibus\|*Legacy of the Jedi/Secrets of the Jedi* omnibus]] - *[[The Last of the Jedi - The Desperate Mission\|The Last of the Jedi: The Desperate Mission]]* - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)     "[[The Princess Leia Diaries]]" — [[Star Wars Tales 11\|*Star Wars Tales* 11]] - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)     "[[Falling Star]]" — [[Star Wars Tales 15\|*Star Wars Tales* 15]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Passages]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] - *[[Adventures in Hyperspace - Fire Ring Race\|Adventures in Hyperspace: Fire Ring Race]]* - [[Empire 1\|*Empire* 1]] (In flashback(s)) - [[Empire 8\|*Empire* 8]] - "[[Play It Again, Figrin D'an - The Tale of Muftak and Kabe\|Play It Again, Figrin D'an: The Tale of Muftak and Kabe]]" — *[[Tales from the Mos Eisley Cantina]]* - "[[The Sand Tender - The Hammerhead's Tale\|The Sand Tender: The Hammerhead's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - "[[Nightlily - The Lovers' Tale\|Nightlily: The Lovers' Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - [[Nightlily - The Lovers' Tale (audio drama)\|"Nightlily: The Lovers' Tale" audio drama]] - "[[Trade Wins - The Ranat's Tale\|Trade Wins: The Ranat's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - *[[Star Wars Journal - The Fight for Justice\|Star Wars Journal: The Fight for Justice]]* (Mentioned only) - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] - [[Star Wars - A New Hope (novelization)\|*Star Wars: A New Hope* novelization]] (and [[Star Wars - A New Hope (unabridged audiobook)\|unabridged audiobook]]) (First appearance, in book) - *[[The Star Wars Storybook]]* (First identified as G1) - "[[When the Desert Wind Turns - The Stormtrooper's Tale\|When the Desert Wind Turns: The Stormtrooper's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - "[[Swap Meet - The Jawa's Tale\|Swap Meet: The Jawa's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - "[[Soup's On - The Pipe Smoker's Tale\|Soup's On: The Pipe Smoker's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - "[[At the Crossroads - The Spacer's Tale\|At the Crossroads: The Spacer's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* - [[Star Wars - Rebellion (video game)\|*Star Wars: Rebellion*]] (Indirect mention only) - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Sandbound on Tatooine]]" — [[Star Wars Galaxy Magazine 10\|*Star Wars Galaxy Magazine* 10]] - *[[Star Wars Missions 5 - The Hunt for Han Solo\|Star Wars Missions 5: The Hunt for Han Solo]]* - [[Star Wars (1977) 17\|*Star Wars* (1977) 17]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld\|Star Wars: A Long Time Ago... Volume 1: Doomworld]]*) (In flashback(s)) - [[Star Wars (1977) 31\|*Star Wars* (1977) 31]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 2 - Dark Encounters\|Star Wars: A Long Time Ago... Volume 2: Dark Encounters]]*) - [[Star Wars (1977) 32\|*Star Wars* (1977) 32]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 2 - Dark Encounters\|Star Wars: A Long Time Ago... Volume 2: Dark Encounters]]*) - "[[Tatooine Sojourn]]" (colorized in [[Classic Star Wars - The Early Adventures 4\|*Classic Star Wars: The Early Adventures* 4]]) - *[[Tatooine Manhunt]]* (reprinted in *[[Classic Adventures - Volume Three\|Classic Adventures: Volume Three]]*) - *[[Star Wars Missions 10 - Showdown in Mos Eisley\|Star Wars Missions 10: Showdown in Mos Eisley]]* - *[[Star Wars Missions 12 - The Vactooine Disaster\|Star Wars Missions 12: The Vactooine Disaster]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[A Bitter Winter]]" — [[Star Wars Adventure Journal 5\|*Star Wars Adventure Journal* 5]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - [[Rebellion 1\|*Rebellion* 1]] (In flashback(s)) - [[Rebellion 2\|*Rebellion* 2]] (In flashback(s)) - *[[Graveyard of Alderaan]]* (reprinted in *[[Classic Adventures - Volume Two\|Classic Adventures: Volume Two]]*) (Appears in hologram) - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)     "[[Sand Blasted]]" — [[Star Wars Tales 4\|*Star Wars Tales* 4]] - "[[A Bad Feeling - The Tale of EV-9D9\|A Bad Feeling: The Tale of EV-9D9]]" — *[[Tales from Jabba's Palace]]* (Mentioned only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Pearls in the Sand]]" — [[Star Wars Insider 74\|*Star Wars Insider* 74]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - *[[Star Wars Galaxies\|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided\|*An Empire Divided*]] - "[[Payback - The Tale of Dengar\|Payback: The Tale of Dengar]]" — *[[Tales of the Bounty Hunters]]* - [[Shadows of the Empire 1\|*Shadows of the Empire* 1]] - [[Star Wars - Shadows of the Empire Galoob minicomic\|*Star Wars: Shadows of the Empire* Galoob minicomic]] - [[Shadows of the Empire 2\|*Shadows of the Empire* 2]] - [[Shadows of the Empire 3\|*Shadows of the Empire* 3]] - [[Shadows of the Empire 4\|*Shadows of the Empire* 4]] - [[Shadows of the Empire 5\|*Shadows of the Empire* 5]] - [[Shadows of the Empire 6\|*Shadows of the Empire* 6]] - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - "[[A Time to Mourn, a Time to Dance - Oola's Tale\|A Time to Mourn, a Time to Dance: Oola's Tale]]" — *[[Tales from Jabba's Palace]]* (In flashback(s)) - "[[A Free Quarren in the Palace - Tessek's Tale\|A Free Quarren in the Palace: Tessek's Tale]]" — *[[Tales from Jabba's Palace]]* - *[[The Mandalorian Armor]]* - *[[Hard Merchandise]]* - "[[One Last Night in the Mos Eisley Cantina - The Tale of the Wolfman and the Lamproid\|One Last Night in the Mos Eisley Cantina: The Tale of the Wolfman and the Lamproid]]" — *[[Tales from the Mos Eisley Cantina]]* - [[X-Wing Rogue Squadron 9\|*X-Wing Rogue Squadron* 9]] - [[X-Wing Rogue Squadron 11\|*X-Wing Rogue Squadron* 11]] - *[[Tatooine Ghost]]* - [[Legacy (2006) 39\|*Legacy* (2006) 39]] (Vision to [[Cade Skywalker]]) |
+| --- |
+
+### Non-canon appearances
+
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Skippy the Jedi Droid]]" — [[Star Wars Tales 1|*Star Wars Tales* 1]]
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Fortune, Fate, and the Natural History of the Sarlacc]]" — [[Star Wars Tales 6|*Star Wars Tales* 6]]
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Sandstorm (comic story)|Sandstorm]]" — [[Star Wars Tales 15|*Star Wars Tales* 15]]
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Melvin Fett (comic story)|Melvin Fett]]" — [[Star Wars Tales 20|*Star Wars Tales* 20]]
+- "[[Old Wounds]]" — *[[Star Wars - Visionaries|Star Wars: Visionaries]]*
+- "[[Perfect Evil]]"
+- *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*
+
+## Sources
+
+| - *[[Star Wars Coloring Book]]* (Picture only) - [[Star Wars Official Poster Monthly 2\|*Star Wars Official Poster Monthly* 2]] - *[[Artoo Detoo's Activity Book]]* - *[[Chewbacca's Activity Book]]* - *[[Luke Skywalker's Activity Book]]* - *[[Star Wars Word Puzzles]]* (Picture only) - *[[A Guide to the Star Wars Universe]]* - [[Star Wars - The Roleplaying Game (first edition)\|*Star Wars: The Roleplaying Game*]] - *[[Star Wars Gamemaster Kit]]* (Indirect mention only) - *[[Galaxy Guide 7 - Mos Eisley\|Galaxy Guide 7: Mos Eisley]]* - *[[The Movie Trilogy Sourcebook]]* - *[[Star Wars Technical Journal of the Planet Tatooine]]* - *[[Classic Campaigns]]* (Indirect mention only) - [[Galaxy Guide 1 - A New Hope (Second Edition)\|*Galaxy Guide 1: A New Hope*, Second Edition]] - *[[The Essential Guide to Characters]]* (Indirect mention only) - *[[The Illustrated Star Wars Universe]]*   - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]*   - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Gravel Storm](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/gravelstorm.gif) ([backup link](https://web.archive.org/web/20220802102554/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/gravelstorm.gif)) (Indirect mention only) - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Nightfall](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/nightfall.gif) ([backup link](https://web.archive.org/web/20220802104545/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/nightfall.gif)) - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Sunsdown](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/sunsdown.gif) ([backup link](https://web.archive.org/web/20220801081828/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/sunsdown.gif))   - *[[The Secrets of Star Wars - Shadows of the Empire\|The Secrets of Star Wars: Shadows of the Empire]]* (Picture only) - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded\|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]*   - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]]   - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Luke Skywalker](https://www.rebelscum.com/photo.asp?image=/sote/soteTC073.jpg)  ([backup link](https://web.archive.org/web/20230401113256/https://www.rebelscum.com/photo.asp?image=/sote/soteTC073.jpg)) (Picture only) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Swoop](https://www.rebelscum.com/photo.asp?image=/sote/soteTC087.jpg)  ([backup link](https://web.archive.org/web/20171117001052/https://www.rebelscum.com/photo.asp?image=/sote/soteTC087.jpg)) (Picture only)   - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Around the Galaxy]]" — [[Star Wars Galaxy Magazine 9\|*Star Wars Galaxy Magazine* 9]] - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - [[Star Wars - Shadows of the Empire Embossed Metal Collector Cards\|*Star Wars: Shadows of the Empire* Embossed Metal Collector Cards]] (Card: [ISSUE 1: Xizor's Plan Revealed](https://www.rebelscum.com/photo.asp?image=/sote/soteMIcards1bk.jpg)) ([backup link](https://web.archive.org/web/20230317010528/https://www.rebelscum.com/photo.asp?image=/sote/soteMIcards1bk.jpg)) (Picture only) - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* (Indirect mention only) - *[[Star Wars - The Visual Dictionary\|Star Wars: The Visual Dictionary]]* - *[[Inside the Worlds of Star Wars - Episode I\|Inside the Worlds of Star Wars: Episode I]]* - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy\|Reflections II: Expanding the Galaxy]]* Card: [Sunsdown & Too Cold For Speeders](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/sunsdown&toocoldforspeeders.gif) ([backup link](https://web.archive.org/web/20220802172615/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/sunsdown&toocoldforspeeders.gif)) - *[[The Wildlife of Star Wars - A Field Guide\|The Wildlife of Star Wars: A Field Guide]]* - [[The Official Star Wars Fact File 3\|*The Official Star Wars Fact File* 3]] TAT 1-4: Tatooine - *[[Geonosis and the Outer Rim Worlds]]* - [Tatoo System](https://web.archive.org/web/20050505073949/http://starwarsgalaxies.station.sony.com/expansions_sectors_tatooine.jsp) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/expansions_sectors_tatooine.jsp) is defunct) - *[[Inside the Worlds of Star Wars Trilogy]]* - [[Star Wars - Empire at War - Prima Official Game Guide\|*Star Wars: Empire at War*: Prima Official Game Guide]] (Indirect mention only) - *[[Star Wars - The Complete Visual Dictionary\|Star Wars: The Complete Visual Dictionary]]* - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide\|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] (Indirect mention only) - *[[Star Wars - Complete Cross-Sections\|Star Wars: Complete Cross-Sections]]* - *[[The Complete Star Wars Encyclopedia]]* - *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Tatooine Travel Advertisement](https://swg.fandom.com/wiki/Special:Redirect/file/Tatooinetravel.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Tatooinetravel.JPG)) - *[[The Essential Atlas]]* - [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available) - *[[Star Wars - The Old Republic Explorer's Guide\|Star Wars: The Old Republic Explorer's Guide]]* - *[[Star Wars - The Old Republic Encyclopedia\|Star Wars: The Old Republic Encyclopedia]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] (Picture only) - [[Star Wars - The Card Game\|*Star Wars*: The Card Game]] — *[[Edge of Darkness]]* Card: Moisture Farmer (Indirect mention only) - [[2013 Topps Star Wars Illustrated - A New Hope\|2013 Topps *Star Wars* Illustrated: *A New Hope*]] Card: At the Vaporator (Picture only) - *[[Star Wars - Force Collection\|Star Wars: Force Collection]]* (Card: [Luke Skywalker](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#Special_Cards) (Special)) (Picture only) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Cartel Market Specials: Week of May 29, 2017](https://www.swtor.com/info/news/news-article/20170530) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20190512232600/https://www.swtor.com/info/news/news-article/20170530)) (Picture only) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Cartel Market Specials: Week of July 25, 2017](https://www.swtor.com/info/news/news-article/20170725) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20190710013014/https://www.swtor.com/info/news/news-article/20170725)) (Picture only) |
+| --- |
+
+## Notes and references
+
+[^Atlas-1]: *[[The Essential Atlas]]*
+[^EP4NOVEL-2]: [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]]
+[^sw32-3]: [[Star Wars (1977) 32|*Star Wars* (1977) 32]]
+[^DMSC-4]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
+[^EP3NOVEL-5]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^Star-Wars-Adventures-2-The-Cavern-of-Screaming-Skulls-6]: *[[Star Wars Adventures 2 - The Cavern of Screaming Skulls|Star Wars Adventures 2: The Cavern of Screaming Skulls]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Tatoo_I%23legends)
+- [español](https://starwars.fandom.com/es/wiki/Tatoo_I)
+- [italiano](https://starwars.fandom.com/it/wiki/Tatoo_I)
+- [polski](https://www.ossus.pl/biblioteka/Tatoo_I)
+- [português](https://starwars.fandom.com/pt/wiki/Legends:Tatoo_I)
+- [svenska](https://starwars.fandom.com/sv/wiki/Tatoo_I)

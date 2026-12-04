@@ -1,0 +1,89 @@
+---
+title: "High Council (Galactic Alliance)"
+aliases:
+  - "Cal Omas's Special Council"
+  - "Galactic Alliance High Council"
+  - "Special Council"
+source: "https://starwars.fandom.com/wiki/High_Council_(Galactic_Alliance)"
+revision: 14395030
+archived: 2026-12-02
+categories:
+  - "[[Category - Galactic Alliance Senate organizations]]"
+  - "[[Category - Galactic Alliance organizations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - New Jedi Order organizations]]"
+affiliation:
+  - "[[Galactic Federation of Free Alliances]]"
+  - "[[New Jedi Order]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] High Council
+> | | |
+> |---|---|
+> | **General information** | |
+> | Organization type | Ruling Council[^Destiny-s-Way-1] |
+> | Founder(s) | [[Chief of State (Galactic Alliance)\|Chief of State]] [[Cal Omas]][^Destiny-s-Way-1] |
+> | Leader(s) | Cal Omas[^Destiny-s-Way-1] |
+> | Location(s) | • [[Denon - Legends\|Denon]]<br>• [[Coruscant - Legends\|Coruscant]]<br>• [[Dac - Legends\|Mon Calamari]] |
+> | **Historical information** | |
+> | Formed from | [[New Republic Ruling Council]][^Destiny-s-Way-1] |
+> | Date founded | [[28 ABY - Legends\|28 ABY]] |
+> | Date dissolved | [[36 ABY]], replaced by the [[Galactic Alliance Advisory Council]] |
+> | **Other information** | |
+> | Affiliation | • [[Galactic Federation of Free Alliances]]<br>• [[New Jedi Order]] |
+
+The **High Council**, or **Special Council**, was the ruling council of the [[Galactic Federation of Free Alliances]]. The High Council was unique in its form, containing a distinct balance of six [[New Jedi Order|Jedi]] and six [[Galactic Federation of Free Alliances|Galactic Alliance]] leaders.
+
+## History
+
+The High Council was established by [[Chief of State (Galactic Alliance)|Chief of State]] [[Cal Omas]] during his reforms prior to the creation of the [[Galactic Federation of Free Alliances|Galactic Alliance]],[^Destiny-s-Way-1] possibly named or based after the earlier [[New Republic - Legends|New Republic]] [[New Republic High Council|High Council]].[^SOTP-2] [[Jedi Master - Legends|Jedi Master]] [[Luke Skywalker - Legends|Luke Skywalker]] was an instrumental force in the establishment of the Council. The Council was created in [[28 ABY - Legends|28 ABY]] on the planet [[Dac - Legends|Mon Calamari]] and governed the [[Galactic Federation of Free Alliances|Galactic Alliance]] until the end of the [[Yuuzhan Vong War|war against the Yuuzhan Vong]]. The Council continued to govern from [[Denon - Legends|Denon]] and [[Coruscant - Legends|Coruscant]] following the conclusion of the war.
+
+While the [[Galactic Alliance Advisory Council]] was the primary executive body of the Galactic Alliance, the High Council was considered better suited for the prosecution of the war, and many important officials often brief the council, including [[Ayddar Nylykerka]]. Nylykerka became so important during the war, that he was granted temporary status on the Council. Nylykerka's position on the Council was removed with the end of the war.
+
+All sessions were recorded by a [[Protocol droid - Legends|protocol droid]], which also served as a translator. [[C-3PO - Legends|C-3PO]] initially served in this position, though a new protocol droid was assigned following the Yuuzhan Vong War.
+
+After the [[Swarm War]], Luke Skywalker dissolved the Jedi's role on the High Council, feeling that the Jedi should not make policy for the Galactic Alliance. The new system would have the Order's [[Grand Master - Legends|Grand Master]] meet and discuss events with the Chief of State. The High Council thus became obsolete, and the [[Galactic Alliance Advisory Council]] replaced it as the key body in the Alliance.
+
+## Yuuzhan Vong War
+
+The original High Council governed from [[28 ABY - Legends|28 ABY]] until the end of the [[Yuuzhan Vong War|war against the Yuuzhan Vong]] in [[29 ABY - Legends|29 ABY]] from [[Dac - Legends|Mon Calamari]].
+
+- [[Chief of State (Galactic Alliance)|Chief of State]] [[Cal Omas]]
+- [[Minister of State]] [[Releqy A'Kla]]
+- [[Supreme Commander (Alliance) - Legends|Supreme Commander]] [[Sien Sovv]]
+- [[Minister of Justice (Galactic Alliance)|Minister of Justice]] [[Ta'laam Ranth]]
+- [[Director of Galactic Alliance Intelligence|Director of Intelligence]] [[Dif Scaur]]
+- [[Galactic Alliance Senate|Senatorial representative]] [[Triebakk]]
+- Director of Fleet Intelligence [[Ayddar Nylykerka]]
+- [[Jedi Master - Legends|Jedi Master]] [[Luke Skywalker - Legends|Luke Skywalker]]
+- [[Jedi Master - Legends|Jedi Master]] [[Cilghal]]
+- [[Jedi Master - Legends|Jedi Master]] [[Kenth Hamner]]
+- [[Jedi Master - Legends|Jedi Master]] [[Kyp Durron]]
+- [[Jedi Master - Legends|Jedi Master]] [[Tresina Lobi]]
+- [[Jedi Knight - Legends|Jedi Knight]] [[Saba Sebatyne]]
+
+Following the end of the [[Yuuzhan Vong War|war against the Yuuzhan Vong]], [[Sien Sovv]] and [[Dif Scaur]] both resigned, primarily over the [[Battle of Coruscant (Yuuzhan Vong War)|fall of Coruscant]] and the [[Alpha Red]] scandal, respectively. [[Ayddar Nylykerka]] was not a part of the first meeting of the High Council, but was added before the end of the war.
+
+## Appearances
+
+- *[[The New Jedi Order - Destiny's Way|The New Jedi Order: Destiny's Way]]* (First appearance)
+- *[[The New Jedi Order - Ylesia|The New Jedi Order: Ylesia]]* (First mentioned)
+- *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
+- *[[Legacy of the Force - Tempest|Legacy of the Force: Tempest]]* (Mentioned only)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Destiny-s-Way-1]: *[[The New Jedi Order - Destiny's Way|The New Jedi Order: Destiny's Way]]*
+[^SOTP-2]: *[[Specter of the Past]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Hoher_Rat%23legends)
+- [español](https://starwars.fandom.com/es/wiki/Alto_Consejo_(Alianza_Gal%C3%A1ctica%29)

@@ -1,0 +1,17 @@
+---
+title: "The Code of the Stars"
+source: "https://starwars.fandom.com/wiki/The_Code_of_the_Stars"
+revision: 10144394
+archived: 2026-12-03
+categories:
+  - "[[Category - Doctrines]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**The Code of the Stars** was a system of ethics relating to the operation of [[Starship - Legends|starships]] which, by the time of the [[Galactic Civil War - Legends|Galactic Civil War]], was considered to be old-fashioned. The code advocated the use of harsh methods of discipline, such as floggings and throwing crew members out of [[Airlock - Legends|airlocks]], and it was intended as a means by which to keep starship crews disciplined, so as to prevent mutinies. The starship [[Captain - Legends|captain]] [[Kortho Hatanga]] was an ardent supporter of The Code of the Stars, and of the principles that were demonstrated in the code.
+
+## Appearances
+
+- [[Operation - Elrood (book)|*Operation: Elrood*]]

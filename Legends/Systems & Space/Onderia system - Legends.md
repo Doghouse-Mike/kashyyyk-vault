@@ -1,0 +1,50 @@
+---
+title: "Onderia system/Legends"
+aliases:
+  - "Onderia system/Legends"
+source: "https://starwars.fandom.com/wiki/Onderia_system/Legends"
+revision: 15073876
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square M-13]]"
+  - "[[Category - Star systems in the Inner Rim]]"
+  - "[[Category - Star systems in the Trailing Sectors]]"
+counterpart: "[[Onderia system]]"
+region:
+  - "[[Inner Rim - Legends]]"
+  - "[[Trailing Sectors - Legends]]"
+grid_square: "M-13"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Onderia system|Canon]]
+
+> [!infobox|astro] Onderia system
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Inner Rim - Legends\|Inner Rim]][^EAOC-1]<br>• [[Trailing Sectors - Legends\|Trailing Sectors]][^Trailing-Sectors-2] |
+> | Grid square | M-13[^EAOC-1] |
+
+The **Onderia system** was a [[Star system - Legends|star system]] located within [[The galaxy - Legends|the galaxy's]] [[Inner Rim - Legends|Inner Rim]][^EAOC-1] and [[Trailing Sectors - Legends|Trailing Sectors]] regions.[^Trailing-Sectors-2] The system shared its name with the [[720 light freighter - Legends|freighter]] *[[Onderian Raptor]]*.[^Murder-3]
+
+## Behind the scenes
+
+The Onderia system was established in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, which placed the system in grid square M-13.[^EAOC-1]
+
+## Sources
+
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^Trailing-Sectors-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the Onderia [[Star system - Legends|system]] in grid square M-13, which, according to *[[The Essential Atlas]]*, is located in the [[Trailing Sectors - Legends|Trailing Sectors]] region of [[The galaxy - Legends|the galaxy]].
+[^Murder-3]: "[[Murder on the Executor|Murder on the *Executor*]]"
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Onderia-System)

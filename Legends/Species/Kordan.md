@@ -1,0 +1,63 @@
+---
+title: "Kordan"
+aliases:
+  - "Kordans"
+source: "https://starwars.fandom.com/wiki/Kordan"
+revision: 14949661
+archived: 2026-12-02
+categories:
+  - "[[Category - Inner Rim sentient species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Primate sentient species]]"
+homeworld:
+  - "[[Korda Six]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Kordan
+> ![Kordan-JFOS2|250](https://static.wikia.nocookie.net/starwars/images/c/c7/Kordan-JFOS2.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Hair color | Black and brown |
+> | Distinctions | Simian |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Korda Six]] |
+
+**Kordans** were a [[Sentience - Legends|sentient]] [[Species - Legends|species]], native to [[Korda Six]].
+
+## Biology and appearance
+
+Kordans had evolved from simian-like stock, and represented a sort of primitive physicality. They stood with a hunched posture, resting their hands and knuckles on the ground, and used all four limbs to locomote. Their wide hands possessed four thick fingers. They were a fairly large species, standing over two [[Meter - Legends|meters]], even when hunched over. Kordan hair ranged from black to light brown, and covered the majority of their bodies, with the exception of their faces, hands, and feet.
+
+## Society and culture
+
+The Kordans had a primitive culture, by [[The galaxy - Legends|galactic]] standards. Their world ranged from barren rocky plains to small forests, and the Kordans lived among the terrain with little technology. They wore loose chain-mail armor and helmets, but had little else in the way of protection or weaponry, until the [[Mandalorian - Legends|Mandalorian]] splinter group [[Death Watch - Legends|Death Watch]] arrived.
+
+The Death Watch changed Kordan culture by giving them advanced weaponry, and showed the primitive beings how to use [[Blaster - Legends|blasters]] and anti-artillery [[Cannon - Legends|cannons]]. They also trained them in more modern warfare tactics, as they planned to use the natives to their own ends.
+
+## History
+
+The Kordans lived alone on Korda Six, uninvolved with the galaxy at large. Their world was overseen by the [[Korda Defense Force]] (KDF), who avoided the natives due to animosity between the two groups.
+
+![Kordans witness the death of Jaster Mereel|250](https://static.wikia.nocookie.net/starwars/images/3/38/Jasterdeath.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Kordans witness the death of Jaster Mereel
+
+Kordans witness the death of Jaster Mereel
+
+During the [[Mandalorian Civil War (True Mandalorians)|Mandalorian Civil War]], however, their existence changed quickly and drastically. The Death Watch splinter group enlisted the Kordans to their cause, equipping and training them with advanced weaponry and techniques. The Death Watch hoped to annihilate the [[True Mandalorians]], who, with their leader [[Jaster Mereel]], led the entire Mandalorian culture and all their planetary holdings. The Death Watch forced their Kordan allies to trap a training squad of the Korda Defense Force on their world, knowing that the KDF would enlist the True Mandalorians for help in rescuing their men.
+
+The True Mandalorians responded as planned, and landed on the planet soon after. Splitting into three squads, one led by [[Mandalore (title) - Legends|Mandalore]] Mereel, one by [[Jango Fett - Legends|Jango Fett]], and the third by [[Montross (bounty hunter)|Montross]], the Mandalorians foresaw an easy victory over their primitive enemies. The Kordans, however, proved to be an unwelcome surprise, as they counterattacked with their Death Watch–supplied weaponry, including [[Ion cannon - Legends|ion cannons]]. The Mandalorian [[Company - Legends|companies]] were quickly scattered, and they lost many men, with the Death Watch commandos joining the fight themselves. Montross, in his pride, ignored orders to retreat from the Kordans, and had to be rescued by Mereel's company. When the Death Watch's leader, [[Tor Vizsla]], appeared on the battlefield, Montross retreated, hoping that Mereel would be killed and he could ascend to rule as Mandalore. Mereel was indeed cut down by the attackers, and died on the battlefield, and Fett was named the next Mandalore in his stead. Many Kordans were killed in the battle, and were left with nothing to show for their losses other than their new technology.
+
+## Appearances
+
+- [[Jango Fett - Open Seasons 2|*Jango Fett: Open Seasons* 2]] (First appearance) (In flashback(s))
+
+In other languages
+
+- [português](https://starwars.fandom.com/pt/wiki/Kordano)

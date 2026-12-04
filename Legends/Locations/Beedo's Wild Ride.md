@@ -1,0 +1,53 @@
+---
+title: "Beedo's Wild Ride"
+source: "https://starwars.fandom.com/wiki/Beedo's_Wild_Ride"
+revision: 15758527
+archived: 2026-12-02
+categories:
+  - "[[Category - Ando Prime locations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Podracing courses]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+![BeedosWildRideMap-SWEpisodeIRacer|250](https://static.wikia.nocookie.net/starwars/images/1/17/BeedosWildRideMap-SWEpisodeIRacer.png/revision/latest/scale-to-width-down/800)
+
+**Beedo's Wild Ride** was a [[Podracing - Legends|podracing]] course on [[Ando Prime - Legends|Ando Prime]] and the third race of the [[Amateur Podracing Circuit]]. The podracer [[Aldar Beedo - Legends|Aldar Beedo]] performed quite well on this track, so it was named after him. The course took place on slippery snow and [[Water - Legends|ice]], causing many crashes, and ergo much entertainment for the fans.
+
+## Description
+
+![Aldar Beedo, the track favorite, navigating the course|250](https://static.wikia.nocookie.net/starwars/images/0/08/BeedosWildRide-SWEpisodeIRacer.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Aldar Beedo, the track favorite, navigating the course
+
+Aldar Beedo, the track favorite, navigating the course
+
+Beginning near the [[Bendu Statue]], racers flew through the side of a massive mountain and into the canyons below. Turning left into the frozen waterways, racers could choose to take a secret route through an iced-over tunnel leading through the mountain, shaving seconds off their time. Quickly, as the main track went into the mountain, the pods had to traverse a long, creaky wooden bridge and jump over a pit and through a waterfall. Immediately afterward, they had to slide around a quick hairpin, which put the racers outside again. Subsequently, they had to travel over several stories of frozen [[Lake (disambiguation)|lakes]], stair-stepping down while avoiding walls and icebergs. Traveling further and quicker along the snowy route, the racers had to keep speed up to avoid falling into the bottomless pits below. The trail went into the mountain again, and they finally made it around the cliffs back into the stadium.
+
+Due to the slippery nature of Ando Prime's courses, racers equipped with high-traction grips excelled in this environment. With the long straightways on this course, high top-speed ratings were common.
+
+## Tournament and race number
+
+This course was the third race in the Amateur Podracing Circuit tournament.
+
+## Track favorite
+
+- Aldar Beedo
+
+## Other tracks of Ando Prime
+
+- [[Semipro Podracing Circuit|Semipro Circuit]] track: [[Howler Gorge - Legends|Howler Gorge]]
+- [[Galactic Podracing Circuit - Legends|Galactic Circuit]] track: [[Andobi Mountain Run - Legends|Andobi Mountain Run]]
+- [[Invitational Podracing Circuit|Invitational Circuit]] track: [[Ando Prime Centrum - Legends|Ando Prime Centrum]]
+
+## Appearances
+
+- [[Star Wars - Episode I Racer|*Star Wars*: Episode I *Racer*]]
+
+## Sources
+
+- [[Star Wars - Episode I Racer - Prima's Official Strategy Guide|*Star Wars*: Episode I *Racer*: Prima's Official Strategy Guide]]
+- [[Star Wars - Episode I Racer Official Nintendo Player's Guide|*Star Wars*: Episode I *Racer* Official Nintendo Player's Guide]]

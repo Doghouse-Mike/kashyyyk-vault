@@ -1,0 +1,66 @@
+---
+title: "Gaulix"
+source: "https://starwars.fandom.com/wiki/Gaulix"
+revision: 15679377
+archived: 2026-12-02
+categories:
+  - "[[Category - Ansion system locations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square I-6]]"
+  - "[[Category - Planets in the Mid Rim]]"
+  - "[[Category - Planets in the New Territories]]"
+region:
+  - "[[Mid Rim - Legends]]"
+  - "[[New Territories - Legends]]"
+sector:
+  - "[[Churnis sector - Legends]]"
+system:
+  - "[[Ansion system - Legends]]"
+grid_square: "I-6"
+suns:
+  - "[[Ansion (star)]]"
+orbital_position: "2"
+moons:
+  - "1"
+atmosphere:
+  - "Toxic soup"
+continuity: "Legends"
+kind: "Planets"
+tags:
+  - fandom/starwars
+---
+> [!infobox|planet] Gaulix
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Mid Rim - Legends\|Mid Rim]][^EAOC-1]<br>• [[New Territories - Legends\|New Territories]][^Region-2] |
+> | Sector | [[Churnis sector - Legends\|Churnis sector]][^EAOC-1] |
+> | System | [[Ansion system - Legends\|Ansion system]][^EA-3] |
+> | Grid square | I-6[^EA-3] |
+> | Suns | 1: [[Ansion (star)\|Ansion]][^EA-3] |
+> | Orbital position | 2[^EA-3] |
+> | Moons | 1[^EA-3] |
+> | **Physical information** | |
+> | Atmosphere | Toxic soup[^EA-3] |
+
+**Gaulix** the second [[Planet - Legends|planet]] [[Orbit - Legends|orbiting]] the [[Star - Legends|star]] [[Ansion (star)|Ansion]] in the [[Ansion system - Legends|Ansion system]],[^EA-3] located in the [[Churnis sector - Legends|Churnis sector]] of the [[Mid Rim - Legends|Mid Rim Territories]].[^EAOC-1] Gaulix had one [[Moon - Legends|moon]] and was essentially a [[Poison - Legends|toxic]] soup.[^EA-3]
+
+## Behind the scenes
+
+All worlds in the [[Ansion system - Legends|Ansion system]], except [[Ansion - Legends|Ansion]], were first introduced in the [[2009]] sourcebook *[[The Essential Atlas]]*, co-authored by [[Jason Fry]] and [[Daniel Wallace]].[^EA-3]
+
+## Sources
+
+- *[[The Essential Atlas]]* (First mentioned)
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) – based on corresponding data for [[Ansion system - Legends|Ansion system]]
+[^Region-2]: [Essential Atlas Extra: Sectors of the Mid Rim](https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170713024921/https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim)) places the [[Churnis sector - Legends|Churnis sector]] in the [[New Territories - Legends|New Territories]] as defined by *[[The Essential Atlas]]*
+[^EA-3]: *[[The Essential Atlas]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Gaulix)
+- [español](https://starwars.fandom.com/es/wiki/Gaulix)
+- [polski](https://www.ossus.pl/biblioteka/Gaulix)

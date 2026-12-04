@@ -1,0 +1,58 @@
+---
+title: "Mandalorian forest encampment"
+source: "https://starwars.fandom.com/wiki/Mandalorian_forest_encampment"
+revision: 15467914
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mandalore locations]]"
+affiliation:
+  - "[[Mandalorian - Legends]]"
+continuity: "Legends"
+kind: "Cities"
+tags:
+  - fandom/starwars
+---
+> [!infobox|city] Mandalorian forest encampment
+> ![MandoCamp|250](https://static.wikia.nocookie.net/starwars/images/a/a9/MandoCamp.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Location information** | |
+> | Celestial body | [[Mandalore - Legends\|Mandalore]] |
+> | Location | The forests of Mandalore |
+> | **Societal information** | |
+> | Affiliation | [[Mandalorian - Legends\|Mandalorians]] |
+
+> "*So this is home, huh? Very quaint.*"\
+> "*Quaint, is it? An' I suppose you live in a grand palace these days, all made out o' pink marble an' finery?*"
+>
+> ―[[Leia Organa Solo - Legends|Leia Organa]] and [[Fenn Shysa]]
+>
+
+The **Mandalorian forest encampment** was the headquarters of the [[Mandalorian - Legends|Mandalorian]] resistance to the [[Galactic Empire - Legends|Empire]] during the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+## Characteristics
+
+The camp was carved into the deepest part of the Mandalorian woods, in order to maintain a type of privacy and protection. Rooms and stairs were carved into the largest trees, allowing the soldiers under Fenn Shysa's command a permanent place to sleep. In the center of the camp was a large fire pit which the soldiers would gather around following raids. Shysa provided first aid to those living at the camp, helping the wounded and setting broken bones.
+
+Besides the general living necessities, the camp was decorated with large wooden sculptures of unknown origin and design. Whether these were elements from Mandalorian mythology or stylized beasts is unknown. Those protecting the camp sometimes wore makeshift armor due to a shortage in supplies. Some sentries were known to use simple [[Spear - Legends|spears]] and [[Deflector shield - Legends|shields]] instead of more modern weaponry.
+
+## History
+
+The camp was founded by [[Mandalore (title) - Legends|Mandalore]] [[Fenn Shysa]] and [[Tobbi Dala]] at some point following the [[Clone Wars - Legends|Clone Wars]]. Besides acting as a base of operations and staging points for raids against Imperial [[Slavery - Legends|slavers]], the camp served as a living space for all the soldiers serving under Shysa's command.
+
+After expelling the Imperials from their world in [[3 ABY - Legends|3 ABY]] following the death of the [[Suprema]], the forest encampment was likely abandoned as the Mandalorians retook the capital city of [[Keldabe - Legends|Keldabe]].
+
+## Appearances
+
+- [[Star Wars (1977) 68|*Star Wars* (1977) 68]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*) (First appearance)
+- [[Star Wars (1977) 69|*Star Wars* (1977) 69]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*)
+
+## Notes and references
+
+[^Star-Wars-1977-68-1]: [[Star Wars (1977) 68|*Star Wars* (1977) 68]]
+
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Le%C5%9Bny_ob%C3%B3z_Fenna_Shysy)

@@ -1,0 +1,46 @@
+---
+title: "Palpatine's Statue Garden"
+source: "https://starwars.fandom.com/wiki/Palpatine's_Statue_Garden"
+revision: 15786196
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Republic Executive Building locations]]"
+affiliation:
+  - "[[Palpatine - Legends]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Palpatine's Statue Garden
+> ![PalpatinesStatueGarden-TheSithHunters|250](https://static.wikia.nocookie.net/starwars/images/1/19/PalpatinesStatueGarden-TheSithHunters.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Republic Executive Building - Legends\|Republic Executive Building]], [[Coruscant - Legends\|Coruscant]][^TSH-1] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Palpatine - Legends\|Palpatine]] |
+
+**Palpatine's Statue Garden** was an open air location in the [[Republic Executive Building - Legends|Republic Executive Building]] where [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] kept a number of stone [[Statuary|statues]]. The garden occupied space on a large balcony on one of the upper levels of the executive building.
+
+## History
+
+In [[20 BBY - Legends|20 BBY]], Chancellor Palpatine was alone in the garden when he was visited by [[Jedi Knight - Legends|Jedi Knight]] [[Anakin Skywalker - Legends|Anakin Skywalker]]. The Chancellor proceeded to inform the young Jedi that he was several hours early for a [[Senate War Rally]], to which Anakin replied he would not be able to attend as he had been called away to help a [[Unidentified task force (Plo Koon)|Jedi Task Force]] track down a [[Sith Lord - Legends|Sith Lord]]. Believing [[Count - Legends|Count]] [[Dooku - Legends|Dooku]], Palpatine's own [[Sith apprentice - Legends|Sith apprentice]], to be the intended target, Palpatine encouraged Skywalker to go and help bring Dooku to justice. However, Skywalker revealed that the Sith Lord the [[Jedi - Legends|Jedi]] where seeking was not Dooku but the Sith Lord who [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] had [[Battle of Naboo - Legends|slayed]] on [[Naboo - Legends|Naboo]], [[Darth Maul - Legends|Darth Maul]].[^TSH-1]
+
+Palpatine was stunned upon learning the news his former apprentice was still alive. After a several moments of silence, Palpatine told Skywalker he found it hard to believe that Maul had survived Kenobi's fatal attack. Agreeing with the Chancellor, Skywalker went on to explain that the [[Sith - Legends|Sith]] rely on their anger and do not accept death as a final end.[^TSH-1]
+
+## Layout
+
+The garden was located on a balcony in the upper levels of the Senate Executive Building. A median size railing ran along the balcony on all sides. As the garden was uncovered, the numerous space lanes that crisscrossed across [[Coruscant - Legends|Coruscant]] were visible. The garden was large enough for individuals to move about the statues with ease.[^TSH-1]
+
+The statues themselves were of unknown humanoid figures craved from stone with each figure standing atop the rock it was made from. Two of the figures appeared to be wearing a type of head covering with one being a warrior and held a type of [[Staff - Legends|staff]] in his right hand and the other of a figure kneeling with right arm outstretched holding a [[Skeleton - Legends|skull]] in his hand. A third figure appeared to be [[Cloak - Legends|cloaked]] and was posed leaning on a long staff.[^TSH-1]
+
+## Appearances
+
+- *[[The Clone Wars - The Sith Hunters|The Clone Wars: The Sith Hunters]]* (First appearance)
+
+## Notes and references
+
+[^TSH-1]: *[[The Clone Wars - The Sith Hunters|The Clone Wars: The Sith Hunters]]*

@@ -1,0 +1,20 @@
+---
+title: "TST-T"
+source: "https://starwars.fandom.com/wiki/TST-T"
+revision: 14107504
+archived: 2026-12-03
+categories:
+  - "[[Category - Delta-class DX-9 stormtrooper transports]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starships of Twin Suns Transport Services]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+**TST-T** was a pair of [[Delta-class DX-9 stormtrooper transport|Delta-class DX-9 stormtrooper transports]] in the service of [[Twin Suns Transport Services - Legends|Twin Suns Transport Services]] and the [[Azzameen family]]. It was present at the [[Twin Suns Station (space station)|*Twin Sun Station*]] the day that the [[Galactic Empire - Legends|Galactic Empire]] and [[Viraxo Industries]] attacked the Azzameen family assets in retaliation for aiding the [[Alliance to Restore the Republic - Legends|Rebel Alliance]]. TST-T Group evacuated workers from the facility at the time the [[Imperial I-class Star Destroyer - Legends|*Imperial I*-class Star Destroyer]] [[Corrupter (Imperial-class)|*Corrupter*]] attacked the base. The two transports then fled the area to a safer part of Azzameen space, thanks to some protection from [[Ace Azzameen - Legends|Ace Azzameen]].
+
+## Appearances
+
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*

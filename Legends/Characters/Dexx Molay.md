@@ -1,0 +1,31 @@
+---
+title: "Dexx Molay"
+source: "https://starwars.fandom.com/wiki/Dexx_Molay"
+revision: 15298640
+archived: 2026-12-02
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Dexx Molay
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+
+**Dexx Molay** was a [[Human - Legends|Human]] [[Gender - Legends|male]] from the [[Planet - Legends|planet]] [[Nubia - Legends|Nubia]].
+
+## Biography
+
+Hailing from [[Nubia - Legends|Nubia]] in the [[Corellian system - Legends|Corellian system]], Dexx's family had made a fortune investing in [[Starship - Legends|starship]] construction firms. Dexx attended the same school of political studies on [[Coruscant - Legends|Coruscant]] as [[Cavin Chistor]]. While he apparently did not work for the Corellian senator, Dexx did know him. Cavin and Dexx arrived on Cularin about the same time, with Cavin working for his father and Dexx for himself. He and Cavin ran [[The Syndicate|the Syndicate]]. The two desired to gather as much power and wealth around them as possible and arranged for expertly forged documents to fall into [[Westa Impeveri|Imperveri's]] hands, documents that showed a strong financial relationship between Barnab Chistor and the [[Metatheran Cartel]]. While these false documents would not stand up to a thorough investigation, they would be good enough to cause Governor Chistor trouble. The pair planed to control a large percentage of trade entering and leaving Gadrin when the port was finished.
+
+## Appearances
+
+- "[[Blinking Eyes - Halves|Blinking Eyes: Halves]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+- "[[Blinking Eyes - Holes|Blinking Eyes: Holes]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)

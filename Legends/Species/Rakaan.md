@@ -1,0 +1,78 @@
+---
+title: "Rakaan"
+source: "https://starwars.fandom.com/wiki/Rakaan"
+revision: 15342155
+archived: 2026-12-02
+categories:
+  - "[[Category - Arachnoid sentient species]]"
+  - "[[Category - Core Worlds sentient species]]"
+  - "[[Category - Legends articles]]"
+homeworld:
+  - "[[Rakaa IV]]"
+average_height: "1.5–3.0 meters (sex-dependent)"
+lifespan: "160 standard years"
+skin_color:
+  - "Mottled green to dark brown"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Rakaan
+> ![Rakaan|250](https://static.wikia.nocookie.net/starwars/images/2/20/Rakaan.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Average height | 1.5–3.0 [[Meter - Legends\|meters]] (sex-dependent)[^AE-1] |
+> | Average length | 2.0–4.0 meters[^AE-1] |
+> | Skin color | [[Color - Legends\|Mottled green]] to dark brown[^AE-1] |
+> | Distinctions | Five-phase life cycle, web-spinners[^AE-1] |
+> | Average lifespan | 160 [[Standard year - Legends\|standard years]][^AE-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Rakaa IV]][^AE-1] |
+
+**Rakaans** were large, [[Sentience - Legends|sentient]], web-spinning predators native to [[Rakaa IV]]. They were notable for their five-phase life cycle, where they changed from one [[Gender - Legends|sex]] to another. Rakaans were land-dwellers, but they were also efficient swimmers. They had segmented bodies, mottled green, or dark-brown in color, with ten limbs. The front limbs were used as arms. Their heads were mounted on long, flexible necks, and had four segmented eyes, as well as openings for breathing and for hearing. However, their brains were in their abdomens, and their mouths were located on their underbellies. Rakaans were native to Rakaa IV's warm forests and jungles, and went into hibernation in freezing temperatures.
+
+![A Rakaan in the andro phase caring for eggs.|200](https://static.wikia.nocookie.net/starwars/images/8/83/Rakaan-AE.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A Rakaan in the andro phase caring for eggs.
+
+A Rakaan in the andro phase caring for eggs.
+
+Rakaans were hunters who caught prey in the webs they spun from their abdomens. These webs ordinarily lasted two hours before losing strength, but Rakaan saliva mixed with nergk root juices produced a preservative that allowed them to last for weeks, and other glands in their mouths produced a substance which dissolved them. Long-lasted webs were used to cocoon prey for later feeding. In combat, Rakaans could shoot their webs, or bite with their fanged mandibles.
+
+Rakaans were born from eggs. They began their lives in a child phase, which lasted thirty years on average. In some cases, Rakaans would spend only five years as children, or spend sixty years before maturing. Rakaan children were only half a meter tall on average.
+
+At childhood's end, they went through a period called the "Transition". At the end of the Transition, a Rakaan would end up one of four sexes—male, female, neuter, or "andro". The balance of the different sexes depended on the conditions of a Rakaan community. During periods of famine, more Rakaans would be neuters. When the Rakaan population was in decline (during a hive war, for example), more Rakaans would go through the Transition to become male, female, or andro to increase breeding rates. Over a 160-year lifespan, Rakaans would go through the Transition several times. On average, a Rakaan would go through at least three Transitions, spending anywhere from three months to eighty years in one sex. During the Transition, Rakaans were often violent and ravenously hungry.
+
+![Rakaan crime boss with an .|200](https://static.wikia.nocookie.net/starwars/images/6/62/Lud_Chud.png/revision/latest/scale-to-width-down/800)
+
+Rakaan crime boss [[Lud Chud]] with an [[Alien - Legends|alien]] [[Bounty hunter - Legends|bounty hunter]].
+
+Rakaan males were about two meters tall, and had keener senses than other sexes. Females were the largest Rakaans, standing up to three meters tall. They also had an elongated abdomen, where they could carry and nourish fertilized eggs for three months. Afterward, they transferred their eggs to nesting chambers, where andros cared for them. Andros moved more slowly than other adults, and had the ability to produce a nourishing paste which they spread over the eggs. The last Rakaan sex, the neuters, took no part in reproduction. Instead, they were the guards, hunters, and warriors of the Rakaan community. Being only 1.5 meters tall, and having a more efficient metabolism, their food requirements were less than other Rakaans.
+
+Rakaans were rarely away from their [[Homeworld - Legends|homeworld]], despite its central location in [[The galaxy - Legends|the galaxy]].
+
+## Appearances
+
+- "[[Lone Wolf - A Tale of Obi-Wan and Luke|Lone Wolf: A Tale of Obi-Wan and Luke]]" — *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]*
+- [[Operation - Elrood (book)|*Operation: Elrood*]] (First appearance)
+
+## Sources
+
+- *[[Planets of the Galaxy, Volume Three]]* (First mentioned)
+- *[[The Star Wars Planets Collection]]*
+- *[[Alien Encounters]]*
+
+## Notes and references
+
+[^AE-1]: *[[Alien Encounters]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Rakaan)
+
+- Related categories:
+- Rakaans

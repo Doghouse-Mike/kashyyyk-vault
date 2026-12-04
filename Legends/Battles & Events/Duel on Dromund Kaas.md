@@ -1,0 +1,62 @@
+---
+title: "Duel on Dromund Kaas"
+source: "https://starwars.fandom.com/wiki/Duel_on_Dromund_Kaas"
+revision: 14983549
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles in 44 ABY]]"
+  - "[[Category - Battles of Dromund Kaas]]"
+  - "[[Category - Battles of the Lost Tribe of Sith emergence]]"
+  - "[[Category - Duels]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+> [!infobox|battle300] Duel on Dromund Kaas
+> | | |
+> |---|---|
+> | Previous | [[Skirmish in the Riverview Café]][^Ascension-1] |
+> | Next | [[Battle over Exodo II]][^Ascension-1] |
+> | Conflict | [[Lost Tribe of Sith emergence]][^Ascension-1] |
+> | Date | [[44 ABY]][^Ascension-1] |
+> | Place | [[Dark Force Temple]], [[Dromund Kaas - Legends\|Dromund Kaas]][^Ascension-1] |
+> | Outcome | [[Jedi - Legends\|Jedi]] victory[^Ascension-1] |
+
+> "*Well, I don't think we're going to find them here.*"\
+> "*I think, you already have.*"
+>
+> ―Ben Skywalker and Gavar Khai
+>
+
+In [[44 ABY]], a **duel** occurred in the courtyard of the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]] between [[Sith Saber|Sith Sabers]] affiliated with the [[Dark side of the Force - Legends|dark side]] entity [[Abeloth]] and representatives of the [[New Jedi Order|Jedi Order]].
+
+## The duel
+
+![The Dark Force Temple, the site of the duel|180](https://static.wikia.nocookie.net/starwars/images/d/d5/DarkForce.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Dark Force Temple, the site of the duel
+
+The Dark Force Temple, the site of the duel
+
+[[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Luke Skywalker - Legends|Luke Skywalker]], his son [[Ben Skywalker|Ben]], niece [[Jaina Solo Fel|Jaina Solo]], and the outcast [[Sith apprentice - Legends|Sith apprentice]] [[Vestara Khai]] were searching for Abeloth and members of Khai's [[Lost Tribe of Sith|Sith Tribe]] when they were ambushed by ten Sabers who had [[Destruction of Tahv|defected]] from the Tribe to join Abeloth. The Sabers, led by Khai's [[Parent - Legends|father]], [[Gavar Khai|Gavar]], attacked the Jedi. In the ensuing duel, the Jedi defeated the Sith without a single casualty, although the younger Khai was forced to [[Death - Legends|kill]] her father. Afterward, Khai opted to join the Jedi Order.
+
+## Appearances
+
+- *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]* (and [[Fate of the Jedi - Ascension (audiobook)|audiobook]]) (First appearance)
+- *[[Fate of the Jedi - Apocalypse|Fate of the Jedi: Apocalypse]]* (and [[Fate of the Jedi - Apocalypse (audiobook)|audiobook]]) (Indirect mention only)
+
+## Notes and references
+
+[^Ascension-1]: *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]*
+
+| Lost Tribe of Sith emergence · ( · 41 ABY · – · 44 ABY · ) · Galactic timeline · Previous: · Second Galactic Civil War · ( · 40 · – · 41 ABY · ) · Next: Eventually · Sith–Imperial War · ( · 127 · – · 130 ABY · ) · Events of the Lost Tribe of Sith emergence · 41 ABY · Eriadu · 43 ABY · Sinkhole Station · · · Dathomir (I) · · · Dathomir (II) · 44 ABY · Violation · · · Maw (I) · · · Ashteri's Cloud · · · Pool of Knowledge · Fallanassi · · · Meliflar Station · · · Kesla Vein (I) · · · Kesla Vein (II) · Jedi Queen project · · · Nam Chorios · · · Tahv · · · Dromund Kaas · Upekzar · · · Coruscant (I) · · · Coruscant (II) · · · Ossus · New Jedi Temple (I) · · · Hagamoor 3 · · · Maw (II) · · · Lake of Apparitions · Font of Power · Related topics and articles · Lost Tribe of Sith · · · The Ones · · · New Jedi Order · · · Abeloth · Vestara Khai · · · Ship · · · Luke Skywalker · · · Ben Skywalker · Great Hyperspace War · · · Sith Empire · · · Force psychosis | |
+| --- | --- |
+|  | \[Source\] |
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Scharm%C3%BCtzel_von_Dromund_Kaas)
+- [polski](https://www.ossus.pl/biblioteka/Potyczka_na_Dromund_Kaas)

@@ -1,0 +1,20 @@
+---
+title: "Tallaga"
+source: "https://starwars.fandom.com/wiki/Tallaga"
+revision: 14401822
+archived: 2026-12-03
+categories:
+  - "[[Category - Cities]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Tallaga** was one of the largest [[City - Legends|cities]] on the [[Planet - Legends|planet]] [[Sucharme]], and was the location of a [[Trade Federation - Legends|Trade Federation]] [[Garrison - Legends|garrison]], [[Tallaga Garrison]], prior to the [[Battle of Naboo - Legends|Battle of Naboo]].
+
+When the planetary government failed to pay an outstanding debt, the Federation shut down the Tallaga garrison and launched an invasion of Sucharme. However, many of the garrison's [[Officer - Legends|officers]] and [[Soldier - Legends|soldiers]] escaped before the lock-down, including [[Major - Legends|Major]] [[Veril Acamma]], and aided in launching a counter-strike with the armed forces against the invaders. The Federation was eventually forced to abandon its invasion attempt.
+
+## Sources
+
+- *[[Galactic Campaign Guide]]*

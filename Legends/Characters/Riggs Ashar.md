@@ -1,0 +1,70 @@
+---
+title: "Riggs Ashar"
+source: "https://starwars.fandom.com/wiki/Riggs_Ashar"
+revision: 15790629
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Soldiers]]"
+homeworld:
+  - "[[Riggs Ashar's homeworld]]"
+skin_color:
+  - "Dark"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Riggs Ashar
+> ![Riggs Ashar|250](https://static.wikia.nocookie.net/starwars/images/a/a1/Riggs_Ashar.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Riggs Ashar's homeworld]][^UA-1] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^UA-1] |
+> | Gender | [[Gender - Legends\|Male]][^UA-1] |
+> | Pronouns | He/him |
+> | Height | Nearly 2 [[Meter - Legends\|meters]][^UA-1] |
+> | Hair color | [[Color - Legends\|Light brown]][^UA-1] |
+> | Eye color | Brown[^UA-1] |
+> | Skin color | Dark[^UA-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Unidentified planetary militia\|Planetary militia]][^UA-1] |
+
+**Riggs Ashar** was a [[Gender - Legends|male]] [[Human - Legends|Human]] who was [[Reproduction - Legends|born]] on a [[Riggs Ashar's homeworld|planet]] located in [[The galaxy - Legends|the galaxy]]. As a [[Youngling - Legends|youth]], Ashar used his toughness and strength to gain power over his fellows, who were reluctant to fight back due to his durability. Eventually, Ashar became a [[Soldier - Legends|soldier]] in his [[Homeworld - Legends|homeworld's]] [[Unidentified planetary militia|militia]], where his violent and antagonistic attitude continued. His attitude earned him an assignment to guard the [[Hangar - Legends|landing area]] at a local [[Unidentified spaceport (Riggs Ashar)|spaceport]], instead of the assignments he wanted. During his [[Time - Legends|time]] guarding at the [[Spaceport - Legends|spaceport]], Ashar frequented a nearby [[Spacer - Legends|spacer]] [[Unidentified spacer bar|bar]] where he used his [[Militia - Legends|militia]] position to assert authority over the people there.
+
+## Biography
+
+A [[Gender - Legends|male]] [[Human - Legends|Human]], Riggs Ashar was [[Reproduction - Legends|born]] on a [[Riggs Ashar's homeworld|planet]] located in [[The galaxy - Legends|the galaxy]]. During his [[Youngling - Legends|youth]], Ashar's large size, toughness, and strength allowed him to intimidate the majority of his fellow children into doing what he wanted. Later in his life, Ashar became a [[Soldier - Legends|soldier]] in his [[Homeworld - Legends|home]] [[Planet - Legends|planet's]] [[Unidentified planetary militia|militia]], which did not upset people who knew him. Although many people thought he would do well in the militia, Ashar's violent nature and lack of intelligence prevented him from getting the assignments he had hoped to receive upon joining. Instead, the [[Militia - Legends|militia]] assigned Ashar to guard duty at a local [[Unidentified spaceport (Riggs Ashar)|spaceport]] where he was stationed at the [[Hangar - Legends|landing area]].[^UA-1]
+
+By that [[Time - Legends|time]], Ashar had become acquainted with a couple of individuals who followed him around to back him up during confrontations, due to the fact that they enjoyed watching Ashar intimidate others. While he was stationed at the [[Spaceport - Legends|spaceport]], Riggs Ashar frequented a local [[Spacer - Legends|spacer]] [[Unidentified spacer bar|bar]] where he used his militia position and large size to continue to intimidate others and attempt to earn their respect. Always ready for a fight, Ashar believed that he was unbeatable, but his bravado actually dissuaded many individuals from fighting him. At that point in his life, Ashar's main goals were to become famous and gain riches, but due to his lowly position he settled for bullying others less powerful than himself.[^UA-1]
+
+## Personality and traits
+
+During his youth, Ashar was larger, stronger, and tougher than the other children he knew, a fact which allowed him to bully them. Ashar was still strong and durable as an adult when he joined the militia. At the beginning of his career in the militia, Ashar's poor intelligence, violent nature, and belligerence caused him to miss out on the assignments he wanted to receive. His goals were to gain wealth and fame, but Ashar was content with intimidating those with whom he came into contact. He was extremely confident in his own toughness and strength, believing that he could defeat anyone, which caused many individuals to avoid fighting him. When attempting to intimidate someone, Ashar frequently made stupid jokes to embarrass or intimidate the person. Throughout his life, Ashar enjoyed the power that he gained through intimidation.[^UA-1]
+
+Riggs Ashar had [[Color - Legends|brown]] [[Eye - Legends|eyes]], shortly cropped light brown [[Hair - Legends|hair]], and dark-colored skin. As an adult, he stood nearly two [[Meter - Legends|meters]] tall and was covered in small scars that he had received in the numerous fights in which he had taken part. His body was broad and strong, and he possessed a thick neck.[^UA-1]
+
+## Skills and abilities
+
+Despite his below-average intelligence, Ashar was skilled in fixing mechanical devices and using [[Computer - Legends|computers]]. He was trained in using [[Blaster - Legends|blasters]], focusing on [[Blaster rifle - Legends|blaster rifles]]; heavy weaponry; and [[Vibroblade - Legends|vibro weapons]]. He was skilled in using light types of [[Armor - Legends|armor]] and his strength served him well in [[Unarmed combat - Legends|hand-to-hand combat]].[^UA-1]
+
+## Equipment
+
+During his time in the militia, Ashar owned a [[Combat jumpsuit|combat jumpsuit]] that he nearly always wore for protection. He also wore a belt where he tucked his [[Combat gloves|combat gloves]] and he owned a blaster rifle that he usually held in his [[Limb - Legends|hands]], ready for use.[^UA-1]
+
+## Behind the scenes
+
+Riggs Ashar was first featured in *[[Ultimate Adversaries]]*, a [[2004]] sourcebook written by [[Eric Cagle]], [[Michelle Lyons]], [[Michael Mikaelian]], [[Steve Miller]], [[Owen K.C. Stephens]], and [[Wil Upchurch]] for the [[Star Wars Roleplaying Game Revised Core Rulebook|revised edition]] of [[Wizards of the Coast]]'s *[[Star Wars Roleplaying Game]]*. Ashar received an entry in the first chapter of the book, which presented various antagonists for gamemasters to use. Ashar was appropriate for low-leveled characters and could be used by gamemasters in whatever location or era they wanted. An image of Riggs Ashar was created by [[Daniel Falconer]] for the character's entry in the book.[^UA-1]
+
+## Sources
+
+- *[[Ultimate Adversaries]]* (First mentioned)
+
+## Notes and references
+
+[^UA-1]: *[[Ultimate Adversaries]]*

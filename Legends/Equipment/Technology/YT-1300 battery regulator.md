@@ -1,0 +1,18 @@
+---
+title: "YT-1300 battery regulator"
+source: "https://starwars.fandom.com/wiki/YT-1300_battery_regulator"
+revision: 11505702
+archived: 2026-12-03
+categories:
+  - "[[Category - Freighter and transport components]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**YT-1300 battery regulator** was a [[Corellia - Legends|Corellian]] component used in [[YT-1300 light freighter - Legends|YT-1300 light freighters]] such as the [[Millennium Falcon - Legends|*Millennium Falcon*]]. One was added to the *Falcon* sometime around [[15 ABY - Legends|15 ABY]].
+
+## Appearances
+
+- *[[Before the Storm]]* (First appearance)

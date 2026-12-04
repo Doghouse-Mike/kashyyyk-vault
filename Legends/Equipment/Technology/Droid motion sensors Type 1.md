@@ -1,0 +1,28 @@
+---
+title: "Droid motion sensors Type 1"
+source: "https://starwars.fandom.com/wiki/Droid_motion_sensors_Type_1"
+revision: 13902166
+archived: 2026-12-02
+categories:
+  - "[[Category - Droid sensors]]"
+  - "[[Category - Infinite Empire technology]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Motion sensors]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+The **Droid motion sensors Type 1** were devices that enabled a [[Droid - Legends|droid]] to better detect organics hidden by [[Stealth field generator - Legends|stealth fields]]. This basic model was the most inexpensive version and was commonly available on many [[Planet - Legends|worlds]]. It was installed in the wreckage of a [[Rakatan guardian droid]] in the [[Rakatan ruins (Dantooine)|Rakatan ruins]] on [[Dantooine - Legends|Dantooine]].
+
+## Behind the scenes
+
+A droid must be at upgrade class 1 to be able to equip this item.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]

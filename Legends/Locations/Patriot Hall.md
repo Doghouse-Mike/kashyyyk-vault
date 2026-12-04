@@ -1,0 +1,18 @@
+---
+title: "Patriot Hall"
+source: "https://starwars.fandom.com/wiki/Patriot_Hall"
+revision: 10153481
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Syned locations]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Patriot Hall** was a large hallway at the entrance of [[Calimondretta]], the capital city of the [[Arkadianate]] which was situated on the icy planet of [[Syned]]. Its entrance was guarded by a large magnetic barrier which was administrated by [[Calimondretta Control]], which was responsible for controlling the entry and exit of vehicles into the city. During the [[Siege of Calimondretta]], much of the hall was damaged during an attack by [[Jarrow Rusher]]'s mercenary group [[Rusher's Brigade]] which infiltrated the city using a hijacked [[Icecrawler - Legends|icecrawler]] known as [[Crawler One]].
+
+## Appearances
+
+- [[Knight Errant (novel)|*Knight Errant*]] (First appearance)

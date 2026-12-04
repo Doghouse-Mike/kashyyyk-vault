@@ -1,0 +1,17 @@
+---
+title: "Star Tours Flight 201"
+source: "https://starwars.fandom.com/wiki/Star_Tours_Flight_201"
+revision: 10154883
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Star Tours flights]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Star Tours Flight 201** was the designation of a [[Star Tours - Legends|Star Tours]] travel agency flight to [[Coruscant - Legends|Coruscant]]. It was stationed at Gate 1F, and its status was on time, with an estimated time of arrival at 0910 hours. It was scheduled to depart for Coruscant again at 1020.
+
+## Appearances
+
+- *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]* (Mentioned only)

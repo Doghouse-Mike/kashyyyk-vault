@@ -1,0 +1,38 @@
+---
+title: "Herogga"
+aliases:
+  - "Oragga"
+source: "https://starwars.fandom.com/wiki/Herogga"
+revision: 15479589
+archived: 2026-12-02
+categories:
+  - "[[Category - Criminals]]"
+  - "[[Category - Hutts]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Nal Hutta - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Herogga
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Nal Hutta - Legends\|Nal Hutta]] |
+> | **Descriptive information** | |
+> | Species | [[Hutt - Legends\|Hutt]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Height | 3.9 meters |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Nasirii]] |
+
+**Herogga** was a [[Gender - Legends|male]] [[Hutt - Legends|Hutt]] who was one of the few members of his [[Species - Legends|species]] to attempt to gain control of [[Tatooine - Legends|Tatooine's]] criminal operations during the era of the [[New Republic - Legends|New Republic]]. He arrived on the desert [[Planet - Legends|world]] some [[22 ABY - Legends|eighteen years]] after the [[Battle of Endor - Legends|Battle of Endor]] with the knowledge that the planet was under the control of the New Republic and the [[Whiphid - Legends|Whiphid]] [[Lady - Legends|Lady]] [[Valarian - Legends|Valarian]]. Herogga recognized potential to build upon the successes of [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] and see Hutt domination of the desert world. He began operations on the planet through the money and help of the [[Crystal Moon Restaurant - Legends|Crystal Moon]] [[Mos Entha - Legends|Mos Entha]] restaurant, a legitimate business which Herogga used as a front for his own criminal activities. He saw potential in the upstart con artist [[Andi Tolen]], who became one of his best bounty hunters. When the [[Yuuzhan Vong]] attacked [[Hutt Space - Legends|Hutt Space]], Hutts from all over fled to Tatooine. Herogga began to begin his plans to destroy Valarian and control the planet. In order to steady his position, Herogga planned to take over Jabba's former fortress and empire.
+
+## Sources
+
+- [Andi Tolen, Bounty Hunter](https://web.archive.org/web/20090602012813/http://www.wizards.com/starwars/article.asp?x=sw20010510b_anditolen&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010510b_anditolen&c=rpg) is defunct)
+- *[[Secrets of Tatooine]]* (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*

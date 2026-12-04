@@ -1,0 +1,35 @@
+---
+title: "Quetemoor the Sub-Elder"
+source: "https://starwars.fandom.com/wiki/Quetemoor_the_Sub-Elder"
+revision: 14981886
+archived: 2026-12-02
+categories:
+  - "[[Category - Black Sun members]]"
+  - "[[Category - Coruscanti]]"
+  - "[[Category - Criminals]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Mugaari]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Quetemoor**, a pallid, lantern-jawed [[Human - Legends|Human]], headed a [[Mugaari]] crime family that held sway over much of [[Galactic City - Legends|Imperial City's]] underworld. Properly known as **Quetemoor the Sub-Elder**, he shared power with his older sister [[Quetemoor the Elder]], his father [[Quetemoor the Venerable]], and his nephew [[Quetemoor the Younger]], as well as family members from other lineages.[^CCW-1]
+
+Though he worked out a peace with [[Prince - Legends|Prince]] [[Xizor - Legends|Xizor's]] overarching [[Black Sun - Legends|Black Sun]] syndicate, Quetemoor constantly battled his smaller rivals for a bigger piece of the underworld action, reserving a special hatred for the crime lord [[Beuga Odell]].[^CCW-1]
+
+Though Quetemoor could be brutally sadistic to his enemies, he had a robust sense of humor and a booming laugh. Freelance employees who amused Quetemoor would be placed on his list of "grimacers" and receive plum assignments from his [[Majordomo - Legends|majordomo]]. He owned a customized bulk [[Transport - Legends|transport]], the *[[Cold Front]]*.[^CCW-1]
+
+## Behind the scenes
+
+Quetemoor is described in the text as being a "Human", yet his stats call him a "Mugaari", along with "new species" stats being presented for the Mugaari. It is also made clear that the Mugaari resent Humans. A possible fix is that Mugaari are near-humans, and their resentment is towards baseline humans.[^CCW-1]
+
+## Sources
+
+- *[[Coruscant and the Core Worlds]]* (First mentioned)
+
+## Notes and references
+
+[^CCW-1]: *[[Coruscant and the Core Worlds]]*

@@ -1,0 +1,25 @@
+---
+title: "Shadow Squadron (New Republic)"
+source: "https://starwars.fandom.com/wiki/Shadow_Squadron_(New_Republic)"
+revision: 15824039
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - New Republic starfighter squadrons]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Shadow Squadron** was one of the [[T-65 X-wing starfighter - Legends|X-wing]] [[Squadron - Legends|squadrons]] assigned to [[General - Legends|General]] [[Han Solo - Legends|Han Solo's]] [[Fleet - Legends|fleet]] on his hunt for [[Warlord - Legends|Warlord]] [[Zsinj]] and the [[Executor-class Star Dreadnought - Legends|*Executor*-class Star Dreadnought]] [[Iron Fist (Executor-class)|*Iron Fist*]].
+
+Shadow Squadron worked with the rest of [[Wedge Antilles - Legends|Wedge Antilles's]] [[Starfighter - Legends|starfighter]] group at the [[Battle of Selaggis|battle]] of [[Selaggis VI]], which included the X-wing squadrons of [[Corsair Squadron - Legends|Corsair Squadron]], [[High Flight Squadron]], [[Rogue Squadron - Legends|Rogue Squadron]], [[Wraith Squadron]], the [[RZ-1 A-wing interceptor - Legends|A-wing]] equipped [[Polearm Squadron - Legends|Polearm Squadron]], and the [[A - SF-01 B-wing starfighter - Legends|B-wing]] equipped [[Nova Squadron - Legends|Nova Squadron]].
+
+Shadow Squadron lost at least [[Shadow Twelve (New Republic)|Shadow Twelve]] and worked with [[Polearm Squadron - Legends|Polearm Squadron]] reconnoitering Selaggis VI's moons looking for [[Iron Fist (Executor-class)|*Iron Fist*]] before it was located by [[Polearm One]] [[Todra Mayn]], a Human from [[Commenor - Legends|Commenor]].
+
+## Appearances
+
+- *[[X-Wing - Solo Command|X-Wing: Solo Command]]* (and [[X-Wing - Solo Command (unabridged audiobook)|unabridged audiobook]])
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Schattenstaffel)

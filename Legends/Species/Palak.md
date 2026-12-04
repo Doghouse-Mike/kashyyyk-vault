@@ -1,0 +1,42 @@
+---
+title: "Palak"
+source: "https://starwars.fandom.com/wiki/Palak"
+revision: 14951814
+archived: 2026-12-02
+categories:
+  - "[[Category - Beetles]]"
+  - "[[Category - Creatures of unspecified diet]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Species of undefined sentience]]"
+classification:
+  - "Insect"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Palak
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Classification | [[Insect - Legends\|Insect]][^CotG-1] |
+> | **Physical characteristics** | |
+> | Distinctions | Possible shared genome with [[Voroos\|voroos]][^CotG-1] |
+
+**Palaks** were an [[Insect - Legends|insect]] [[Species - Legends|species]] of near-microscopic [[Beetle - Legends|beetle]] which were believed to share large portions of their genome with the predatory [[Voroos|voroos]] species. Zoologists theorized that voroos, which were immobile, reproduced through palaks, with the beetles exchanging genetic information with the large animals and then carrying the fertilized gametes to new environments. Voroos could be found on many [[Planet - Legends|planets]] across [[The galaxy - Legends|the galaxy]] in almost any environment, meaning if the theory was correct, palaks would be found in each of these areas as well.[^CotG-1]
+
+## Behind the scenes
+
+Palaks first appeared in *[[Creatures of the Galaxy]]*, a sourcebook for [[West End Games]]' *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* released in [[1994]]. They were mentioned in the entry for voroos, the concept and illustration of which was provided by [[Tom O'Neill]], while it was designed by [[Chuck Truett]]. The book does not make clear their level of [[Sentience - Legends|sentience]].
+
+## Sources
+
+- *[[Creatures of the Galaxy]]* (First mentioned)
+
+## Notes and references
+
+[^CotG-1]: *[[Creatures of the Galaxy]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Palak)

@@ -1,0 +1,77 @@
+---
+title: "Dartship"
+aliases:
+  - "Dartships"
+source: "https://starwars.fandom.com/wiki/Dartship"
+revision: 15389998
+archived: 2026-12-02
+categories:
+  - "[[Category - Killik culture]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starfighter classes]]"
+affiliation:
+  - "[[Killik - Legends]]"
+type: "Starfighter"
+cost: "Not available for sale"
+atmo_speed: "1,200 km/h"
+armament:
+  - "Laser cannon (1)"
+crew: "1 (skilled)"
+passengers: "None"
+complement:
+  - "None"
+cargo: "70 kilograms"
+consumables: "2 days"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Starfighters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] Dartship
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Type | [[Starfighter - Legends\|Starfighter]] |
+> | Cost | Not available for sale |
+> | **Technical specifications** | |
+> | Maximum atmospheric speed | 1,200 [[Kilometer per hour - Legends\|km/h]] |
+> | Engine unit(s) | Rocket-powered or [[Ion engine - Legends\|Ion drive]] |
+> | Armament | [[Laser cannon]] (1) |
+> | Complement | None |
+> | Crew | 1 (skilled) |
+> | Passengers | None |
+> | Cargo capacity | 70 [[Kilogram - Legends\|kilograms]] |
+> | Consumables | 2 [[Standard day - Legends\|days]] |
+> | **Usage** | |
+> | Availability | Military |
+> | Year introduced | Prior to [[3641 BBY]] or during the [[Great Migration\|Killik Great Migration]] |
+> | Affiliation | [[Killik - Legends\|Killiks]] |
+
+The **dartship** was a [[Killik - Legends|Killik]] version of a [[Starfighter - Legends|starfighter]]. They were mass-produced during the [[Dark Nest Crisis]] and used against both the [[Chiss Ascendancy - Legends|Chiss Ascendancy]] and the [[Galactic Federation of Free Alliances|Galactic Alliance]]. There were two main variants: one with a rocket-powered engine, the other with an [[Ion engine - Legends|ion drive]]. The latter became much more common as the [[Gorog]] assumed a more active role in [[The Colony|the Colony]] and began making preparations for war.
+
+Two types of fuel seem to have been used on the rocket-powered dartships. The [[Qoribu]] nests for a time used [[Methane - Legends|methane]]. [[Jaina Solo Fel|Jaina Solo]] believed the colony's reluctance to switch to [[Hydrogen - Legends|hydrogen]] was because the Killiks produced the methane themselves. It was later deduced by [[R2-D2 - Legends|R2-D2]] that a swarm of the craft that attacked the [[Millennium Falcon - Legends|*Millennium Falcon*]] were powered by hydrogen, as they had a far greater performance ratio than normal dartships. These fighters were later revealed to belong to the Gorog; however, ion propulsion found prevalence among the Dark Nest as it tightened its grasp on the colonies.
+
+These fighters were also notorious for their ramming tactics which was used around [[Qoribu]] when dartships en masse rammed a [[Chiss Ascendancy - Legends|Chiss Ascendancy]] [[Star Destroyer - Legends|Star Destroyer]] and destroyed it.
+
+Dartships also carried payloads of "primitive" chemical explosives.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
+- *[[Dark Nest I - The Joiner King|Dark Nest I: The Joiner King]]* (First appearance)
+- [[Dark Nest I - The Joiner King (abridged audiobook)|*Dark Nest I: The Joiner King* abridged audiobook]]
+- *[[Dark Nest II - The Unseen Queen|Dark Nest II: The Unseen Queen]]*
+- [[Dark Nest II - The Unseen Queen (abridged audiobook)|*Dark Nest II: The Unseen Queen* abridged audiobook]]
+- *[[Dark Nest III - The Swarm War|Dark Nest III: The Swarm War]]*
+- [[Dark Nest III - The Swarm War (abridged audiobook)|*Dark Nest III: The Swarm War* abridged audiobook]]
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Unknown Regions]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Pfeilschiff)
+- [español](https://starwars.fandom.com/es/wiki/Dardonave)

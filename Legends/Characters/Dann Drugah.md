@@ -1,0 +1,45 @@
+---
+title: "Dann Drugah"
+source: "https://starwars.fandom.com/wiki/Dann_Drugah"
+revision: 13896499
+archived: 2026-12-02
+categories:
+  - "[[Category - FarStar crewmembers and personnel]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - New Republic individuals]]"
+skin_color:
+  - "Pale"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Dann Drugah
+> ![DannDrugah|250](https://static.wikia.nocookie.net/starwars/images/f/ff/DannDrugah.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Color - Legends\|Brown]] |
+> | Eye color | Brown |
+> | Skin color | Pale |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[New Republic - Legends\|New Republic]]<br>• *[[FarStar]]* |
+
+**Dann Drugah** was a shy [[Droid - Legends|droid]] expert who was part of the *[[FarStar]]* crew during the hunt for [[Moff - Legends|Moff]] [[Kentor Sarne]].
+
+## Biography
+
+In [[8 ABY - Legends|8 ABY]], Drugah worked in a repair shop on [[Kal'Shebbol - Legends|Kal'Shebbol]]. Following the liberation of the planet by the [[New Republic - Legends|New Republic]], he signed onto the crew of the *FarStar*. He didn't seek fortune or revenge, or even to see new worlds. His only goal was to be left alone with his droids. He was possibly assigned as the ship's chief droid technician.
+
+## Personality and traits
+
+Drugah was a reserved Human, and was only active and friendly when surrounded by droids. He considered droids to be his best friends, and was awkward when talking with living beings. He was adamant about not damaging other beings and always rejected blasters that were offered to him.
+
+## Sources
+
+- *[[The DarkStryder Campaign]]* (First mentioned)

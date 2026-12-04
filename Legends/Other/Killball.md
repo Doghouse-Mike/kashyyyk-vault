@@ -1,0 +1,17 @@
+---
+title: "Killball"
+source: "https://starwars.fandom.com/wiki/Killball"
+revision: 12019332
+archived: 2026-12-02
+categories:
+  - "[[Category - Biological phenomena]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **killball** was a natural reaction among [[Slashrat|slashrats]] to the presence of incapacitated prey or a kill, something like a feeding frenzy. Slashrats exuded a combination of sweat and [[Pheromone - Legends|pheromones]] called [[Killscent|killscent]] to alert other slashrats and could attract them for miles. The pack surrounded the prey, striking repeatedly and mercilessly, stripping it to the bone. Slashrats ignored all other prey while engaged in a killball, and one way to escape them was to distract them by incapacitating another creature. Jedi [[Corran Horn - Legends|Corran Horn]] defeated [[Yuuzhan Vong]] warrior [[Dranae Shai]] by summoning slashrats with a mental projection of killscent, prompting them to form a killball around him.
+
+## Appearances
+
+- *[[The New Jedi Order - Dark Tide I - Onslaught|The New Jedi Order: Dark Tide I: Onslaught]]*

@@ -1,0 +1,24 @@
+---
+title: "Breaching pod"
+source: "https://starwars.fandom.com/wiki/Breaching_pod"
+revision: 15796369
+archived: 2026-12-02
+categories:
+  - "[[Category - Boarding pod classes]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The [[Galactic Empire - Legends|Galactic Empire]] used **pods** to breach enemy [[Starship - Legends|starships]]. They could lock onto docking bays and deploy clamps before disgorging their complements, which included [[Stormtrooper - Legends|stormtroopers]] and [[All Terrain Missile Platform - Legends|AT-MPs]]. They were deployed during the [[Battle near the Itani Nebula]] and the [[Assault on Kamino]] against the [[Salvation (flagship)|*Salvation*]] and the [[Alliance Fleet - Legends|fleet]].
+
+The rogue clone [[Subject 1138|Starkiller]] destroyed many of the pods during those battles.
+
+## Behind the scenes
+
+The breaching pods appear in the [[2010]] [[Star Wars video games|video game]] *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]*.
+
+## Appearances
+
+- *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]*
+- *[[Tyrant's Test]]* (First appearance)

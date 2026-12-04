@@ -1,0 +1,41 @@
+---
+title: "Gray Griffins"
+source: "https://starwars.fandom.com/wiki/Gray_Griffins"
+revision: 14189069
+archived: 2026-12-02
+categories:
+  - "[[Category - Alliance to Restore the Republic organizations]]"
+  - "[[Category - Legends articles]]"
+affiliation:
+  - "[[Alliance to Restore the Republic - Legends]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Gray Griffins
+> | | |
+> |---|---|
+> | **Other information** | |
+> | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
+
+> "*The first Alliance group working for us was an experienced team called the Gray Griffins. They disappeared. You've been sent here to rescue them and secure Alluuvia, a new world they discovered.*"
+>
+> ―[[Jameth Todkal]], a Radell Mining Corporation executive, to the Rebel agents sent to rescue the Gray Griffins
+>
+
+The **Gray Griffins** were a [[Scout - Legends|scouting]] team that served the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] during the [[Galactic Civil War - Legends|Galactic Civil War]], which consisted on the [[Human - Legends|Humans]] [[Dunston Karell]] and [[Valera (Human)|Valera]], the [[Sullustan - Legends|Sullustan]] [[Oro Otel]] and the [[Alien - Legends|alien]] [[Parek]].
+
+## History
+
+After coming under attack from [[Pirate - Legends|pirates]] hired by the company [[Imperial Mining, Ltd|Imperial Mining, Ltd.]], the [[Radell Mining Corporation]] requested that the Alliance provide them with an exploration team, in return for giving the Alliance some valuable [[Ore - Legends|ores]]. The Alliance accepted the proposal and the Gray Griffins were dispatched to the [[Elrood sector - Legends|Elrood sector]], to work for RMC. However, while exploring the newly-discovered [[Planet - Legends|planet]] [[Alluuvia]], the Griffins' [[Starship - Legends|starship]], the [[3-Z light freighter]] [[Whisper (starship)|*Whisper*]] was attacked by [[The Scourge]], a band of pirates that operated in the region, and the Gray Griffins were captured. The Scourge then released Parek, to deliver a ransom note to RMC demanding 250,000 [[Galactic Credit Standard - Legends|credits]] for the release of the rest of the team.
+
+The Griffins were imprisoned in The Scourge's base on the [[Planet - Legends|planet]] [[Dega]] and a group of Alliance agents traveled to to the world and rescued the Gray Griffins. However, the Griffins were malnourished and were too weak to walk, so had to be carried out of the hideout by the agents. The agents then transported the Griffins to the planet [[Elrood - Legends|Elrood]], so that the scouts could receive medical treatment.
+
+## Appearances
+
+- [[Operation - Elrood (book)|*Operation: Elrood*]]
+
+## Notes and references
+
+[^Operation-Elrood-book--1]: [[Operation - Elrood (book)|*Operation: Elrood*]]

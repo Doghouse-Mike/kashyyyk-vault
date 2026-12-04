@@ -1,0 +1,18 @@
+---
+title: "SRG-87 railgun drone"
+source: "https://starwars.fandom.com/wiki/SRG-87_railgun_drone"
+revision: 14425436
+archived: 2026-12-03
+categories:
+  - "[[Category - Drone models]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Merr-Sonn Munitions, Inc. products]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **SRG-87 railgun drone** was a [[Drone - Legends|drone]] produced by [[Merr-Sonn Munitions, Inc. - Legends|Merr-Sonn Munitions, Inc.]] during the [[Galactic War]] that could be carried as a payload by [[Bomber - Legends|bombers]]. Designed as a cheap alternative to full-sized [[Gunship - Legends|gunships]], the SRG-87 was mounted with a [[Railgun - Legends|rail gun]] that provided short-duration, long-range fire against enemy starships.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic - Galactic Starfighter|Star Wars: The Old Republic: Galactic Starfighter]]* (First appearance)

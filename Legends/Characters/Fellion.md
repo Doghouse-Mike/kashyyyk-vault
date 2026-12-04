@@ -1,0 +1,46 @@
+---
+title: "Fellion"
+source: "https://starwars.fandom.com/wiki/Fellion"
+revision: 14760491
+archived: 2026-12-02
+categories:
+  - "[[Category - Black Sun members]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Military personnel]]"
+  - "[[Category - Soldiers]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Fellion
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | [[35 BBY - Legends\|35 BBY]] |
+> | Died | [[2 BBY - Legends\|2 BBY]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+> | Height | 1.65 [[Meter - Legends\|meters]] |
+> | Hair color | Brown |
+> | Eye color | Hazel |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Black Sun - Legends\|Black Sun]] |
+
+**Fellion** was an enforcer for the [[Black Sun - Legends|Black Sun]] criminal syndicate on [[Brentaal IV - Legends|Brentaal]] during the years leading up to the death of [[Prince - Legends|Prince]] [[Xizor - Legends|Xizor]].
+
+## Biography
+
+Fellion's early life was largely a mystery, but she was known to have received her initial military training while serving with a private militia in the [[Kathol sector - Legends|Kathol Outback]]. She eventually drifted [[Core Worlds - Legends|Coreward]] and joined up with [[Black Sun - Legends|Black Sun]] on the trading hub of Brentaal, serving as the organization's secret enforcer whenever a well-protected or otherwise difficult mark had to disappear or die. One such assignment occurred in the years preceding the [[Galactic Civil War - Legends|Galactic Civil War]], when Black Sun tried to muscle into mainstream commerce on Brentaal by taking over [[House Okeefe]]. The thugs and heavies who tried to carry out the move bungled the assignment after a [[Barthos Okeefe|member]] of House Okeefe hired freelance operatives to handle the 'small-time crooks.' Fellion was tasked with eliminating the meddlers before they could curtail Black Sun operations on Brentaal. Unfortunately, her first attempt on their lives failed, and she ended up tipping her hand. Alerted to the identity of their adversaries, the freelancers staged a daring raid on the Black Sun front at the [[Alfex Cargo Stacks]]. Fellion was killed in the firefight.
+
+## Personality and traits
+
+Born with a naturally mousy and timid-looking demeanor, Fellion's nondescript appearance served her far better than any body armor. She tended to eschew exotic toys in combat, preferentially relying on her hand-to-hand combat training and a suite of blaster weapons to handle most assignments.
+
+## Sources
+
+- *[[Coruscant and the Core Worlds]]* (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*

@@ -1,0 +1,19 @@
+---
+title: "Coming of the Prime Mover"
+source: "https://starwars.fandom.com/wiki/Coming_of_the_Prime_Mover"
+revision: 15540601
+archived: 2026-12-02
+categories:
+  - "[[Category - Events during the Galactic Civil War]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Ugor culture]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+The **Coming of the Prime Mover** was an event in [[Ugor - Legends|Ugorian]] holy books, describing the arrival of the [[Prime Mover]], a chunk of the [[DS-1 Orbital Battle Station - Legends|DS-1 Orbital Battle Station]] containing a powerful [[Gravity well projector - Legends|gravity well projector]]. The switching on of the projector allowed the Ugorians to organize the vast junkyard of the [[Paradise system - Legends|Paradise system]].
+
+## Appearances
+
+- [[Scavenger Hunt (adventure)|*Scavenger Hunt*]] (First appearance)

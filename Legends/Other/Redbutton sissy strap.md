@@ -1,0 +1,18 @@
+---
+title: "Redbutton sissy strap"
+source: "https://starwars.fandom.com/wiki/Redbutton_sissy_strap"
+revision: 12909370
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Safety devices]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **redbutton sissy strap** was a name given to a device designed by the [[Chadra-Fan - Legends|Chadra-Fan]] [[T'achak T'andar]]. A safety device, it was usually a belt or restraint designed to keep a pilot in the seat of a moving vehicle, but with an explosive charge link to it. In times of emergency, T'andar could trigger the explosive device to throw himself clear of an impending crash.
+
+## Sources
+
+- *[[The DarkStryder Campaign]]*
+- *[[The DarkStryder Campaign, Deluxe]]*

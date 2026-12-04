@@ -1,0 +1,39 @@
+---
+title: "Monitor (EF76 Nebulon-B escort frigate)"
+source: "https://starwars.fandom.com/wiki/Monitor_(EF76_Nebulon-B_escort_frigate)"
+revision: 15733745
+archived: 2026-12-02
+categories:
+  - "[[Category - EF76 Nebulon-B escort frigates]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starships of the Galactic Empire]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Capital ships"
+tags:
+  - fandom/starwars
+---
+The ***Monitor*** was an Imperial [[EF76 Nebulon-B escort frigate - Legends|EF76 Nebulon-B escort frigate]] that lead an attempted repair operation when [[Garreth Holtz - Legends|Garreth Holtz's]] flagship, [[Corrupter (Imperial-class)|*Corrupter*]], was damaged.
+
+## History
+
+The *Monitor* provided escort for a [[Corrupter repair convoy|convoy]] of freighters, which were en route to the [[Mev system - Legends|Mev system]] to rendezvous with the *Corrupter*. However, the *Monitor*'s presence proved to be insufficient when a Rebel strike force intercepted and destroyed most of the convoy at a transit point outside the system. *Monitor* herself and several surviving ships made it to the Mev system where she attempted to transfer a team of hyperdrive technicians to the *Corrupter*. Once again, the *Monitor* was unable to stop the Rebels as they finished off the convoy and proceeded to destroy the [[Lambda-class T-4a shuttle - Legends|*Lambda*-class shuttles]] carrying the technicians. She was destroyed in this [[Battle of Bettel|battle]] by Ace Azzameen.
+
+The complete loss of the convoy and the technicians crippled the already damaged *Corrupter* and prevented her from stopping the [[Defiance Task Force]] from escaping the [[Anoat sector - Legends|Anoat sector]].
+
+## Behind the scenes
+
+It is possible for the player to destroy the *Monitor* in the [[Battle of Bettel]]. Since the ship doesn't appear anywhere else in the game and no other source, it is likely that it was destroyed.
+
+## Appearances
+
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+
+## Sources
+
+- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Monitor)

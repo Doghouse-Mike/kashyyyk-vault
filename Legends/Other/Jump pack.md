@@ -1,0 +1,39 @@
+---
+title: "Jump pack"
+aliases:
+  - "Jumppack"
+source: "https://starwars.fandom.com/wiki/Jump_pack"
+revision: 14398534
+archived: 2026-12-02
+categories:
+  - "[[Category - Jetpacks]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+![A with a jump pack|180](https://static.wikia.nocookie.net/starwars/images/5/53/PhaseIIDkTrooper_BF.jpg/revision/latest/scale-to-width-down/800)
+
+A [[Phase Zero dark trooper]] with a jump pack
+
+A **jump pack** was an aerial transportation device that rocketed the user into the air for about 2 seconds before slowly descending back onto the ground. Unlike [[Jetpack - Legends|jetpacks]], jump packs did not allow for maximum mobility or control in the air, although the user could control where they landed in a certain area as they fell. They were utilized mostly for quick escapes, surprise attacks, or to travel great distances in a short amount of time. When used for long jumps, these jump packs soared the wearer in an angle before descending back towards the ground at a usually congruent angle. Doing so allowed the user to cover distances about up to 20 meters at the peak of its jump. Moreover, the jump packs could also be used to gain the higher ground, thus giving the jumper an advantageous position. The jump packs were a form of jet packs utilized by [[Phase Zero dark trooper|Phase Zero dark troopers]] of the [[Galactic Empire - Legends|Galactic Empire]]. A normal being's legs would be broken by the landing.
+
+Some were also in use by [[Renegade Squadron - Legends|Renegade Squadron]] members.
+
+## Appearances
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Last Battle of Colonel Jace Malcom]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)
+- *[[Star Wars - Battlefront|Star Wars: Battlefront]]* (First appearance)
+- *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
+- *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*
+- *[[Star Wars Battlefront - Renegade Squadron|Star Wars Battlefront: Renegade Squadron]]*
+
+## Sources
+
+- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Sprungpack)

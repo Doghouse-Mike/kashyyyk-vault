@@ -1,0 +1,44 @@
+---
+title: "Memily"
+source: "https://starwars.fandom.com/wiki/Memily"
+revision: 14203485
+archived: 2026-12-02
+categories:
+  - "[[Category - Alderaanians]]"
+  - "[[Category - Females]]"
+  - "[[Category - House of Organa servants]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Servants]]"
+homeworld:
+  - "[[Alderaan - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Memily
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Alderaan - Legends\|Alderaan]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+> | Eye color | [[Color - Legends\|Dark]] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[House of Organa - Legends\|House of Organa]] |
+
+**Memily** was a [[Human - Legends|Human]] [[Gender - Legends|female]] who served as a loyal servant to [[Bail Prestor Organa - Legends|Bail Organa]] and worked at the [[Royal Palace of Alderaan - Legends|Royal Palace]] on the planet of [[Alderaan - Legends|Alderaan]] where she did most of the cooking, cleaning, and taking care of the young [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]]. She made a type of pastry nicknamed [[Memily's basket]].
+
+One day when babysitting Leia in a popular park in [[Aldera - Legends|Aldera]], the capital city of [[Alderaan - Legends|Alderaan]], she was about to lean on a railing that over looked a cliff when Leia threw her laserball at it and Memily realized that the railing was about to fall. This was the first thing that confirmed that Leia was [[Force-sensitive - Legends|Force-sensitive]] besides that [[Anakin Skywalker - Legends|Anakin Skywalker]] was her father.
+
+## Appearances
+
+- *[[The Last of the Jedi - Against the Empire|The Last of the Jedi: Against the Empire]]* (First mentioned) (Indirect mention only)
+- *[[The Last of the Jedi - Master of Deception|The Last of the Jedi: Master of Deception]]* (First appearance)
+- *[[Rebel Force - Hostage|Rebel Force: Hostage]]* (Mentioned only)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Memily)

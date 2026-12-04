@@ -1,0 +1,24 @@
+---
+title: "Bira"
+source: "https://starwars.fandom.com/wiki/Bira"
+revision: 15758866
+archived: 2026-12-02
+categories:
+  - "[[Category - CR92a Assassin-class corvettes]]"
+  - "[[Category - Galactic Empire starship groups]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+***Bira*** was a group of fifteen [[CR92a Assassin-class corvette|Assassin-class corvettes]] belonging to the [[Galactic Empire - Legends|Galactic Empire]]. They, along with *[[Mazur]]* and *[[Lumin]]*, two [[BFF-1 bulk freighter - Legends|BFF-1 bulk freighter]] groups, were part of a troop convoy passing through the [[Mylok system - Legends|Mylok system]]. The cargo of *Bira* was both troops and technicians. *Bira* and [[Alpha-class Xg-1 Star Wing - Legends|Assault Gunboats]] were escorting the freighter groups. The convoy itself was part of a three wave group, meaning that both *Lumin* and *Mazur* had four ships from their group at a time with five corvettes from *Bira*. An [[Alliance to Restore the Republic - Legends|Rebel Alliance]] strike force consisting of [[T-65 X-wing starfighter - Legends|X-wings]], [[RZ-1 A-wing interceptor - Legends|A-wings]], and [[A - SF-01 B-wing starfighter - Legends|B-wings]] arrived attempting to destroy at least half of the entire convoy. The [[Nebulon-B2 frigate]] *[[Blue Ruin]]* arrived to assist the convoy, the frigate contained [[TIE - ad starfighter|TIE Avengers]] from [[Avenger Squadron - Legends|Avenger Squadron]].
+
+## Behind the scenes
+
+The outcome depends on which side the player takes.
+
+## Appearances
+
+- *[[Star Wars - X-Wing vs. TIE Fighter - Balance of Power|Star Wars: X-Wing vs. TIE Fighter: Balance of Power]]* (First appearance)

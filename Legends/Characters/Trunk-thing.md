@@ -1,0 +1,32 @@
+---
+title: "Trunk-thing"
+source: "https://starwars.fandom.com/wiki/Trunk-thing"
+revision: 12807106
+archived: 2026-12-03
+categories:
+  - "[[Category - Aliases, nicknames, and pseudonyms]]"
+  - "[[Category - Individuals of unidentified species]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+The **trunk-thing** was an [[Alien - Legends|alien]]. In [[4 BBY - Legends|4 BBY]], it took part in a game of [[Sabacc - Legends|sabacc]] with the [[Gambling - Legends|gambler]] [[Lando Calrissian - Legends|Lando Calrissian]], [[Administrator Senior]] of the [[Oseon system - Legends|Oseon system]] [[Lob Doluff]], and several other beings.
+
+## Biography
+
+This [[Alien - Legends|alien]] played [[Sabacc - Legends|sabacc]] with the [[Gambling - Legends|gambler]] [[Lando Calrissian - Legends|Lando Calrissian]], [[Administrator Senior]] of the [[Oseon system - Legends|Oseon system]] [[Lob Doluff]], and several others in [[4 BBY - Legends|4 BBY]] at Doluff's home on [[Oseon 6845]]. When it learned from Calrissian that the [[Sharu - Legends|Sharu]] had regained control over the [[Rafa system - Legends|Rafa system]], it unhappily asked whether they would continue selling [[Life-crystal|life-crystal]], expensive objects which granted the wearer a lengthened life.
+
+## Personality and traits
+
+The creature struggled to pronounced "r's" and "l's". It had [[Color - Legends|blue]] [[Eye - Legends|eyes]], green [[Blood - Legends|blood]], a small trunk beneath its eyes, and a name that was unpronounceable by [[Human - Legends|Humans]]. Lando Calrissian, who was unaware of what [[Species - Legends|species]] the creature was, found it strange-looking.
+
+## Behind the scenes
+
+This character makes a very brief appearance in the novel *[[Lando Calrissian and the Flamewind of Oseon]]*. Its species and [[Gender - Legends|gender]] are unidentified.
+
+## Appearances
+
+- *[[Lando Calrissian and the Flamewind of Oseon]]* (First appearance)

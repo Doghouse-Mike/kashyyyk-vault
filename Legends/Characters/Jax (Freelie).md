@@ -1,0 +1,82 @@
+---
+title: "Jax (Freelie)"
+source: "https://starwars.fandom.com/wiki/Jax_(Freelie)"
+revision: 14201994
+archived: 2026-12-02
+categories:
+  - "[[Category - Freelies]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Vorzyd V - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Jax
+> ![Freelie Jax|250](https://static.wikia.nocookie.net/starwars/images/f/f2/Freelie_Jax.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Vorzyd V - Legends\|Vorzyd V]][^world-1] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^world-1] |
+> | Gender | [[Gender - Legends\|Male]][^world-1] |
+> | Hair color | [[Color - Legends\|Black]][^world-1] |
+> | Eye color | Dark[^world-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Freelies]][^world-1] |
+
+> "*Freelies look out for ol'* number one... *everyone* else *better* watch out *for Freelies!*"
+>
+> ―Jax
+>
+
+**Jax** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served as the leader for a delinquent youth gang called the [[Freelies]] that operated on the [[Planet - Legends|planet]] [[Vorzyd V - Legends|Vorzyd V]]. In [[1 ABY - Legends|1 ABY]], Jax led his gang in a plot to kidnap prominent [[Alliance to Restore the Republic|Rebel]] leader [[Leia Organa Solo - Legends|Leia Organa]] for a hefty ransom, and his gang succeeded in capturing her and bringing her back to their hideout. However, the plan was ultimately foiled by the arrival of a squad of [[Galactic Empire - Legends|Imperial]] [[Stormtrooper - Legends|stormtroopers]], and Organa was able to escape during the ensuing firefight.
+
+## Biography
+
+> "*The Empire is your enemy, too! Everybody's enemy-!!"\
+> "Not ours, Princess! The Empire doesn't even know we Freelies exist! Nobody does!*"
+>
+> ―Leia Organa and Jax
+>
+
+A [[Human - Legends|Human]] [[Gender - Legends|male]], Jax grew up on the "Gambler's World" of [[Vorzyd V - Legends|Vorzyd V]],[^world-1] an [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] known for its high crime rate.[^geonosis-2] As a youth, Jax fell in with a delinquent gang known as the [[Freelies]],[^world-1] derived from the term "freeloaders." The Freelies were born out of a sense of resentment from the planet's [[Vorzydiak]] natives towards the complacency and conformism of their elders, and Freelie gangs were present around Vorzyd V—the Freelies of the planet's [[Capital - Legends|capital]] [[City - Legends|city]] of [[Efavan - Legends|Efavan]] also accepted members of other [[Species - Legends|species]],[^geonosis-2] and by [[1 ABY - Legends|1 ABY]] the Human Jax had become their leader. Jax's crew included a pair of Vorzydiaks named [[Bemmie]] and [[Merf]], along with a [[Selonian - Legends|Selonian]] named [[Choyd]], the son of a local [[Alliance to Restore the Republic|Rebel]] operative. Operating from a hideout deep in the Efavan undercity, Jax and his gang were known to patrol the city streets at night, looking for scores.[^world-1]
+
+![Choyd and Jax.|200](https://static.wikia.nocookie.net/starwars/images/3/33/ChoydJax.jpg/revision/latest/scale-to-width-down/800)
+
+Choyd and Jax.
+
+On one of these trips Jax and his friends happened across a valuable-looking pair of droids, [[C-3PO - Legends|C-3PO]] and [[R2-D2 - Legends|R2-D2]], traveling on their own near the [[Casino - Legends|casino]] district. Jax's Freelies immediately tried to make off with the droids, only to run into trouble when they realized that they had forgotten the tool they needed to take off C-3PO's [[Restraining bolt - Legends|restraining bolt]]. That holdup gave R2-D2 time to hail a nearby [[Police droid - Legends|police droid]], which chased the street urchins off. Jax and his gang soon encountered the same droids again at a [[Hu's Emporium|weapons shop]], but were once again scared off from stealing them when the droids accidentally set off an array of automatic weapons. Instead, the Freelies held back, tailing the droids back to a [[Luke Skywalker's starship (Tatooine)|starship]] owned by their master, the Rebel hero [[Luke Skywalker - Legends|Luke Skywalker]]. Once there, Jax and the gang tricked C-3PO into letting them aboard, where they found much more valuable quarry: well-known Rebel leader [[Leia Organa Solo - Legends|Leia Organa]], whom they kidnapped and brought back to their hideout, seeking a 5 million [[Galactic Credit Standard - Legends|credit]] ransom for her safe return to the Alliance.[^world-1]
+
+Somewhere along the way, Jax's gang was separated from Bemmie, who fell into the hands of Imperials who were also after Organa. Skywalker soon stumbled upon the Freelie during his own search for Organa, and rescued Bemmie from brutal [[Torture - Legends|torture]], leading the grateful Vorzydiak to take Skywalker and a couple captive [[Stormtrooper - Legends|stormtroopers]] back to their den. Although Bemmie attempted to convince Jax that Skywalker could be trusted, Jax decided instead that the gang would be better served just executing the man, even if it cost him Bemmie as well. However, before he could follow through on his threat, the Freelie hideout was suddenly stormed by a squad of stormtroopers. Although Skywalker and Organa quickly took up arms along with the Freelies to fight the Imperials off, Jax still planned on turning on the Rebels, hoping to somehow contact the leader of the stormtroopers and sell Skywalker and Organa to them. That plan was foiled when Bemmie, feeling that he owed Skywalker his life, offered to lead the Rebels to safety through the Freelies' hidden emergency exit. Although the escape cost Bemmie his life, Skywalker and Organa made it home free and cost Jax his big score.[^world-1]
+
+## Personality and traits
+
+> "*Nobody's on our side! Remember-? Nobody in Freelie den but Freelies!*"
+>
+> ―Jax, to Bemmie
+>
+
+The unquestioned leader of the Freelies of Efavan, Jax commanded the respect and the obedience of his crew. Aggressive and dynamic, Jax was the driving force behind the gang, always urging them to action and putting together heists and plots that required swift action. Jax had an attitude of total ambivalence towards matters outside the gang: as far as he was concerned, the Empire could rule with an iron fist and do whatever it wanted, so long as it left the Freelies alone. Jax refused to trust anyone outside of the gang, even when one of his own Freelies vouched for them, and was even willing to threaten violence on his fellow Freelies to protect the gang from outsiders.[^world-1]
+
+## Behind the scenes
+
+Jax made his only appearance in the [[Star Wars Legends|*Star Wars* Legends]] continuity in *[[Gambler's World]]*, a [[Star Wars (comic strip)|comic strip]] story arc written and illustrated by [[Russ Manning]] and released in [[1979]].[^world-1]
+
+## Appearances
+
+- "[[Gambler's World]]" (colorized in [[Classic Star Wars - The Early Adventures 1|*Classic Star Wars: The Early Adventures* 1]]–[[Classic Star Wars - The Early Adventures 3|3]]) (First appearance)
+
+## Notes and references
+
+[^world-1]: "[[Gambler's World]]"
+[^geonosis-2]: *[[Geonosis and the Outer Rim Worlds]]*
+
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Jax_(Freelie%29)

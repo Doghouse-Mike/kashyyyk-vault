@@ -1,0 +1,21 @@
+---
+title: "Osera seed"
+source: "https://starwars.fandom.com/wiki/Osera_seed"
+revision: 12900494
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pharmaceutical plants]]"
+  - "[[Category - Stubs]]"
+continuity: "Legends"
+kind: "Flora"
+tags:
+  - fandom/starwars
+---
+An **osera seed** was a type of seed that a [[Mouf|mouf]] might carry with it.
+
+At one point in [[1 ABY - Legends|1 ABY]], an individual from outside the [[Kerritamba Village]] was ordered by [[Chief - Legends|Chief]] [[Kerritamba]] to gather an osera seed for an ingredient in a remedy to cure the [[Great Tree (Kashyyyk)|Great Tree]] in the [[Kkowir Forest - Legends|Kkowir Forest]].
+
+## Behind the scenes
+
+Osera seeds appeared in the video game Star Wars Galaxies, a massively multiplayer online role-playing game developed by Sony Online Entertainment and published by LucasArts, prior to its closure on [[December 15]], 2011.

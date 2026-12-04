@@ -1,0 +1,25 @@
+---
+title: "AAA Tow"
+source: "https://starwars.fandom.com/wiki/AAA_Tow"
+revision: 14371165
+archived: 2026-12-02
+categories:
+  - "[[Category - Heavy Lifters]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starships of the Alliance to Restore the Republic]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+***AAA Tow*** was an [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Heavy Lifter - Legends|Heavy Lifter]] that was picking up and delivering supplies to [[Admiral - Legends|Admiral]] [[Harkov]] during his attempt to defect to the Alliance.
+
+## Appearances
+
+- [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]
+
+## Sources
+
+- *[[TIE Fighter - The Official Strategy Guide|TIE Fighter: The Official Strategy Guide]]*
+- *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]*

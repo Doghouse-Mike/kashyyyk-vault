@@ -1,0 +1,60 @@
+---
+title: "Maelibus"
+aliases:
+  - "Maelibi"
+source: "https://starwars.fandom.com/wiki/Maelibus"
+revision: 14949184
+archived: 2026-12-02
+categories:
+  - "[[Category - Force-sensitive sentient species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Outer Rim Territories sentient species]]"
+designation: "Sentient"
+homeworld:
+  - "[[Iego - Legends]]"
+average_height: "2-3 meters"
+skin_color:
+  - "Metallic gold"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Maelibus
+> ![Maelibus|250](https://static.wikia.nocookie.net/starwars/images/c/cc/Maelibus.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Designation | [[Sentience - Legends\|Sentient]][^TEA-1] |
+> | **Physical characteristics** | |
+> | Average height | 2-3 [[Meter - Legends\|meters]] |
+> | Skin color | Metallic [[Gold - Legends\|gold]][^TEA-1] |
+> | Distinctions | Horns, claws, sharp teeth, metal skin, and hypnotic singing abilities |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Iego - Legends\|Iego]][^TEA-1] |
+
+The **Maelibi** (singular **Maelibus**), native to the [[Planet - Legends|planet]] of [[Iego - Legends|Iego]], were known as **[[Demon - Legends|Demons]]** by those beings who had visited the planet. They were less well-known than the [[Diathim - Legends|Diathim]], primarily because the Maelibi lived below ground near the core, and rarely left the planet itself.
+
+## Biology and appearance
+
+They were said to resemble the Diathim, although they lacked the wings of the other race, with their [[Humanoid - Legends|humanoid]] bodies seemingly formed from molten [[Gold - Legends|gold]]. They possessed natural [[Claw - Legends|claws]], razor-sharp [[Tooth - Legends|teeth]], and horns which contributed to their demonic appearance.
+
+Able burrowers, Maelibi used their immense strength, speed, and claws to burrow through the dense ground rapidly, as well as create vast tunnel networks. Maelibi have powerful nonvisual senses and don't suffer poor lighting conditions, allowing them to live underground. Within these networks, the Maelibi would begin to sing, their vocal cords producing pitches specifically designed to disrupt brainwaves, instilling a hypnotic compulsion and confusion in even the strongest [[Sentience - Legends|sentients]]; many claimed that their lyrical voices were said to be the embodiment of music itself, with none capable of eluding their siren call. When their prey had been drawn in close enough, the Maelibus would explosively burrow out of the ground, and then drag their screaming prey beneath the surface of the [[Planet - Legends|planet]], eating them alive.
+
+The skin of a Maelibus was highly durable, very strong and reflective, that it caused [[Blaster - Legends|blaster]] bolts and contact with concentrated energy to reflect right off. Maelibus were also known to be able to survive the vacuum of space. This, coupled with their horns, claws, teeth, and [[Iron - Legends|iron]]-hard skin, made them formidable adversaries and the subject of legends.
+
+## Sources
+
+- *[[Geonosis and the Outer Rim Worlds]]* (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Atlas]]*
+- [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170711164705/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2) is obsolete)
+
+## Notes and references
+
+[^TEA-1]: *[[The Essential Atlas]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Maelibus)

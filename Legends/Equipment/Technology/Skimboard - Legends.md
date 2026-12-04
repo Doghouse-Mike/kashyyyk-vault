@@ -1,0 +1,70 @@
+---
+title: "Skimboard/Legends"
+aliases:
+  - "Skimboard/Legends"
+source: "https://starwars.fandom.com/wiki/Skimboard/Legends"
+revision: 15292560
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Repulsorlift technology]]"
+counterpart: "[[Skimboard]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Skimboard|Canon]]
+
+![and encounter hostile while aboard Zak's skimboard.|250](https://static.wikia.nocookie.net/starwars/images/f/f1/Skimboard.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> and encounter hostile while aboard Zak's skimboard.
+
+[[Tash Arranda - Legends|Tash]] and [[Zak Arranda - Legends|Zak Arranda]] encounter hostile [[Enzeen]] while aboard Zak's skimboard.
+
+> "*Chewbacca here is helping me rewire my skimboard! It's going to be souped up fast enough to race a speeder bike!.*"\
+> "*And I hope the Wookiee is prepared to pay your medical bills when you break your neck.*"
+>
+> ―[[Zak Arranda - Legends|Zak Arranda]] and [[DV-9]]
+>
+
+The **skimboard** was a form of personal transport which allowed the rider (usually a single being) to hover above the ground. The board utilized a series of [[Repulsorlift - Legends|repulsors]] and microengines to propel the device along at a flight ceiling of around one meter (though with questionable modifications, this could be more than doubled). Though balance was an important key to remaining on the board, the rider was also held in place by adhesive lines of goo called stick-strips. The board was operated via a series of foot controls at the rear, which could be used to regulate the power flow between the engines and repulsors for maximum maneuverability.
+
+The agility of the board made it popular among sporting enthusiasts, who were nicknamed "slashers" on planets such as [[Alderaan - Legends|Alderaan]] due to their practice of slashing through the air with flips and spins.
+
+Skimboarding could be a dangerous activity, with falls from the board resulting in injuries if the rider wasn't adequately protected with a crash helmet, elbow pads and knee pads. The device also had a built-in anti-collision system which attempted to automatically angle the board away from obstacles. However, this feature was often abused by slashers in the sport of "going vertical", a stunt which involved the slasher heading towards a wall at top speed. At the last possible minute, the rider would then bank straight up (aided by the anti-collision system) and shift power to the rear engines, riding up the wall with only the stick-strips to keep the rider from falling. Most slashers could go two-to three-meters up the wall before being overcome by gravity, though the record was five meters.
+
+[[Zak Arranda - Legends|Zak Arranda]] also owned a skimboard at one point, which had been repaired and rewired by [[Chewbacca - Legends|Chewbacca]] to give it even greater power. The skimboard proved instrumental in escaping the dangerous planet of [[D'vouran]], helping him to skim over the consuming surface. Zak even managed to break the vertical record of five-meters by climbing out of a six-meter-deep pit, even when overloaded by his sister [[Tash Arranda - Legends|Tash Arranda]], their shapeshifted [[Mammon Hoole|Uncle Hoole]] and his assistant droid [[DV-9]].
+
+**Warning:** The following section is **[[Canon|non-canon]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity**. It contains information explicitly released under the [[Infinities]] brand and/or confirmed to be non-canon by the author or [[Lucasfilm]]. Information exclusive to this section did not happen in the "proper" *Star Wars* Legends continuity.
+
+![A young Darth Maul steals a skimboard.|250](https://static.wikia.nocookie.net/starwars/images/b/ba/Maul_Hoverboard.jpg/revision/latest/scale-to-width-down/800)
+
+A young Darth Maul steals a skimboard.
+
+[[Darth Maul - Legends|Darth Maul]] stole one such device from a bystander in the [[Mon Calamari Fish Market]] soon after he escaped from the [[Happy Nerf Herder]] home for young boys. He used the device to hover from the building he was on into a neighboring one before crashing into an unknown [[Hutt - Legends|Hutt]] in [[RIB hutt]].
+
+**Non-canon information ends here.**
+
+## Appearances
+
+- *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]* (First appearance)
+- *[[Galaxy of Fear - City of the Dead|Galaxy of Fear: City of the Dead]]*
+- *[[Galaxy of Fear - The Nightmare Machine|Galaxy of Fear: The Nightmare Machine]]*
+- *[[Galaxy of Fear - The Brain Spiders|Galaxy of Fear: The Brain Spiders]]* (Mentioned only)
+- *[[Galaxy of Fear - The Swarm|Galaxy of Fear: The Swarm]]*
+
+### Non-canon appearances
+
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Hate Leads to Lollipops]]" — [[Star Wars Tales 9|*Star Wars Tales* 9]]
+
+## Notes and references
+
+[^Galaxy-of-Fear-Eaten-Alive-1]: *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Schwebeboard)

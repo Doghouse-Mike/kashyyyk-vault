@@ -1,0 +1,58 @@
+---
+title: "K'hondo"
+source: "https://starwars.fandom.com/wiki/K'hondo"
+revision: 15692185
+archived: 2026-12-02
+categories:
+  - "[[Category - Bodyguards]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Sedrians]]"
+homeworld:
+  - "[[Sedri - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] K'hondo
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Sedri - Legends\|Sedri]][^BftGS-1] |
+> | Died | [[Sun caves]], [[Sedri - Legends\|Sedri]][^BftGS-1] |
+> | **Descriptive information** | |
+> | Species | [[Sedrian]][^BftGS-1] |
+> | Gender | [[Gender - Legends\|Male]][^BftGS-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Karak's renegades]][^BftGS-1] |
+
+**K'hondo** was a [[Gender - Legends|male]] [[Sedrian]] from the [[Planet - Legends|planet]] [[Sedri - Legends|Sedri]] alive during the [[Galactic Civil War - Legends|Galactic Civil War]]. During the [[Sedri civil war]] he chose to side with the [[Bishop of war|bishop of war]] [[Karak]] and his [[Karak's renegades|renegades]] in which he served as Karak's bodyguard. K'hondo accompanied Karak and five other renegades in an assault on the [[Sun caves]] in the city of [[Fitsay]] during the [[Battle of Fitsay|Siege of the Fitsay Sun Caves]] in an attempt to claim the power of the [[Golden Sun]]. Karak and his men were chased by a group of [[Alliance to Restore the Republic - Legends|Rebels]] and Sedrian priest [[Pek]] into the caves whom K'hondo, along with the rest of the group bar Karak waited to ambush within the cave. Once the Rebels came upon him, K'hondo fired at them with a [[Sun gun|sun gun]] but was [[Death - Legends|killed]] in the ensuing battle.[^BftGS-1]
+
+## Biography
+
+K'hondo was a [[Gender - Legends|male]] [[Sedrian]] from the [[Planet - Legends|planet]] [[Sedri - Legends|Sedri]], a water world in the [[Sedri system - Legends|Sedri system]] secluded from most of the [[Galaxy - Legends|galaxy]]. During K'hondo's lifetime a [[Civil war (disambiguation)|civil war]] broke out on his homeworld between the religious sect known as the [[Priests of the Sun]], whom ruled the Sedri from the city of [[Fitsay]], and a group of [[Karak's renegades|renegades]], lead by the former [[Bishop of war|bishop of war]] [[Karak]], who opposed their control. K'hondo chose to side with the renegades in this war, despite his pacifistic nature. The renegades opposed the priests of the Sun due to their control of the [[Golden Sun]], a huge group of individuals of a polyp [[Species - Legends|species]] known as [[Golden Sun coral]]. The coral formed a group minded sentient being with considerable connection to [[The Force - Legends|the Force]] including a large number of healing powers. The priests however kept it hidden within a structure known as the [[Great Shell Dome]] in the center of Fitsay and strictly controlled those who could access it. The renegades followed Karak in the belief that all Sedrians should have access to the Golden Sun, although in truth Karak simply wanted the corals power for himself.
+
+During the War an [[Galactic Empire - Legends|Imperial]] scout ship accidentally discovered Sedri and after it's location was reported, a small Imperial garrison was set up on the world lead by [[Commander - Legends|commander]] [[Aban]]. The Imperial's in turn drew the attention of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] and a Rebel dignitary named [[Mors Odrion]] and his companion [[Rekara]] also traveled to the world. The rebels however soon encountered the renegades whom captured the pair for interrogation, not use to any off-worlders. While the renegades decided to use Odrin as a potential bartering tool for use with the new Imperial presence, Rekara managed to escape and steal a small piece of Golden coral which the renegades had taken from Fitsay.
+
+Karak then took Odrion to the Imperial garrison and made a deal with Aban to form an alliance between the renegades and the Empire in order to attack Fitsay and claim the power of the Golden Sun splitting it between the two factions equally. The former priest of war kept the deal a secret from the majority of renegades, many of whom were suspicious of the Imperials. This was exploited by a group of six rebels who had traveled to Sedri with Rekara, whom had managed to reach the rebel [[Delta Base]] on [[New Kisge]] looking for help. The group used Karak's betrayal of their trust to persuade many renegades to side with them and the priests of the Sun in the upcoming battle, including Karak's daughter, [[Fala]].
+
+Those renegades left, which included K'hondo, and the Empire then staged their siege on the Sun Caves with the use of a [[Aquatic Terrain Armored Transport]]. The Imperial troops, mainly consisting of [[Aquatic assault stormtrooper|Aquatic assault stormtroopers]], met the forces of Fistay and the Rebels outside of the city. Karak however took six of his most trusted and powerful renegades, [[Dragob]], [[Glish]], K'hondo, [[Porm]], [[Spodan]] and [[Burborok]] as well as his pet [[Razort|razort]] [[Tooch]] and their prisoner Odrion, to the Sun caves in attempt to claim the coral for himself and defeat the Imperials and priests.
+
+At the cave the group was confronted by the [[High Priest - Legends|High priest]] [[Cardo (Sedrian)|Cardo]], however one of them slash him across the chest, causing a near fatal wound. They then moved into the cave, with Karak and Odrion heading straight for the main chamber while the others spread out through the cave so to slow down any pursuers. K'hondo waited within a hall in the cave, armed with only a [[Sun gun|sun gun]] and hidden behind a pile of rubble and coral. The group of six rebels, Rekara and Cardo's son [[Pek]] soon entered the cave in search of Karak and came upon K'hondo. The Sedrian opened fire at the group, but was killed in the fight that followed.
+
+## Personality and traits
+
+K'hondo was pacifistic in nature and refused to use any weapon in combat bar a non-lethal sun gun. Despite this he sided with the more violent renegade group against the Priests of the Sun due to their control of the Golden Sun coral.
+
+## Behind the scenes
+
+Dragob first appeared in the [[West End Games]] adventure booklet [[Battle for the Golden Sun]], written by [[Douglas Kaufman]] and published in [[1988]] as part of the [[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]. He is an enemy which the player characters encounter during the final chapter of the adventure and are forced to kill to reach Karak and complete the adventure.
+
+## Appearances
+
+- *[[Battle for the Golden Sun]]* (First appearance)
+
+## Notes and references
+
+[^BftGS-1]: *[[Battle for the Golden Sun]]*

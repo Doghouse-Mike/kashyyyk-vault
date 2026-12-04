@@ -1,0 +1,27 @@
+---
+title: "Team Sebulba"
+source: "https://starwars.fandom.com/wiki/Team_Sebulba"
+revision: 13516631
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Podracing teams]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Team Sebulba
+> | | |
+> |---|---|
+> | **General information** | |
+> | Founder(s) | [[Sebulba - Legends\|Sebulba]] |
+> | **Historical information** | |
+> | Date founded | [[22 BBY - Legends\|22 BBY]] |
+> | Date fragmented | [[22 BBY - Legends\|22 BBY]] |
+
+**Team Sebulba** was the name of a [[Podracing - Legends|Podracing]] team that was formed by the famed [[Dug - Legends|Dug]] [[Pilot - Legends|pilot]] [[Sebulba - Legends|Sebulba]] during the [[Standard year - Legends|year]] [[22 BBY - Legends|22 BBY]]. Sebulba, a [[Podracer (profession) - Legends|Podracer pilot]] himself, had since retired from the sport to lead the team. [[Aldar Beedo - Legends|Aldar Beedo]], a [[Glymphid - Legends|Glymphid]] pilot who had also served as Sebulba's [[Bodyguard - Legends|bodyguard]] during the [[24 BBY - Legends|24 BBY]] racing season, acted as the primary pilot for the team. During a race on the [[Planet - Legends|planet]] of [[Coruscant - Legends|Coruscant]], Beedo destroyed the [[Podracer - Legends|Podracer]] of [[Clegg Holdfast - Legends|Clegg Holdfast]] under orders from Sebulba. The attack was so intense that Holdfast was [[Death - Legends|killed]] during the crash. Later during 22 BBY, Beedo was arrested by a [[Unidentified mercenary (Baroonda)|mercenary]] during the [[Fire Mountain Rally - Legends|Fire Mountain Rally]] race on the planet of [[Baroonda - Legends|Baroonda]], costing the team it's primary pilot.
+
+## Appearances
+
+- *[[Kinect Star Wars]]* (First appearance)

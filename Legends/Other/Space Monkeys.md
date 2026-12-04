@@ -1,0 +1,29 @@
+---
+title: "Space Monkeys"
+source: "https://starwars.fandom.com/wiki/Space_Monkeys"
+revision: 14994272
+archived: 2026-12-03
+categories:
+  - "[[Category - Bands]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **Space Monkeys** was a band that performed during the waning years of the [[Galactic Republic - Legends|Galactic Republic]].
+
+## Organization
+
+The Monkeys had a high turnover of band personnel, but all members of it were expert musicians. By about [[32 BBY - Legends|32 BBY]], the line-up consisted of a tall, green-colored [[Gender - Legends|female]], who played a wind instrument; a [[Sullustan - Legends|Sullustan]] drummer, a keyboard player who resembled a small, pink elephant; and a [[Human - Legends|Human]] female vocalist. The band prided itself on the range of its repertoire and if someone requested a song that the band didn't know, they would research and learn it.
+
+## History
+
+The Monkeys were the resident band of the [[Space Monkey Café]], a bar that was located in the [[Platform city|platform city]] of [[Bayonard]], on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. When the [[Heroes of Cularin|heroes of Cularin]] visited the bar in about 32 BBY, the band were playing the song "[[Summertime]]."
+
+## Appearances
+
+- "[[Trade Wars - Find the Lady|Trade Wars: Find the Lady]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+
+## Sources
+
+- [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 1](https://web.archive.org/web/20180311051325/https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) is obsolete)

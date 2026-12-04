@@ -1,0 +1,34 @@
+---
+title: "Crado's robe"
+aliases:
+  - "Crado's Robe"
+source: "https://starwars.fandom.com/wiki/Crado's_robe"
+revision: 13894374
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Sith apparel]]"
+continuity: "Legends"
+kind: "Religion & Force"
+tags:
+  - fandom/starwars
+---
+![Crado's robe.|250](https://static.wikia.nocookie.net/starwars/images/5/56/Crado_robe_render.png/revision/latest/scale-to-width-down/800)
+
+Crado's robe.
+
+These **[[Jedi apparel - Legends|robes]]** were believed to have belonged to the fallen [[Cathar - Legends|Cathar]] [[Jedi - Legends|Jedi]] [[Crado]], who fell under the sway of the [[Dark Lord of the Sith - Legends|Dark Lord]] [[Exar Kun - Legends|Exar Kun]]. Since Crado was vaporized by the explosion of the [[Cron Cluster - Legends|Cron Cluster]], it was unlikely that they actually belonged to him; however they were nonetheless a powerful, if tainted, item, bestowing greatly increased strength to the wearer.
+
+It was possible that the [[Meetra Surik|Jedi Exile]] acquired these robes during her travels in [[3951 BBY]], in the midst of the [[First Jedi Purge]].
+
+## Behind the scenes
+
+In the game, only a character whose alignment is [[Dark side of the Force - Legends|dark-sided]] can equip this item.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]

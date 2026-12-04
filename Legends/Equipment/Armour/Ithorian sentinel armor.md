@@ -1,0 +1,54 @@
+---
+title: "Ithorian sentinel armor"
+aliases:
+  - "Ithorian sentinal armor"
+source: "https://starwars.fandom.com/wiki/Ithorian_sentinel_armor"
+revision: 15801964
+archived: 2026-12-02
+categories:
+  - "[[Category - Armor]]"
+  - "[[Category - Ithorian culture]]"
+  - "[[Category - Legends articles]]"
+type: "Assault armor"
+continuity: "Legends"
+kind: "Armour"
+tags:
+  - fandom/starwars
+---
+> [!infobox|armor] Ithorian sentinel armor
+> ![Ithorian Sentinel Armor|250](https://static.wikia.nocookie.net/starwars/images/7/7d/Ithorian_Sentinel_Armor.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Type | [[Armor - Legends\|Assault armor]][^SWG-CU-1] |
+> | Culture | [[Ithorian - Legends\|Ithorian]][^SWG-P11-2] |
+
+The **Ithorian sentinel armor** was a type of [[Ithorian - Legends|Ithorian]] [[Armor - Legends|armor]] used during the [[Galactic Civil War - Legends|Galactic Civil War]].[^SWG-P11-2] It offered a high degree of protection against kinetic damage but lesser protection from energy-based weapons like [[Blaster - Legends|blasters]].[^SWG-CU-1] The complete armor set included helmet, chest plate, left & right biceps, left & right bracers, gloves, leggings and boots. It was available in several different colors. The Ithorian sentinel armor was clearly designed to fit an Ithorian body type and could exclusively be worn by members of this [[Species - Legends|species]]. Two other models of Ithorian armor were the [[Ithorian defender armor|Ithorian defender]] and the [[Ithorian guardian armor|Ithorian guardian]] armors.[^SWG-P11-2]
+
+## Behind the scenes
+
+The Ithorian sentinel armor appeared in the [[2003]] [[Star Wars video games|video game]] *[[Star Wars Galaxies]]*, a [massively multiplayer online roleplaying game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) developed by [[Sony]] Online Entertainment and published by [[LucasArts]],[^SWG-P11-2] prior to its closure on [[December 15]], [[2011]].[^Shutdown-3] The Ithorian sentinel armor was added to the game with the release of the "[Publish 11](https://swg.fandom.com/wiki/Publish_11_Notes_for_21_October_04)," on [[October 21]], [[2004]].[^SonyCite-4]
+
+## Appearances
+
+- *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* (First appearance)
+
+## Sources
+
+- [Combat Upgrade: Armor System](https://web.archive.org/web/20051013055951/http://starwarsgalaxies.station.sony.com/content.jsp?page=Combat%20Upgrade:%20Armor%20System) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/content.jsp?page=Combat%20Upgrade:%20Armor%20System) is defunct)
+- [[Star Wars Galaxies - The Total Experience - Prima Official Game Guide|*Star Wars Galaxies: The Total Experience*: Prima Official Game Guide]]
+- [[Star Wars Galaxies - The Complete Guide - Prima Official Game Guide|*Star Wars Galaxies: The Complete Guide*: Prima Official Game Guide]]
+- [Friday Feature – All About Armor](https://web.archive.org/web/20111124012534/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67332&month=072007) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67332&month=072007) is defunct)
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^SWG-CU-1]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Combat Upgrade
+[^SWG-P11-2]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]* — Publish 11
+[^Shutdown-3]: [IMPORTANT INFORMATION ABOUT *STAR WARS* GALAXIES™](https://web.archive.org/web/20111124020123/http://starwarsgalaxies.station.sony.com/playerinfo) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/playerinfo) is defunct)
+[^SonyCite-4]: [Publish Archive 2004](https://web.archive.org/web/20050419081712/http://starwarsgalaxies.station.sony.com/content.jsp?page=archive%202004) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/content.jsp?page=archive%202004) is defunct)
+
+## External links
+
+- [Ithorian Sentinel armor](https://swg.fandom.com/wiki/Ithorian_Sentinel_armor) on the [SWG Wiki](https://swg.fandom.com/wiki/)

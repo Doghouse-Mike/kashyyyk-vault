@@ -1,0 +1,40 @@
+---
+title: "Lesyta"
+source: "https://starwars.fandom.com/wiki/Lesyta"
+revision: 15447635
+archived: 2026-12-02
+categories:
+  - "[[Category - Cargo ferries]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starships of the Galactic Empire]]"
+affiliation:
+  - "[[Galactic Empire - Legends]]"
+model:
+  - "[[Cargo ferry]]"
+length: "90 meters"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] Lesyta
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Model | [[Cargo ferry]] |
+> | **Technical specifications** | |
+> | Length | 90 [[Meter - Legends\|meters]] |
+> | Hyperdrive system | [[Hyperdrive - Legends\|Equipped]] |
+> | **Usage** | |
+> | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]] |
+
+***Lesyta*** was an [[Galactic Empire - Legends|Imperial]] [[Cargo ferry]] that arrived at the [[Elliirad Platform]] to pick up Glavsled while the platform was under attack by a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] strike force consisting of [[BTL Y-wing starfighter - Legends|Y-wings]] what were targeting the freighters, [[RZ-1 A-wing interceptor - Legends|A-wings]] attempting to provide starfighter support for the Y-wings and a commando unit in a stolen [[Delta-class JV-7 escort shuttle|Escort shuttle]] intending to destroy the station with explosives.
+
+## Behind the scenes
+
+The outcome depends on what happens during the mission, it is either destroyed or escapes into hyperspace
+
+## Appearances
+
+- *[[Star Wars - X-Wing vs. TIE Fighter|Star Wars: X-Wing vs. TIE Fighter]]*

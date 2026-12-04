@@ -1,0 +1,37 @@
+---
+title: "S. Gawley"
+source: "https://starwars.fandom.com/wiki/S._Gawley"
+revision: 15782174
+archived: 2026-12-03
+categories:
+  - "[[Category - Corellian Engineering Corporation employees]]"
+  - "[[Category - Incom Corporation employees]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
+  - "[[Category - SoroSuub Corporation employees]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] S. Gawley
+> | | |
+> |---|---|
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Imperial Navy Research, Development and Engineering Center]]<br>• [[Corellian Engineering Corporation Research, Development and Engineering Center]]<br>• [[Incom Corporation Research, Development and Engineering Center]]<br>• [[SoroSuub Corporation Research, Development and Engineering Center]] |
+
+**S. Gawley** was a Senior Construction Designer at the [[Imperial Navy Research, Development and Engineering Center]], as well as at the [[Corellian Engineering Corporation Research, Development and Engineering Center]], the [[Incom Corporation Research, Development and Engineering Center]], and the [[SoroSuub Corporation Research, Development and Engineering Center]].
+
+## Biography
+
+This individual worked on the [[Avenger - Legends|*Avenger*]]'s design, as well as on the [[X-34 landspeeder - Legends|X-34 landspeeder's]] design, the [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter's]] design, and the basic design of the [[YT-1300 light freighter - Legends|YT-1300 light freighter]] that became the [[Millennium Falcon - Legends|*Millennium Falcon*]].
+
+## Sources
+
+- [['Imperial Star Destroyer' SpecPlate|"Imperial Star Destroyer" SpecPlate]]
+- [['Millennium Falcon' SpecPlate|"Millennium Falcon" SpecPlate]]
+- [['Landspeeder' TechPlate|"Landspeeder" TechPlate]]
+- [['X-Wing' TechPlate|"X-Wing" TechPlate]]
+- [['Millennium Falcon' TechPlate|"Millennium Falcon" TechPlate]]

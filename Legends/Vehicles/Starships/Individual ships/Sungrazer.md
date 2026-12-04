@@ -1,0 +1,24 @@
+---
+title: "Sungrazer"
+source: "https://starwars.fandom.com/wiki/Sungrazer"
+revision: 14006044
+archived: 2026-12-03
+categories:
+  - "[[Category - Enslaver starships]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mining starships]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+![Sungrazer|180](https://static.wikia.nocookie.net/starwars/images/a/a9/Sungrazer.jpg/revision/latest/scale-to-width-down/800)
+
+*Sungrazer*
+
+***Sungrazer*** was a [[Mining - Legends|mining]] [[Starship - Legends|vessel]] that served as the headquarters for [[Sungrazer cooperative]], an organization that used [[Slavery - Legends|slaves]] for [[Death - Legends|deadly]] risky [[Comet - Legends|comet]] mining. As of [[3963 BBY]], the ship hosted about 80 slaves of various [[Species - Legends|species]] that were forced to mine [[Thorilide - Legends|thorilide]] [[Crystal - Legends|crystals]] on the comet in the [[Koornacht Cluster - Legends|Koornacht Cluster]].
+
+## Appearances
+
+- [[Knights of the Old Republic 43|*Knights of the Old Republic* 43]] (First appearance)

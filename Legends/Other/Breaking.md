@@ -1,0 +1,34 @@
+---
+title: "Breaking"
+source: "https://starwars.fandom.com/wiki/Breaking"
+revision: 15759670
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Yuuzhan Vong culture]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **breaking** was a term used by the [[Yuuzhan Vong]] to describe a [[Torture - Legends|torture]] technique they employed against captives.
+
+## Overview
+
+This form of torture involved the use of mental torment instead of physical one in order to subdue the [[Prison - Legends|prisoner]] before obtaining useful information from them. The captive's senses and determination were slowly broken by constant verbal degradation until the victim was mentally broken to the point that they were incapable of functioning anymore. These broken individuals tended to sob like children and were not able to think rationally.
+
+It was common for the [[Yuuzhan Vong]] to bombard their prisoner with images of the expected horrors they were to face and their terrible [[Death - Legends|deaths]].
+
+## History
+
+[[Jedi Knight - Legends|Jedi Knight]] [[Miko Reglia]] was broken by a [[Yammosk|yammosk]] near the start of the [[Yuuzhan Vong]]. [[Wurth Skidder]] was subjected to the telepathic predations of the yammosk of the [[Clustership]] [[Crèche (clustership)|*Crèche*]] as part of his breaking once his identity as a [[Jedi - Legends|Jedi]] was discovered.
+
+[[Duman Yaght]] used [[Voxyn|voxyn]] on his ship, the [[Exquisite Death]], as a method of torturing the [[Myrkr strike team]] when they allowed themselves to be captured in order to infiltrate the [[Koros-Strohna|worldship]] around [[Myrkr]].
+
+## Appearances
+
+- *[[The New Jedi Order - Vector Prime|The New Jedi Order: Vector Prime]]*
+- *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*

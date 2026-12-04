@@ -1,0 +1,75 @@
+---
+title: "Ovolot Qail Uthan"
+source: "https://starwars.fandom.com/wiki/Ovolot_Qail_Uthan"
+revision: 15785796
+archived: 2026-12-02
+categories:
+  - "[[Category - Biologists]]"
+  - "[[Category - Confederacy science and engineering personnel]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+homeworld:
+  - "[[Gibad - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Ovolot Qail Uthan
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Gibad - Legends\|Gibad]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]][^Republic-Commando-Hard-Contact-1] |
+> | Pronouns | she/her[^Republic-Commando-Hard-Contact-1] |
+> | Hair color | Blue and black with red stripes[^Republic-Commando-Hard-Contact-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] |
+
+> "*I could be a patriot who doesn't... didn't want my planet to be run by Coruscanticentric dictatorship, and so used her skills to target its army.*"
+>
+> ―Ovolot Qail Uthan to [[Kal Skirata]]
+>
+
+[[Doctor - Legends|Doctor]] **Ovolot Qail Uthan** was a [[Scientist - Legends|scientist]] working for the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]].
+
+## Biography
+
+Doctor Uthan led the research on a [[Cloning - Legends|clone]]-killing nanovirus, [[FG36]], stationed on [[Qiilura - Legends|Qiilura]]. After the [[Mission to Qiilura|attack]] by [[Jedi - Legends|Jedi]] [[Etain Tur-Mukan]] and [[Omega Squad]], she was abducted and her research facility destroyed.[^Republic-Commando-Hard-Contact-1]
+
+As of 18 months after the [[First Battle of Geonosis - Legends|Battle of Geonosis]], Dr. Uthan was reportedly held in a Republic maximum-security prison. During her incarceration, she wondered whether or not the cloaked man who had commissioned her research tried to contact her. The man was most likely the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], [[Palpatine - Legends|Darth Sidious]], who kept her work as an insurance policy against the clones if they ever turned against him.
+
+In order to not lose her sanity, Dr. Uthan bred [[Soka fly - Legends|Soka flies]] inside her cell even without proper laboratory facilities. During the [[Battle of Coruscant - Legends|Battle of Coruscant]], she was rescued from the madhouse at [[Valorum Center]] by [[Kal Skirata]], [[Bardan Jusik]], [[Ordo Skirata|Ordo]] and [[Fi Skirata|Fi]]. She was brought to [[Mandalore - Legends|Mandalore]] where she agreed to Kal's offer of finding a cure to the clone's accelerated aging.
+
+While living on Mandalore, Uthan became romantically involved with [[Mij Gilamar]], and bonded with [[Padawan - Legends|Padawan]] [[Tallisibeth Enwandung-Esterhazy]], a Jedi survivor living in [[Kyrimorut - Legends|Kyrimorut]], making the young Jedi her lab assistant.
+
+Sometime after [[Order 66 - Legends|Order 66]], [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] used her [[FG36]] virus on her home planet of [[Gibad - Legends|Gibad]] who was rebelling against the new [[Galactic Empire - Legends|Empire]]. The virus was not clone specific at the time it was [[Devastation of Gibad|released]] on her homeworld, killing every humanoid on the planet. Crushed by virtually destroying her whole home planet and the people she loved, she decided to retaliate by recreating the virus to release personally on [[Coruscant - Legends|Coruscant]]. [[Kal Skirata]] reasoned with her before she could to create a antivirus first, as a different way to fight Palpatine and protect themselves. The antivirus was then tested on herself to see if it worked, then it was spread all through [[Mandalore - Legends|Mandalore]]. It is assumed that she began work on returning the aging gene in clones to normal after FG36 was finished.
+
+## Personality and traits
+
+Doctor Uthan was able to convey strong emotion by whispering fiercely, or, when she was tied up by [[Clone commando - Legends|clone commandos]], simply writhing and wriggling. She had wild hair that was mainly blue and black, with red stripes, and she was also fond of [[Septsilk - Legends|septsilk]] clothes. [[Ghez Hokan]] in particular was impressed by her subtle political skill, knack for dressing well and carrying herself like an empress.
+
+## Appearances
+
+- *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]* (First appearance)
+- *[[Republic Commando - True Colors|Republic Commando: True Colors]]* (Mentioned only)
+- *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
+- *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Reader's Companion]]*
+
+## Notes and references
+
+[^Republic-Commando-Hard-Contact-1]: *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]*
+[^Order-66-A-Republic-Commando-Novel-2]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Ovolot_Qail_Uthan)
+- [polski](https://www.ossus.pl/biblioteka/Ovolot_Qail_Uthan)

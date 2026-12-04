@@ -1,0 +1,70 @@
+---
+title: "Multopo"
+aliases:
+  - "Multopos"
+source: "https://starwars.fandom.com/wiki/Multopo"
+revision: 15543235
+archived: 2026-12-02
+categories:
+  - "[[Category - Aquatic sentient species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Outer Rim Territories sentient species]]"
+designation: "Sentient"
+homeworld:
+  - "[[Baralou]]"
+languages:
+  - "[[Galactic Basic Standard - Legends]]"
+average_height: "1.6–2.0 meters"
+skin_color:
+  - "Mottled gray to light blue"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Multopo
+> ![Multopos-AE|250](https://static.wikia.nocookie.net/starwars/images/4/42/Multopos-AE.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Designation | [[Sentience - Legends\|Sentient]] |
+> | **Physical characteristics** | |
+> | Average height | 1.6–2.0 [[Meter - Legends\|meters]][^PC-1] |
+> | Skin color | Mottled [[Color - Legends\|gray]] to light blue[^PC-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Baralou]][^AE-2] |
+> | Language | Pidgin [[Galactic Basic Standard - Legends\|Basic]] |
+
+The **Multopos** were a [[Sentience - Legends|sentient]] [[Species - Legends|species]] indigenous to the [[Planet - Legends|planet]] [[Baralou]].
+
+## Biology and appearance
+
+Their diet consisted of small herbivores and [[Plant - Legends|plants]]. The Multopos were tall and muscular with thick, moist skin that was mottled grey to light blue in color. They had muscular legs and thin, long arms. Trailing from the forearms and legs were thick membranes that aided in swimming. Each limb had three digits and their hands were webbed. Their heads had long snouts, with three sets of gills immediately below the lower jaw. Multopos could breathe both air and water and could withstand the extreme pressures found in ocean depths. Their large, bulbous eyes were set deeply into their skulls. Any Multopo that spent more than one day out of water would quickly become dehydrated.[^AE-2]
+
+Because of their amphibious nature, Multopos could only mate in water, and their eggs must be kept in water for the entire development period. The young could not leave the water until they were about six local years old.[^AE-2]
+
+## Society and culture
+
+![A Multopo|242](https://static.wikia.nocookie.net/starwars/images/5/53/Multopos.jpg/revision/latest/scale-to-width-down/800)
+
+A Multopo
+
+The Multopos formed tribes and generally resided toward the center, and thus the safest, portions of an island. Multopos tribes were quite traditional. Individuals stayed with the tribe they were born and raised with. There was very little individuality in their society, as each Multopos was wholly dedicated to the tribe. They spent a great deal of time caring for the young as well as hunting and gathering plants. The tribes were loosely organized; the Multopos normally followed the lead of the tribe member showing the most initiative. Multopos tribes were isolated from one another, although the species as a whole was curious and peaceful. The most important function of the tribe was to raise more Multopos. Each Multopos tribe had several canals to keep their eggs alive between storms. Multopos eggs and infants were cared for in these canals, and several adults would watch the canals at all times.[^AE-2]
+
+The Multopos were constantly engaged in a vicious war with the [[Krikthasi]], another sentient species native to Baralou. The Multopos developed stone level technology and traded with the Krikthasi through barter. They also allowed free-traders gather gems from their islands in exchange for goods. However, due to their ignorance of the true worth of the gemstones, the Multopos would trade a one kilogram [[Sasho gem]] worth five thousand [[Galactic Credit Standard - Legends|credits]] for a [[Blaster pistol - Legends|blaster pistol]] and some power packs. Multopos would approach curious visitors and attempt to speak with them in a pidgin version of Basic. They built simple structures out of soil and sand, which they mixed with adhesive from certain tree trunks. The resulting buildings were sturdy, but very light and float in water.[^AE-2]
+
+## Sources
+
+- *[[Planets of the Galaxy, Volume One]]* (First mentioned)
+- *[[The Star Wars Planets Collection]]*
+- *[[Alien Encounters]]*
+
+## Notes and references
+
+[^PC-1]: *[[The Star Wars Planets Collection]]*
+[^AE-2]: *[[Alien Encounters]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Multopos)

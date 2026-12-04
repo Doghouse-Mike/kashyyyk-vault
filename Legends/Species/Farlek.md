@@ -1,0 +1,44 @@
+---
+title: "Farlek"
+source: "https://starwars.fandom.com/wiki/Farlek"
+revision: 15387888
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Predatory creatures]]"
+  - "[[Category - Species of undefined sentience]]"
+  - "[[Category - Vertebrates]]"
+average_height: "2 meters"
+skin_color:
+  - "Green"
+  - "White (rare)"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Farlek
+> ![Farlek|250](https://static.wikia.nocookie.net/starwars/images/e/eb/Farlek.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Average height | 2 [[Meter - Legends\|meters]] |
+> | Average length | 4 meters |
+> | Skin color | • [[Color - Legends\|Green]]<br>• White (rare) |
+> | Distinctions | • [[Armor - Legends\|Armored]] head<br>• Scaly plates |
+
+> "*I cannot tell you how glad I'll be to see this thing finally leave my shop. I've been having some difficulty finding a cargo hauler who specializes in this sort of transport. They keep saying something about replacing eaten crew members.*"
+>
+> ―Eeksa, on her sale of a Farlek to Pelleo Thog
+>
+
+The **Farlek** was a [[Species - Legends|species]] of four-legged, predatory creature. They stood at a height of about 2 [[Meter - Legends|meters]] and were 4 meters in length, and they were covered in green, scaly plates. They also had wide, [[Armor - Legends|armored]] heads and long, sticky-tipped tongues, which they used to catch their prey. Farleks were fairly common on a number of worlds, but albino Farleks were considered to be rare, and the renowned [[Equat]] epic-poem *[[Hunting Telik the White]]* told the story of a quest to hunt one such elusive creature. During the [[Galactic Civil War - Legends|Galactic Civil War]], the wealthy, [[Torina]]-based businessman [[Pelleo Thog]] purchased an albino Farlek from the [[Ithorian - Legends|Ithorian]] pet shop owner [[Eeksa]], and Eeksa hired a group of [[Alliance to Restore the Republic - Legends|Rebel Alliance]] agents to transport the creature to Thog's estate.
+
+## Appearances
+
+- [[Operation - Elrood (book)|*Operation: Elrood*]] (First appearance)
+
+## Notes and references
+
+[^Operation-Elrood-book--1]: [[Operation - Elrood (book)|*Operation: Elrood*]]

@@ -1,0 +1,75 @@
+---
+title: "Hidden Bek lookout"
+aliases:
+  - "Bek door guard"
+  - "Hidden Bek Lookout"
+source: "https://starwars.fandom.com/wiki/Hidden_Bek_lookout"
+revision: 14460816
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Hidden Beks]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Tarisians]]"
+homeworld:
+  - "[[Taris - Legends]]"
+skin_color:
+  - "Dark"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Hidden Bek lookout
+> ![Hiddenbek|250](https://static.wikia.nocookie.net/starwars/images/e/e8/Hiddenbek.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Taris - Legends\|Taris]][^kotor-1] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^kotor-1] |
+> | Gender | [[Gender - Legends\|Female]][^kotor-1] |
+> | Hair color | [[Color - Legends\|Black]][^kotor-1] |
+> | Eye color | Grey[^kotor-1] |
+> | Skin color | Dark[^kotor-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Hidden Beks]][^kotor-1] |
+
+> "*A lot of people want to talk to Gadon, he's a hero of the common folk. But the days of the Hidden Beks' open-door policy are gone.*"
+>
+> ―Hidden Bek lookout to Revan
+>
+
+**This [[Gender - Legends|female]] [[Human - Legends|Human]]** member of the [[Hidden Beks]] [[Swoop gang - Legends|swoop gang]] guarded the entryway to the Beks' [[Hidden Bek Base|base]] of operations.
+
+## Biography
+
+She guarded the door of the Beks' base during the [[Bek–Vulkar gang war]], even after the [[Darth Revan's Sith Empire|Sith Empire]] conquered [[Taris - Legends|Taris]] during the [[Jedi Civil War]]. When the amnesiac former [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] [[Revan - Legends|Revan]] along with [[Carth Onasi]] attempted to visit the Hidden Beks' base while [[Rescue of Bastila Shan|searching]] for [[Jedi Knight - Legends|Jedi Knight]] [[Bastila Shan]], she at first barred them passage. After Revan suggested that he help the Beks in their war, the guard admitted the pair, advising them to watch out for [[Zaerdra]], the [[Bodyguard - Legends|bodyguard]] of Bek leader [[Gadon Thek]], and to not make any wrong moves.
+
+After Bastila was rescued at the [[Tarisian Season Opener]], the guard warned Revan that the [[Black Vulkars - Legends|Black Vulkars]] would be looking for him so they could avenge the death of their leader, [[Brejik]].[^kotor-1]
+
+## Personality and traits
+
+As a result of the gang war, she became suspicious of most strangers, and immediately thought that Revan was a Vulkar spy when he approached her, wishing to see Thek. However, she relented when Revan offered to lend his support to the Beks' cause. She was very loyal to Gadon, and refused to be swayed by offers of bribes.[^kotor-1]
+
+## Behind the scenes
+
+The Bek lookout was first introduced in the computer and video game *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*. If the player attempts to enter the base disguised as a [[Sith trooper (Sith Empire)|Sith trooper]], she will not let them in. Being a Hidden Bek, she will also help the player fight any Vulkars that come across in her line of sight.
+
+If the player chooses to take the [[Dark side of the Force - Legends|dark side]] path throughout the game, they will accept the offer from [[Kandon Ark]] to switch allegiance to the Black Vulkars. Before the player can enter the [[Tarisian Season Opener]] for the Vulkars, the dark-side player must then infiltrate the Bek Base and kill Gadon. After leaving the Bek base, the lookout will then attack the player.
+
+She has a line where she recognizes the player as the winner of the swoop race, and if they raced for the Vulkars, she will declare intent of revenge and then attack. As this dialogue can only be initiated when she is non-hostile, and working for Kandon turns her hostile before the race occurs, this can only be seen by using glitches. After racing for the Hidden Beks and rescuing Bastila, you can still go kill Gadon. A Security skill of 91+ can open the "Impossible" locked doors that lead to Gadon where he will turn hostile. After killing him and exiting the base, you can hear this line from the lookout, despite the player never having raced for the Vulkars. However, she still remains invincible when glitching her this way.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
+
+## Notes and references
+
+[^kotor-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*

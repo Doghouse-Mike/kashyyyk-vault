@@ -1,0 +1,102 @@
+---
+title: "Fortris Gall"
+aliases:
+  - "Fortis"
+  - "Fortis Gall"
+source: "https://starwars.fandom.com/wiki/Fortris_Gall"
+revision: 14390214
+archived: 2026-12-02
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Jedi Knights of the Jedi Order]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Fortris Gall
+> ![FortrisGall infobox|250](https://static.wikia.nocookie.net/starwars/images/4/44/FortrisGall_infobox.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Color - Legends\|Blonde]] |
+> | Eye color | Blue |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]] |
+> | Masters | [[Orgus Din]] |
+
+> "*This challenge you will not overcome. Your lightsaber is nothing against the power of the dark side.*"\
+> "*That's why I always carry two.*"
+>
+> ―Unknown Sith and Fortris
+>
+
+**Fortris Gall** was a [[Gender - Legends|male]] [[Human - Legends|human]] [[Jedi Knight - Legends|Jedi Knight]] at the time of the [[Great Galactic War]], a conflict fought between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. He was an apparent practitioner of [[Jar'Kai - Legends|Jar'Kai]], utilizing two [[Lightsaber - Legends|lightsabers]] when a situation called for it.
+
+## Biography
+
+> "*I'll be leaving now…with Demolitions Squad 419.*"
+>
+> ―Fortris Gall, after defeating the Sith guard
+>
+
+![Fortris battling Sith battle droids on|200](https://static.wikia.nocookie.net/starwars/images/1/15/FortrisGallInAction-TORNGO.jpg/revision/latest/scale-to-width-down/800)
+
+Fortris battling Sith battle droids on [[Balmorra - Legends|Balmorra]]
+
+After the [[Treaty of Coruscant]] was signed, Gall was present at [[Galactic Republic - Legends|Republic]] [[Base 11A]] on [[Balmorra - Legends|Balmorra]] with several other Jedi, discussing the troop withdrawal orders given after the signing of the [[Treaty of Coruscant]]. Gall had been planning a rescue mission to liberate [[Demolitions Squad 419]] from captivity by the [[Sith Empire (Post–Great Hyperspace War)]]. Though discouraged from attempting a rescue by [[Togruta - Legends|Togruta]] [[General - Legends|General]] [[Buryn]], Gall left the room, claiming to merely be going outside to look at the [[Star - Legends|stars]].
+
+In point of fact, Gall departed for the [[Troida Military Workshop]] where Squad 419 was being held. While attempting to gain access to the workshop, he was confronted by a [[Sith - Legends|Sith]] who engaged him in a duel. The Sith boasted that Gall's [[Lightsaber - Legends|lightsaber]] was no match for the power of the [[Dark side of the Force - Legends|dark side]], at which point he drew a second lightsaber from his [[Utility belt - Legends|belt]] and succeeded in decapitating the Sith warrior.
+
+Gall and the liberated Republic prisoners then launched an attack on the [[Imperial Forward Outpost XT-23]], wiping out all resistance including a complement of [[Sith war droid Mark II|Sith war droids]]. He was joined by [[Jedi Master - Legends|Jedi Master]] [[Orgus Din]] who cautioned him, telling him to end the conflict on Balmorra. Gall responded by remarking that the Sith Treaty was a trick. Din responded by saying it was the duty of the Jedi to establish peace in the galaxy.
+
+The older man reiterated that Gall's presence on Balmorra would only worsen tensions with the Sith. He then informed him of recent developments on [[Dantooine - Legends|Dantooine]] where Republic troops had refused to depart with their commander and were still engaging Sith forces; in violation of the Treaty. Din ordered Gall to assist [[Satele Shan]] and [[Harron Tavus]] in suppressing the mutiny.
+
+![Galls reveals his part in the plot that bombed the Senate Building|200](https://static.wikia.nocookie.net/starwars/images/3/35/FortrisGallConspirator-US.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Galls reveals his part in the plot that bombed the Senate Building
+
+Galls reveals his part in the plot that bombed the Senate Building
+
+When Gall arrived ahead of Tavus and Shan, however, he decided to support the mutiny and help continue the battle against the Sith. He later called Tavus to the ruins of the [[Jedi Enclave]] where he revealed his participation in the plot that was responsible for the bombing of the [[Senate Building - Legends|Senate Building]] on [[Coruscant - Legends|Coruscant]]. Later the "deceased" Master [[Dar'Nala]] resurfaced in the Enclave ruins to reveal her participation in the bombing plot. Master Dar'nala revealed she was setting up [[Sith Lord - Legends|Sith Lord]] [[Darth Baras]] to take the blame for sabotaging the Treaty. Gall and Dar'nala persuaded Tavus to join their cause as Lord Baras was on his way to Dantooine.
+
+Traveling to the Crystal Caves, the party attacked [[Darth - Legends|Darths]] Baras and [[Darth Angral|Angral]]. Satele soon joined up and aided the party. But then Baras revealed that Dar'Nala was behind all the violence aimed at destroying the treaty in an attempt to sway her to the Sith. Satele refused, but at the same time refused to support Dar'Nala, and convinced Tavus to do the same. Dar'Nala was furious at this, and moved to kill Tavus (whom Satele loved) to punish her former apprentice.
+
+This move turned Gall against her as well. Gall saw that Dar'Nala had gone too far, and defended Tavus. Dar'Nala wounded the Jedi Knight, and ordered Dalborra to finish him. The Wookiee responded by killing the rogue Jedi Master. With Dar'Nala dead, Satele led Gall and Tavus out of the caves. When they reported back to Din, Gall, who had apparently seen the error of his ways, said there would be no more attempts to disrupt the treaty.
+
+## Personality and traits
+
+> "*The ones who clung to the treaty…it was* those *senators who we targeted in the bombing.*"
+>
+> ―Fortris Gall confesses the conspiracy to Lt. Tavus
+>
+
+Gall was committed to his troops and refused to withdraw and leave Troop 419 in captivity. He was also stubborn and refused to follow orders that he did not believe in. On Balmorra, he refused to withdraw and further sided with the commander on Dantooine when he was ordered to convince the troops there to disengage.
+
+However, he also did not follow all the principles of the Jedi, as demonstrated by his part in the bombing of the Senate building to assassinate suspected Sith spies. But despite this, he did stop Dar'Nala from murdering Tavus, indicating that he had some sense of where to draw the line.
+
+## Behind the scenes
+
+Gall was first introduced in the *Star Wars: The Old Republic* web comic where in two separate issues, he was identified as Fortis Gall. With the issue released on [[September 18]], [[2009]] his name was changed to Fortris Gall, and the first two issues were updated to reflect the name change.
+
+## Appearances
+
+- *[[The Old Republic, Threat of Peace Act 2 - New Galactic Order|The Old Republic, Threat of Peace Act 2: New Galactic Order]]* (First appearance)
+- *[[The Old Republic, Threat of Peace Act 3 - Uncertain Surrender|The Old Republic, Threat of Peace Act 3: Uncertain Surrender]]*
+
+## Notes and references
+
+[^The-Old-Republic-Threat-of-Peace-Act-2-New-Galactic-Order-1]: *[[The Old Republic, Threat of Peace Act 2 - New Galactic Order|The Old Republic, Threat of Peace Act 2: New Galactic Order]]*
+[^The-Old-Republic-Threat-of-Peace-Act-3-Uncertain-Surrender-2]: *[[The Old Republic, Threat of Peace Act 3 - Uncertain Surrender|The Old Republic, Threat of Peace Act 3: Uncertain Surrender]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Fortris_Gall%23legends)
+- [español](https://starwars.fandom.com/es/wiki/Fortris_Gall)
+- [polski](https://www.ossus.pl/biblioteka/Fortris_Gall)

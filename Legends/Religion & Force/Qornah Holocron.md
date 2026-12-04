@@ -1,0 +1,29 @@
+---
+title: "Qornah Holocron"
+source: "https://starwars.fandom.com/wiki/Qornah_Holocron"
+revision: 13946296
+archived: 2026-12-02
+categories:
+  - "[[Category - Jedi holocrons]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Religion & Force"
+tags:
+  - fandom/starwars
+---
+The **Qornah Holocron** was the [[Holocron - Legends|holocron]] of [[Jedi Master - Legends|Jedi Master]] [[Qornah]]. It was very small for a holocron and was only about nine cubic [[Centimeter - Legends|centimeters]] in size.
+
+It was kept in the Archive room of the [[Almas Academy]], where it was concealed inside the bust of Master Qornah. Because of this, it was not taken by the looters that stole the various other artifacts in the Almas Academy, after it was abandoned following the [[Clone Wars - Legends|Clone Wars]]. When [[Inquisitorius - Legends|Inquisitor]] [[Valin Draco]] came to the ruined academy, he learned from [[Darth Rivan's holocron]] the location of the Qornah Holocron and he took it and kept it strapped to his wrist. Master [[Denia]] sensed through [[The Force - Legends|the Force]] that the holocron had survived and she sent a team to the Academy to recover it, so that she could use the [[Farsight - Legends|farseeing]] technique it taught to learn the identity of the [[Nazren|species]] that the Empire had [[Slavery - Legends|enslaved]] to help them with the [[Sarlacc Project]]. In their resulting battle with Draco, he dropped the holocron and they recovered it and brought it back with them.
+
+## Appearances
+
+- "[[Echoes of the Jedi]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)
+- "[[The First to Strike]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)
+
+## Sources
+
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Qornah-Holocron)

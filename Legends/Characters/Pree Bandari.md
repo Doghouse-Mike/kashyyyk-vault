@@ -1,0 +1,22 @@
+---
+title: "Pree Bandari"
+aliases:
+  - "Pree Bandori"
+source: "https://starwars.fandom.com/wiki/Pree_Bandari"
+revision: 10424570
+archived: 2026-12-02
+categories:
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - InterStellar Regulators]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Pree Bandari** was a member of the [[InterStellar Regulators]] who served during the [[Conquest of Makeb]] in [[3638 BBY]]. Bandari was reprimanded by [[Efflan Jor]] when the Regulator requested the access codes for the [[Hutt Embassy]] in [[Talaos City]], though Bandari lost a [[Datapad - Legends|datapad]] with the codes.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (First mentioned)

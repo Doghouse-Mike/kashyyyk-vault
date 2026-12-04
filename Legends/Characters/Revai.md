@@ -1,0 +1,52 @@
+---
+title: "Revai"
+source: "https://starwars.fandom.com/wiki/Revai"
+revision: 14672749
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Members of Eclipse Squad]]"
+skin_color:
+  - "Fair"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Revai
+> ![Revai|250](https://static.wikia.nocookie.net/starwars/images/4/4c/Revai.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[3637 BBY]],[^Date-1] [[Rishi - Legends\|Rishi]][^TOR-2] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^TOR-2] |
+> | Gender | [[Gender - Legends\|Male]][^TOR-2] |
+> | Skin color | Fair[^TOR-2] |
+> | Cybernetics | [[Rakata - Legends\|Rakata]]-derived implants and [[Cybernetics - Legends\|cybernetics]][^TOR-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Republic Special Forces Division]][^TOR-2]<br>• [[Eclipse Squad]][^TOR-2] |
+
+> "*To be blunt, he was always unbalanced. The alterations only pushed him over the line.*"
+>
+> ―General Garza
+>
+
+**Revai**, callsign **Tap**, was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served as a [[Sergeant - Legends|sergeant]] in the [[Republic Army]] and a member of [[Eclipse Squad]], a [[Republic Special Forces Division]] squad created during the [[Galactic War]].[^TOR-2] The unit's [[Sniper - Legends|sniper]], Revai was identified as being "deliberate and distant" by Psych Division, with a tendency to fixate on "dark thoughts."[^Codex-3] He, like the rest of Eclipse Squad, was implanted with experimental [[Rakata - Legends|Rakata]] [[Cybernetics - Legends|cybernetics]] recovered from the [[Planet - Legends|planet]] [[Lehon - Legends|Rakata Prime]], allowing him to neurally link with his weapons. However, the implants drove the unit insane, and [[Lieutenant - Legends|Lieutenant]] [[Mak'eef]]—believing that the other [[Soldier - Legends|soldiers]] had [[Poison - Legends|poisoned]] his food—started a fight at [[Fort Klemark]] on [[Altair 9]] that resulted in Eclipse Squad massacring the entire Republic garrison. [[General - Legends|General]] [[Elin Garza]] tracked the rogue unit to [[Rishi - Legends|Rishi]], where she recruited Eclipse Squad's predecessors [[Havoc Squad]] to draw out and [[Death - Legends|kill]] all members of Eclipse Squad.[^TOR-2]
+
+## Behind the scenes
+
+Revai appears as an enemy in "Eclipse Squad," a class mission for the Trooper in the [[Star Wars - The Old Republic - Shadow of Revan|*Shadow of Revan*]] expansion for the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.[^TOR-2]
+
+## Appearances
+
+- *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* (First appearance)
+
+## Notes and references
+
+[^Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* takes place from early to mid [[3638 BBY]], and further Game Updates that were released in [[2013]] take place in the latter half of that [[Standard year - Legends|year]]. The post also states that Game Updates released in [[2014]] can be placed in early and mid [[3637 BBY]], [[Star Wars - The Old Republic - Shadow of Revan|*Shadow of Revan*]] takes place near the end of that year, and that the events of Game Updates 3.1 through 3.3 can be placed in early and mid [[3636 BBY]]. Therefore, the events of Game Update 3.0 and the Digital Expansion [[Star Wars - The Old Republic - Shadow of Revan|*Shadow of Revan*]] can be placed near the end of 3637 [[Galactic Standard Calendar|BBY]].
+[^TOR-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* — Trooper Mission: "Eclipse Squad" on Rishi
+[^Codex-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* — Codex: "Eclipse Squad"

@@ -1,0 +1,17 @@
+---
+title: "North Ascin Street"
+source: "https://starwars.fandom.com/wiki/North_Ascin_Street"
+revision: 10582469
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Roadways]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**North Ascin Street** was a street located in the second district of the city of [[Ciran]] on the [[Planet - Legends|planet]] of [[Cirrus]]. In [[39 BBY - Legends|39 BBY]], the [[Fry family]] hid from [[Bounty hunter - Legends|bounty hunters]] in a gray stone building on this street.
+
+## Appearances
+
+- [[Secrets of the Jedi (novel)|*Secrets of the Jedi*]]

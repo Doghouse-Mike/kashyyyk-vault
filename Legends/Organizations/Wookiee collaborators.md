@@ -1,0 +1,53 @@
+---
+title: "Wookiee collaborators"
+aliases:
+  - "Wookiee Collaborators"
+source: "https://starwars.fandom.com/wiki/Wookiee_collaborators"
+revision: 15207968
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Wookiee culture]]"
+  - "[[Category - Wookiees]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Wookiee collaborators
+> ![Wookiee collaborators|250](https://static.wikia.nocookie.net/starwars/images/e/e9/Wookiee_collaborators.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Organization type | Group of [[Wookiee - Legends\|Wookiees]] allied with [[Czerka Arms - Legends\|Czerka]] |
+> | Founder(s) | [[Chuundar]] |
+> | Leader(s) | Chuundar |
+> | Headquarters | [[Rwookrrorro - Legends\|Rwookrrorro]] |
+> | Location(s) | [[Kashyyyk - Legends\|Kashyyyk]] |
+> | **Historical information** | |
+> | Date dissolved | [[3956 BBY]] |
+> | **Other information** | |
+> | Affiliation | Czerka Corporation |
+
+**Wookiee collaborators** were those [[Wookiee - Legends|Wookiees]] who had aligned themselves with [[Chuundar]], the [[Chief - Legends|Chieftain]] of [[Rwookrrorro - Legends|Rwookrrorro Village]] before and during the [[Jedi Civil War]] and the opening skirmish of the [[Rebellion on Kashyyyk - Legends|Rebellion on Kashyyyk]].
+
+## History
+
+Prior to ascending to the post of leader of his village, Chuundar helped [[Czerka Arms - Legends|Czerka Corporation]] gain a foothold on the Wookiee [[Homeworld - Legends|homeworld]] of [[Kashyyyk - Legends|Kashyyyk]], where they established a trade in selling Wookiees into [[Slavery - Legends|slavery]]. When [[Zaalbar]], his younger brother, found out about his activities, he attacked Chuundar with his claws. Branded a [[Madclaw|madclaw]] by the laws of his people, the younger Wookiee attempted to reveal what was going on, but their father, [[Freyyr]], who was then the leader of Rwookrrorro, did not believe him as a result of his dishonor, but also because, according to tradition, he believed the elder boy. As a result, Zaalbar was banished from his home, where he was soon captured by Czerka.
+
+Some [[3956 BBY|twenty years later]] Zaalbar returned, accompanied by the amnesiac [[Revan - Legends|Revan]], to whom he had sworn a [[Life debt - Legends|life debt]]. By this time Czerka Corporation was well established on what it called Edean, having secured a steady supply of Wookiee slaves thanks to their alliance with Chuundar, who had by then spread lies about his father's madness. When Freyyr found out that his younger son had been telling the truth, he too attempted to reveal Chuundar's treachery, but by then he had no allies. The elder Wookiee was cast out of his leadership role, which was taken over by his son, backed by allies within Czerka. Forced to flee, Freyyr made his way to the [[Shadowlands - Legends|Shadowlands]], where the ex-[[Jedi - Legends|Jedi]] [[Jolee Bindo]] helped him to "lose his pursuers." There he stayed, until Revan and Jolee found him again. Explaining the current situation to him, Revan convinced the former chieftain to once more challenge his son and reclaim Kashyyyk for the Wookiees, having secured for him the severed blade from [[Bacca's Ceremonial Blade|Bacca's Sword]] from the hide of a [[Terentatek - Legends|terentatek]].
+
+The situation came to a head when, in the throne room of Rwookrrorro Village, Freyyr, Revan, Jolee and Zaalbar confronted Chuundar, his Czerka allies, and his Wookiee collaborators. In the wake of the fierce melee and firefight that followed, Chuundar lay dead, leaving his father to reclaim the title of Chieftain. Those who had followed Chuundar now followed Freyyr instead, and so began the [[Rebellion on Kashyyyk - Legends|Wookiee Rebellion]].
+
+## Behind the scenes
+
+Within the game *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, Revan and his party encounter several sets of Wookiee collaborators on Kashyyyk. All that are not killed presumably switch their allegiance, becoming Wookiee Rebels as they wrest control of their world from the Czerka Corporation.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]

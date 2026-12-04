@@ -1,0 +1,17 @@
+---
+title: "Docking Bay 238"
+source: "https://starwars.fandom.com/wiki/Docking_Bay_238"
+revision: 10115417
+archived: 2026-12-02
+categories:
+  - "[[Category - Docking bays]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Docking Bay 238** was a docking bay on [[Kwenn Space Station - Legends|Kwenn Space Station]]. It was used as a rendezvous for members of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] in [[0 ABY - Legends|0 ABY]].
+
+## Appearances
+
+- *[[Star Wars Missions 18 - Rogue Squadron to the Rescue|Star Wars Missions 18: Rogue Squadron to the Rescue]]*

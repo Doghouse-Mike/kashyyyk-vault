@@ -1,0 +1,20 @@
+---
+title: "Upper Parkway"
+source: "https://starwars.fandom.com/wiki/Upper_Parkway"
+revision: 14623098
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Roonadan locations]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Upper Parkway** was a community in [[Roonadan]]'s [[Waterfront District]] filled mainly with apartment towers, town houses, and restaurants. Named after the park near which it was built, the Parkway was still relatively new and continuing to expand around [[40 ABY - Legends|40 ABY]]. The community was predominantly occupied by [[Human - Legends|Human]] scientists working for [[AruMed]], due largely to the fact that it was only about five minutes from the AruMed labs. Its nightlife consisted mostly of people going to expensive bars and bistros.
+
+[[Boba Fett - Legends|Boba Fett]], after a brief visit to Upper Parkway, purchased half a dozen homes and transferred them to one of his holding companies in the hopes that his investment would double within the year.
+
+## Appearances
+
+- *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]* (First appearance)

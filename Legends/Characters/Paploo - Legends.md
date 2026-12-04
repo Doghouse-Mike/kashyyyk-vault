@@ -1,0 +1,112 @@
+---
+title: "Paploo/Legends"
+aliases:
+  - "Paploo/Legends"
+source: "https://starwars.fandom.com/wiki/Paploo/Legends"
+revision: 15786263
+archived: 2026-12-02
+categories:
+  - "[[Category - Bright Tree tribe]]"
+  - "[[Category - Ewoks]]"
+  - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+counterpart: "[[Paploo]]"
+homeworld:
+  - "[[Endor - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Paploo|Canon]]
+
+> [!infobox|character] Paploo
+> ![Paploo-RotJAVA|250](https://static.wikia.nocookie.net/starwars/images/e/e8/Paploo-RotJAVA.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Endor - Legends\|Endor]][^DB-1] |
+> | **Descriptive information** | |
+> | Species | [[Ewok - Legends\|Ewok]][^DB-1] |
+> | Gender | [[Gender - Legends\|Male]][^DB-1] |
+> | Pronouns | He/him[^DB-1] |
+> | Height | 0.96 [[Meter - Legends\|meters]][^DB-1] |
+> | Hair color | [[Color - Legends\|Brown]][^DB-1] |
+> | Eye color | Black[^DB-1] |
+> | **Family information** | |
+> | Parent(s) | [[Bozzie]][^DB-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Bright Tree Village - Legends\|Bright Tree Village]][^ROTJ-2]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^ROTJ-2] |
+
+> "*I'm afraid our furry companion has gone and done something rather rash.*"
+>
+> ―[[C-3PO - Legends|C-3PO]] to [[Leia Organa Solo - Legends|Leia Organa]]
+>
+
+**Paploo** was an [[Ewok - Legends|Ewok]] from the forest [[Moon - Legends|moon]] of [[Endor - Legends|Endor]]. He was the son of [[Bozzie]], the nephew of Chief [[Chirpa - Legends|Chirpa]], and a close friend of [[Wicket Wystri Warrick - Legends|Wicket W. Warrick]]. He had cinnamon-[[Color - Legends|colored]] fur and wore a smooth stone in the center of his hood. He was a boisterous, sometimes foolhardy, Ewok, especially in his youth.
+
+## Biography
+
+![Paploo.|150](https://static.wikia.nocookie.net/starwars/images/5/5f/Paploo-Ewoks.jpg/revision/latest/scale-to-width-down/800)
+
+Paploo.
+
+Paploo was named for a [[Paploo (legend)|legendary prince]] in Ewok mythology.[^GCG-3] When he was a younger warrior in [[Bright Tree Village - Legends|Bright Tree Village]], Paploo often got into mischief with Wicket, Teebo, Latara and his cousin, [[Kneesaa a Jari Kintaka - Legends|Kneesaa]]. Some of his adventures include protecting the [[Soul Tree|Soul Trees]] from a forest fire, playing the forbidden game "[[Drop-the-sack|drop-the-sack]]," and helping rescue Latara from the clutches of the Duloks. Paploo was somewhat arrogant and boastful, but brave and courageous nonetheless. He often carried and played a horn. Paploo later accompanied Wicket and Kneesaa in investigating [[Agluk]]'s claims that his village had been enslaved by [[Stormtrooper - Legends|Skull-heads]] and that the [[Griagh]] had been unleashed, although he was caught in [[Logray - Legends|Logray's]] magic when he investigated their presence, resulting in his being left behind. Paploo then helped Logray battle the [[Witch - Legends|witch]] [[Charal]].[^Star-Wars-Ewoks-Shadows-of-Endor-4]
+
+![Paploo regains control of his stolen speeder bike.|200](https://static.wikia.nocookie.net/starwars/images/5/5e/Paploo_speederbike.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Paploo regains control of his stolen speeder bike.
+
+Paploo regains control of his stolen speeder bike.
+
+Paploo also played an instrumental role in the [[Battle of Endor - Legends|Battle of Endor]]; while the [[Alliance to Restore the Republic - Legends|Rebel]] strike team was trying to work out a plan to infiltrate the bunker which housed the [[Deflector shield generator - Legends|shield generator]] protecting the [[Death Star II - Legends|second Death Star]], Paploo stole one of the [[Scout trooper - Legends|guards']] [[74-Z speeder bike - Legends|speeder bikes]]. Although the Rebels initially grew concerned with Paploo's actions, fearing that this would end up exposing their presence to the Imperials, it instead created a diversion that gave the Rebel forces an opportunity to strike.[^ROTJ-2]
+
+After the battle, when [[Logray - Legends|Logray]] was ousted as [[Bright Tree Village - Legends|Bright Tree Village's]] medicine man, Paploo was appointed as his replacement by Chief Chirpa. When the angry old shaman placed a curse on the village, Paploo enlisted "The Golden One" ([[C-3PO - Legends|C-3PO]]) for a cleansing ritual which ended the curse.[^Galaxy-Guide-5-5]
+
+## Behind the scenes
+
+![Kenny Baker in his Paploo costume.|150](https://static.wikia.nocookie.net/starwars/images/1/19/KennyPaploo.jpg/revision/latest/scale-to-width-down/800)
+
+Kenny Baker in his Paploo costume.
+
+In [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], Paploo was portrayed by [[Kenny Baker]], who also portrayed [[R2-D2 - Legends|R2-D2]].[^SWArchive-credits-6] Baker was originally supposed to play Wicket, but [[Warwick Davis]], an 11-year-old boy who had charmed the staff, took the role instead after Baker fell ill.[^Insider67-7] Paploo was voiced by [[Paul Chato]] in the [[Ewoks - Season One|first season]] of [[Ewoks (television series)|*Ewoks*]].
+
+Decipher's [[Star Wars Customizable Card Game]] "Paploo" card, released as part of the [[Endor Limited]] expansion, initially established [[Warok - Legends|Warok]] as Paploo's father.[^CCGPaploo-8]
+
+When [[The LEGO Group|the LEGO Group]] sold a Paploo minifigure in [[2009]], the box depicted him being chased by a [[Scout trooper - Legends|scout trooper]] on a [[Speeder bike - Legends|speeder bike]], accurately reflecting his actions in *Return of the Jedi*.
+
+## Appearances
+
+| - *[[How the Ewoks Saved the Trees - An Old Ewok Legend\|How the Ewoks Saved the Trees: An Old Ewok Legend]]* - [[Ewoks (1985) 2\|*Ewoks* (1985) 2]] (Picture only) - [[Ewoks (1985) 5\|*Ewoks* (1985) 5]] - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Cries of the Trees]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Haunted Village]]" - *[[Ewoks Coloring Book]]* - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Rampage of the Phlogs]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Travelling Jindas]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Tree of Light]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Curse of the Jindas]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Land of the Gupins]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Wicket's Wagon]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Three Lessons]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Blue Harvest]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Asha (episode)\|Asha]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Princess Latara]]" (Picture only) - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[The Totem Master]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Night of the Stranger]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[A Warrior and a Lurdo]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Baga's Rival]]" (Picture only) - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Horville's Hut of Horrors (episode)\|Horville's Hut of Horrors]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Bringing Up Norky]]" (Picture only) - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Battle for the Sunstar]]" - ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)     *[[Ewoks (television series)\|Ewoks]]* — "[[Malani the Warrior]]" - *[[Star Wars - Ewoks—Shadows of Endor\|Star Wars: Ewoks—Shadows of Endor]]* - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - [[Star Wars - Return of the Jedi (novelization)\|*Star Wars: Return of the Jedi* novelization]] (and [[Star Wars - Return of the Jedi (unabridged audiobook)\|unabridged audiobook]]) (First appearance, in book) - *[[Return of the Jedi - A Pop-Up Book\|Return of the Jedi: A Pop-Up Book]]* (Appears in illustration) - [[The Ewoks Join the Fight (storybook)\|*The Ewoks Join the Fight* storybook]] - [[Return of the Jedi (radio)\|*Return of the Jedi* radio drama]] — "[[So Turns a Galaxy, So Turns a Wheel]]" - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)     "[[Marooned]]" — [[Star Wars Tales 22\|*Star Wars Tales* 22]] |
+| --- |
+
+### Non-canon appearances
+
+- [[Garbage Masher]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20110623222557/https://www.starwars.com/games/playnow/garbage_masher)) ([original site](https://www.starwars.com/games/playnow/garbage_masher) is defunct)
+- *[[LEGO Star Wars II - The Original Trilogy|LEGO Star Wars II: The Original Trilogy]]*
+
+## Sources
+
+| - [[Return of the Jedi Official Poster Monthly 2\|*Return of the Jedi* Official Poster Monthly 2]] - *[[Star Wars - Return of the Jedi Coloring Book\|Star Wars: Return of the Jedi Coloring Book]]* (Picture only) - *[[A Guide to the Star Wars Universe]]* - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Star Wars - Return of the Jedi (toy line)\|*Star Wars: Return of the Jedi* toy line]] (Pack: [Paploo](https://www.rebelscum.com/VINtPaploo.asp))  ([backup link](https://web.archive.org/web/20190926215752/https://www.rebelscum.com/VINtPaploo.asp)) - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Wicket the Ewok (toy line)\|*Wicket the Ewok* toy line]] (Pack: [Ewok Woodland Wagon](http://blog.theswca.com/2017/10/woktots-kenners-preschool-star-wars-toys.html))  ([backup link](https://web.archive.org/web/20220520010210/http://blog.theswca.com/2017/10/woktots-kenners-preschool-star-wars-toys.html)) - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Star Wars - Ewoks (toy line)\|*Star Wars: Ewoks* toy line]] (Pack: Paploo) (Cut) - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Star Wars - The Power of the Force (1985 toy line)\|*Star Wars: The Power of the Force* (1985)]] (Pack: [Romba](https://www.rebelscum.com/VINtRomba.asp))  ([backup link](https://web.archive.org/web/20190929071954/https://www.rebelscum.com/VINtRomba.asp)) (Picture only) - *[[Droids_Ewoks\|Droids\Ewoks]]* (Picture only) - *[[Galaxy Guide 5 - Return of the Jedi\|Galaxy Guide 5: Return of the Jedi]]* - *[[The Movie Trilogy Sourcebook]]* - *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]* - *[[The Essential Guide to Characters]]* - [[Galaxy Guide 5 - Return of the Jedi (Second Edition)\|*Galaxy Guide 5: Return of the Jedi*, Second Edition]] - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Galactic Bazaar\|Galactic Bazaar: That's Kits, Not Kitsch]]" — [[Star Wars Galaxy Magazine 7\|*Star Wars Galaxy Magazine* 7]] - [[Return of the Jedi - The National Public Radio Dramatization\|*Return of the Jedi*: The National Public Radio Dramatization]] - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - ![StarWarsKidsLogo|69](https://static.wikia.nocookie.net/starwars/images/e/ee/StarWarsKidsLogo.png/revision/latest/scale-to-width-down/800)     "[[Meet\|Meet Wicket!]]" — [[Star Wars Kids (1997) 6\|*Star Wars Kids* (1997) 6]] - *[[Star Wars - The Action Figure Archive\|Star Wars: The Action Figure Archive]]* - *[[Star Wars Encyclopedia]]*   - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]*   - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Eee Chu Wawa!](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Dark/large/eeechuwawa.gif) ([backup link](https://web.archive.org/web/20210825211256/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Dark/large/eeechuwawa.gif)) - [[Star Wars Customizable Card Game\|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Paploo](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/paploo.gif) ([backup link](https://web.archive.org/web/20220801190136/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/paploo.gif))   - *[[C-3PO - Tales of the Golden Droid\|C-3PO: Tales of the Golden Droid]]* - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[Star Wars - Power of the Jedi\|Star Wars: Power of the Jedi]]* (Pack: [Imperial AT-ST & Speeder Bike](https://www.rebelscum.com/POTJatst.asp))  ([backup link](https://web.archive.org/web/20190926200706/https://www.rebelscum.com/POTJatst.asp)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[The Ultimate Return of the Jedi Insider's Guide\|The Ultimate *Return of the Jedi* Insider's Guide]]" — [[Star Wars Insider 67\|*Star Wars Insider* 67]] - *[[Ultimate Alien Anthology]]* - [[The Official Star Wars Fact File 109\|*The Official Star Wars Fact File* 109]] EWO 9-12: Ewok Warriors (Picture only) - [[Photoreceptor (Hyperspace)\|Photoreceptor]] - [Endor's Worst Drivers](http://www.starwars.com/hyperspace/member/photoreceptor/2004/12/photoreceptor20041220.html) on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] (content obsolete and backup link not available) - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]* - [[Star Wars PocketModel TCG\|*Star Wars* PocketModel TCG]] — *[[Ground Assault]]* Card: [Rebel infiltrator speeder bikes](http://www.swpocketmodels.com/images/shipga26a.jpg)  (content now obsolete; [backup link](https://web.archive.org/web/20210225091526/http://www.swpocketmodels.com/images/shipga26a.jpg)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[25 Years of Return of the Jedi!\|25 Years of *Return of the Jedi*!]]" — [[Star Wars Insider 105\|*Star Wars Insider* 105]] (reprinted in [[Star Wars Insider Special Edition 2010\|Special Edition 2010]]) - *[[The Complete Star Wars Encyclopedia]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Toy Wars]]" — [[Star Wars Insider 107\|*Star Wars Insider* 107]] (reprinted in [[The Best of Star Wars Insider Volume 3\|*The Best of Star Wars Insider* Volume 3]]) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[A Long Time Ago (2)\|A Long Time Ago.... 1984]]" — [[Star Wars Insider 107\|*Star Wars Insider* 107]] - [[Star Wars - The Official Starships & Vehicles Collection 11\|*Star Wars: The Official Starships & Vehicles Collection* 11]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Warriors of Endor]]" — [[Star Wars Insider 110\|*Star Wars Insider* 110]] (reprinted in [[Star Wars Insider Special Edition 2013\|Special Edition 2013]]) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Inside Artoo!]]" — [[Star Wars Insider 111\|*Star Wars Insider* 111]] (reprinted in [[Star Wars Insider Special Edition 2012\|Special Edition 2012]]) - [[Star Wars - The Legacy Collection\|*Star Wars: Legacy Collection*]] (Pack: [#18: Ewoks](https://www.rebelscum.com/TLCBD18Ewoks.asp))  ([backup link](https://web.archive.org/web/20190926213135/https://www.rebelscum.com/TLCBD18Ewoks.asp)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Ask Lobot]]" — [[Star Wars Insider 117\|*Star Wars Insider* 117]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Proto Power!]]" — [[Star Wars Insider 128\|*Star Wars Insider* 128]] - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Paploo](https://web.archive.org/web/20100328085640/http://starwars.com/databank/character/paploo/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/paploo/index.html) is defunct) - *[[Star Wars Origami - 36 Amazing Paper-folding Projects from a Galaxy Far, Far Away\|Star Wars Origami: 36 Amazing Paper-folding Projects from a Galaxy Far, Far Away....]]* - [[Droids and Ewoks Return - Spain's Lost Star Wars Comic Strips\|Droids and Ewoks Return: Spain's Lost *Star Wars* Comic Strips]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170814022420/https://www.starwars.com/news/droids-and-ewoks-return-spains-lost-star-wars-comic-strips)) ([original link](https://www.starwars.com/news/droids-and-ewoks-return-spains-lost-star-wars-comic-strips) is obsolete) - [[Star Wars - The Card Game\|*Star Wars*: The Card Game]] — *[[Darkness and Light]]* Card: [Rash Action](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/darkness-and-light/rash-action-r803)  ([backup link](https://web.archive.org/web/20230402122812/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/darkness-and-light/rash-action-r803)) (Picture only) - [[Yub Yub - Meet the Ewoks from Endor\|Yub Yub: Meet the Ewoks from Endor]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200130215055/https://www.starwars.com/news/meet-the-ewoks-from-endor)) ([original link](https://www.starwars.com/news/meet-the-ewoks-from-endor) is obsolete) |
+| --- |
+
+## Notes and references
+
+[^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Paploo](https://web.archive.org/web/20100328085640/http://starwars.com/databank/character/paploo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/paploo/index.html) is defunct)
+[^ROTJ-2]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^GCG-3]: *[[Galactic Campaign Guide]]*
+[^Star-Wars-Ewoks-Shadows-of-Endor-4]: *[[Star Wars - Ewoks—Shadows of Endor|Star Wars: Ewoks—Shadows of Endor]]*
+[^Galaxy-Guide-5-5]: *[[Galaxy Guide 5 - Return of the Jedi|Galaxy Guide 5: Return of the Jedi]]*
+[^SWArchive-credits-6]: [*Star Wars*: Episode VI *Return of the Jedi*](https://web.archive.org/web/20110628201713/https://www.starwars.com/movies/episode-vi) on [[StarWars.com]]  ([original site](https://www.starwars.com/movies/episode-vi) is defunct)
+[^Insider67-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Beyond the Valley of the Ewoks]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]]
+[^CCGPaploo-8]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Paploo](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/paploo.gif) ([backup link](https://web.archive.org/web/20220801190136/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/paploo.gif))
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Paploo%23legends)
+- [español](https://starwars.fandom.com/es/wiki/Paploo/Leyendas)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Paploo)
+- [polski](https://www.ossus.pl/biblioteka/Paploo/Legendy)

@@ -1,0 +1,28 @@
+---
+title: "Hurlothrumbic Generator"
+aliases:
+  - "Hurlorthrumbic generator"
+  - "Hurlothrumbic generator"
+source: "https://starwars.fandom.com/wiki/Hurlothrumbic_Generator"
+revision: 14998005
+archived: 2026-12-02
+categories:
+  - "[[Category - Energy weaponry]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **Hurlothrumbic Generator** was a fear-inducing device developed by the [[Galactic Empire - Legends|Galactic Empire]]. The device produced energy waves which made the [[Human - Legends|Human]] [[Brain - Legends|brain]] to react with different levels of fear, depending on the setting. It was initially designed by [[Doctor - Legends|Doctor]] [[Lorenz Hurlothrumb]] after the [[Battle of Yavin - Legends|Battle of Yavin]]. Finance for its development was provided by [[Moff - Legends|Moff]] [[Bandor (Moff)|Bandor]], who also wanted to lead the test phase.
+
+Bandor also programmed a "doomsday" mode, in which the fear waves increased significantly prior to the generator's destruction. He wanted to develop powerful waves to drive every Human on [[Questal - Legends|Questal]] mad with fear. Bandor used the Hurlothrumbic Generator on Rebel prisoners [[Rogan]] and [[Tay Vanis]]. Both of them ended mindless. However, they could be rescued and recovered in time. Bandor was captured by the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]], and the only known operative model of the Hurlothrumbic Generator was abandoned.
+
+## Appearances
+
+- *[[The Game Chambers of Questal]]* (reprinted in *[[Classic Adventures - Volume Five|Classic Adventures: Volume Five]]*) (First appearance)
+
+## Sources
+
+- *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]*
+- *[[Star Wars Encyclopedia]]*
+- *[[The Complete Star Wars Encyclopedia]]*

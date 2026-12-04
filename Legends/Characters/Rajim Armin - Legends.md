@@ -1,0 +1,38 @@
+---
+title: "Rajim Armin/Legends"
+aliases:
+  - "Rajim Armin/Legends"
+source: "https://starwars.fandom.com/wiki/Rajim_Armin/Legends"
+revision: 12908141
+archived: 2026-12-02
+categories:
+  - "[[Category - Captains]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Zygerrian Slave Empire members]]"
+  - "[[Category - Zygerrians]]"
+counterpart: "[[Rajim Armin]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Rajim Armin|Canon]]
+
+**Rajim Armin** was a [[Zygerrian - Legends|Zygerrian]] [[Gender - Legends|male]] that served as the [[Captain of the Guard - Legends|Captain of the Guard]] and was a close [[Advisor - Legends|advisor]] to [[Prince - Legends|Prince]] [[Sono Molec - Legends|Sono Molec]].
+
+## Biography
+
+During the [[Clone Wars - Legends|Clone Wars]], Rajim Armin served as an advisor to [[Prime Minister - Legends|Prime Minister]] [[Atai Molec - Legends|Atai Molec]] while [[Queen - Legends|Queen]] [[Miraj Scintel - Legends|Miraj Scintel]] was ruling the throne and served in the war council. After Scintel was assassinated by [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] of the [[Confederacy of Independent Systems - Legends|Separatist Alliance]], Armin Rajim's uncanny ability to read others and his skill as a duelist also made him the ideal bodyguard for the prime minister
+whom he continued to serve when the prime minister became King.
+
+Captain Armin served as King Molec's eyes and ears during the king's sons' fateful tour on Zygerrian holdings. When the elder heir was killed in a [[Battle between the Zygerrians and Galactic Empire|skirmish]] with Imperials. Armin shared the blame and was relieved of his duties to the throne. However, he was relegated to serve as the younger prince's second-in-command
+on [[Kowak - Legends|Kowak]], far away from the capital.
+
+## Personality and traits
+
+Captain Armin is a tall, angular Zygerrian noble of great stature and impeccable breeding. He never strays too far from the prince. standing at attention in perfect military dress. Armin is incredibly smart, terribly insightful, and painfully bored with his station at the prince's side. Despite the monotony of his role and the shame of his demotion, Captain Armin takes great pride in his work, and has always does what is best for the throne.
+
+## Appearances
+
+- *[[Friends Like These]]* (First appearance)

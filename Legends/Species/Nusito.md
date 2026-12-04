@@ -1,0 +1,34 @@
+---
+title: "Nusito"
+aliases:
+  - "Nosito"
+source: "https://starwars.fandom.com/wiki/Nusito"
+revision: 13949634
+archived: 2026-12-02
+categories:
+  - "[[Category - Creatures of unspecified biology]]"
+  - "[[Category - Creatures of unspecified diet]]"
+  - "[[Category - Domesticated creatures]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Species of undefined sentience]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+**Nusito** were a kind of domesticated animal.
+
+A tribe trained their elite troops by giving them a nusito pup when they entered the cadet program. The troops were encouraged to bond with the pup, even racing theirs against other troop's pups, eventually leading to the troops loving the nusito pup. Before the cadet could graduate, he was ordered to strangle his pup or be kicked out of the program. The cadet had to be able to place duty before emotion.
+
+## Behind the scenes
+
+The concept of a cadet raising and eventually killing their nusito pup is, according to [[Karen Traviss]] in [[Star Wars - Legacy of the Force Round-Robin Interview|the Round-Robin Interview]] included in the back of *[[Legacy of the Force - Inferno|Legacy of the Force: Inferno]]*, an allusion of the test that was used by the real-world German SS/Gestapo. Karen says "*I mentioned a test that the German SS (or it might have been the Gestapo) used: trainees were each given a puppy—a German Sheperd, I think—and were encouraged to bond with the dog, compete it against other cadets' dogs, and generally love it. Then, once they were totally devoted to the dog, they were told to strangle it. If they couldn't obey that order, they were out. I said that would be a typical Sith test—to be so loyal to the Sith ideal that you'd obey orders and kill someone you loved to prove you could put the job first. There's even an allusion to that in* [[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*, where [[Darth Caedus|Jacen]] thinks about the nosito\[Sic\] pups.*"
+
+## Appearances
+
+- *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]* (First mentioned)
+- *[[Legacy of the Force - Inferno|Legacy of the Force: Inferno]]* (Mentioned in the [[Star Wars - Legacy of the Force Round-Robin Interview|last pages interview]]) (As 'Nosito')
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*

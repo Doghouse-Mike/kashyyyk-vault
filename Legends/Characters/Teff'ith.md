@@ -1,0 +1,101 @@
+---
+title: "Teff'ith"
+source: "https://starwars.fandom.com/wiki/Teff'ith"
+revision: 15875604
+archived: 2026-12-03
+categories:
+  - "[[Category - Black Sun members]]"
+  - "[[Category - Enslavers]]"
+  - "[[Category - Females]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Migrant Merchants' Guild members]]"
+  - "[[Category - Twi'leks]]"
+skin_color:
+  - "Yellow"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Teff'ith
+> ![Teffith-TheLostSuns3|250](https://static.wikia.nocookie.net/starwars/images/7/73/Teffith-TheLostSuns3.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | Around [[3661 BBY]][^Annihilation-1] |
+> | **Descriptive information** | |
+> | Species | [[Twi'lek - Legends\|Twi'lek]][^Lost-Suns-1-2] |
+> | Gender | [[Gender - Legends\|Female]][^Lost-Suns-1-2] |
+> | Eye color | [[Color - Legends\|Brown]][^Lost-Suns-1-2] |
+> | Skin color | Yellow[^Lost-Suns-1-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Migrant Merchants' Guild]][^Lost-Suns-3-3]<br>• [[Black Sun - Legends\|Black Sun]][^Lost-Suns-1-2]<br>• [[Old Tion Brotherhood]][^Annihilation-1] |
+
+> "*She's more like an annoying little sister.*"
+>
+> ―[[Theron Shan]], about Teff'ith
+>
+
+**Teff'ith** was a [[Gender - Legends|female]] [[Twi'lek - Legends|Twi'lek]] [[Slavery - Legends|slaver]] who lived during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]]. She is reputed to be a hired killer for [[Rogun Matt'rik|Rogun the Butcher]], stolen for the [[Migrant Merchants' Guild]], slaving for the Black Sun and affiliated with the [[Ziost Liberation Front]].
+
+## Biography
+
+### Cold War
+
+During the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], Teff'ith was involved with a trio of [[Black Sun - Legends|Black Sun]] slavers. Then suddenly, Republic spy [[Theron Shan]] attacked them without warning. Teff'ith had a shot but decided to flee, only to be stunned by Theron's Toxicity Three. He then demanded to know what information she had on the [[Sith Empire - Legends|Sith Empire]], to which she refused. Theron then left her bound on his ship until the next morning. When he returned, he informed her that they're leaving to locate [[Jedi Master - Legends|Jedi Master]] [[Ngani Zho]].
+
+Upon arriving on [[Taris - Legends|Taris]], Theron left Teff'ith alone with his droid M-6 while he searched for Zho. M-6 later set her free at Theron's command and gave her access to the armory, as Theron and Zho were being [[Ambush on Taris (Cold War)|pursued]] by [[Darth Mekhis]]' [[Sith Knight|Sith Knights]]. After escaping Taris, Teff'ith accompanied the two Humans to the [[Vesla system - Legends|Vesla system]] to discover what Mekhis was up to. Upon being captured by the Imperials, Teff'ith hid in the ship and avoided capture.
+
+After an unknown period of time snacking on rations, Theron's ship's computer deactivated the time lock and again granted her weapons access. The Twi'lek proceeded to find Theron and Zho. It was then that Theron chose to destroy the [[Sun Razer]] before Mehkis could manufacture more weapons. Teff'ith decided to make for the ship, giving Theron sixty minutes to accomplish his mission or she would leave him behind. As Zho accompanied her, they are discovered by the Imperials. In the middle of the firefight, Zho pushed Teff'ith out of the way before the blaster bolts could hit her, sacrificing his life for her's.
+
+Thankfully, Theron was able to lower the Sun Razer's shields, causing the star to consume it, and was able to get aboard his ship with Teff'ith. The Twi'lek then held a blaster to his head, but chose not to pull the trigger out of respect for Zho, and tells Theron of his sacrifice. Theron then agrees to let her off at the next port and the two parted ways.
+
+### Galactic War
+
+In [[3640 BBY]], Teff'ith began operating as a smuggler for the Old Tion Brotherhood on [[Nar Shaddaa - Legends|Nar Shaddaa]]. Teff'ith and her associates were unaware that [[Morbo]] the [[Hutt - Legends|Hutt]] planned on killing them for violating his terms of spice smuggling in his territory and were also unaware that Theron intervened on her behalf and killed Morbo's thugs.
+
+Teff'ith was later recruited by Theron and Jedi Master [[Gnost-Dural]] at the [[Crooked Finger]] bar on [[Desevro - Legends|Desevro]] to help them infiltrate the *[[Ascendant Spear]]*. When Theron learned that his superiors were going to let the Imperials attack [[Duro - Legends|Duro]], he sent Teff'ith to Coruscant to inform his mother, [[Grand Master - Legends|Grand Master]] [[Satele Shan]], of his plan to bring the *Ascendant Spear* to have her convince Supreme Commander [[Jace Malcom]] to send a fleet to intercept the dreadnaught.
+
+Upon arriving on Coruscant, Teff'ith was detained by two Coruscant Security Force police officers. She was able to surprise one of them and take his blaster and forced the other to contact Satele Shan. After arriving on the scene, Satele was told by Teff'ith what had occurred. They then went to Malcom, who became upset by Theron's actions and was more mistrustful of Teff'ith, believing her to be an Imperial spy, though Satele vouched for her sincerity. Teff'ith was then forced to observe as Malcom and Satele argue over old wounds and Theron. Agreeing over why Theron was so messed up, Teff'ith then asked the Supreme Commander if he was going to send a fleet or not.
+
+Following the [[Battle of Duro (Galactic War)|battle of Duro]], in which Theron and Gnost-Dural succeeded in destroying the *Ascendant Spear*, they and Teff'ith was granted the [[Cross of Glory]] for their actions. Three days later, Theron visited Teff'ith's hotel room and gave her the 10,000 credits he promised for delivering the message to Satele. Teff'ith accepted the money but rejected a job offer. Teff'ith told Theron to stop watching her and leaves. Theron, to himself, vowed to watch over Teff'ith because that's what family does.
+
+At a later stage in the war, Teff'ith was set upon by SIS goons, who wanted to know Theron's whereabouts. After escaping them, Teff'ith attempted to contact Theron but got no response, so she sent messages to Republic heroes to try and get in touch with her friend.
+
+## Relationships
+
+### Theron Shan
+
+Teff'ith initially has a hostile and antagonistic relationship with Theron, as would be expected between a captured criminal and her jailer. However as they were forced to remain in proximity to one another their relationship became less hostile, if not exactly friendly. Still Theron eventually came to trust Teff'ith enough that in the event of an emergency she would gain access to the armory aboard his ship. He would eventually come to see her as family, going out of his way to ensure she would be safe.
+
+### Ngani Zho
+
+Unlike with Theron, Teff'ith enjoyed spending time with Ngani Zho, a curious reaction since she was a slaver and he was a Jedi Master. Still, as they worked on their mission Ngani would entertain her with stories of his youth and he treated her with more kindness than Theron did.
+
+## Appearances
+
+- [[The Old Republic — The Lost Suns 1|*The Old Republic — The Lost Suns* 1]] (First appearance)
+- [[The Old Republic — The Lost Suns 2|*The Old Republic — The Lost Suns* 2]]
+- [[The Old Republic — The Lost Suns 3|*The Old Republic — The Lost Suns* 3]]
+- [[The Old Republic — The Lost Suns 4|*The Old Republic — The Lost Suns* 4]]
+- *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]* (and [[The Old Republic - Annihilation (audiobook)|audiobook]])
+- *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* (E-mail message only)
+
+## Sources
+
+- *[[The Essential Reader's Companion]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]]
+
+## Notes and references
+
+[^Annihilation-1]: *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]*
+[^Lost-Suns-1-2]: [[The Old Republic — The Lost Suns 1|*The Old Republic — The Lost Suns* 1]]
+[^Lost-Suns-3-3]: [[The Old Republic — The Lost Suns 3|*The Old Republic — The Lost Suns* 3]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Teff%27ith)
+- [polski](https://www.ossus.pl/biblioteka/Teff%27ith)

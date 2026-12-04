@@ -1,0 +1,17 @@
+---
+title: "Commutrans"
+source: "https://starwars.fandom.com/wiki/Commutrans"
+revision: 11748625
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Railways]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Commutrans** was a mass transit system on the [[Planet - Legends|planet]] [[Lianna - Legends|Lianna]]. Commutrans transport tubes criss-crossed the [[City - Legends|city]] of [[Lola Curich]], and connected it to the neighboring [[Lianna City]], and with almost every other location on the planet. Commutrans were often overcrowded.
+
+## Appearances
+
+- *[[Mission to Lianna]]*

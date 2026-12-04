@@ -1,0 +1,35 @@
+---
+title: "Reiki"
+source: "https://starwars.fandom.com/wiki/Reiki"
+revision: 13578876
+archived: 2026-12-02
+categories:
+  - "[[Category - Belsavis prisoners]]"
+  - "[[Category - Criminals]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Zabrak]]"
+skin_color:
+  - "Pale"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Reiki
+> ![Reiki|250](https://static.wikia.nocookie.net/starwars/images/2/24/Reiki.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | c. [[3641 BBY]], [[Belsavis - Legends\|Belsavis]] |
+> | **Descriptive information** | |
+> | Species | [[Zabrak - Legends\|Zabrak]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Skin color | Pale |
+
+**Reiki** was a [[Gender - Legends|male]] [[Zabrak - Legends|Zabrak]] who was part of an eight-man gang that crossed the [[Exchange]] sometime before their capture and incarceration by the [[Galactic Republic - Legends|Galactic Republic]] in the [[Belsavis prison]]. During the [[Invasion of Belsavis|rioting]] that occurred when the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] attacked [[Belsavis - Legends|Belsavis]], Reiki was one of many prisoners that escaped, but he was hunted down and [[Death - Legends|killed]] by a [[Hunter (individual)|bounty hunter]] fulfilling the Exchange's contract on the gang.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)

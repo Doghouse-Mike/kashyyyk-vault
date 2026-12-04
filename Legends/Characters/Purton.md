@@ -1,0 +1,43 @@
+---
+title: "Purton"
+source: "https://starwars.fandom.com/wiki/Purton"
+revision: 14649684
+archived: 2026-12-02
+categories:
+  - "[[Category - Concord Dawn residents]]"
+  - "[[Category - Government figures]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Concord Dawn - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Purton
+> ![Purton|250](https://static.wikia.nocookie.net/starwars/images/0/03/Purton.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Concord Dawn - Legends\|Concord Dawn]] |
+> | Died | [[1 BBY - Legends\|1 BBY]], Concord Dawn |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | **Family information** | |
+> | Children | [[Lenovar]] |
+
+**Purton** was the [[Governor - Legends|governor]] of [[Concord Dawn - Legends|Concord Dawn]] and placed a hit on [[Boba Fett - Legends|Boba Fett's]] head in [[1 BBY - Legends|1 BBY]], as Boba had murdered his [[Lenovar|son]].
+
+## Personality and traits
+
+Purton was a vindictive man, hoping to extinguish Fett and his entire family for the murder of his son. He also cared deeply for his son, saying how it was terrible for a parent to outlive his own child, and mused how old his son would have been, if he had still been alive. He saw his son as a good man, so refused to accept that he'd raped [[Sintas Vel]], Fett's wife.
+
+## Appearances
+
+- [[Blood Ties - Boba Fett is Dead 1|*Blood Ties: Boba Fett is Dead* 1]] (First appearance)
+- [[Blood Ties - Boba Fett is Dead 3|*Blood Ties: Boba Fett is Dead* 3]] (First identified as Purton)
+- [[Blood Ties - Boba Fett is Dead 4|*Blood Ties: Boba Fett is Dead* 4]]

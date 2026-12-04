@@ -1,0 +1,36 @@
+---
+title: "Forg F'lopo"
+aliases:
+  - "Forg F'Lopo"
+source: "https://starwars.fandom.com/wiki/Forg_F'lopo"
+revision: 13355396
+archived: 2026-12-02
+categories:
+  - "[[Category - Criminals]]"
+  - "[[Category - Cularin residents]]"
+  - "[[Category - Kubaz]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Forg F'lopo
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Kubaz - Legends\|Kubaz]] |
+> | Gender | [[Gender - Legends\|Male]] |
+
+**Forg F'Lopo** was a [[Gender - Legends|male]] [[Kubaz - Legends|Kubaz]], who lived on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]] during the time of the [[Clone Wars - Legends|Clone Wars]].
+
+## Biography
+
+F'Lopo was a petty criminal and was a patron of [[The Chasm|the Chasm]], a [[Cantina - Legends|cantina]] that was located in the city of [[Gadrin]], on Cularin. Once while in the cantina's [[Refresher - Legends|refresher]], he found a [[Holorecorder - Legends|holorecorder]] that, unknown to him, had been planted there by the [[Dark Jedi - Legends|Dark Jedi]] [[Raik Muun]]. When Muun attacked the cantina a short time afterward, while in disguise as the [[Zabrak - Legends|Zabrak]] [[Jedi - Legends|Jedi]] [[Nek Lawsirk]], F'Lopo used the recorder to film the event. Afterward, he waited until he believed Muun was far away and then went home. He planned to sell the footage he had recorded to [[Cularin Now]], but it was confiscated from him by the [[Office of Peace and Security]].
+
+The next day, he went back to The Chasm, as [[Bolt (transport)|Bolt]], the bartender, had invited him to have a few free drinks. While there, the [[Heroes of Cularin]], a group of freelance agents who were investigating the attack, asked him a few questions about what had happened.
+
+## Appearances
+
+- "[[Forces of Cularin - Force Contention|Forces of Cularin: Force Contention]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)

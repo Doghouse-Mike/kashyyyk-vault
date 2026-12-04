@@ -1,0 +1,18 @@
+---
+title: "Warlock"
+source: "https://starwars.fandom.com/wiki/Warlock"
+revision: 11458738
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Titles]]"
+continuity: "Legends"
+kind: "Titles & Ranks"
+tags:
+  - fandom/starwars
+---
+The **Warlock** was a title given to [[Anakin Skywalker - Legends|Darth Vader]] by [[Imperial Army - Legends|Imperial officers]]. [[Laurita Tohm]] knew of Vader by this moniker, and his reputation at the Imperial academy on [[Raithal - Legends|Raithal]], where it was rumored that Lord Vader killed hundreds of Imperials on a whim.
+
+## Appearances
+
+- [[Darth Vader and the Ghost Prison 1|*Darth Vader and the Ghost Prison* 1]] (First mentioned)

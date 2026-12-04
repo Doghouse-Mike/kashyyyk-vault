@@ -1,0 +1,95 @@
+---
+title: "Shepherd"
+source: "https://starwars.fandom.com/wiki/Shepherd"
+revision: 15445773
+archived: 2026-12-03
+categories:
+  - "[[Category - Flagships]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pursuit-class light cruisers]]"
+  - "[[Category - Starships of the Galactic Empire]]"
+affiliation:
+  - "[[Galactic Empire - Legends]]"
+model:
+  - "[[Pursuit-class light cruiser]]"
+manufacturer:
+  - "[[Kuat Drive Yards - Legends]]"
+length: "500 meters"
+complement:
+  - "24 TIE/LN starfighters"
+navy:
+  - "[[Imperial Navy - Legends]]"
+destroyed: "0 ABY"
+commanders:
+  - "[[Osvald Teshik]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] Shepherd
+> ![BattleOfAndalia-EGW|250](https://static.wikia.nocookie.net/starwars/images/7/73/BattleOfAndalia-EGW.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Kuat Drive Yards - Legends\|Kuat Drive Yards]][^Warfare-1] |
+> | Model | [[Pursuit-class light cruiser\|*Pursuit*-class light cruiser]][^Warfare-1] |
+> | **Technical specifications** | |
+> | Length | 500 [[Meter - Legends\|meters]][^Warfare-1] |
+> | Engine unit(s) | [[Engine - Legends\|Equipped]][^Warfare-1] |
+> | Complement | 24 [[TIE - ln space superiority starfighter - Legends\|TIE/LN starfighters]][^Warfare-1] |
+> | Life support | [[Life support - Legends\|Equipped]][^Warfare-1] |
+> | **Usage** | |
+> | Destroyed | [[0 ABY - Legends\|0 ABY]][^Warfare-1] |
+> | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^Warfare-1] |
+> | Navy | [[Imperial Navy - Legends\|Imperial Navy]][^Warfare-1] |
+> | Commander(s) | [[Osvald Teshik]][^Warfare-1] |
+
+> "*So he sent me to Hapes aboard the Pursuit light cruiser* Shepherd*, carrying two squadrons of TIE fighters and accompanied by eight gunships. My men thought we were on a recon patrol and that our purpose was to keep the Hapans honest. But I knew better—I knew we were going to a place from which we'd never return.*"
+>
+> ―Osvald Teshik recalls the events prior to the Battle of Andalia
+>
+
+The ***Shepherd*** was a [[Pursuit-class light cruiser|*Pursuit*-class light cruiser]] that served in the [[Imperial Navy - Legends|Imperial Navy]] as of [[0 ABY - Legends|0 ABY]]. That [[Standard year - Legends|year]], it traveled to the [[Inner Rim - Legends|Inner Rim's]] [[Hapes Cluster - Legends|Hapes Cluster]] under the command of [[Grand Admiral - Legends|Grand Admiral]] [[Osvald Teshik]], accompanied by eight [[Gunship - Legends|gunships]]. The [[Galactic Empire - Legends|Imperial]] force then proceeded to the [[Andalia system - Legends|Andalia system]], where it was ordered to [[Battle of Andalia|engage]] the [[Hapan]] forces due to Teshik's failure to apprehend [[Alliance to Restore the Republic - Legends|Rebel]]-affiliated [[Privateer - Legends|privateers]] who had previously [[Capture of Coh Veshiv|captured]] Imperial [[Advisor - Legends|Advisor]] [[Coh Veshiv]]. However, the larger and more heavily-armed Hapan opposition soundly defeated the Imperial attack force, with the *Shepherd* being obliterated after its forward [[Deflector shield - Legends|deflector shields]] were taken down and its main [[Reactor - Legends|reactor core]] destroyed.
+
+## Description
+
+A [[Kuat Drive Yards - Legends|Kuat Drive Yards]]–manufactured [[Pursuit-class light cruiser|*Pursuit*-class light cruiser]], the *Shepherd* was 500 [[Meter - Legends|meters]] long and equipped with both [[Deflector shield - Legends|deflector shields]] and a [[Hyperdrive - Legends|hyperdrive]], as well as a main [[Reactor - Legends|reactor core]]. The [[Bridge (starship) - Legends|bridge]] tower could accommodate multiple [[Imperial officer - Legends|officers]] and had [[Environment suit - Legends|enviro-suits]] stored near it, though the [[Light cruiser]] itself was equipped with [[Life support - Legends|life support]]. At the [[Time - Legends|time]] of its last mission, the *Shepherd* carried two [[Squadron - Legends|squadrons]] of [[TIE - ln space superiority starfighter - Legends|TIE/LN starfighters]].[^Warfare-1]
+
+## History
+
+> "*We were the last survivors…by then our shields were failing.*"
+>
+> ―Osvald Teshik recalls the Battle of Andalia
+>
+
+The *Shepherd* was part of the [[Imperial Navy - Legends|Imperial Navy]] during the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Galactic Empire - Legends|Galactic Empire]] and the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]]. Around [[0 ABY - Legends|0 ABY]], Rebels kidnapped [[Imperial Advisor - Legends|Imperial Advisor]] [[Coh Veshiv]] from the [[Planet - Legends|planet]] [[Esseles - Legends|Esseles]], in the [[Oversector - Legends|oversector]] commanded by [[Grand Admiral - Legends|Grand Admiral]] [[Osvald Teshik]]. Angered at Teshik's failure, [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] sent him to the [[Inner Rim - Legends|Inner Rim's]] [[Hapes Cluster - Legends|Hapes Cluster]] aboard the *Shepherd*, carrying two squadrons of [[TIE series - Legends|TIE]] [[Starfighter - Legends|fighters]] and accompanied by eight [[Gunship - Legends|gunships]], supposedly as a recon patrol. Teshik's force was then commanded to [[Battle of Andalia|engage]] the [[Hapan]] forces at the [[Andalia system - Legends|Andalia system]], but before Teshik and the crew even met the Hapan [[Fleet - Legends|fleet]], the Grand Admiral knew that the [[Emperor - Legends|Emperor]] was sending him and his crew to [[Death - Legends|die]].[^Warfare-1]
+
+The *Shepherd* faced heavy opposition—five [[Hapan Battle Dragon|Hapan Battle Dragons]] and eight [[Nova-class battle cruiser|*Nova*-class battle cruisers]]—which had been tipped off about the Imperials' arrival. Although the *Shepherd*'s crew thought they would flee, Teshik had the TIEs launch to attack the opposition, as he knew this confrontation was the Emperor's reprisal. The *Shepherd* was the last surviving Imperial [[Starship - Legends|craft]], with all the gunships and TIE fighters destroyed. Once the *Shepherd*'s forward deflector shields failed, the lead Battle Dragon launched a salvo of torpedoes that hit the *Shepherd*'s main reactor, causing the *Pursuit*-class [[Cruiser - Legends|cruiser]] to blow apart. The explosion took with it all hands but Teshik, who was pulled out of the *Shepherd* by a [[Hull - Legends|hull]] breach while wearing an enviro-suit, before being picked up by a [[Snoopship|snoopship]] sent by Palpatine to ensure that the Emperor's wrath was recorded. Teshik later recounted the tale of the *Shepherd* to his Rebel captors in [[4 ABY - Legends|4 ABY]].[^Warfare-1]
+
+## Commanders and crew
+
+> "*Some of my officers were still barking orders—dead men clacking their jaws in a dumb show of honor. Others were begging me for new instructions. A few were sitting catatonic at their posts while alarms flashed around them.*"
+>
+> ―Osvald Teshik recalls the Battle of Andalia
+>
+
+Grand Admiral Osvald Teshik helmed the *Shepherd* during its ill-fated trip to the Hapes Cluster, with multiple [[Officer - Legends|officers]] crewing the bridge tower, including a [[Unidentified Imperial deck officer (Shepherd)|deck officer]]. When the bridge tower crew realized they would die, they showed reactions ranging from begging Teshik for new orders to sitting catatonic at their stations. The entire crew, save Teshik, was killed when the *Shepherd* was destroyed.[^Warfare-1]
+
+## Behind the scenes
+
+The *Shepherd* was mentioned in the introduction of [[2012]]'s *[[The Essential Guide to Warfare]]*, an extensive [[Star Wars - Essential Guides|reference text]] dedicated to [[The galaxy - Legends|the galaxy's]] many conflicts, written by [[Jason Fry]] and [[Paul R. Urquhart]].[^Warfare-1]
+
+## Sources
+
+- *[[The Essential Guide to Warfare]]* (First mentioned)
+
+## Notes and references
+
+[^Warfare-1]: *[[The Essential Guide to Warfare]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Shepherd)

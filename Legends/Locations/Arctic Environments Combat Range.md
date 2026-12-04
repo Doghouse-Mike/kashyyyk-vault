@@ -1,0 +1,25 @@
+---
+title: "Arctic Environments Combat Range"
+source: "https://starwars.fandom.com/wiki/Arctic_Environments_Combat_Range"
+revision: 14968327
+archived: 2026-12-02
+categories:
+  - "[[Category - Galactic Empire locations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Places of learning]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+The **Arctic Environments Combat Range** was an [[Galactic Empire - Legends|Imperial]] special environmental training camp on the [[Planet - Legends|planet]] [[Sirpar - Legends|Sirpar]]. The camp was located near the planet's north pole.
+
+## Appearances
+
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[You're in the Army Now!]]" — [[Star Wars Adventure Journal 2|*Star Wars Adventure Journal* 2]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*) (First appearance)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Arctic_Environments_Combat_Range)

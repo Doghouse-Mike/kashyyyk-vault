@@ -1,0 +1,17 @@
+---
+title: "Star Tours Flight 619"
+source: "https://starwars.fandom.com/wiki/Star_Tours_Flight_619"
+revision: 10154880
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Star Tours flights]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Star Tours Flight 619** was the designation of a [[Star Tours - Legends|Star Tours]] travel agency flight that traveled to [[Corellia - Legends|Corellia]] and [[Nubia - Legends|Nubia]]. At the time of the [[Raid at Spaceport THX1138]], the flight had just landed at Gate 1F in time for its scheduled arrival at 0725 hours. It was then scheduled to depart at 0820.
+
+## Appearances
+
+- *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]* (Mentioned only)

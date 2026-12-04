@@ -1,0 +1,64 @@
+---
+title: "Godoan/Legends"
+aliases:
+  - "Godoan/Legends"
+source: "https://starwars.fandom.com/wiki/Godoan/Legends"
+revision: 14949240
+archived: 2026-12-02
+categories:
+  - "[[Category - Human and Near-Human species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Outer Rim Territories sentient species]]"
+counterpart: "[[Godoan]]"
+homeworld:
+  - "[[Godo]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Godoan|Canon]]
+
+> [!infobox|species] Godoan
+> ![Godoan|250](https://static.wikia.nocookie.net/starwars/images/8/8d/Godoan.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Distinctions | Child-like faces, antennae[^SW-99-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Godo]][^SW-99-1] |
+
+The **Godoans** were [[Sentience - Legends|sentient]] [[Humanoid - Legends|humanoids]] indigenous to [[Godo]]. They were a simple, deeply religious people, who appeared to have very limited contact with [[The galaxy - Legends|the galaxy]] at large.[^SW-99-1]
+
+## History
+
+At some point prior to the [[Galactic Civil War - Legends|Galactic Civil War]], the [[Planet - Legends|planet]] Godo, formerly home to a prosperous and advanced people, became unfit to support its native life forms, and the Godoans were decimated by a mysterious [[Godoan's disease|disease]]. A theory maintained that an unknown party created the [[House of the Goddess]], a machine which could allow the planet to survive, and that the religion of the Godoans developed around it. Disguised as pieces of sculpture in the temple were various essential components of its life-sustaining mechanism—the statuettes known as the [[Dancing Goddess - Legends|Dancing Goddess]] and the [[Minstrel]] were two such components, without which the House of the Goddess became inoperable.[^SW-99-1]
+
+[[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] once stole the Dancing Goddess and the Minstrel, causing a mysterious plague to break out across the world. After the [[Hutt - Legends|Hutt's]] death in [[4 ABY - Legends|4 ABY]], his former musician [[Doda Bodonawieedo - Legends|Doda Bodonawieedo]] took the statuette from [[Desilijic Complex - Legends|Jabba's town house]] in [[Mos Eisley - Legends|Mos Eisley]] and sold it to an art collector on [[Tharkos]] for an exorbitant price.[^WWitMRB-2] A month later,[^TEC-3] a mercy mission brought members of the [[Alliance of Free Planets]] to Godo with medical supplies for the decimated populace. [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Ackbar]], [[General - Legends|General]] [[Han Solo - Legends|Solo]] and [[Bey]] were taken by [[Fumiyo]], the only Godoan fluent in [[Galactic Basic Standard - Legends|Basic]], to the House of the Goddess, where [[Chewbacca - Legends|Chewbacca]] and Han Solo recognized the main devotional statue as identical in shape to two small statues once owned by [[Lando Calrissian - Legends|Lando Calrissian]]—the Dancing Goddess and the Minstrel. Calrissian, [[Luke Skywalker - Legends|Luke Skywalker]], and Chewbacca managed to get the statuettes back from [[Barpotomous Drebble - Legends|Barpotomous Drebble]] and the [[Lemo]]-[[Sanda]] [[Lemo and Sanda's gang|gang]], restoring the House of the Goddess and bringing an end to the Godoan sickness. In his haste to return the statuettes, Calrissian forgot to take the inoculating radiation bath necessary for survival on the surface of Godo, and contracted the disease himself. The temple had been sealed to aliens by the Godoans while the Alliance delegation departed, and Han Solo threatened Fumiyo with genocide should he refuse to allow them back to the temple, where Calrissian could be restored to health. The Godoan eventually relented, opening the House of the Goddess for Calrissian.[^SW-99-1]
+
+## Appearances
+
+- [[Star Wars (1977) 99|*Star Wars* (1977) 99]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 7 - Far, Far Away|Star Wars: A Long Time Ago... Volume 7: Far, Far Away]]*) (First appearance)
+
+## Sources
+
+- *[[The Essential Guide to Characters]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Who's Who in the Max Rebo Band]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^SW-99-1]: [[Star Wars (1977) 99|*Star Wars* (1977) 99]]
+[^WWitMRB-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Max Rebo Band]]" — [[Star Wars Insider 67|*Star Wars Insider* 67]]
+[^TEC-3]: [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Godo)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Godoan)
+
+- Related categories:
+- Godoans

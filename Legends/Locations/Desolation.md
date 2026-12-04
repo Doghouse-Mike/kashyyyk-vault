@@ -1,0 +1,18 @@
+---
+title: "Desolation"
+source: "https://starwars.fandom.com/wiki/Desolation"
+revision: 12854131
+archived: 2026-12-02
+categories:
+  - "[[Category - Caarimon locations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+The **Desolation** was a barren and lifeless region of the [[Planet - Legends|planet]] [[Caarimon]]. It was located on the planet's north pole and was circular in shape, with a radius of about 100 kilometers. It was formed thousands of years before the [[Clone Wars - Legends|Clone Wars]], when the byproducts of metals used by the [[Caarite|Caarites]] killed off all the life there.
+
+## Appearances
+
+- "[[Metatheran Caution - Belly of the Beaast|Metatheran Caution: Belly of the Beaast]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

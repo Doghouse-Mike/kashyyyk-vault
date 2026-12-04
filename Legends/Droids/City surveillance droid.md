@@ -1,0 +1,26 @@
+---
+title: "City surveillance droid"
+aliases:
+  - "Sith security hovercam"
+  - "Taris sentry droid"
+source: "https://starwars.fandom.com/wiki/City_surveillance_droid"
+revision: 14283241
+archived: 2026-12-02
+categories:
+  - "[[Category - Cam droid models]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Droids"
+tags:
+  - fandom/starwars
+---
+![CitySurveillanceDroid-KOTOR|90](https://static.wikia.nocookie.net/starwars/images/0/03/CitySurveillanceDroid-KOTOR.jpg/revision/latest/scale-to-width-down/800)
+
+**City surveillance droids** were small, flying [[Cam droid - Legends|hovercam]] [[Droid - Legends|droids]] used by organizations such as the [[Taris Civil Authority]] and the [[Sith - Legends|Sith]] to monitor [[City - Legends|cities]] on worlds such as [[Manaan - Legends|Manaan]] and [[Taris - Legends|Taris]] for crime circa [[3956 BBY]].
+
+Earlier, when the [[Mandalorian Neo-Crusaders - Legends|Mandalorian Neo-Crusaders]] besieged Taris, a city surveillance droid attempted to issue a parking citation to a [[Mandalorian - Legends|Mandalorian]] [[Bomb - Legends|bomb]] that had failed to explode when it hit the planetary surface. The result was that the bomb at last did explode, incinerating the overzealous droid. Residents found this incident amusing, as the droids were generally considered a nuisance.
+
+## Appearances
+
+- "[[The Taris Holofeed - Siege Edition|The Taris Holofeed: Siege Edition]]" — [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]] (Mentioned only)
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)

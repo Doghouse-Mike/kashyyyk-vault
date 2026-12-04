@@ -1,0 +1,26 @@
+---
+title: "Hilts Restoration"
+source: "https://starwars.fandom.com/wiki/Hilts_Restoration"
+revision: 15769902
+archived: 2026-12-02
+categories:
+  - "[[Category - Events during the inter-Sith Wars period]]"
+  - "[[Category - Keshiri culture]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Stubs]]"
+  - "[[Category - Time periods]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+The **Hilts Restoration** was a period of [[Time - Legends|time]] on the [[Planet - Legends|planet]] [[Kesh - Legends|Kesh]] immediately following the end of [[Time of the Rot|the Time of the Rot]] and the [[Great Crisis]] in [[3000 BBY]]. It took its name from the [[Sith - Legends|Sith]] [[Caretaker]] [[Varner Hilts]], who became [[Grand Lord]] of the [[Lost Tribe of Sith]] and ushered in the new era. One of the first policies enacted by Lord Hilts was to allow [[Force-sensitive - Legends|Force-sensitive]] [[Keshiri - Legends|Keshiri]], a purple-skinned species native to Kesh, to join the Lost Tribe as [[Sith Tyro|Sith Tyros]] and [[Sith Saber|Sith Sabers]]. Under Hilts' leadership, the Tribe also rebuilt the cities of [[Keshtah Minor]], the continent that was the main domain of the Tribe.
+
+The most important element of the Hilts Restoration were efforts to reach and annex [[Alanciar]], a continent which was separated from Keshtah by a wide ocean. Hilts tasked his chief engineer and [[High Lord (Circle of Lords)|High Lord]] [[Edell Vrai]] with the task of developing a way for the Tribe to travel to Alanciar safely. After [[2975 BBY|twenty five years]] of experimenting with [[Uvak|uvaks]] and watercraft, Vrai succeeded in developing [[Airship - Legends|airships]] which were powered by helium and methane extracted from the [[Volcano - Legends|volcano]] [[Sessal Spire]]. These airships were used during the Tribe's [[Invasion of Alanciar|invasion of Alanciar]] in [[2975 BBY]]. In the end, Hilts succeeded in using the [[Alanciari]] Keshiri man [[Jogan Halder]] to convince the Alanciari that the Sith did not pose a threat to them. Thus, the Alanciari willingly submitted to Sith rule.
+
+Following the annexation of Alanciar, the Tribe gained access to the continent's industrial base and forests. This enabled them to build a fleet of wooden sailing ships which allowed them to explore the other regions and oceans of Kesh. By [[44 ABY]], the Sith controlled the entire planet and had realized their goal of reaching the [[Star - Legends|stars]]. Another legacy of the Hilts Restoration was the [[Testament of Varner Hilts]], which replaced the earlier [[Testament of Yaru Korsin|Yaru Korsin]]. It was read every [[Testament Day]] and acknowledged the Tribe's [[Tapani (disambiguation)|Tapani]] origins and their ancestors' experience of being [[Slavery - Legends|slaves]] to the [[Sith Lord - Legends|Sith Lord]] [[Naga Sadow - Legends|Naga Sadow]].
+
+## Appearances
+
+- *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]* (First appearance)
+- [[Lost Tribe of the Sith - Pandemonium|*Lost Tribe of the Sith: Pandemonium*]] — *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]*

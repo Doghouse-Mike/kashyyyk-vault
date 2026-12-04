@@ -1,0 +1,33 @@
+---
+title: "Assassin 1"
+source: "https://starwars.fandom.com/wiki/Assassin_1"
+revision: 14372948
+archived: 2026-12-02
+categories:
+  - "[[Category - CR90 corvettes]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starships of the Galactic Empire]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+> "*When an enemy corvette jumped into the area, I wasted no time: We had been warned in our briefing that this was a particularly dangerous CRV, a prototype of some kind, and I decided I didn't want to know what tricks it had up its metallic sleeve.*"
+>
+> ―[[Keyan Farlander - Legends|Farlander's]] [[After-action report - Legends|After-Action Report]]
+>
+
+***Assassin 1*** was an [[Galactic Empire - Legends|Imperial]] [[CR90 corvette - Legends|CR90 corvette]]. It was sent to destroy a container full of [[Grain - Legends|grain]] that was earlier dropped in haste to escape an ambush and then sent to be picked up again. The *Assassin 1*, however was destroyed by [[Alliance to Restore the Republic - Legends|Rebel]] ace [[Keyan Farlander - Legends|Keyan Farlander]].
+
+## Appearances
+
+- *[[Star Wars - X-Wing Tour of Duty - Imperial Pursuit|Star Wars: X-Wing Tour of Duty: Imperial Pursuit]]* (First appearance)
+
+## Sources
+
+- *[[X-Wing Collector's CD-ROM - The Official Strategy Guide|X-Wing Collector's CD-ROM: The Official Strategy Guide]]* (Indirect mention only)
+
+## Notes and references
+
+[^X-Wing-Collector-s-CD-ROM-The-Official-Strategy-Guide-1]: *[[X-Wing Collector's CD-ROM - The Official Strategy Guide|X-Wing Collector's CD-ROM: The Official Strategy Guide]]*

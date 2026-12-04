@@ -1,0 +1,18 @@
+---
+title: "Unidentified organization (Nam'ta)"
+source: "https://starwars.fandom.com/wiki/Unidentified_organization_(Nam'ta)"
+revision: 10460282
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Outer Rim Territories organizations]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+During the [[Galactic War]], between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]], an **organization** on the [[Planet - Legends|planet]] [[Nam'ta]] claimed to be in possession of thousands of [[Diplomat - Legends|diplomatic]] [[Holorecorder - Legends|holorecords]] of the Galactic Republic. The organization planned to release its cache. Word of their intent reached Republic ears, and an individual affiliated with the Republic visited Nam'ta at that [[Time - Legends|time]] to convince the [[Nam'ta government]] to clamp down on the organization.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)

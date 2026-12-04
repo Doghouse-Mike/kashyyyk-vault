@@ -1,0 +1,37 @@
+---
+title: "Skorch"
+source: "https://starwars.fandom.com/wiki/Skorch"
+revision: 15111209
+archived: 2026-12-03
+categories:
+  - "[[Category - Games]]"
+  - "[[Category - Jedi training]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - New Jedi Order]]"
+continuity: "Legends"
+kind: "Religion & Force"
+tags:
+  - fandom/starwars
+---
+> "*It looks refreshingly riotous.*"
+>
+> ―[[Aristocra - Legends|Aristocra]] [[Chaf'orm'bintrano]]
+>
+
+**Skorch** was a game played by students of [[Luke Skywalker - Legends|Luke Skywalker's]] [[Jedi Academy (Ossus)|Jedi Academy]] on [[Ossus - Legends|Ossus]]. It was played by two teams that used rackets, [[Stun blaster - Legends|stun blasters]] and [[The Force - Legends|the Force]] to move six jet balls through the air. Each team had a set of secret goals, such as collecting four balls and sending a pair at each goal. The referee (who was really the one being trained) had to discover those goals, and make sure both teams achieved them. However, if this was impossible (as in some skorch scenarios the goals were mutually exclusive), the referee had to make sure both teams tied. As a last resort, the referee could make sure both teams lost completely. This was considered hardly adequate. The game's players only had to play by the rules the referee could persuade them to, the referees' only rule was that they could not use their [[Lightsaber - Legends|lightsabers]] on the players.
+
+## Appearances
+
+- *[[Dark Nest I - The Joiner King|Dark Nest I: The Joiner King]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Dark-Nest-I-The-Joiner-King-1]: *[[Dark Nest I - The Joiner King|Dark Nest I: The Joiner King]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Skorch)

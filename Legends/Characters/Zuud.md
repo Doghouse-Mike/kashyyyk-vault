@@ -1,0 +1,64 @@
+---
+title: "Zuud"
+source: "https://starwars.fandom.com/wiki/Zuud"
+revision: 15014864
+archived: 2026-12-03
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Imperial Intelligence personnel of the Galactic Empire]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Officers of the Galactic Empire]]"
+  - "[[Category - Torturers and interrogators]]"
+skin_color:
+  - "Pale"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Zuud
+> ![Zuud|250](https://static.wikia.nocookie.net/starwars/images/b/be/Zuud.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^CSWE-1] |
+> | Gender | [[Gender - Legends\|Female]][^CSWE-1] |
+> | Pronouns | She/her[^CSWE-1] |
+> | Hair color | [[Color - Legends\|Brown]][^CSWE-1] |
+> | Eye color | Blue[^CSWE-1] |
+> | Skin color | Pale[^CSWE-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]][^CSWE-1]<br>• [[Analysis Bureau (Imperial Intelligence)\|Analysis Bureau]] |
+
+**Zuud** was a [[Gender - Legends|female]] [[Officer - Legends|officer]] with the rank of [[Lieutenant - Legends|Lieutenant]] attached to the [[Analysis Bureau (Imperial Intelligence)|Analysis Bureau]] of [[Imperial Intelligence - Legends|Imperial Intelligence]]. Zuud was one of the Empire's most effective interrogators. She loved to torture prisoners to get the information that she wanted, and was known for her ability to instantly determine a prisoner's limits.
+
+## Biography
+
+In [[0 ABY - Legends|0 ABY]], Zuud was assigned to the Imperial base on [[Kalist VI - Legends|Kalist VI]].
+
+Charged with the interrogation and torture of Rebel agent [[Jorin Sol]], Lieutenant Zuud used a scan grid to interrogate Sol. Lieutenant Zuud performed the interrogation with such enthusiasm and zeal that would plague the [[Alliance to Restore the Republic - Legends|Rebellion]] far more than what an ordinary breaking would have done. Although she was joined in the [[Torture - Legends|torture]] sessions by another Intelligence officer with the rank of [[Captain - Legends|captain]], he appeared to defer to her judgment.
+
+## Appearances
+
+- [[Empire 36|*Empire* 36]] (First appearance)
+- [[Empire 37|*Empire* 37]]
+- [[Empire 38|*Empire* 38]]
+- [[Empire 39|*Empire* 39]]
+- [[Empire 40|*Empire* 40]]
+- [[Rebellion 3|*Rebellion* 3]] (Vision to Jorin Sol)
+- [[Rebellion 5|*Rebellion* 5]] (Vision to Jorin Sol)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 374 ("Zuud")
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Zuud)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Zuud)

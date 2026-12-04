@@ -1,0 +1,22 @@
+---
+title: "Cadet Leader"
+aliases:
+  - "Cadet leader"
+source: "https://starwars.fandom.com/wiki/Cadet_Leader"
+revision: 11029476
+archived: 2026-12-02
+categories:
+  - "[[Category - Galactic Empire ranks]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Titles & Ranks"
+tags:
+  - fandom/starwars
+---
+A **cadet leader** was a [[Cadet - Legends|cadet]] at the [[Galactic Empire - Legends|Imperial]] academies who was given command over a platoon of troopers and the responsibility for handling a minor military operation as part of the [[Omega Exercise]].
+
+A notable cadet leader was [[Kyle Katarn]] who was responsible for the Imperial victory over [[Alliance to Restore the Republic - Legends|Rebel]] forces on [[AX-456]]. Katarn emerged an Imperial hero and was decorated by his enemy-to-be, [[Jerec (Inquisitor)|Jerec]].
+
+## Appearances
+
+- *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]* (First appearance)

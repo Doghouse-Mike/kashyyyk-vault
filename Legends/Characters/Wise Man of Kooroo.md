@@ -1,0 +1,59 @@
+---
+title: "Wise Man of Kooroo"
+aliases:
+  - "Glovan Thule"
+source: "https://starwars.fandom.com/wiki/Wise_Man_of_Kooroo"
+revision: 15573226
+archived: 2026-12-03
+categories:
+  - "[[Category - Fellowship of Kooroo]]"
+  - "[[Category - Hermits]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Jedi Purge survivors]]"
+  - "[[Category - Jedi trainees of the Jedi Order]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Gelgelar - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Wise Man of Kooroo
+> ![Wise Man of Kooroo|250](https://static.wikia.nocookie.net/starwars/images/e/e5/Wise_Man_of_Kooroo.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Gelgelar - Legends\|Gelgelar]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]] |
+
+**Glovan Thule**, more commonly known as the **Wise Man of Kooroo**, was a [[Gender - Legends|male]] [[Human - Legends|Human]] who lived on the [[Planet - Legends|world]] of [[Gelgelar - Legends|Gelgelar]] around the time of the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+## Biography
+
+The origin of Glovan Thule could only be puzzled in his late years, allegedly he did not even know his name. However, he had once been a [[Jedi - Legends|Jedi]] or at least a [[Padawan - Legends|padawan]], which was known only as a rumor on [[Gelgelar - Legends|Gelgelar]]. Having once followed the path of the Jedi, he was proficient in [[Lightsaber - Legends|lightsaber]] [[Lightsaber combat - Legends|combat]], as well as in dealing with power, and used his abilities later. One day, he came to Gelgelar and dived into the only city, [[Gelgelar Free Port - Legends|Gelgelar Free Port]], as he had to flee for reasons unknown to anyone - he had survived [[Order 66 - Legends|Order 66]] and fled the newly formed [[Galactic Empire - Legends|Galactic Empire]] that replaced the [[Galactic Republic - Legends|Galactic Republic]], but Gelgelar's inhabitants only could still suspect. Glovan Thule then lived in exile as a [[Hermit - Legends|hermit]] in the shrine of [[Kooroo (being)|Kooroo]] and preached wisdom. Most of the time he was in the center of the shrine where he smoked his pipe. He had to rely on pilgrims to bring him food while he lived there, and if few pilgrims visited the shrine, Thulls brought him fresh food from slippery Gelgelar [[Eel - Legends|Eel]].
+
+One day, he was visited by [[Platt Okeefe - Legends|Platt Okeefe]] when she was on the run in her disguise as a pilgrim to [[Bounty hunter - Legends|bounty hunters]] and the Empire and traveled to the shrine. At some point Glovan Thule also agreed to take the [[Sullustan - Legends|Sullustan]] child [[T'laerean Larn]] as a student in [[The Force - Legends|the Force]], teaching the power called [[Merge Senses]]. The boy was extremely eager to impress his master and become as powerful as he was. Thule was usually found at the Shrine, smoking his pipe and resting on animal skins. His head was graced with a floppy hat. Having no income of his own, his survival was assured through temple donations and gifts of food from [[Thulls]], a local [[Ithorian - Legends|Ithorian]]. Visitors were granted advice and nuggets of philosophy.
+
+One day, when Thule left the city, T'laerean introjected his mind into a reeho, so everyone thought he was dead, his own body lying motionless in bed. Thus, with the help of the bird, he was able to spy on the [[Glarsaur|Glarsaurs]] who were planning an attack on his settlement, but he got into trouble and could not release his spirit from the body of the bird again. Eventually, Thule returned earlier, as he intended, led by a premonition. He could save the boy who would not have survived if the power had not been so strong in him. He then continued to train T'laerean.
+
+## Appearances
+
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Breath of Gelgelar]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]]) (First appearance)
+
+## Sources
+
+- *[[Platt's Starport Guide]]* (First mentioned)
+- *[[The Essential Reader's Companion]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Glovan_Thule)

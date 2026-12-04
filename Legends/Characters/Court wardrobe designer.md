@@ -1,0 +1,23 @@
+---
+title: "Court wardrobe designer"
+source: "https://starwars.fandom.com/wiki/Court_wardrobe_designer"
+revision: 14462877
+archived: 2026-12-02
+categories:
+  - "[[Category - Bureaucrats of the Galactic Empire]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+The **court wardrobe designer** was a functionary within the [[Imperial Court - Legends|Imperial Court]] at the [[Imperial Palace - Legends|Imperial Palace]] who designed the various clothing worn by various members of the court.
+
+During the [[Liberation of Coruscant (Galactic Civil War)|Liberation of Coruscant]] on [[6 ABY - Legends|6 ABY]], the court wardrobe designer was lynched by various New Republic partisans upon storming the Imperial Palace, alongside several other minor servants of all ages, species, and genders. Leia when recalling this event also noted that, at least compared to the president of the [[Department of Punishment|Bureau of Punishments]] and the headmaster of the [[School of Torturers]], the designer had been innocent of any crimes conducted by the Empire.
+
+## Appearances
+
+- [[Children of the Jedi (novel)|*Children of the Jedi*]]

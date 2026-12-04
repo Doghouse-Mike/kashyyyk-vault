@@ -1,0 +1,49 @@
+---
+title: "Kabul family"
+aliases:
+  - "Kabul"
+source: "https://starwars.fandom.com/wiki/Kabul_family"
+revision: 14088392
+archived: 2026-12-02
+categories:
+  - "[[Category - Families]]"
+  - "[[Category - Legends articles]]"
+affiliation:
+  - "[[Kabul Industries]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|family] Kabul family
+> | | |
+> |---|---|
+> | **Familial information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Family head(s) | [[Lorn Kabul]] |
+> | Place(s) of origin | [[Otunia]] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Kabul Industries]] |
+
+The **Kabul family** was a [[Human - Legends|Human]] family based on [[Otunia]].
+
+## Kabul Industries
+
+For generations they owned [[Kabul Industries]] which also served as a prison camp, as most of Otunia's criminals were sentenced to work there by the Otunian authorities. Kabul Industries ceased to exist after the mines were blown up by a family member who sought revenge on another.
+
+## Notable members of the Kabul family
+
+- **[[Lorn Kabul]]** was the rightful heir to Kabul Industries. He was murdered by his own brother who then took over the operation.
+- **[[Seth Kabul]]** was Lorn's brother. He hated Lorn, because he felt that it should have been him and not Lorn who should have inherited the mining operation. Forming an alliance with the [[Galactic Empire - Legends|Empire]], he killed his own brother and took over the enterprise.
+- **[[Arista Kabul]]** was Lorn's daughter. She sabotaged the mining operation shortly after Seth had taken it over to punish him for killing her father. She went off-planet afterwards.
+- **[[Grissom (Gamorrean)|Grissom]]** the [[Gamorrean - Legends|Gamorrean]] was not a member of the family as such. Originally an indentured worker in the mines, he swore to the dying Lorn Kabul that he would protect Arista. Having lost his own family to a lethal plague years back, Grissom in many ways regarded Arista as his own daughter.
+
+## Appearances
+
+- ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
+
+   "[[Three Against the Galaxy]]" — [[Star Wars Tales 3|*Star Wars Tales* 3]]
+
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Kabul)

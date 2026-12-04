@@ -1,0 +1,18 @@
+---
+title: "Corellian carousel"
+source: "https://starwars.fandom.com/wiki/Corellian_carousel"
+revision: 11607518
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Starfighter tactics]]"
+continuity: "Legends"
+kind: "Tactics"
+tags:
+  - fandom/starwars
+---
+The **Corellian carousel** was a maneuver developed by [[Starship - Legends|starship]] [[Pilot - Legends|pilots]] because of the [[YT-1300 light freighter - Legends|YT-1300 light freighter's]] enormous blind spot, which proved a serious issue in flight. It consisted in putting the ship into a slow left-hand roll when maneuvering under fire or when making an approach in traffic. Because of the single high-mounted [[Rectenna - Legends|rectenna]] he had added to his YT-1300, the [[Millennium Falcon - Legends|*Millennium Falcon*]], the [[Corellian - Legends|Corellian]] pilot [[Han Solo - Legends|Han Solo]] needed to use the carousel very often, since the dish had an even larger blind spot than normal.
+
+## Appearances
+
+- *[[Tyrant's Test]]* (First appearance)

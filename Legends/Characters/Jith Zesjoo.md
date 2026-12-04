@@ -1,0 +1,33 @@
+---
+title: "Jith Zesjoo"
+source: "https://starwars.fandom.com/wiki/Jith_Zesjoo"
+revision: 13957575
+archived: 2026-12-02
+categories:
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - Devaronians]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Jith Zesjoo
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Devaronian - Legends\|Devaronian]] |
+> | Gender | [[Gender - Legends\|Male]] |
+
+**Jith Zesjoo** was a [[Gender - Legends|Male]] [[Devaronian - Legends|Devaronian]], who worked as a [[Bounty hunter - Legends|bounty hunter]] during the waning years of the [[Galactic Republic - Legends|Galactic Republic]].
+
+## Biography
+
+Zesjoo was a member of a group of bounty hunters, that were led by the [[Chagrian - Legends|Chagrian]] [[Koll Jovas]]. During the time of the [[Clone Wars - Legends|Clone Wars]], the bounty hunters were hired by a member of the [[Metatheran Cartel]] to find whoever was responsible for some attacks on Cartel shipping in the [[Cularin system - Legends|Cularin system]], and stop them. The attacks had been caused by the [[Rock Rogues]], a [[Pirate - Legends|pirate]] group and when the bounty hunters arrived in the Cularin system in their [[Transport - Legends|transport]], it was shot down by a Rock Rogues [[CloakShape fighter - Legends|CloakShape fighter]]. The transport crash-landed on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]] and Zesjoo and the other bounty hunters climbed out of the wreckage, determined to find the pirates.
+
+Shortly afterwards the bounty hunters encountered the Heroes of Cularin, a group of freelance agents who were also investigating the Rock Rogues. Oran, the [[Twi'lek - Legends|Twi'lek]] [[Fir Kashal]] and the [[Rodian - Legends|Rodian]] [[Liinu Oran]] hid nearby, while Jovas and two other bounty hunters approached the heroes.
+
+## Appearances
+
+- "[[Blinking Eyes - Holes|Blinking Eyes: Holes]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)

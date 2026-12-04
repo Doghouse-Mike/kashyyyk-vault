@@ -1,0 +1,43 @@
+---
+title: "Verq"
+source: "https://starwars.fandom.com/wiki/Verq"
+revision: 15778772
+archived: 2026-12-03
+categories:
+  - "[[Category - Blaster rifles]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Merr-Sonn Munitions, Inc. products]]"
+type: "Close assault blaster rifle"
+manufacturer:
+  - "[[Merr-Sonn Munitions, Inc. - Legends]]"
+continuity: "Legends"
+kind: "Weapons"
+weapon_class: "Blasters & ranged"
+tags:
+  - fandom/starwars
+---
+> [!infobox|weapon] Verq
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Merr-Sonn Munitions, Inc. - Legends\|Merr-Sonn Munitions, Inc.]][^Crucible-1] |
+> | Type | Close assault [[Blaster rifle - Legends\|blaster rifle]][^Crucible-1] |
+
+> "*I think those are Merr-Sonn Verqs. Powerful, but their effective range isn't anywhere near three hundred meters.*"
+>
+> ―Jagged Fel
+>
+
+The **Verq** was a model of close-assault [[Blaster rifle - Legends|blaster rifles]] produced by [[Merr-Sonn Munitions, Inc. - Legends|Merr-Sonn Munitions]]. Verqs were powerful weapons with short barrels but had a standard range well below three hundred [[Meter - Legends|meters]]. In [[45 ABY]], several [[Nargon]] [[Biot|biots]] serving the corporation [[Galactic Exploitation Technologies]] on the [[Space station - Legends|installation]] [[Brink Station]] wielded Verqs in a [[Skirmish at Red Ronto|shootout]] with the [[Human - Legends|Humans]] [[Han Solo - Legends|Han Solo]] and [[Leia Organa Solo - Legends|Leia Organa]] Solo. A recording of the fight was played for Organa Solo's brother, [[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Luke Skywalker - Legends|Luke Skywalker]], at the [[Jedi Academy (Shedu Maad)|Jedi Academy]] on the [[Planet - Legends|world]] [[Shedu Maad]]; the combat instructor [[Jagged Fel]] observed that the the Nargons had operated the Verqs very proficiently.[^Crucible-1]
+
+## Behind the scenes
+
+Verq blaster rifles appeared in the [[2013]] [[Star Wars Legends|*Star Wars* Legends]] novel [[Crucible (novel)|*Crucible*]], written by [[Troy Denning]].[^Crucible-1]
+
+## Appearances
+
+- [[Crucible (novel)|*Crucible*]] (and [[Crucible (audiobook)|audiobook]]) (First appearance)
+
+## Notes and references
+
+[^Crucible-1]: [[Crucible (novel)|*Crucible*]]

@@ -1,0 +1,21 @@
+---
+title: "Penetration bomb"
+source: "https://starwars.fandom.com/wiki/Penetration_bomb"
+revision: 10900100
+archived: 2026-12-02
+categories:
+  - "[[Category - Bombs]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **penetration bomb** was a projectile weapon employed by the [[New Republic - Legends|New Republic]]. Standing as tall as an average [[Human - Legends|Human]] [[Gender - Legends|male]], the [[Bomb - Legends|bomb]] was encased in black [[Armor - Legends|armor]]. One end sported a reinforced spike, while the tail had several thrusters attached. During engagements, penetration bombs would be released over a target, dropping to the ground using only inertia. Two seconds before impact, the tail thrusters would fire, driving the bomb underground. Once under the surface, the bombs would detonate, causing concussion shockwaves capable of destroying reinforced bunkers.
+
+## Appearances
+
+- *[[Before the Storm]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Penetrationsbombe)

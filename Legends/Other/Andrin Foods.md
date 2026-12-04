@@ -1,0 +1,21 @@
+---
+title: "Andrin Foods"
+source: "https://starwars.fandom.com/wiki/Andrin_Foods"
+revision: 10114869
+archived: 2026-12-02
+categories:
+  - "[[Category - Foodstuff manufacturers]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Andrin Foods** was a [[Foodstuff - Legends|foodstuff]] manufacturing company that smuggled weapons for the [[Alliance to Restore the Republic - Legends|Rebel Alliance]].
+
+## Behind the scenes
+
+Containers of this company can be seen in mission 5:3. If the player inspects them before proceeding to the main objectives, one can see their true cargo, hidden blasters, and hidden weapons. They don't have a role in the mission objectives.
+
+## Appearances
+
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (First appearance)

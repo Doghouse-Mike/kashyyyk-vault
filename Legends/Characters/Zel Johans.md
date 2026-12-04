@@ -1,0 +1,108 @@
+---
+title: "Zel Johans"
+aliases:
+  - "\"Rancor\" Johans"
+  - "Colonel Johans"
+  - "Johans"
+  - "Rancor Johans"
+source: "https://starwars.fandom.com/wiki/Zel_Johans"
+revision: 15450131
+archived: 2026-12-03
+categories:
+  - "[[Category - Hell's Hammers]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Imperial Army officers of the Galactic Empire]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Thrawn's army personnel]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Zel Johans
+> ![Zel Johans|250](https://static.wikia.nocookie.net/starwars/images/0/0f/Zel_Johans.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^J15-1] |
+> | Gender | [[Gender - Legends\|Male]][^J15-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]][^ISB-2]<br>• [[Imperial Hammers Elite Armor Unit - Legends\|112th Repulsorlift Armor Regiment]][^ISB-2]<br>• [[Thrawn's confederation]][^ISB-2]<br>• [[Thrawn's army]][^ISB-2] |
+
+> "*You can rely on Rancor. Those Rebel scum didn't even know what hit 'em. They'll be looking forward to facing stormtroopers after this!*"
+>
+> ―Sergeant [[Arbmab - Legends|Arbmab]], Hammer 3:2
+>
+
+**Zel Johans** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served in the [[Imperial Army - Legends|Imperial Army]] of the [[Galactic Empire - Legends|Galactic Empire]]. Johans would earn the nickname "**The Rancor**" from men who served alongside him. He was a well respected tactician, and played a key role in the development of [[Hovertank - Legends|repulsortanks]] for the army.
+
+Johans would eventually be promoted to the [[Military rank - Legends|rank]] of [[High Colonel - Legends|High Colonel]], and served as the [[Commanding officer - Legends|commanding officer]] of [[Imperial Hammers Elite Armor Unit - Legends|Imperial Hammers Elite Armor Unit]], nicknamed "Hell's Hammers". Johans had a rivalry with [[General - Legends|General]] [[Maximilian Veers - Legends|Maximilian Veers]], who commanded [[Blizzard Force - Legends|Blizzard Force]]. With this rivalry, Johans envisioned an elite, better [[Armored battlegroup|armored battlegroup]].
+
+Johans would be on [[Brintooin Base|the]] [[Planet - Legends|planet]] [[Brintooin]] during the [[Battle of Endor - Legends|Battle of Endor]], which saw the [[Death - Legends|death]] of [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]]. Johans would refuse to claim the title of [[Warlord - Legends|Warlord]], despite the power he wielded. He would eventually serve underneath [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] and his [[Thrawn campaign|campaign]] to wipe out the [[New Republic - Legends|New Republic]]. Only once did Johan's division serve him. Thrawn would perish [[Battle of Bilbringi (9 ABY)|at]] [[Bilbringi system - Legends|Bilbringi]] at the hands of [[Noghri - Legends|Noghri]] bodyguard [[Rukh - Legends|Rukh]].
+
+## Biography
+
+### Early life
+
+Zel Johans was born as a [[Human - Legends|human]] [[Gender - Legends|male]]. At some point within the [[Imperial Era - Legends|Imperial Period]], Johans enlisted within the [[Imperial Army - Legends|Imperial Army]].[^ISB-2]
+
+### Assault on Protazk
+
+> "*Welcome to Spuma Flats. I trust you enjoyed the ride. The Rebel forces are at grid reference 678/446. You all know what you have to do. Good luck and good hunting.*"
+>
+> ―Colonel Zel Johans during the assault on Protazk
+>
+
+Johans would later come to service with the [[Imperial Hammers Elite Armor Unit - Legends|Imperial Hammers Elite Armor Unit]], otherwise referred as "Hell Hammers". His unit played a pivotal role in the [[Kwymar Suppressions - Legends|Kwymar Suppressions]], a series of invasions to subjugate [[Star system - Legends|systems]]. He was deployed to [[Assault on Protazk|take]] the [[Planet - Legends|planet]] [[Protazk]]. Johans first plan was to attack the [[Spuma Flats]], a heavily fortified area by the local resistance. It was Johans who personally led regiment from his [[Hovertank - Legends|repulsortank]]. He had several of his tanks engage [[Laser turret - Legends|laser turrets]] and resistance fighters hidden in the trenches. Meanwhile, [[Squad three|squad three]] had intercepted a flight group of [[Airspeeder - Legends|airspeeders]]. Once the first assault was finished, [[Imperial Armored Transport|armored transports]] descended from the sky and deployed [[Stormtrooper - Legends|stormtroopers]] to finish the siege.[^ISB-2]
+
+### Galactic Civil War
+
+#### Turak IV Campaign
+
+> "*We're asking a lot from Johans' Hammers, but that's why they're here. Besides, to conquer without risk is to triumph without glory and the glory here will be mine!*"
+>
+> ―Imperial General Maltaz
+>
+
+Eighteen months after the [[Battle of Yavin - Legends|Battle of Yavin]], the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] scored major victories at planets [[Aris V]], and [[Vohai]]. Imperial scouts later found a base on [[Turak IV]] being maintained by Alliance [[Sector commander - Legends|Sector Command]]. Rather than evacuate, [[Moff - Legends|Moff]] [[Tallis]], [[Governor - Legends|governor]] of the [[Parmel sector - Legends|Parmel sector]], had authorize [[General - Legends|General]] [[Maltaz]] to command [[Battle Group Turak]]. Tallis also requested two [[Battalion - Legends|battalions]] of the Hell Hammers for assistance as well. While the Alliance had confidence they would be able to handle Maltz, they did not know that the Hell Hammers would be alongside him.
+
+## Personality and traits
+
+![Johans was able to coordinate both starfighter, and ground forces.|220](https://static.wikia.nocookie.net/starwars/images/b/b7/ImperialHammersEliteArmorUnit-Journal15.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Johans was able to coordinate both starfighter, and ground forces.
+
+Johans was able to coordinate both starfighter, and ground forces.
+
+Johans was masterful tactician within [[Ground warfare|planetary warfare]], and was a well regarded army officer. Johans believed that the [[All Terrain Armored Transport - Legends|All Terrain Armored Transport]], was slow and weak. As such, Johans believed that [[Hovertank - Legends|repulsortanks]] were more versatile. Johans was skilled to coordinated [[Orbital bombardment - Legends|orbital strikes]], and [[Starfighter - Legends|starfighter]] attack runs on the enemy. A gifted [[Engineer - Legends|engineer]], Johans was a the creator of the [[Imperial-class repulsortank|*Imperial*-class repulsortanks]].[^ISB-2]
+
+Johans was also a believer within the Empire. Believing it was more equipped, and better than the [[Galactic Republic - Legends|Galactic Republic]]. As such, he devoted himself to [[Palpatine - Legends|Palpatine's]] [[New Order - Legends|New Order]].[^ISB-2]
+
+After the [[Battle of Endor - Legends|Battle of Endor]], which saw the [[Death - Legends|death]] of [[Emperor - Legends|Emperor]] Palpatine, Johans refused to to claim the title of [[Warlord - Legends|Warlord]], believing only success would earn the promotion. He also refused to claim the title of [[General - Legends|General]], [[Governor - Legends|Governor]], and [[Moff - Legends|Moff]].[^ISB-2]
+
+## Skills and abilities
+
+A skilled tactician and a talented engineer, Johans wore [[Armor - Legends|battle armor]] in battle. He also wielded a [[E-11 blaster rifle - Legends|E-11 blaster rifle]]. He also had training with [[Unarmed combat - Legends|unarmed combat]].[^ISB-2]
+
+## Sources
+
+- *[[Imperial Sourcebook]]* (First mentioned)
+- [[Imperial Sourcebook (Second Edition)|*Imperial Sourcebook*, Second Edition]]
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Repulsortank Battlefield]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Special Military Unit Intelligence Update]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
+- *[[The Complete Star Wars Encyclopedia]]*
+- [[The Battle of Turak IV]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20160423091945/http://www.starwars.com/hyperspace/member/sourcearchive/news20090512.html)) ([original site](http://www.starwars.com/hyperspace/member/sourcearchive/news20090512.html) is defunct)
+
+## Notes and references
+
+[^J15-1]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Special Military Unit Intelligence Update]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
+[^ISB-2]: *[[Imperial Sourcebook]]*
+[^TAoP-3]: "[[The Assault on Protazk]]" — *[[Imperial Sourcebook]]* (reprinted in [[Imperial Sourcebook (Second Edition)|Second Edition]])
+[^The-Battle-of-Turak-IV-4]: [[The Battle of Turak IV]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20160423091945/http://www.starwars.com/hyperspace/member/sourcearchive/news20090512.html)) ([original site](http://www.starwars.com/hyperspace/member/sourcearchive/news20090512.html) is defunct)

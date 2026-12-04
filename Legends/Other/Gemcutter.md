@@ -1,0 +1,28 @@
+---
+title: "Gemcutter"
+source: "https://starwars.fandom.com/wiki/Gemcutter"
+revision: 15397137
+archived: 2026-12-02
+categories:
+  - "[[Category - Carbanti United Electronics products]]"
+  - "[[Category - Countermeasures]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **Gemcutter** was a prototype device developed by [[Carbanti United Electronics - Legends|Carbanti United Electronics]] that counteracted the cloaking effect of ships in [[Hyperspace - Legends|hyperspace]], allowing the user to be aware of where a ship would drop out of hyperspace, usually only five seconds before, but as one user mused, "Those seconds could mean the difference between life and death."
+
+The prototype was stolen by the [[Dark Jedi - Legends|Dark Jedi]] [[Asajj Ventress - Legends|Asajj Ventress]], who installed the device in her deadly [[Ginivex-class starfighter - Legends|*Ginivex*-class starfighter]], known as the [[Last Call (Ginivex-class)|*Last Call*]].
+
+## Appearances
+
+- *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Gemmenschleifer)

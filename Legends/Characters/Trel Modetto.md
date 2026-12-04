@@ -1,0 +1,33 @@
+---
+title: "Trel Modetto"
+source: "https://starwars.fandom.com/wiki/Trel_Modetto"
+revision: 13364931
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Pirates]]"
+  - "[[Category - Scouts]]"
+  - "[[Category - Smugglers]]"
+  - "[[Category - Technicians]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Trel Modetto
+> ![Trel Modetto|250](https://static.wikia.nocookie.net/starwars/images/d/df/Trel_Modetto.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | Brown |
+
+**Trel Modetto** was an [[Outlaw tech - Legends|outlaw tech]]/[[Smuggler - Legends|smuggler]] native to the [[Tapani sector - Legends|Tapani sector]]. He spent many years traveling around the [[Outer Rim Territories - Legends|Outer Rim Territories]] with the [[Void Demons]] [[Pirate - Legends|pirate]] gang. He later deserted the gang and stole a small freighter named the *[[Eternal Hope]]* and made his way back to the Tapani Sector, on the way selling his services as a smuggler, outlaw tech, freelance gunman, and scout. When he left the services of the pirate gang, he stole the location of a secret pirate [[Shadowport - Legends|shadowport]], that the Void Demons were naturally keen to seek retribution for. He became wanted by [[House Mecetti]] when he tried to sell the location of the shadowport but managed to ruin the deal in some way. The [[Galactic Empire - Legends|Imperial]] authorities and numerous illegal moneylenders also wanted to locate Trel.
+
+## Appearances
+
+- "[[The Mecetti File]]" — *[[Tapani Sector Instant Adventures]]* (First appearance)

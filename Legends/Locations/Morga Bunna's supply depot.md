@@ -1,0 +1,34 @@
+---
+title: "Morga Bunna's supply depot"
+source: "https://starwars.fandom.com/wiki/Morga_Bunna's_supply_depot"
+revision: 15780560
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Outer Rim Territories structures]]"
+affiliation:
+  - "[[Morga Bunna]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Morga Bunna's supply depot
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Bosph's outermost moon\|Outermost moon]] of [[Bosph - Legends\|Bosph]], [[Bosph system - Legends\|Bosph system]][^Sc-1] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Morga Bunna]][^Sc-1] |
+
+A **supply depot** was opened on the [[Bosph's outermost moon|outermost]] [[Moon - Legends|moon]] of [[Bosph - Legends|Bosph]] in the [[Bosph system - Legends|Bosph system]] by the retired [[Bosph (species)|Bosph]] [[Bounty hunter - Legends|bounty hunter]] [[Morga Bunna]]. The supply depot took up much of the small moon and much of it was buried beneath the it's surface in areas Morga had had drilled though himself. One side of the depot consisted of a translucent pleasure dome for Bunna. The depot itself was used mainly for storage of illicit items which the owners did not want to have to look after themselves or for anonymous drops between clients who did not want to meet face to face.
+
+A large amount of the [[Spice - Legends|spice]] known as [[Tempest (spice)|Tempest]] was stored in the depot at one point, however when the [[Jedi - Legends|Jedi]] [[Jedi archivist - Legends|archivist]] [[Mander Zuma]], along with the [[Bothan - Legends|Bothan]] [[Eddey Be'ray]] and [[Pantoran - Legends|Pantoran]] [[Reen Irana]], a pair of [[Spacer - Legends|spacers]], begun shutting down the spice trade across [[Hutt Space - Legends|Hutt Space]] and the [[Corporate Sector - Legends|Corporate Sector]], most of his Tempest was withdrawn and the trader refused any further deposits of it. Zuma and his companions eventually visited Bunna, but by that time all of the spice he had stored was gone and the Bosph had hired a group of mercenaries to defend himself. The Jedi attempted to persuade Bunna into giving up his clients but the Bosph refused stating that he didn't have any details since most of his business was done through blind drops, although he did give them a [[Data cube - Legends|data cube]] recording each anonymous transaction. The Jedi had anticipated such a refusal however and when Bunna asked him to leave while backed up by the mercenaries, a [[Corporate Sector Authority - Legends|Corporate Sector Authority]] vessel, the [[Invincible-class Dreadnaught Heavy Cruiser]] [[Resolute (Invincible-class)|*Resolute*]] appeared over the moon in support of Zuma. Bunna maintained that he had no information for the Jedi but agreed to help them find the head of the [[Bomu Clan]] of [[Hutt - Legends|Hutts]]. The CSA confiscated several items in his inventory stolen from Corporate Sector citizens before leaving his depot.[^Sc-1]
+
+## Appearances
+
+- [[Scourge (novel)|*Scourge*]] (First appearance)
+
+## Notes and references
+
+[^Sc-1]: [[Scourge (novel)|*Scourge*]]

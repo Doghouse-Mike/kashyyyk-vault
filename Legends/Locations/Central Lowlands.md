@@ -1,0 +1,32 @@
+---
+title: "Central Lowlands"
+source: "https://starwars.fandom.com/wiki/Central_Lowlands"
+revision: 15760386
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Tatooine locations]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Central Lowlands
+> ![ArtooThreepioTatooine-ANH|250](https://static.wikia.nocookie.net/starwars/images/f/f7/ArtooThreepioTatooine-ANH.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Dune Sea - Legends\|Dune Sea]], [[Tatooine - Legends\|Tatooine]] |
+
+The **Central Lowlands** were a particularly arid region of [[Tatooine - Legends|Tatooine]], a [[Desert - Legends|desert]] [[Planet - Legends|planet]] located in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. In [[0 BBY - Legends|0 BBY]], the [[Droid - Legends|droid]] partners [[C-3PO - Legends|C-3PO]] and [[R2-D2 - Legends|R2-D2]] crashed in the Central Lowlands aboard an [[Escape pod - Legends|escape pod]] following their escape from the [[Tantive IV - Legends|*Tantive IV*]], a [[CR90 corvette - Legends|CR90 corvette]] affiliated with the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]]. Subsequently, the enemy [[Galactic Empire - Legends|Galactic Empire]] tracked the droids to the Lowlands and sent a [[Reconnaissance Troop Transporter]] after them.
+
+## Behind the scenes
+
+The area of the Dune Sea where the droids' escape pod crashed was identified as the Central Lowlands in only one source, the 1979 [[Imperial troop transporter (story booklet)|untitled story booklet]] that came with Kenner's Imperial Troop Transporter toy. This booklet is also the only place that reports the Reconnaissance Troop Transporter's involvement in the search for the droids. However, this booklet has [[Imperial troop transporter (story booklet)#Continuity|multiple continuity issues]] with [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] and other contemporaneous official material.
+
+## Appearances
+
+- [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+- [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]] (and [[Star Wars - A New Hope (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- [[Imperial troop transporter (story booklet)|Imperial troop transporter story booklet]] (First identified as Central Lowlands)

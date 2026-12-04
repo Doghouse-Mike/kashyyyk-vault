@@ -1,0 +1,17 @@
+---
+title: "Destruct device"
+source: "https://starwars.fandom.com/wiki/Destruct_device"
+revision: 13899118
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Self-destruct systems]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Destruct devices** were installed in [[Starship - Legends|starships]] for security purposes and allowed the owner to remotely destroy the vessel at any time. Around [[7 ABY - Legends|7 ABY]], the [[Alliance to Restore the Republic - Legends|Alliance]] installed such a device into the *[[Forbidden]]*, a ship piloted by [[Captain - Legends|Captain]] [[Tycho Celchu - Legends|Tycho Celchu]] when his loyalty was questioned by [[General - Legends|General]] [[Horton Salm - Legends|Horton Salm]].
+
+## Appearances
+
+- *[[X-Wing - Rogue Squadron|X-Wing: Rogue Squadron]]* (and [[X-Wing - Rogue Squadron (unabridged audiobook)|unabridged audiobook]])

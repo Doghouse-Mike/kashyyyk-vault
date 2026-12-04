@@ -1,0 +1,33 @@
+---
+title: "Wakemeet"
+source: "https://starwars.fandom.com/wiki/Wakemeet"
+revision: 14415788
+archived: 2026-12-03
+categories:
+  - "[[Category - Holidays]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Culture"
+tags:
+  - fandom/starwars
+---
+> [!infobox|holiday] Wakemeet
+> | | |
+> |---|---|
+> | **Observation** | |
+> | Observed by | [[Barsegian\|Barsegians]] |
+> | Place | [[Barseg]] |
+> | **Chronological information** | |
+> | Date | Held [[Winter - Legends\|winter]] |
+
+**Wakemeet** was a [[Winter - Legends|winter]] holiday among the people of [[Barseg]]. During Wakemeet, Barsegi children dressed as evil spirits and were visited by their neighbors, who offered the children sweets in return for a blessing for the year.
+
+Wakemeet was related to several more somber winter holidays among other [[Tionese (group) - Legends|Tionese]] that included repentance, offerings to appease [[Demon - Legends|demons]], and the veneration of symbols of [[Xim - Legends|Xim]] the [[Despot]], known as [[The Devouring]]. Scholars believed for thousands of years that this holiday memorialized a real event, and it was ultimately discovered by [[Bleys Harand]] that the Devouring was a forgotten commemoration of a campaign of genocide waged by the [[Hutt - Legends|Hutts]] against the [[Ash Worlds - Legends|Kiirium Reaches]].
+
+## Behind the scenes
+
+The holiday was similar to [[Halloween - Legends|Halloween]].
+
+## Sources
+
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))

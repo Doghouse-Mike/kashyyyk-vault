@@ -1,0 +1,63 @@
+---
+title: "Tredway"
+source: "https://starwars.fandom.com/wiki/Tredway"
+revision: 15774404
+archived: 2026-12-03
+categories:
+  - "[[Category - Businesspeople]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+homeworld:
+  - "[[24 Tredway]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Tredway
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[24 Tredway]] |
+> | Died | [[0 ABY - Legends\|0 ABY]][^JH27-1] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+
+> "*She's a business woman, after Axton died, she decided to let the galaxy take care of itself. Can't blame her—Axton left her with a broken-down mine and two kids to raise. She turned it into the most profitable operation in the belt.*"
+>
+> ―Gideon Smith
+>
+
+**Tredway** was the wife of the [[Jedi Knight - Legends|Jedi Knight]] [[Axton Tredway]]. They had two children together, [[Erling Tredway|Erling]] and [[Dena Tredway|Dena]]. During the [[Great Jedi Purge - Legends|Great Jedi Purge]], Axton was hunted down and [[Death - Legends|killed]] by [[Anakin Skywalker - Legends|Darth Vader]]. Despite her husband's death, she continued on, rejuvenating her family's mining operation on [[24 Tredway]]
+
+## Biography
+
+> "*The mother Tredway even threatened to disown him for jeopardizing the family's contracts with Imperial purchasing agents.*"
+>
+> ―Sidney Shortfang
+>
+
+Following her husband's death, Tredway allied her business with the [[Galactic Empire - Legends|Galactic Empire]]. Despite their role in the death of Axton, she had children and a mining business to protect and could not afford to oppose the Imperials. Thanks to her efforts the Tredways became very wealthy and the mining business prospered. However, unknown to her, her children began allying themselves with rebel groups against the Empire. Her daughter Dena began secretly working with [[Alliance to Restore the Republic - Legends|Rebel Alliance]] leader [[Mon Mothma - Legends|Mon Mothma]] and her son Erling organized a peaceful resistance to the Empire throughout the [[Sil'Lume asteroid belt]].[^JH-2]
+
+Concerned for the safety of the business and the jeopardizing of her Imperial contracts, she threatened to disown Erling if he would not disband his peaceful resistance movement. However, Erling refused, and in [[0 ABY - Legends|0 ABY]], Erling was arrested for [[Treason - Legends|treason]] by [[Governor-General - Legends|Governor-General]] [[Sebastian Parnell]]. No longer satisfied to put up with the Tredway family and their history of rebellion against the Empire, Parnell ordered a massacre of 24 Tredway.[^JH-2] Tredway and her entire staff were executed by the Imperials and then stacked neatly in a pile in her office, a threat to any others who would dare oppose the Empire.[^JH27-1]
+
+**This section of the article assumes a specific path in a roleplaying adventure. Alternate paths may be noted in the "Behind the scenes" section. Some of the events in this section have not been confirmed as [[Canon|canonical]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
+
+A short time later, [[Luke Skywalker - Legends|Luke Skywalker]] and his companions, [[Gideon Smith]] and [[Sidney Shortfang]] landed on 24 Tredway to investigate the aftermath of the massacre. After searching Tredway's offices, they discovered the Imperial slaughter. Gideon Smith identified the bodies as Tredway and her staff, and the Rebels quickly left. Sometime later, Skywalker and his allies were able to rescue Dena and Erling from the Imperials, ensuring that Tredway's children would survive.
+
+Assumption ends here.
+
+## Behind the scenes
+
+Tredway was created by [[Troy Denning]] and appeared in one of the [[Roleplaying game|role-playing]] strands of the [[1990]] [[West End Games]] role-playing supplement *[[Jedi's Honor]]*. Although it is possible to read through the adventure without discovering Tredway's death, if the reader does not discover her death before going to [[Tol Ado]] to rescue Erling, their rescue mission will be a failure, as Erling will refuse to go with them. However, if they have discovered her death, Erling will be filled with a desire for revenge and agree to escape with the Rebels.
+
+## Appearances
+
+- *[[Jedi's Honor]]* (First appearance)
+
+## Notes and references
+
+[^JH27-1]: *[[Jedi's Honor]]*, scenario 27
+[^JH-2]: *[[Jedi's Honor]]*

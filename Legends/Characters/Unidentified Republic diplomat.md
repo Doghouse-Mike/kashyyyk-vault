@@ -1,0 +1,70 @@
+---
+title: "Unidentified Republic diplomat"
+source: "https://starwars.fandom.com/wiki/Unidentified_Republic_diplomat"
+revision: 15777011
+archived: 2026-12-03
+categories:
+  - "[[Category - Diplomats]]"
+  - "[[Category - Galactic Republic military personnel]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Unidentified Republic diplomat
+> ![UnidentifiedRepublicDiplomat-KOTOR|250](https://static.wikia.nocookie.net/starwars/images/0/01/UnidentifiedRepublicDiplomat-KOTOR.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^KOTOR-1] |
+> | Gender | [[Gender - Legends\|Male]][^KOTOR-1] |
+> | Pronouns | He/him |
+> | Eye color | [[Color - Legends\|Brown]][^KOTOR-1] |
+> | Skin color | Light[^KOTOR-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Galactic Republic - Legends\|Galactic Republic]][^KOTOR-1] |
+
+> "*Why can't the Selkath see what the Sith are really like? They should ban them all from this planet.*"
+>
+> ―The Republic diplomat
+>
+
+A [[Human - Legends|Human]] [[Gender - Legends|male]] worked as a **Republic diplomat** on the [[Planet - Legends|planet]] [[Manaan - Legends|Manaan]] during the [[Jedi Civil War]] in [[3956 BBY]]. The [[Diplomat - Legends|diplomat]] represented a group of [[Galactic Republic - Legends|Republic]] [[Soldier - Legends|soldiers]] in the [[Ahto High Court]] during a hearing that was the result of a brawl between his clients and a group of [[Darth Revan's Sith Empire|Sith]] [[Sith trooper (Sith Empire)|soldiers]]. Both sides were found to be at fault and were fined by the [[Ahto City Civil Authority]]. [[Revan - Legends|Revan]], a [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]], witnessed the hearing while he was visiting the planet.
+
+## Biography
+
+> "*If it weren't for the Republic, Manaan would already be under Sith control. But we haven't had one word of thanks from the Selkath!*"
+>
+> ―The Republic diplomat
+>
+
+A [[Human - Legends|Human]] [[Gender - Legends|male]] [[Galactic Republic - Legends|Republic]] [[Diplomat - Legends|diplomat]] was stationed on the [[Water - Legends|water]]-covered [[Planet - Legends|planet]] [[Manaan - Legends|Manaan]] during the [[Jedi Civil War]][^KOTOR-1] in [[3956 BBY]].[^The-New-Essential-Chronology-2] He was the representative of a group of Republic [[Soldier - Legends|soldiers]] during a hearing in the [[Ahto High Court]] that was the result of a brawl between his clients and a group of [[Darth Revan's Sith Empire|Sith]] [[Sith trooper (Sith Empire)|soldiers]]. The neutrality laws of Manaan meant that open aggression between the warring sides was illegal on the planet, and so they were brought to trial for the incident. As the diplomat began the hearing by claiming he had three soldiers in the infirmary, [[Revan - Legends|Revan]], a [[Padawan - Legends|Padawan]] of the [[Jedi Order - Legends|Jedi Order]] who was visiting Manaan, entered the court and witnessed the proceedings.[^KOTOR-1]
+
+The [[Unidentified Sith diplomat|Sith representative]] responded by saying that if the Republic soldiers were more capable, they would not have suffered such serious injuries, and questioned whether his soldiers should be punished for winning a fair fight. The Republic diplomat rebuked this claim, stating six against three was hardly a fair fight, and he claimed that the [[Sith - Legends|Sith]] only attack when they have numbers on their side. The [[Selkath - Legends|Selkath]] [[Judge - Legends|judges]] responded by saying they were aware of the Republic's indignation, but that witnesses testified that the Republic soldiers were just as willing to engage in violence as the Sith. The Republic diplomat claimed his clients were provoked, but the judges dismissed this, stating that words were not sufficient provocation in the eyes of the court. The judges ruled that both parties were responsible and fined each of them 10,000 [[Galactic Credit Standard - Legends|credits]].[^KOTOR-1]
+
+At the conclusion of the trial, Revan spoke with the Republic diplomat, who held firm to his belief that the Republic was the only hope Manaan had to survive the war.[^KOTOR-1]
+
+Assumption ends here.
+
+## Personality and traits
+
+The Republic diplomat believed that Manaan's neutrality laws were a cowardly excuse not to fight in the war, and he thought that Manaan's native [[Sentience - Legends|sentient]] [[Species - Legends|species]], the Selkath, should ban the Sith from their planet. He believed that if it were not for the Republic, Manaan would already be under Sith control, but he was angry that the Selkath never seemed to show any appreciation for it. He was completely loyal to the Republic.[^KOTOR-1]
+
+## Behind the scenes
+
+The Republic diplomat appears in the [[2003]] [[Star Wars video games|video game]] *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* when the player visits Manaan and enters the Selkath courtroom in Ahto City for the first [[Time - Legends|time]]. Once the hearing is concluded, the player can talk to the diplomat, who will spout several anti-Sith phrases like the ones that appear in this article. The diplomat is named simply "Republic Diplomat" in the game.[^KOTOR-1]
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+
+## Notes and references
+
+[^KOTOR-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+[^The-New-Essential-Chronology-2]: *[[The New Essential Chronology]]*

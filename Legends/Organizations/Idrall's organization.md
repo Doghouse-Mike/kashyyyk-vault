@@ -1,0 +1,44 @@
+---
+title: "Idrall's organization"
+source: "https://starwars.fandom.com/wiki/Idrall's_organization"
+revision: 15679548
+archived: 2026-12-02
+categories:
+  - "[[Category - Criminal organizations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Smuggling organizations]]"
+  - "[[Category - Tatooine organizations]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Idrall's organization
+> | | |
+> |---|---|
+> | **General information** | |
+> | Organization type | Criminal[^WBC-1] |
+> | Leader(s) | [[Jor Idrall]][^WBC-1] |
+> | Location(s) | [[Tatooine - Legends\|Tatooine]][^WBC-1] |
+
+> "*Idrall's organization has been reported to be responsible for numerous smuggling operations, extortion attempts, and has also issued bounties for other crime figures. Recent reports indicate that Idrall has rebuffed approaches from the Empire, indicating that either the Twi'lek has many more resources than is readily apparent, or he feels that the Empire won't truly bother with him (or he's not nearly as smart as he's generally given credit for).*"
+>
+> ―[[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]]
+>
+
+Some time after the fall of the [[Galactic Empire - Legends|Empire]], [[Crime lord - Legends|crime lord]] [[Jor Idrall]] led a criminal **organization**. Crimes committed by the organization included [[Smuggler - Legends|smuggling]] and extortion attempts.
+
+## History
+
+At around [[7 BBY - Legends|7 BBY]],[^WC-Dates-2] Idrall's organization was rather small, with about twenty personnel in his service. It was reported Idrall's influence was expanding, while in fact Idrall's subordinates spread stories about their notorious leader. In reality, all of Idrall's operations at the time had been personally carried out by him and his team as they moved from system to system. Although Idrall maintained a small base on [[Tatooine - Legends|Tatooine]], its role in his criminal activities was very limited. It was true that Idrall, along with other crime bosses, had been suffering losses to the [[Smuggler - Legends|smuggling]] operation of [[Talon Karrde]]. Karrde's influence was rapidly growing, and he was poised to soon control much of the illegal activities in the galaxy, similar to [[Jabba Desilijic Tiure - Legends|Jabba's]] former dominance.[^WBC-1]
+
+In an addendum by [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]], it was stated that Idrall refused approaches by the Empire. In fact, Idrall had begun stealing supplies and weapons from the Empire, selling these items to [[Pirate - Legends|pirates]], [[Mercenary - Legends|mercenaries]], [[Bounty hunter - Legends|bounty hunters]], and [[Assassin - Legends|assassins]]. The organization was at the source of various smuggling operations and extortion attempts. It also provided bounties for other crime figures.[^WBC-1]
+
+## Sources
+
+- [[Wanted by Cracken (sourcebook)|*Wanted by Cracken*]]
+
+## Notes and references
+
+[^WBC-1]: [[Wanted by Cracken (sourcebook)|*Wanted by Cracken*]]
+[^WC-Dates-2]: *Wanted by Cracken* is set three [[Standard year - Legends|years]] after the [[Battle of Endor - Legends|Battle of Endor]], which the *[[The New Essential Chronology]]* dates to [[4 ABY - Legends|4 ABY]], meaning *Wanted by Cracken* is set in [[7 ABY - Legends|7 ABY]].

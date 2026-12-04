@@ -1,0 +1,56 @@
+---
+title: "Imperial Shield Station"
+source: "https://starwars.fandom.com/wiki/Imperial_Shield_Station"
+revision: 15107499
+archived: 2026-12-02
+categories:
+  - "[[Category - Galactic Empire space stations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Space station classes]]"
+affiliation:
+  - "[[Galactic Empire - Legends]]"
+type: "Shield Station"
+roles:
+  - "Shield generator"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Space stations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] Imperial Shield Station
+> ![Rebelstrike27|250](https://static.wikia.nocookie.net/starwars/images/c/ce/Rebelstrike27.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Type | Shield Station |
+> | **Usage** | |
+> | Role(s) | [[Deflector shield generator - Legends\|Shield generator]] |
+> | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]] |
+
+A **Shield Station** is a type of [[Space station - Legends|Space station]] that was utilized by the [[Galactic Empire - Legends|Galactic Empire]].
+
+## Characteristics
+
+[[Galactic Empire - Legends|Imperial]] [[Deflector shield - Legends|Shield]] [[Space station - Legends|Stations]] were used to generate large amounts of energy to create a shield over a large mass in space. They had a control deck and a [[Hangar - Legends|docking bay]]. The docking bays also held the main turbine for generating the energy to power up the shield, as well as a shaft directly behind the station that funnels the energy into the shields. The control deck is what operates the docking bay doors to the facility, and it is manned by at least two [[Officer - Legends|officers]]. If the control deck is destroyed or otherwise disabled, it will likely result in the docking bay doors going haywire, opening and closing intermittently and erratically. Because of the size of the shielding that needs to be maintained, multiple versions of each station need to be utilized to maintained. In addition, disabling even one Shield Station's capabilities will likewise result in the shield being weakened and shut down.[^RebelStrike-1]
+
+## History
+
+Several Shield Stations were utilized by the [[Fondor Shipyards - Legends|Fondor Shipyards]] for their more secretive projects, including the development of a [[Unidentified Executor-class Star Dreadnought|prototype]] [[Executor-class Star Dreadnought - Legends|*Executor*-class Star Dreadnought]] with cloaking capabilities. In [[3 ABY - Legends|3 ABY]], [[Rogue Squadron - Legends|Rogue Squadron]] [[Fondor shipyard assault|infiltrated]] the Fondor Shipyards by using captured [[TIE - hu 'Hunter' Multi-Role Starfighter|TIE Hunters]] to pose as TIE pilots escorting a "captured" [[Unidentified GR-75 medium transport (Fondor)|GR-75 medium transport]], and then have it [[Ramming - Legends|ram]] a specific Shield Station's command deck and thus force the station to open. However, after the Imperials saw through the ruse, they were forced to defend the transport until it got close to impact with the station. After successfully defending the transport long enough for it to kamikaze the station, [[Wedge Antilles - Legends|Wedge Antilles]] disabled the doors (which had gone haywire as a result of the command deck's destruction) with an [[Ion cannon - Legends|ion cannon]] blast from his TIE Hunter, and then proceeded to destroy the exposed shield turbine. As a result, the shield was weakened enough to be disabled, thus allowing the Rebels to attack the prototype cloaking device Star Dreadnought. The other stations were presumably destroyed when the Star Dreadnought prototype was destroyed by Rogue Squadron and the Rebel Alliance by blowing up their cloaking devices.[^RebelStrike-1]
+
+## Behind the scenes
+
+Imperial Shield Stations appeared as a target in the *Fondor Shipyard Assault* level of *[[Star Wars - Rogue Squadron III - Rebel Strike|Star Wars: Rogue Squadron III: Rebel Strike]]*.
+
+## Appearances
+
+- *[[Star Wars - Rogue Squadron III - Rebel Strike|Star Wars: Rogue Squadron III: Rebel Strike]]* (First appearance)
+
+## Sources
+
+- *[[Star Wars - Rogue Squadron III - Rebel Strike - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron III: Rebel Strike: The Official Nintendo Player's Guide]]*
+
+## Notes and references
+
+[^RebelStrike-1]: *[[Star Wars - Rogue Squadron III - Rebel Strike|Star Wars: Rogue Squadron III: Rebel Strike]]*

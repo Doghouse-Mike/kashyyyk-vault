@@ -1,0 +1,26 @@
+---
+title: "Mari (Mandalorian)"
+source: "https://starwars.fandom.com/wiki/Mari_(Mandalorian)"
+revision: 14641406
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mandalorians]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Mari** was a [[Gender - Legends|female]] daughter of a [[Mandalorian - Legends|Mandalorian]] named [[Galron (Mandalorian)|Galron]] living during the [[Galactic War]]. She lived with her twin sister [[Tayn]] and their parents on the moon of [[Concordia - Legends|Concordia]], where their father and [[Galron's wife|mother]] raised and trained them to become Mandalorians. One day, Galron took the girls out to hunt on the plains, after which they sey out a camp for the night. Before nighttime, Galron told his daughters the stories about [[Mandalore the Avenger|Shae Vizla]] and [[Mandalore the Conqueror]].
+
+## Appearances
+
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [[Bedtime on Concordia|"Bedtime on Concordia"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20141028)) ([backup link](https://web.archive.org/web/20191118233340/https://www.swtor.com/info/news/blog/20141028)) (First appearance)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Mari)

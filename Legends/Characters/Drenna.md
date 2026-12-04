@@ -1,0 +1,44 @@
+---
+title: "Drenna"
+source: "https://starwars.fandom.com/wiki/Drenna"
+revision: 13577013
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Senali]]"
+homeworld:
+  - "[[Senali]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Drenna
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Senali]] |
+> | **Descriptive information** | |
+> | Species | [[Senali (species)\|Senali]] |
+> | Gender | [[Gender - Legends\|Female]] |
+> | Hair color | [[Color - Legends\|Silver]] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Senali Royal Family]] |
+
+**Drenna** was a young [[Senali (species)|Senali]], daughter of [[Garth (Senali)|Garth]] and [[Ganeed]], and niece of the [[King - Legends|King]] [[Meenon]] of [[Senali]]. She was a great archer.
+
+She befriended [[Leed]], Prince of [[Rutan - Legends|Rutan]], when he came to the moon to be exchanged for the king's daughter, [[Yaana]], because of the laws of Rutan and [[Senali]]. When Leed was kidnapped by some accomplices of [[Taroon (Rutanian)|Taroon]], she helped [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] and [[Padawan - Legends|Padawan]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] rescue him. Later, they went to Rutan to negotiate with King [[Frane]] where Leed should stay. Then, they tried to free Yaana, King Meenon's daughter, from Frane's oppressions. After finding Yaana, Frane wouldn't let her go if no [[Senali (species)|Senali]] stayed on Rutan, so Drenna volunteered to do it. While on Rutan, she was attacked by [[Seeker (disambiguation)|seeker]] droids, programmed by Taroon, in order to kill some [[Nek - Legends|neks]]. When Taroon found out that Drenna was in danger, he, Jinn and Kenobi went to rescue her. Finally, she fell in love with Taroon.
+
+## Appearances
+
+- *[[Jedi Apprentice - The Shattered Peace|Jedi Apprentice: The Shattered Peace]]* (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Reader's Companion]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Drenna)

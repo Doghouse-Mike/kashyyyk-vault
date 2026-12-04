@@ -1,0 +1,40 @@
+---
+title: "Greb Arquin"
+source: "https://starwars.fandom.com/wiki/Greb_Arquin"
+revision: 15768958
+archived: 2026-12-02
+categories:
+  - "[[Category - Exchange members]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Mandalorians]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Greb Arquin
+> ![Greb Arquin|250](https://static.wikia.nocookie.net/starwars/images/3/3b/Greb_Arquin.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[3643 BBY]],[^Date-1] [[Tatooine - Legends\|Tatooine]][^Encounter-2] |
+> | **Descriptive information** | |
+> | Species | [[Humanoid - Legends\|Humanoid]][^Encounter-2] |
+> | Gender | [[Gender - Legends\|Male]][^Encounter-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Exchange]][^Encounter-2] |
+
+**Greb Arquin** was a [[Humanoid - Legends|Human]] [[Gender - Legends|male]] [[Mandalorian - Legends|Mandalorian]] Commander for the [[Exchange]] who was active on [[Tatooine - Legends|Tatooine]]. He was killed, alongside other Exchange bosses and Mandalorian leaders, by the [[Alliance Commander]] in his [[Mandalorian outpost (Jundland Wastes)|outpost]] in the [[Jundland Wastes - Legends|Jundland Wastes]].[^Encounter-2]
+
+## Appearances
+
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (First appearance)
+
+## Notes and references
+
+[^Date-1]: Per Forum:CT:Dating future SWTOR story and Dynamic Encounters, Wookieepedia treats Dynamic Encounters on the various planets in *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* as occurring in the in-universe year that the respective planet's main events take place in, unless details of the encounter conflict with that date. Therefore, the events of Dynamic Encounter: "Mandalorian Menace", which takes place on Tatooine, take place in [[3643 BBY]], per the reasoning here.
+[^Encounter-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Dynamic Encounter: "Mandalorian Menace" on [[Tatooine - Legends|Tatooine]]

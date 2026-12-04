@@ -1,0 +1,51 @@
+---
+title: "Model 3-NIi"
+source: "https://starwars.fandom.com/wiki/Model_3-NIi"
+revision: 14129993
+archived: 2026-12-02
+categories:
+  - "[[Category - B1-series battle droids]]"
+  - "[[Category - Droids of the Galactic Empire]]"
+  - "[[Category - Legends articles]]"
+affiliation:
+  - "[[Galactic Empire - Legends]]"
+  - "[[Treun Lorn]]"
+model:
+  - "[[B1-series battle droid - Legends]]"
+continuity: "Legends"
+kind: "Droids"
+tags:
+  - fandom/starwars
+---
+> [!infobox|droid] Model 3-NIi
+> ![Model 3-NIi|250](https://static.wikia.nocookie.net/starwars/images/6/68/Model_3-NIi.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Creator | [[Treun Lorn]] |
+> | Model | [[B1-series battle droid - Legends\|B1-series battle droid]] |
+> | **Technical specifications** | |
+> | Gender | [[Gender - Legends\|Masculine programming]] |
+> | **Chronological and political information** | |
+> | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Treun Lorn]] |
+
+**Model 3-NIi** was a [[B1-series battle droid - Legends|B1-series battle droid]] created by and in the service of the [[Scientist - Legends|scientist]] [[Treun Lorn]].
+
+## History
+
+In [[1 ABY - Legends|1 ABY]], a [[Spacer - Legends|spacer]] exploring the deepest depths of the [[Myyydril Caverns - Legends|Myyydril Caverns]] found Model 3-NIi guarding a gate. After speaking to the droid, the droid informed them that Treun Lorn was behind the gate, and would allow the spacer to pass if they brought them a radiated [[Nak'tra crystal|Nak'tra Crystal]] from within the cavern. The spacer searched for and located the crystal. Bringing it back to the [[Droid - Legends|droid]] and presenting it to them, the battle droid allowed the spacer to pass, but suspiciously did not take the crystal.
+
+Upon entering the cavern behind the gate, the spacer met the quite insane Treun Lorn, who immediately took the crystal from the spacer and used it to activate the machinery in the cavern, which in turn powered up Lorn's "master", the [[N-K Necrosis]]. As Lorn escaped the lab, the Necrosis and his two [[NK-3]] guards immediately attacked the spacer. What followed was a long, hard fought battle, but eventually the spacer was triumphant over the Necrosis. Searching the droid, the spacer took from his corpse his [[Double-bladed lightsaber - Legends|double-bladed lightsaber]], among other things, and escaped the lab through a back way series of caves that were infested with Lorn's previous droid experiments.
+
+## Behind the scenes
+
+Model 3-NIi is a non-playable character in the *Star Wars Galaxies: An Empire Divided* expansion pack, [[Star Wars Galaxies - Rage of the Wookiees|*Rage of the Wookiees*]]. He acts as a "gatekeeper" of sorts for the N-K Necrosis encounter. After the player has killed the Necrosis for the first time, they may return to Model 3-NIi to be allowed entry again to fight the Necrosis, it hopes of getting more of the desired loot that he drops.
+
+## Appearances
+
+- *[[Star Wars Galaxies - Rage of the Wookiees|Star Wars Galaxies: Rage of the Wookiees]]* (First appearance)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Modell_3-NIi%23legends)

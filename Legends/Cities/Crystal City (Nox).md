@@ -1,0 +1,31 @@
+---
+title: "Crystal City (Nox)"
+source: "https://starwars.fandom.com/wiki/Crystal_City_(Nox)"
+revision: 15122505
+archived: 2026-12-02
+categories:
+  - "[[Category - Cities]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Nox locations]]"
+continuity: "Legends"
+kind: "Cities"
+tags:
+  - fandom/starwars
+---
+> [!infobox|city] Crystal City
+> | | |
+> |---|---|
+> | **Location information** | |
+> | Celestial body | [[Nox (planet)\|Nox]][^Into-the-Void-1] |
+
+The [[City - Legends|urban center]] of **Crystal City** was [[Domed city - Legends|enclosed in a dome]] and located on the [[Planet - Legends|planet]] [[Nox (planet)|Nox]] during the height of the [[Je'daii Order]] in the [[Tython system - Legends|Tython system]]. It was situated eight hundred [[Kilometer - Legends|kilometers]] to the south of [[Greenwood Station]].[^Into-the-Void-1]
+
+Circa [[25,797 BBY]], a family associated with the [[Shikaakwa|Shikaakwan]] [[Volke House]] used information provided by the crime lord [[Maxhagan]] to create a production base in the city. When the family refused to pay Maxhagan for his investment, he helped to fund a feud in Crystal City that ended after three thousand individuals were killed. With all of the Volke associates on Nox dead, Maxhagan viewed the debt as paid.[^Into-the-Void-1]
+
+## Appearances
+
+- *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]* (and [[Dawn of the Jedi - Into the Void (audiobook)|audiobook]]) (First appearance)
+
+## Notes and references
+
+[^Into-the-Void-1]: *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]*

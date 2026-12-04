@@ -1,0 +1,20 @@
+---
+title: "Sonic generator droid"
+source: "https://starwars.fandom.com/wiki/Sonic_generator_droid"
+revision: 14424871
+archived: 2026-12-03
+categories:
+  - "[[Category - Class four droid models]]"
+  - "[[Category - Corellian Security Force]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Sonic technology]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+A **sonic generator droid** was a [[Droid - Legends|droid]] employed by [[Corellian Security Force|CorSec]] against [[Jedi - Legends|Jedi]]. It was part of preparations against a [[Galactic Federation of Free Alliances|Galactic Alliance]] attack on [[Centerpoint Station]]. They resembled [[Astromech droid - Legends|astromech droids]], but with a sonic generator instead of a head. They could bring down Jedi alive with a sonic attack. Nearby [[Corellian - Legends|Corellians]] used sound cancellers to prevent collateral damage.
+
+## Appearances
+
+- *[[Legacy of the Force - Betrayal|Legacy of the Force: Betrayal]]*

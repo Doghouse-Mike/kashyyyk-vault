@@ -1,0 +1,38 @@
+---
+title: "Shorty (droid)"
+source: "https://starwars.fandom.com/wiki/Shorty_(droid)"
+revision: 14991131
+archived: 2026-12-03
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Astromech droids]]"
+  - "[[Category - Legends articles]]"
+class:
+  - "Astromech droid"
+affiliation:
+  - "[[Alliance to Restore the Republic - Legends]]"
+manufacturer:
+  - "[[Industrial Automaton - Legends]]"
+continuity: "Legends"
+kind: "Droids"
+tags:
+  - fandom/starwars
+---
+> [!infobox|droid] "Shorty"
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Industrial Automaton - Legends\|Industrial Automaton]] |
+> | Class | [[Astromech droid - Legends\|Astromech droid]] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
+
+**Shorty** was a nickname given to a [[Astromech droid - Legends|astromech]] droid on [[Cloud City - Legends|Cloud City]] during the height of the [[Galactic Civil War - Legends|Galactic Civil War]]. He was secretly a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] agent. The unit helped refugees on Cloud City to reach Rebel safeworlds.
+
+## Behind the scenes
+
+Shorty was also the name given to the character Short Round in the Lucas/Spielberg film Indiana Jones and the Temple of Doom, who was in turn named after the film's producers William Hycuk and Gloria Katz's dog Short Round.
+
+## Appearances
+
+- [[The Fall of Cloud City]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100126071240/http://www.wizards.com/default.asp?x=starwars/article/sw20010913a)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010913a) is defunct) (First mentioned)

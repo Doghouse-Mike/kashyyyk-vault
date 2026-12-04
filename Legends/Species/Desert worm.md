@@ -1,0 +1,19 @@
+---
+title: "Desert worm"
+source: "https://starwars.fandom.com/wiki/Desert_worm"
+revision: 14331087
+archived: 2026-12-02
+categories:
+  - "[[Category - Creatures of Tatooine]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Reptiles]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+The **desert worm** was a [[Reptile - Legends|reptile]] native to the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]]. Fierce [[Snake - Legends|snake]]-like creatures with yellow-brown scales, desert worms burrowed through the sands of the [[Dune Sea - Legends|Dune Sea]] and could travel under the surface for several [[Kilometer - Legends|kilometers]] at a time. They could grow up to ten [[Meter - Legends|meters]] tall, and grew to a length between twenty and fifty meters. Desert worms were seldom seen creatures, but the residents of Tatooine feared them nonetheless. Their main prey was desert wildlife which they ambushed by burrowing under the surface and attacking from below.
+
+## Sources
+
+- [[Galaxy Guide 1 - A New Hope (Second Edition)|*Galaxy Guide 1: A New Hope*, Second Edition]]

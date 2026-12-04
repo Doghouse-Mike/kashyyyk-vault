@@ -1,0 +1,84 @@
+---
+title: "Dafi (bounty hunter)"
+source: "https://starwars.fandom.com/wiki/Dafi_(bounty_hunter)"
+revision: 15798141
+archived: 2026-12-02
+categories:
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - H'nemthe]]"
+  - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+skin_color:
+  - "Orange"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Dafi
+> ![DAFI 1|250](https://static.wikia.nocookie.net/starwars/images/2/2d/DAFI_1.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[0 ABY - Legends\|0 ABY]], [[Nar Shaddaa - Legends\|Nar Shaddaa]][^tnms-1] |
+> | **Descriptive information** | |
+> | Species | [[H'nemthe (species) - Legends\|H'nemthe]][^tnms-1] |
+> | Gender | [[Gender - Legends\|Male]][^tnms-1] |
+> | Pronouns | He/him[^tnms-1] |
+> | Eye color | [[Color - Legends\|Yellow]][^marvel16-2] |
+> | Skin color | Orange[^marvel16-2] |
+
+> "*Now I can hurt him, right, Fud?*"
+>
+> ―Dafi
+>
+
+**Dafi** was a [[H'nemthe (species) - Legends|H'nemthe]] [[Bounty hunter - Legends|bounty hunter]] who was active during the [[Galactic Civil War - Legends|Galactic Civil War]]. A longtime rival of the [[Lepi - Legends|Lepi]] [[Smuggler - Legends|smuggler]] [[Jaxxon - Legends|Jaxxon]], Dafi developed a lifelong grudge against the Lepi after a botched run that cost Dafi two [[Limb - Legends|fingers]] and his [[Starship - Legends|starship]]. In [[0 ABY - Legends|0 ABY]], Dafi helped an associate named [[Remel Fud]] hunt down Jaxxon on [[Nar Shaddaa - Legends|Nar Shaddaa]] and [[Torture - Legends|tortured]] his sworn enemy, but was [[Blaster - Legends|shot]] and [[Death - Legends|killed]] by Jaxxon's partner, [[Amaiza Foxtrain - Legends|Amaiza Foxtrain]].
+
+## Biography
+
+> "*Name the planet, rabbit. Our leader, Captain Valance, is waiting... and there's unimaginable bounty at stake!"\
+> "Blow it out yer retros!"\
+> "Again, Dafi.*"
+>
+> ―Remel Fud and Dafi torture Jaxxon for information
+>
+
+A [[H'nemthe (species) - Legends|H'nemthe]] [[Gender - Legends|male]], Dafi worked as a [[Bounty hunter - Legends|bounty hunter]] on the [[Outer Rim Territories - Legends|Outer Rim]] during the era of the [[Galactic Civil War - Legends|Galactic Civil War]]. Dafi's base of operations at one point included the [[Corus system - Legends|Corus system]], where he met [[Jaxxon - Legends|Jaxxon]], a rough-and-tumble [[Lepi - Legends|Lepi]] who at the [[Time - Legends|time]] was running with a [[Mercenary - Legends|mercenary]] crew known as the [[Boys of Corus]]. Dafi and Jaxxon developed a rivalry, one that intensified after a botched run in the [[Corporate Sector - Legends|Corporate Sector]]. The fiasco cost Dafi not only his [[Starship - Legends|ship]], but a [[Limb - Legends|finger]] from both of his hands—Dafi blamed Jaxxon for the run's failure, subsequently counting the Lepi as one of his most bitter enemies.[^tnms-1]
+
+![Dafi is shot and killed by Amaiza Foxtrain.|175](https://static.wikia.nocookie.net/starwars/images/e/e4/DafiDeath.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Dafi is shot and killed by Amaiza Foxtrain.
+
+Dafi is shot and killed by Amaiza Foxtrain.
+
+In [[0 ABY - Legends|0 ABY]], Dafi finally got the chance to settle the score. An old acquaintance, [[Remel Fud]], had found himself in the employ of a hunter named [[Beilert Valance - Legends|Beilert Valance]], a vicious former [[Galactic Empire - Legends|Imperial]] [[Stormtrooper - Legends|stormtrooper]] officer who had been rebuilt as a [[Cyborg - Legends|cyborg]] after suffering crippling combat injuries. Valance was on the trail of a pair of high-profile Imperial [[Bounty - Legends|bounties]]—[[Alliance to Restore the Republic - Legends|Rebel]] heroes [[Han Solo - Legends|Han Solo]] and [[Luke Skywalker - Legends|Luke Skywalker]]—and believing the path to his targets led through Jaxxon, had dispatched Fud to track the Lepi down. Fud offered Dafi the opportunity to join him in the hunt for Jaxxon, and the H'nemthe jumped at the chance, even bringing some of his own muscle along for the ride.[^tnms-1]
+
+Dafi and Fud tracked Jaxxon down on the "[[Smuggler - Legends|Smuggler's]] [[Moon - Legends|Moon]]" of [[Nar Shaddaa - Legends|Nar Shaddaa]],[^tnms-1] cornering the Lepi in an alleyway and shocking him into unconsciousness with an [[Electroshock net|electroshock net]]. The hunters hog-tied Jaxxon and attempted to question him as to the whereabouts of Solo and Skywalker, and Dafi delighted in [[Torture - Legends|torturing]] his old rival with an "[[The Agony Inducer|Agony Inducer]],"[^marvel16-2] a device of Fud's own design.[^tnms-1] However, the Lepi refused to budge, and before Dafi and Fud managed to extract the Rebels' location, Jaxxon's partner, [[Amaiza Foxtrain - Legends|Amaiza Foxtrain]], arrived and [[Blaster - Legends|gunned]] both hunters down.[^marvel16-2] Although Fud ultimately managed to survive thanks to his tough, rubbery skin, Dafi [[Death - Legends|died]] from his wound.[^tnms-1]
+
+## Personality and traits
+
+An [[Color - Legends|orange]]-skinned, yellow-[[Eye - Legends|eyed]] H'nemthe,[^marvel16-2] Dafi was the type to hold a grudge—specifically, against the Lepi [[Spacer - Legends|spacer]] Jaxxon, whom he blamed for the loss of not only his starship, but two of his fingers.[^tnms-1] Jaxxon's capture at the hands of Dafi and Fud allowed the H'nemthe to show off a sadistic side, as he took great joy in torturing his longtime rival.[^marvel16-2]
+
+## Behind the scenes
+
+Dafi first appeared in [[Star Wars (1977) 16|*Star Wars* (1977) 16]], written by [[Archie Goodwin]] and released in [[1978]].[^marvel16-2] Appearing as a nemesis of the [[Rabbit|rabbit]]-like Jaxxon, "Dafi" was named as an homage to [Daffy Duck](https://en.wikipedia.org/wiki/Daffy_Duck), a [Looney Tunes](https://en.wikipedia.org/wiki/Looney_Tunes) character who was a rival of [Bugs Bunny](https://en.wikipedia.org/wiki/Bugs_Bunny).[^Gamer-Endnotes-3] Much of Dafi's backstory, including his [[Species - Legends|species]], was given 35 years later in *[[The Not-So Magnificent Seven]]*, a [[StarWars.com]] blog post written by [[Greg Mitchell]].[^tnms-1] During his appearance in the [[Star Wars (1977)|Marvel *Star Wars*]] series, Dafi was illustrated by [[Walt Simonson]].[^marvel16-2]
+
+## Appearances
+
+- [[Star Wars (1977) 16|*Star Wars* (1977) 16]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld|Star Wars: A Long Time Ago... Volume 1: Doomworld]]*) (First appearance)
+
+## Sources
+
+- [[The Hunt Within - Valance's Tale - Part 2|The Hunt Within: Valance's Tale: Part 2]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100313054036/http://www.wizards.com/default.asp?x=swminis/article/huntwithin2)) ([original site](http://www.wizards.com/default.asp?x=swminis/article/huntwithin2) is defunct)
+- [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete)
+- [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
+
+## Notes and references
+
+[^tnms-1]: [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete)
+[^marvel16-2]: [[Star Wars (1977) 16|*Star Wars* (1977) 16]]
+[^Gamer-Endnotes-3]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Tales of the Big Green Bunny: Behind the Scenes of Gamer #4 — The Coachella Valley, and the Giant Carrot Festival](https://web.archive.org/web/20090107202956/https://blogs.starwars.com/pablog/60) — [[Pablo Hidalgo]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/pablog/60) is defunct)

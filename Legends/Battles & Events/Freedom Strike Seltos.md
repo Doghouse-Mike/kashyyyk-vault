@@ -1,0 +1,20 @@
+---
+title: "Freedom Strike Seltos"
+source: "https://starwars.fandom.com/wiki/Freedom_Strike_Seltos"
+revision: 15477929
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles in the Mulgard sector]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Missions of the Galactic Civil War]]"
+  - "[[Category - Rescue missions]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+**Freedom Strike Seltos** was the codename for a [[New Republic - Legends|New Republic]] operation on the [[Planet - Legends|planet]] [[Seltos]] during the early [[Standard year - Legends|years]] of the government's formation. A group of operatives were sent to the planet to investigate whether or not the Seltos [[Magister of Trade]], [[Sinya Deboora]], was an [[Galactic Empire - Legends|Imperial]] [[Spy - Legends|spy]]. During the operation, the operatives discovered a secret Imperial base to the west of [[Sommin City]], discouraged an Imperial strike on the planet, and rescued six New Republic [[Diplomat - Legends|diplomats]] from pro-Imperial [[Terrorist - Legends|terrorists]].
+
+## Appearances
+
+- "[[Freedom Strike Seltos (adventure)|Freedom Strike Seltos]]" — *[[Twin Stars of Kira (sourcebook)|Twin Stars of Kira]]*

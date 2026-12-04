@@ -1,0 +1,28 @@
+---
+title: "Rover (skiff)"
+source: "https://starwars.fandom.com/wiki/Rover_(skiff)"
+revision: 14106260
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Skiffs]]"
+  - "[[Category - Starships of the Galactic Alliance]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Shuttles & small craft"
+tags:
+  - fandom/starwars
+---
+The ***Rover*** was a [[Skiff - Legends|skiff]] assigned to the [[Anakin Solo (starship)|*Anakin Solo*]]. It was led by [[Jedi - Legends|Jedi]] apprentice [[Ben Skywalker]] to [[Terephon]] in order to find out what became of [[Jaina Solo Fel|Jaina Solo]] and [[Zekk]]. The ship was destroyed when it tried to warn the [[Queen Mother]] of the deception of [[Galney (Ducha of Terephon)|Ducha Galney]]. The crew consisted of Ben Skywalker, [[Chief Petty Officer - Legends|Chief Petty Officer]] [[Tanogo]], [[Junior Lieutenant - Legends|Junior Lieutenant]] [[Beta Ioli]] and gunner [[Gim Sorzo]]; Sorzo and Skywalker went EV with Jaina and Zekk before the *Rover* was destroyed.
+
+## Appearances
+
+- *[[Legacy of the Force - Tempest|Legacy of the Force: Tempest]]* (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Vagabund)

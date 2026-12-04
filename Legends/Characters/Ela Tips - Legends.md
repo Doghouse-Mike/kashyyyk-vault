@@ -1,0 +1,41 @@
+---
+title: "Ela Tips/Legends"
+aliases:
+  - "Ela Tips/Legends"
+source: "https://starwars.fandom.com/wiki/Ela_Tips/Legends"
+revision: 15836227
+archived: 2026-12-02
+categories:
+  - "[[Category - Coruscanti]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+counterpart: "[[Ela Tips]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Ela Tips|Canon]]
+
+**Ela Tips** was a reactor tender. When off-duty, Tips, still clad in their lead-impregnated protective gear, would go to the [[Outlander Club - Legends|Outlander Club]],[^FF96-1] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-3] [[Coruscant - Legends|Coruscant]].[^CSWE-2]
+
+## Behind the scenes
+
+Ela Tips was introduced in the [[The Official Star Wars Fact File 96|ninety-sixth]] issue of *[[The Official Star Wars Fact File]]*,[^FF96-1] authored by [[Iain Lowson]][^FF-Author-4] and published around [[October 29]], [[2003]].[^Date-5]
+
+## Sources
+
+- [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (First mentioned)
+
+## Notes and references
+
+[^FF96-1]: [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons
+[^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
+[^Complete-Locations-3]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+[^FF-Author-4]: [Iain Lowson](https://www.linkedin.com/in/iainlowson) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) (screenshot)
+[^Date-5]: The [[The Official Star Wars Fact File 2|second issue]] of the [[De Agostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] was published around [[October 29]], [[2003]].
+
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Ela_Tips)

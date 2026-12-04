@@ -1,0 +1,31 @@
+---
+title: "Elder (Melodie)"
+source: "https://starwars.fandom.com/wiki/Elder_(Melodie)"
+revision: 14984679
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Melodies]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+![A young Melodie and an Elder|200](https://static.wikia.nocookie.net/starwars/images/c/cf/Melodie-EGTP.png/revision/latest/scale-to-width-down/800)
+
+A young Melodie and an Elder
+
+The **Elders** were the adults of [[Melodie]] society on the moon of [[Yavin 8 - Legends|Yavin 8]]. They were formerly [[Changeling (Melodie)|Changelings]] who had undergone the [[Changing Ceremony]]. They resembled mermaids with tails and gills and lived entirely underwater in pools that ran throughout the mountains of Yavin 8, which were home to the species.
+
+Elders were able to surface for limited amounts of time, which they use to communicate with their young or to lay eggs which required the Elder to drag him or herself up by their arms. However, this did not apply to the oldest Melodies whom were not able to surface at all.
+
+Notable Elders included [[Gyle]], [[Esla]], [[Aragon]] and [[Lyric]].
+
+## Appearances
+
+- *[[Junior Jedi Knights - Lyric's World|Junior Jedi Knights: Lyric's World]]* (First appearance)
+
+## Sources
+
+- *[[Alien Encounters]]*
+- *[[The Essential Guide to Planets and Moons]]*
+- [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]

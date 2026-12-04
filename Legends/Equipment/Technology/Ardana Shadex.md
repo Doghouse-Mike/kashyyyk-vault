@@ -1,0 +1,43 @@
+---
+title: "Ardana Shadex"
+source: "https://starwars.fandom.com/wiki/Ardana_Shadex"
+revision: 14193303
+archived: 2026-12-02
+categories:
+  - "[[Category - Exotic technology]]"
+  - "[[Category - Legends articles]]"
+owners:
+  - "[[Yojan]]"
+purpose:
+  - "To wage wars on Simocadia"
+size: "Giant"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+> [!infobox|device] Ardana Shadex
+> ![Ardana Shadex|250](https://static.wikia.nocookie.net/starwars/images/8/8d/Ardana_Shadex.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Creators | Unidentified ancient species on Simocadia |
+> | Date destroyed | c. [[21 BBY - Legends\|21 BBY]] |
+> | Owners | • Unidentified ancient species on Simocadia<br>• [[Yojan]] |
+> | Locations | [[Simocadia]] |
+> | **Physical and technical specifications** | |
+> | Size | Giant |
+> | Material(s) | Stone |
+> | **Usage and history** | |
+> | Purpose | To wage wars on [[Simocadia]] |
+
+The **Ardana Shadex** were immense stone giants crafted by an ancient mysterious species of the [[Inner Rim - Legends|Inner Rim]] [[Planet - Legends|planet]] [[Simocadia]]. Being technologically advanced, the species crafted stone giants and used their superior bulk to wage wars across the planet's surface. At some point, the species suddenly and mysteriously vanished, and the Ardana Shadex went underground and remained there ever since. The [[Mosciive]] species later rose to prominence on Simocadia, and their scholars grew obsessed with finding the ancient colossi.
+
+During the [[Clone Wars - Legends|Clone Wars]] one Ardana Shadex was found and excavated by the [[Prince - Legends|Prince]] [[Yojan]], who planned to activate it and use it to destroy the [[Agrocite - Legends|agrocite]] mines which made Simocadia a point of interest for both the [[Galactic Republic - Legends|Republic]] and the [[Confederacy of Independent Systems - Legends|Separatists]]. Using the [[Glass key|glass key]], the Prince activated the giant. However, the [[Jedi Master - Legends|Jedi Master]] [[Mace Windu - Legends|Mace Windu]] attempted to stop him and damaged the key, which made the giant uncontrollable. The two decided to work together to disable the enormous machine: the Jedi went to retrieve the key, while the Prince went inside the Ardana Shadex through its mouth and hit the dead switch. The resulting explosions destroyed the giant, killing the prince who was still inside it.
+
+After the [[Battle of Simocadia]], the Republic took possession of the Ardana Shadex to study the ancient technology. This angered the Mosciive, who resented the Republic for the battle's devastation and accused them of stealing a piece of Simocadia's history.
+
+## Appearances
+
+- *[[The Clone Wars - The Colossus of Destiny|The Clone Wars: The Colossus of Destiny]]* (First appearance)

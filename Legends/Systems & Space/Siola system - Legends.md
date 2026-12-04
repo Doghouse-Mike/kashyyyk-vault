@@ -1,0 +1,52 @@
+---
+title: "Siola system/Legends"
+aliases:
+  - "Siola system/Legends"
+source: "https://starwars.fandom.com/wiki/Siola_system/Legends"
+revision: 15073200
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square K-12]]"
+  - "[[Category - Star systems in the Core Worlds]]"
+counterpart: "[[Siola system]]"
+region:
+  - "[[Core Worlds - Legends]]"
+grid_square: "K-12"
+native_species:
+  - "Siolan"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Siola system|Canon]]
+
+> [!infobox|astro] Siola system
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | [[Core Worlds - Legends\|Core Worlds]][^EAOC-1] |
+> | Grid square | K-12[^EAOC-1] |
+> | **Societal information** | |
+> | Native species | [[Siolan]][^ImperialCommando-2][^Planetnamia-3] |
+
+The **Siola system** was a [[Core Worlds - Legends|Core Worlds]] [[Star system - Legends|star system]][^EAOC-1] that was home to the [[Sentience - Legends|sentient]] [[Siolan]] [[Species - Legends|species]].[^ImperialCommando-2][^Planetnamia-3]
+
+## Behind the scenes
+
+The Siola system was established in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, which placed the system in grid square K-12.[^EAOC-1]
+
+## Sources
+
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^ImperialCommando-2]: *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
+[^Planetnamia-3]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/27848315) (post by [[Jason Fry|jasonfry]]) on the [[Jedi Council Forums]]' Literature board ([[December 11]], [[2007]]): "I wouldn't get your hopes up re alien homeworlds, beyond simple stuff like the Planetnamian species getting a Planetnamia on the map or things Dan and I can account for with a relatively quick reference." ([backup link](https://web.archive.org/web/20221130102118/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-43#post-27848315)) (screenshot) [[Jason Fry]], co-author of *[[The Essential Atlas]]*, stated his intention to create [[Homeworld - Legends|homeworlds]] for numerous [[Species - Legends|species]] based on context implied from their names. This article treats the Siola [[Star system - Legends|system]] as the location of one such homeworld with regard to the [[Siolan]] species.
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Siola-System)

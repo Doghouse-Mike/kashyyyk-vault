@@ -1,0 +1,89 @@
+---
+title: "S'yito"
+aliases:
+  - "Subaltern S'yito"
+source: "https://starwars.fandom.com/wiki/S'yito"
+revision: 15733658
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Yuuzhan Vong officers]]"
+homeworld:
+  - "[[Koros-Strohna]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] S'yito
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Koros-Strohna]][^Unifying-Force-1] |
+> | **Descriptive information** | |
+> | Species | [[Yuuzhan Vong]][^Unifying-Force-1] |
+> | Gender | [[Gender - Legends\|Male]][^Unifying-Force-1] |
+> | Hair color | [[Color - Legends\|Black]][^Unifying-Force-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • Yuuzhan Vong[^Unifying-Force-1]<br>• [[Warrior caste]][^Unifying-Force-1] |
+
+> "*Obedience leads to freedom…disobedience, to disgrace.*"
+>
+> ―S'yito
+>
+
+**S'yito** was a [[Yuuzhan Vong]] [[Gender - Legends|male]] and a member of the [[Warrior caste|warrior caste]]. During his [[Species - Legends|species]]' [[Yuuzhan Vong War|invasion]] of [[The galaxy - Legends|the galaxy]], S'yito was assigned to the [[Prison - Legends|prison]] [[Planet - Legends|planet]] [[Selvaris]], holding the rank of [[Subaltern|subaltern]]. Although a subordinate of the penal colony's chief officer, [[Malik Carr]], S'yito nevertheless oversaw much of camp's affairs, devoted as he was to his position. He took time to attempt to understand the prisoners under his care, and learnt to speak fluent [[Galactic Basic Standard - Legends|Basic]].
+
+As well-versed as he was in their language, S'yito was often derided and fooled by the prisoners, most notably when [[Galactic Federation of Free Alliances|Galactic Alliance]] veterans [[Pash Cracken - Legends|Pash Cracken]] and [[Judder Page - Legends|Judder Page]] joined the body of captives and organized a successful prison breakout. S'yito's guards pursued the four captives who managed to escape the Selvaris camp, but failed to prevent one, a [[Jenet - Legends|Jenet]], from vanishing off-world with vital data. Commander Carr had S'yito's warriors punished for their failure, although the Subaltern himself was spared execution. On the commander's orders S'yito took a group of warriors to execute those in the surrounding villages, who were thought to have aided the escapees.
+
+## Biography
+
+### Life on Selvaris
+
+> "*Put an end to your game—and your singing…or we'll remove the parts of you that are responsible for it.*"
+>
+> ―S'yito, to Judder Page
+>
+
+The [[Yuuzhan Vong]] [[Gender - Legends|male]] S'yito served in the [[Warrior caste]]. During the [[Yuuzhan Vong War]], a conflict that affected the entire [[The galaxy - Legends|galaxy]], S'yito went to [[Selvaris]], located in the [[Tantara system - Legends|Tantara system]] in the [[Inner Rim - Legends|Inner Rim]], with the disgraced former [[Commander - Legends|commander]], [[Malik Carr]]. Carr had been demoted and dispatched to Selvaris, an isolated backwater, following the [[Battle of Fondor|disaster]] sustained by his forces at [[Fondor - Legends|Fondor]]. Although the former officer was in overall command of the prison, it was S'yito who oversaw the internal regulation of affairs in the penal colony, which had been set up to house prisoners for their eventual use as sacrifices in grand ceremonies. The Subaltern entertained the notion that the captives being collected at the camp—including several notable enemies following the failure of the [[Galactic Federation of Free Alliances]]'s [[Second Battle of Bilbringi|Operation Trinity]]—should have been executed. S'yito believed that the fact that a full complement of warriors were required to guard a world such as Selvaris was proof that the invasion was floundering. Still, S'yito maintained a keen interest in his enemy. He learned [[Galactic Basic Standard - Legends|Galactic Basic]] fluently, mastering the language of the infidels almost as well as Malik Carr himself. He became well acquainted with the customs and routines of the prisoners, guarding the captives as they worked, often drawn into debates with them. On one occasion, as the prisoners grudgingly threw their dead into a [[Maw luur|maw luur]], S'yito expressed his disbelief at the idea that the captives still did not understand that the Yuuzhan Vong worshiped pain and death on behalf of their [[Yun'o|gods]]. Daubed head to toe in [[Blood - Legends|blood]], as was the custom of many Yuuzhan Vong, S'yito made a point of demonstrating the intractable situation of the infidels by snatching from the air a small native insect, and crushing it against his chest.[^Unifying-Force-1]
+
+### The escape attempt
+
+> "*Since when do you engage in games of chance at nourishment hour?*"\
+> "*We're wagering for second helpings.*"\
+> "*You trifle with me, human.*"\
+> "*It's my job, S'yito.*"
+>
+> ―S'yito and Judder Page
+>
+
+S'yito believed that the complaints put forward by the prisoners on Selvaris—that they could not stomach Yuuzhan Vong food—were false; a means by which he could be antagonized. Commander Malik Carr, however, had ordered that food be brought in from the surrounding settlements, and it was in this way, weeks before the [[Coruscant - Legends|reshaped galactic capital]] was [[Battle of Yuuzhan'tar|liberated]] from S'yito's people, that the prisoners under his charge received the impetus to stage a break-out. On one hot day, a [[Ryn one-one-five|Ryn]] came from one of the settlements bearing food; S'yito and his lieutenants searched the supplies, but did not find anything amiss; the [[Ryn - Legends|Ryn]] in fact disarmed the Subaltern's suspicions slightly by speaking of his faith in [[Yun-Yuuzhan]], and referring to S'yito as "Fearsome One", an honorific reserved for commanders. S'yito allowed the Ryn to enter, unaware that the food-bearer was carrying vital information in a [[Holowafer|holowafer]], and was a member of his species' [[Ryn Network|intelligence network]]. During the captives' lunch hour, S'yito was on patrol while [[Judder Page - Legends|Judder Page]], [[Pash Cracken - Legends|Pash Cracken]], [[Thorsh]] and several other captives found the Holowafer in their food and had four of the prisoners commit the binary code inside the wafer to memory. However, S'yito was alerted that something may have been amiss by the fact that a [[Sabacc - Legends|sabacc]] game, staged as cover for Cracken and Page while they examined the holowafer, was taking place during the midday meal hour. With his guards, S'yito burst into the eating shelter, demanding answers. Page merely mocked the Subaltern until S'yito left, unsuccessful in determining the cause of the unusual behavior.[^Unifying-Force-1]
+
+Hours before sunrise, the prisoners staged their break-out. Three [[Bith - Legends|Bith]] and the [[Jenet - Legends|Jenet]] Thorsh left through a secret tunnel and escaped on [[Swoop - Legends|swoops]] hidden by the same Ryn months earlier, with the vital data for the Alliance command memorized. The prison camp's guards soon began the chase, some flying in [[Yorik-et|coralskippers]], some on [[Tsik vai]], others on foot with [[Bissop|bissop]] hounds to track the prisoners. Only one prisoner, Thorsh, eventually made it to freedom. The surviving Bith was brought back to the camp, where Malik Carr awaited with a furious S'yito, along with the guards and the prisoners. Page, Cracken and the others were forced to assemble in the midday [[Star - Legends|sun]], and watched as S'yito dragged the Bith out before them and dumped the wounded [[Alien - Legends|alien]] in the sand. Before the Bith could be punished, Commander Carr ordered that, as punishment for their failure, six of S'yito's warriors should execute the other half-dozen present; the slain were randomly chosen, though S'yito, other than giving the order, was uninvolved. The Subaltern watched as Carr interrogated and choked the Bith to [[Death - Legends|death]] with a [[Tkun|tkun]]. Carr ordered S'yito and his men to escort the prisoners to an immolation pit which had been dug outside the prison walls; there, Carr ushered the captives into its stifling depths. S'yito was then told to take a complement of his guards and slaughter everyone in the surrounding villages for their complicity in the break-out.[^Unifying-Force-1]
+
+## Personality and traits
+
+> "*That guy has absolutely no sense of humor.*"
+>
+> ―A [[Coruscanti - Legends|Coruscanti]] prisoner
+>
+
+S'yito was shrewd and able, but failed to appreciate the spirit and courage of his prisoners, or ultimately understand them. He believed strongly in the [[True Way|religion]] of his species, but held no great enthusiasm for the indoctrination and subjugation of those he considered infidels; he felt that the prisoners should have been executed, and claimed that there was no "middle way" between being a Yuuzhan Vong or being dead. S'yito held no regard for the lives of those who were not of the Yuuzhan Vong, but was also restrained, silent and understanding as Malik Carr ordered the death of several of his guards. The loyalty and devotion to his life as a warrior allowed him to act violently and without remorse, though S'yito harbored a desire to see himself [[Escalation|escalated]] beyond his position.[^Unifying-Force-1]
+
+## Behind the scenes
+
+Subaltern S'yito appears only in the opening chapters of [[James Luceno]]'s *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*, published in [[2005]]. The novel served as the final installment of [[Star Wars - The New Jedi Order|*The New Jedi Order*]] series.
+
+## Appearances
+
+- *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]* (First appearance)
+
+## Notes and references
+
+[^Unifying-Force-1]: *[[The New Jedi Order - The Unifying Force|The New Jedi Order: The Unifying Force]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/S%27yito)
+- [español](https://starwars.fandom.com/es/wiki/S%27yito)

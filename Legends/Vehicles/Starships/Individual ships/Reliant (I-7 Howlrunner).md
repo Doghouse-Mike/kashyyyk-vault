@@ -1,0 +1,63 @@
+---
+title: "Reliant (I-7 Howlrunner)"
+source: "https://starwars.fandom.com/wiki/Reliant_(I-7_Howlrunner)"
+revision: 15660572
+archived: 2026-12-02
+categories:
+  - "[[Category - I-7 Howlrunners]]"
+  - "[[Category - Legends articles]]"
+affiliation:
+  - "[[Seti Ashgad - Legends]]"
+  - "[[Dzym]]"
+model:
+  - "[[I-7 Howlrunner]]"
+manufacturer:
+  - "[[Incom Corporation - Legends]]"
+crew: "1 (pilot)"
+roles:
+  - "freighter"
+  - "Droch delivery"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] Reliant
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Incom Corporation - Legends\|Incom Corporation]] |
+> | Model | [[I-7 Howlrunner]] |
+> | **Technical specifications** | |
+> | Crew | 1 (pilot) |
+> | **Usage** | |
+> | Role(s) | • [[Freighter - Legends\|freighter]]<br>• [[Droch - Legends\|Droch]] delivery |
+> | Affiliation | • [[Seti Ashgad - Legends\|Seti Ashgad]]<br>• [[Dzym]] |
+
+The ***Reliant*** was [[Seti Ashgad - Legends|Seti Ashgad's]] heavily modified [[I-7 Howlrunner]]. It served as his personal transport and was a major part of the [[Droch - Legends|droch]] [[Dzym]]'s plans for galactic domination.
+
+## Design
+
+Although the I-7 was designed as a [[Starfighter - Legends|fighter]], the *Reliant* served as a mid-range freighter. The ship had a golden hull, with several detachable "mini-hulls" attached to it. These mini-hulls could slip through the defense screen of [[Nam Chorios - Legends|Nam Chorios]]. [[Liegeus Vorn]] played a large part in the design of the ship and the programming of its computers. Other modifications were made by the [[Newcomer|Newcomers]] loyal to Ashgad. These modifications included heavy shielding against sunlight and solar radiation, both of which proved fatal towards [[Droch - Legends|drochs]].
+
+## Function
+
+The primary function of the *Reliant* was to spread the [[Death Seed]] plague. Each of the mini-hulls was stocked with containers of drochs. These drochs were intended to spread through the [[Meridian sector - Legends|Meridian sector]] and eventually the galaxy, destroying any life they came into contact with. The *Reliant* also transported [[Tsil]] crystals off Nam Chorios for [[Loronar Corporation - Legends|Loronar Corporation]], for use in [[Centrally Controlled Independent Replicant|CCIR]] devices.
+
+## Destruction
+
+When Dzym's and Ashgad's plans were discovered by the [[New Republic - Legends|New Republic]] they fled in the *Reliant*. Before they could launch the drochs, the *Reliant* was destroyed by Loronar Corporation Needle fighters, and all aboard were killed.
+
+## Appearances
+
+- *[[Planet of Twilight]]*
+
+## Sources
+
+- *[[Star Wars Encyclopedia]]*
+- *[[The Essential Guide to Planets and Moons]]*
+- *[[The New Essential Guide to Characters]]*
+- *[[The New Essential Guide to Vehicles and Vessels]]*
+- *[[The New Essential Chronology]]*
+- *[[The Complete Star Wars Encyclopedia]]*

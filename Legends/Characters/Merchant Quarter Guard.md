@@ -1,0 +1,58 @@
+---
+title: "Merchant Quarter Guard"
+source: "https://starwars.fandom.com/wiki/Merchant_Quarter_Guard"
+revision: 14463580
+archived: 2026-12-02
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Military personnel]]"
+  - "[[Category - Onderon Royalists]]"
+  - "[[Category - Onderon military personnel]]"
+  - "[[Category - Onderonians]]"
+homeworld:
+  - "[[Onderon - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Merchant Quarter Guard
+> ![IzizGuard|250](https://static.wikia.nocookie.net/starwars/images/0/04/IzizGuard.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Onderon - Legends\|Onderon]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | Black |
+> | Eye color | Brown |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Onderon Royalist\|Onderon Royalists]] |
+
+> "*That's it, Ponlar! You've gone too far!*"
+>
+> ―Merchant Quarter Guard
+>
+
+The **Merchant Quarter Guard** was a guard on [[Onderon - Legends|Onderon]] during [[3951 BBY]]. He was an [[Officer - Legends|officer]] who patrolled the [[Merchant Quarter]] in [[Iziz - Legends|Iziz]].
+
+## Biography
+
+When [[Meetra Surik]] arrived to the Quarter, the Guard was arguing with [[Ponlar]], an individual who was protesting against [[Queen - Legends|Queen]] [[Talia (Onderon)|Talia's]] government and who was trying to instigate a riot. After a debate with Ponlar, the Guard decided he had gone too far with his protests and that he would be arrested.
+Ponlar asked Surik to join his cause, but she refused to help him. The Guard later thanked Surik for having stopped Ponlar.
+
+## Behind the scenes
+
+The Exile, as the player, can choose to support Ponlar and can kill the guard with the help of the angry crowd.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* (First appearance)
+
+## Notes and references
+
+[^Star-Wars-Knights-of-the-Old-Republic-II-The-Sith-Lords-1]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*

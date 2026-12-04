@@ -1,0 +1,21 @@
+---
+title: "Pveric'ell"
+source: "https://starwars.fandom.com/wiki/Pveric'ell"
+revision: 13945970
+archived: 2026-12-02
+categories:
+  - "[[Category - Culture of Socorro]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Pveric'ell** was the concept of doing penance for transgressing against the rules of the [[Black Bha'lir]], but whose actions were for the greater good. Members or even potential candidates could undertake pveric'ell, which consisted of hiding out until the crisis had passed. Those undertaking pveric'ell usually served under a [[Crime lord - Legends|crime lord]] of repute, one who's stature could ensure that the transgressor stayed alive. [[Drake Paulsen]] served pveric'ell under [[Jabba Desilijic Tiure - Legends|Jabba]] the [[Hutt - Legends|Hutt]] for a [[Standard year - Legends|year]] for his role in the death of [[Izzat]]. Izzat, a member of the Black Bha'lir, was responsible for the death of Paulsen's father, [[Kaine Paulsen|Kaine]].[^BSS-1]
+
+## Sources
+
+- *[[The Black Sands of Socorro]]*
+
+## Notes and references
+
+[^BSS-1]: *[[The Black Sands of Socorro]]*

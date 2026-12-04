@@ -1,0 +1,76 @@
+---
+title: "S'Shah"
+source: "https://starwars.fandom.com/wiki/S'Shah"
+revision: 14420827
+archived: 2026-12-03
+categories:
+  - "[[Category - Kings]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Planetary leaders]]"
+  - "[[Category - Serps]]"
+homeworld:
+  - "[[Serphidi - Legends]]"
+skin_color:
+  - "Red"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] S'Shah
+> ![SShah-SW1977-64|250](https://static.wikia.nocookie.net/starwars/images/9/9c/SShah-SW1977-64.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Serphidi - Legends\|Serphidi]][^marvel64-1] |
+> | Died | [[3 ABY - Legends\|3 ABY]], Serphidi[^marvel64-1] |
+> | **Descriptive information** | |
+> | Species | [[Serp]][^marvel64-1] |
+> | Gender | [[Gender - Legends\|Male]][^marvel64-1] |
+> | Skin color | Red[^marvel64-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Galactic Empire - Legends\|Galactic Empire]][^marvel64-1] |
+
+> "*The natives—Serps, such as the one pictured here—are generally sympathetic to the Rebellion. But their current monarch, King S'Shah, is a tyrant who rules with an iron hand—and definite Imperial leanings!*"
+>
+> ―[[Leia Organa Solo - Legends|Leia Organa]]
+>
+
+[[King - Legends|King]] **S'Shah** was the ruler of the [[Planet - Legends|planet]] [[Serphidi - Legends|Serphidi]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. An [[Galactic Empire - Legends|Imperial]]-aligned tyrant, S'Shah bucked [[Serp]] tradition by circumventing ancient bans upon technology, and turning their yearly jousting competitions into bloodsport. However, S'Shah lost his crown in [[3 ABY - Legends|3 ABY]], when [[Alliance to Restore the Republic - Legends|Rebel]] [[Pilot - Legends|pilot]] [[Luke Skywalker - Legends|Luke Skywalker]], acting on the behalf of rival challenger [[Elglih]], defeated S'Shah in one of these [[Doom-Joust - Legends|Doom-Jousts]].
+
+## Biography
+
+> "*Well done, hu-man! There is fire beneath your pallid flesh! I like that! And once the tournament is done, that fire shall be mine! As will be—though with perhaps a pinch of salt—that flesh!*"
+>
+> ―S'Shah, to Cinda Tarheel
+>
+
+A [[Gender - Legends|male]] member of the [[Reptile - Legends|reptilian]] [[Serp]] [[Species - Legends|species]], S'Shah reigned as [[King - Legends|King]] of the [[Planet - Legends|planet]] [[Serphidi - Legends|Serphidi]] during the era of the [[Galactic Civil War - Legends|Galactic Civil War]]. S'Shah took the throne on a world that had previously been devastated by generations of war, which had been brought to an end by the unity of all Serps under a single king, the banning of technology, and the outlet of the Serps' violent impulses into yearly jousting contests. As king, S'Shah went against tradition by reintroducing some forbidden technology and integrating into the jousts, turning them into deadly "[[Doom-Joust - Legends|Doom-Jousts]]" that were proclaimed as the only legitimate way for S'Shah to be deposed as King. And while popular sentiment among most Serps was friendly towards the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], King S'Shah—who was seen by many as a ruthless tyrant—aligned himself to the [[Galactic Empire - Legends|Galactic Empire]], prompting the Rebels to send several operatives to Serphidi in [[3 ABY - Legends|3 ABY]] to overthrow S'Shah and secure the planet's support[^marvel64-1]
+
+Their landing went poorly, with one [[Berl (Alliance)|Rebel pilot]] [[Death - Legends|killed]] and another, [[Captain - Legends|Captain]] [[Cinda Tarheel - Legends|Cinda Tarheel]], taken back to S'Shah as a [[Prison - Legends|prisoner]]. S'Shah planned on eating Tarheel after the yearly Doom-Joust, where he was challenged for the throne by an elderly Serp named [[Elglih]] Claiming injury, Elglih had his squire, [[Luke Skywalker - Legends|Luke Skywalker]]—another of the Rebel pilots who had traveled to Serphidi—stand in his place for the joust. An amused S'Shah allowed Skywalker to compete after realizing that he and Tarheel knew one another, but was defeated in single combat. S'Shah feigned surrender and attempted to attack Skywalker from behind with a [[Micro-jolt|micro-jolt]], but the Human sensed his betrayal and killed S'Shah with his [[Energy lance - Legends|energy lance]].[^marvel64-1]
+
+## Personality and traits
+
+> "*Why should I, a Serp, possibly wish to join myself to one with such pale, flimsy features? Why, I doubt you've even a single scale on your body! No, when I spoke of sating my appetite, I meant precisely that—the quenching of my exceedingly refined palate. I'm quite a gourmet, you know.*"
+>
+> ―S'Shah, to Cinda Tarheel
+>
+
+A autocratic king, S'Shah ruled Serphidi with an iron fist, using the threat of violence to keep his people in line and ensure he held onto his throne. S'Shah backed up these sentiments as a particularly skilled jouster and combatant, one quite confident in his abilities. S'Shah considered himself a gourmet with a refined palate, and enjoyed eating [[Human - Legends|Humans]] as a particular delicacy.[^marvel64-1]
+
+## Behind the scenes
+
+S'Shah appeared in [[Star Wars (1977) 64|*Star Wars* (1977) 64]], written by [[David Michelinie]] and [[Michael Fleisher]], illustrated by [[Joe Brozowski]] and released in [[1982]].[^marvel64-1]
+
+## Appearances
+
+- [[Star Wars (1977) 64|*Star Wars* (1977) 64]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 4 - Screams in the Void|Star Wars: A Long Time Ago... Volume 4: Screams in the Void]]*) (First appearance)
+
+## Notes and references
+
+[^marvel64-1]: [[Star Wars (1977) 64|*Star Wars* (1977) 64]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/S%27Shah)

@@ -1,0 +1,64 @@
+---
+title: "Garault"
+source: "https://starwars.fandom.com/wiki/Garault"
+revision: 14661564
+archived: 2026-12-02
+categories:
+  - "[[Category - Force ghosts]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Members of the Sixth Line]]"
+  - "[[Category - Pre-Ruusan Jedi Masters]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Garault
+> ![Garault|250](https://static.wikia.nocookie.net/starwars/images/c/c2/Garault.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | c. [[3636 BBY]],[^Date-1] [[Ziost - Legends\|Ziost]][^A-Presence-on-Ziost-2] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^Sixth-Line-Part-One-3] |
+> | Gender | [[Gender - Legends\|Male]][^Sixth-Line-Part-One-3] |
+> | Hair color | [[Color - Legends\|Brown]][^A-Presence-on-Ziost-2] |
+> | Eye color | Blue (White while possessed)[^A-Presence-on-Ziost-2] |
+> | Skin color | Light[^A-Presence-on-Ziost-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]][^Sixth-Line-Part-One-3]<br>• [[Republic Strategic Information Service]][^A-Presence-on-Ziost-2]<br>• [[Sixth Line]][^A-Presence-on-Ziost-2] |
+
+> "*He's gone… I can… I can finally…*"
+>
+> ―Garault's final words
+>
+
+**Garault** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[Jedi Master - Legends|Jedi Master]] who served the [[Jedi Order - Legends|Jedi Order]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] and [[Galactic War]] against the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. A tall, broad-shouldered man, Garault bore a scar on his chin that he received while fighting the Empire. He was the second in command of Master [[Surro]], who led a small group of [[Jedi - Legends|Jedi]] that adopted a sixth line to the [[Jedi Code - Legends|Jedi Code]]—"There is no contemplation, there is only duty." The team served as the [[Galactic Republic - Legends|Galactic Republic's]] scouts on the [[Planet - Legends|planet]] [[Balmorra - Legends|Balmorra]] after [[Grand Marshal - Legends|Grand Marshal]] [[Cheketta]]'s defeat at the [[Balmorran Arms Factory]],[^Sixth-Line-Part-One-3] and Garault nearly succumbed to the [[Dark side of the Force - Legends|dark side of the Force]] when one of their number, [[Danak]], was [[Death - Legends|killed]] by Imperials after being exposed by a [[Twi'lek - Legends|Twi'lek]] named [[Ivo (Balmorran)|Ivo]].[^Sixth-Line-Part-Two-4] [[Standard year - Legends|Years]] later, the group—now officially known as the [[Sixth Line]] and in the employ of the [[Republic Strategic Information Service]]—was deployed on the planet [[Ziost - Legends|Ziost]] by [[Theron Shan]], but Garault and the others fell under the control of the former [[Sith - Legends|Sith]] [[Emperor - Legends|Emperor]] [[Tenebrae|Vitiate]]. Garault was grievously wounded in battle, and moments before his death, Garault was released from Vitiate's control.[^A-Presence-on-Ziost-2] During the [[Mission to Kira Carsen's ship|final confrontation]] with Tenebrae, Garault was among the spirits witnessing his final death.[^Echoes-5]
+
+## Behind the scenes
+
+Garault was first introduced in the short story [[The Sixth Line]], released shortly before Game Update 3.2: Rise of the Emperor was added to the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*; Garault appears in the update as the first member of the Sixth Line encountered by players.
+
+## Appearances
+
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [[The Sixth Line|"The Sixth Line: Part One"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20150424)) ([backup link](https://web.archive.org/web/20191118061203/https://www.swtor.com/info/news/blog/20150424)) (First appearance)
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [[The Sixth Line|"The Sixth Line: Part Two"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20150428)) ([backup link](https://web.archive.org/web/20190418213025/https://www.swtor.com/info/news/blog/20150428))
+- *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* (First pictured)
+- *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (Appears as a ghost or spirit)
+
+## Notes and references
+
+[^Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* takes place from early to mid [[3638 BBY]], and further Game Updates that were released in [[2013]] take place in the latter half of that [[Standard year - Legends|year]]. The post also states that Game Updates released in [[2014]] can be placed in early and mid [[3637 BBY]], [[Star Wars - The Old Republic - Shadow of Revan|*Shadow of Revan*]] takes place near the end of that year, and that the events of Game Updates 3.1 through 3.3 can be placed in early and mid [[3636 BBY]]. Therefore, the events of Game Update 3.2: Rise of the Emperor can be placed in 3636 [[Galactic Standard Calendar|BBY]], just prior to Chapter I of *Fallen Empire*.
+[^A-Presence-on-Ziost-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]* — Mission: "A Presence on Ziost" on Ziost
+[^Sixth-Line-Part-One-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[The Sixth Line|"The Sixth Line: Part One"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20150424)) ([backup link](https://web.archive.org/web/20191118061203/https://www.swtor.com/info/news/blog/20150424))
+[^Sixth-Line-Part-Two-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[The Sixth Line|"The Sixth Line: Part Two"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20150428)) ([backup link](https://web.archive.org/web/20190418213025/https://www.swtor.com/info/news/blog/20150428))
+[^Echoes-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Mission: "Echoes of Oblivion" on Kira Carsen's ship

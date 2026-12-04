@@ -1,0 +1,34 @@
+---
+title: "Garqi refugee camp"
+source: "https://starwars.fandom.com/wiki/Garqi_refugee_camp"
+revision: 14392765
+archived: 2026-12-02
+categories:
+  - "[[Category - Galactic Republic locations]]"
+  - "[[Category - Garqi locations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Refugee camps]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+!["" overlooking the refugee camp.|250](https://static.wikia.nocookie.net/starwars/images/f/fe/Garqi_refugee_camp.jpg/revision/latest/scale-to-width-down/800)
+
+"[[Sarge (clone commando)|Sarge]]" overlooking the refugee camp.
+
+The **Garqi refugee camp** was a [[Galactic Republic - Legends|Galactic Republic]] refugee camp located on the [[Planet - Legends|planet]] [[Garqi - Legends|Garqi]] during the [[Clone Wars - Legends|Clone Wars]]. The camp was located approximately twenty kilometers from one of the sites of conflict in the [[Battle of Garqi (Clone Wars)|Battle of Garqi]].
+
+[[Jedi General - Legends|Jedi General]] [[Traavis]] presided over the fortified camp, which was constructed in a grassy valley surrounded by cliffs on three sides. [[Clone trooper - Legends|Clone troopers]], many Garqi citizens, and several [[Mammal - Legends|mammalian]] creatures occupied the camp.
+
+Following the accidental bombing of a [[Garqian]] farmhouse, Traavis dispatched [[Aiwha Squad]] to search for any survivors. The squad, led by [[Sarge (clone commando)|Sarge]], discovered an orphaned boy named [[Evan]] and proceeded to bring him back to the refugee camp. After delivering the young farmer to General Traavis, Aiwha Squad received [[Order 66 - Legends|Order 66]] and executed Traavis in the middle of the camp while Evan watched.[^Orders-comic-1]
+
+## Appearances
+
+- ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
+
+   "[[Orders (comic story)|Orders]]" — [[Star Wars - Clone Wars Adventures Volume 4|*Star Wars: Clone Wars Adventures* Volume 4]] (First appearance)
+
+## Notes and references
+
+[^Orders-comic-1]: ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800) "[[Orders (comic story)|Orders]]" — [[Star Wars - Clone Wars Adventures Volume 4|*Star Wars: Clone Wars Adventures* Volume 4]]

@@ -1,0 +1,27 @@
+---
+title: "Random sabacc"
+aliases:
+  - "Random Sabacc"
+source: "https://starwars.fandom.com/wiki/Random_sabacc"
+revision: 15752494
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Sabacc variants]]"
+  - "[[Category - Stubs]]"
+continuity: "Legends"
+kind: "Culture"
+tags:
+  - fandom/starwars
+---
+**Random sabacc** was a type of [[Sabacc - Legends|sabacc]] in which the rules of play changed at random intervals. This particular type of sabacc was played by [[Han Solo - Legends|Han Solo]] and [[Lando Calrissian - Legends|Lando Calrissian]] over ownership of the [[Millennium Falcon - Legends|*Millennium Falcon*]] in 11 ABY, during which [[C-3PO - Legends|C-3PO]] served as the randomizer.
+
+Because of the wildly varying rules and procedures used during Random sabacc, a scoring system was often used to keep track of progress. During the game between Han and Lando, the two players played to one hundred points, and kept score by giving the winning player an amount of points equal to the difference between the winning and losing hands.
+
+## Appearances
+
+- [[Dark Apprentice (novel)|*Dark Apprentice*]] (First appearance)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Zufallssabacc)

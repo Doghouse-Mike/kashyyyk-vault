@@ -1,0 +1,67 @@
+---
+title: "Sparky (Human)"
+source: "https://starwars.fandom.com/wiki/Sparky_(Human)"
+revision: 15370365
+archived: 2026-12-03
+categories:
+  - "[[Category - Artorias residents]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Resistance fighters]]"
+homeworld:
+  - "[[Artorias]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Sparky
+> ![Sparky|250](https://static.wikia.nocookie.net/starwars/images/8/88/Sparky.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Artorias]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | Black |
+> | Skin color | Light |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Artorias resistance]] |
+
+> "*It* was *delicate work. Then it turned into* violent *work as I became frustrated.*"
+>
+> ―Sparky
+>
+
+**Sparky** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[Technician - Legends|mechanic]] from the planet [[Artorias]].
+
+## Biography
+
+He was working to repair the [[Comm station - Legends|comm interlink]] in the [[Artorias communications center]] at the beginning of the [[Yuuzhan Vong]] [[Yuuzhan Vong War|invasion]]. While he was struggling to fix the interlink, he was interrupted by a [[Dulac|cloaked man]] who offered to help him finish the job, commenting that he did not like the idea of Artorias being cut off from the rest of the galaxy.
+
+Frustrated at his work, Sparky accepted his offer but told the man to tell everyone else that he was the one who fixed it since that his was job. The man proceeded to apparently fix the interlink and also received a distress signal from the crew of the exploration ship *[[Pythea]]*. The [[Chiss - Legends|Chiss]] female explorer [[Panha]] warned him of the danger of an approaching Yuuzhan Vong fleet. The man told them that their message had been received but did not tell Sparky about the message.
+
+Sparky was then told by the cloaked man that his attempts had also failed. Unaware of Panha's distress signal and the impending Yuuzhan Vong invasion, he commented that there was nothing wrong with his planet being left in the dark. However, the cloaked man removed his form-concealing [[Ooglith masquer|ooglith masquer]]; revealing himself to be a hidden Yuuzhan Vong advance agent.
+
+After the [[Battle of Artorias]] Sparky joined with [[Caled Galfridian]] in the [[Artorias resistance]].
+
+## Appearances
+
+- [[Invasion 0|*Invasion* 0]] (First appearance)
+- [[Invasion 1|*Invasion* 1]]
+- [[Invasion - Rescues 2|*Invasion: Rescues* 2]]
+- [[Invasion - Rescues 3|*Invasion: Rescues* 3]]
+
+## Notes and references
+
+[^Invasion-0-1]: [[Invasion 0|*Invasion* 0]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Sparky_(Person%29)
+- [español](https://starwars.fandom.com/es/wiki/Sparky_(humano%29)

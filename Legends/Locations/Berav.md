@@ -1,0 +1,18 @@
+---
+title: "Berav"
+source: "https://starwars.fandom.com/wiki/Berav"
+revision: 14375662
+archived: 2026-12-02
+categories:
+  - "[[Category - Kesh locations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Berav** was an inland settlement in the northwestern corner of the [[Kesh - Legends|Kesh]] continent of [[Keshtah Minor]]. Following the discovery of the continent of [[Alanciar]] in [[2975 BBY]], the [[Lost Tribe of Sith]] commissioned the construction of new docks situated to the west of Berav the [[2974 BBY|following year]]. These docks were constructed in order to cater for Alanciari mariners.
+
+## Appearances
+
+- [[Lost Tribe of the Sith — Spiral 1|*Lost Tribe of the Sith — Spiral* 1]] (Mentioned only)

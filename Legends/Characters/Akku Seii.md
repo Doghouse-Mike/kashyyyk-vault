@@ -1,0 +1,71 @@
+---
+title: "Akku Seii"
+source: "https://starwars.fandom.com/wiki/Akku_Seii"
+revision: 15794149
+archived: 2026-12-02
+categories:
+  - "[[Category - Anzati]]"
+  - "[[Category - Assassins]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Anzat - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Akku Seii
+> ![Akku|250](https://static.wikia.nocookie.net/starwars/images/7/78/Akku.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Anzat - Legends\|Anzat]] |
+> | **Descriptive information** | |
+> | Species | [[Anzat (species)\|Anzati]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | White |
+> | Eye color | Red |
+> | **Chronological & political information** | |
+> | Apprentices | • [[Katichak]]<br>• [[Tholme - Legends\|Tholme]] |
+
+> "*Someone I respect, but definitely not a friend.*"
+>
+> ―[[Jedi Master - Legends|Jedi Master]] [[Tholme - Legends|Tholme]]
+>
+
+**Akku Seii** was one of the great masters of the [[Anzat (species)|Anzati]], training assassins on his homeworld in the decades before the [[Clone Wars - Legends|Clone Wars]]. He was also the teacher of the late [[Jedi Master - Legends|Jedi Master]] [[Tholme - Legends|Tholme]] and the contract killer [[Katichak]]. During the [[Clone Wars - Legends|Clone Wars]], Seii's fellow [[Anzat (species)|Anzati]] instructors began training [[Morgukai]] warriors for [[Sora Bulq - Legends|Sora Bulq]] and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on [[Saleucami - Legends|Saleucami]], leaving Seii behind to train the remaining students. The Anzati [[Assassin - Legends|assassin's]] code prohibited Akku Seii from telling Tholme about the contract with Bulq when the [[Jedi - Legends|Jedi]] Master came to investigate, so they were at an impasse. To settle things, Seii set his students on his former one, who beat them with ease. He subtly pointed Tholme in the right direction by showing him the other master assassins had left.
+
+## Biography
+
+![Seii and Tholme speak.|100](https://static.wikia.nocookie.net/starwars/images/a/a0/AkkuSeii3.jpg/revision/latest/scale-to-width-down/800)
+
+Seii and Tholme speak.
+
+Akku Seii came from the planet [[Anzat - Legends|Anzat]] and, like many members of his species, was trained to become an [[Assassin - Legends|assassin]] by a master of Anzati martial arts. He achieved mastery of all forms of combat and thus rose to one of the great masters of the Anzati. It was the tradition of his people that each teacher trained only one student, similar to the masters and padawans of the [[Jedi Order - Legends|Old Jedi Order]]. Akku Seii trained the later contract killer [[Katichak]] and the [[Human - Legends|human]] [[Tholme - Legends|Tholme]]. After completing his instruction, Tholme persecuted Katichak for a crime and killed him and would join the [[Jedi - Legends|Jedi]].
+
+During the [[Clone Wars - Legends|Clone Wars]], [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] was preparing for the final phase of the war. By engaging in protracted [[Outer Rim Sieges - Legends|sieges]] on the [[Outer Rim Territories - Legends|Outer Rim]], the Jedi were supposed to be distracted from the impending attack on the main galactic world of [[Coruscant - Legends|Coruscant]]. The [[Morgukai Shadow Army]], a combat group made up of clones belonging to the [[Nikto - Legends|Nikto]] [[Warrior (disambiguation)|Warrior]] [[Bok]], played a central role in his planning and, as a powerful force, was supposed to tie up important resources of the clone army. To train the Shadow Army, Dooku hired [[Dark Jedi - Legends|Dark Jedi]] [[Sora Bulq - Legends|Sora Bulq]], the project's coordinator, Anzati instructor, whose job was to train the new clone army in the martial arts of their people's assassins. As the Separatists withdrew numerous masters from Anzat, the few remaining instructors like Akku Seii, who had rejected the separatists' offer, had to train several students at the same time, contrary to the Anzati tradition. The students were trained in the main forms of Anzati martial arts, but have not yet mastered them.
+
+Through [[Jedi Master - Legends|Jedi Master]] [[Quinlan Vos - Legends|Quinlan Vos]], Tholme found out that Sora Bulq had visited the planet [[Anzat]]. He concluded that Separatist activities were taking place there, so he went there with his former student [[Aayla Secura - Legends|Aayla Secura]] to visit his former master. Since he wanted to impress his former teacher, Tholme used the Anzati sneaking technique and approached the meditating Anzati silently until he held his lightsaber up to his throat. The instructor was impressed with Tholme's abilities as he hadn't noticed the Jedi before. When asked why he had returned to Anzat after so long and whether his hunt for Katichak had ended successfully, Tholme explained his search for Bulq and confirmed the assassin's death.
+
+Since the [[Anzati Code of Honor]] stipulated that existing contracts should not be exchanged with outsiders, Seii refused to provide information to his former student, referring to his silence. He considered the conversation over because, despite his powers, Tholme would not be able to force him to speak about Bulq's visits to Anzat and he adhered to the Anzati Code. There upon, Seii and Tholme were attacked by his adepts. He had the intention of pointing out the lack of trainers to Anzat due to their unusually large number. He advised the Jedi that they would try to kill him and that he should therefore not be afraid to use lethal violence himself. Tholme managed to put all of the attackers out of action without killing any of them. Seii then ordered his students to go back to their studies. Tholme had recognized from the fighting style of the adepts that their training was not yet well advanced, and was amazed that Seii was training several students at the same time. The Anzati then indicated that there were no other teachers available on Anzat at that time. Tholme concluded that Bulq had recruited the Anzati for his purposes. The Jedi thanked Seii and then returned to his spaceship. Shortly afterwards he discovered the Morgukai shadow army on [[Saleucami - Legends|Saleucami]], which was destroyed after a five-month siege by the Republic.
+
+## Appearances
+
+- [[Republic 72|*Republic* 72]] (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Unknown Regions]]*
+
+## Notes and references
+
+[^Star-Wars-Republic-Trackdown-1]: [[Republic 72|*Republic* 72]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Akku_Seii)
+- [magyar](https://starwars.fandom.com/hu/wiki/Akku_Seii)
+- [polski](https://www.ossus.pl/biblioteka/Akku_Seii)

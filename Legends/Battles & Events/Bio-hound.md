@@ -1,0 +1,29 @@
+---
+title: "Bio-hound"
+aliases:
+  - "Bio hound"
+  - "Imperial bio-hound"
+source: "https://starwars.fandom.com/wiki/Bio-hound"
+revision: 12841027
+archived: 2026-12-02
+categories:
+  - "[[Category - Cyborgs]]"
+  - "[[Category - Galactic Empire projects and operations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+![An Imperial bio-hound|180](https://static.wikia.nocookie.net/starwars/images/7/79/Bio-hound.jpg/revision/latest/scale-to-width-down/800)
+
+An Imperial bio-hound
+
+The **bio-hound** was a tracking construct produced by [[Biogears Unlimited]] for the [[Galactic Empire - Legends|Galactic Empire]]. Part [[Computer - Legends|computer]] and part living organism, the bio-hound existed to track and tag targets. When a target was chosen, the bio-hound was exposed to the genetic information of its intended target through the use of various bio material such as skin cells and hair. The bio-hound was then let loose on the planet where it began to test the location for its target. Upon finding the target, the bio-hound could either tag it with a liquid [[Heldrium]]-[[Bastelt]] chemical compound tracer or use [[Acid - Legends|acidic]] [[Poison - Legends|poisons]] to [[Death - Legends|kill]] the target off. This made it an effective and devious [[Assassin - Legends|assassination]] tool. When the bio-hound located its target, it sent out a continuous broadcast with a range of 50,000 [[Kilometer - Legends|kilometers]] to a receiver that alerted an [[Agent - Legends|agent]] to the location of a target. The receiver could also be programmed to detect the compound chemical within a range of one kilometer in case the bio-hound lost the target.
+
+The semi-intelligence nature of the bio-hound meant that it could adapt and complete tasks to better track its prey, such as stowing away on a vehicle. It was a malleable organic material allowing it to change shape depending on its environment which was sensed by [[Stimuli Receptor|Stimuli Receptors]]. It was covered in a mottled [[Color - Legends|gray]] [[Flexi-Skin]].
+
+## Sources
+
+- [[Cracken's Rebel Field Guide (sourcebook)|*Cracken's Rebel Field Guide*]] (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*

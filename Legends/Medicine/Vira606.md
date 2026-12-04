@@ -1,0 +1,25 @@
+---
+title: "Vira606"
+source: "https://starwars.fandom.com/wiki/Vira606"
+revision: 15010219
+archived: 2026-12-03
+categories:
+  - "[[Category - Diseases and maladies]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Weaponized plagues and viruses]]"
+continuity: "Legends"
+kind: "Medicine"
+tags:
+  - fandom/starwars
+---
+**Vira606** was a synthetic virus manufactured for the [[Imperial Security Bureau - Legends|Imperial Security Bureau]]. It was always fatal, and although it was not contagious, there was no cure. It could be kept in remittance through regular injections of a serum developed to counteract its effects, however.[^Orbit-1]
+
+[[Vocis Kenit]] infected the [[Solar Terrors]] with Vira606 and rationed out the serum as the pirates performed requested tasks.[^Orbit-1]
+
+## Appearances
+
+- "[[The Rival]]" — *[[The Far Orbit Project]]* (First appearance)
+
+## Notes and references
+
+[^Orbit-1]: "[[Preparing for War]]" — *[[The Far Orbit Project]]*

@@ -1,0 +1,64 @@
+---
+title: "Yortal Ixlis"
+source: "https://starwars.fandom.com/wiki/Yortal_Ixlis"
+revision: 15781194
+archived: 2026-12-03
+categories:
+  - "[[Category - Business owners and executives]]"
+  - "[[Category - Ithorians]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Manaan residents]]"
+  - "[[Category - Merchants]]"
+skin_color:
+  - "Gray"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Yortal Ixlis
+> ![YortalIxlis|250](https://static.wikia.nocookie.net/starwars/images/3/3b/YortalIxlis.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Ithorian - Legends\|Ithorian]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Eye color | [[Color - Legends\|Blue]] |
+> | Skin color | Gray |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Yortal's Emporium]] |
+
+> «*The Sith make such trouble for me and business has been slow.*»
+>
+> ―Yortal Ixlis, to [[Revan - Legends|Revan]]
+>
+
+**Yortal Ixlis** was a [[Gender - Legends|male]] [[Ithorian - Legends|Ithorian]] who lived in [[Ahto City - Legends|Ahto City]] during the [[Jedi Civil War]]. Around [[3956 BBY]], he owned [[Yortal's Emporium]] and was often harassed by the local [[Darth Revan's Sith Empire|Sith]]. He came to run a used goods shop when he failed at a task for a [[Czerka Arms - Legends|Czerka Corporation]] executive and was forced to open his shop on [[Manaan - Legends|Manaan]] to pay off the debt. Ixlis knew little of Manaan, as he worked all day and slept all night. When the amnesiac [[Revan - Legends|Revan]] visited his shop, he witnessed a Sith soldier mocking Ixlis.
+
+Later, after Revan [[Raid on the Sith Embassy|raided]] the [[Sith Embassy]] on Manaan and exposed their plot to overthrow the government of that [[Planet - Legends|world]], Ixlis offered Revan a discount on his wares.
+
+## Behind the scenes
+
+Despite him being an Ithorian, the Sith soldier comments to Yortal that "you fish are a strange breed."
+
+In *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, the player can have Revan threaten Yortal when they first meet, resulting in Revan's alignment to the dark side to grow.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Star-Wars-Knights-of-the-Old-Republic-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Yortal_Ixlis)
+- [polski](https://www.ossus.pl/biblioteka/Yortal_Ixlis)

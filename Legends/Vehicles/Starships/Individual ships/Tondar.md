@@ -1,0 +1,20 @@
+---
+title: "Tondar"
+source: "https://starwars.fandom.com/wiki/Tondar"
+revision: 15773925
+archived: 2026-12-03
+categories:
+  - "[[Category - Airam starships]]"
+  - "[[Category - CR92a Assassin-class corvettes]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+***Tondar*** was an [[CR92a Assassin-class corvette|*Assassin*-class corvette]] used by the [[Airam (group)|Airam]]. It was part of the joint-operation that was [[Mission to Kuras Drift|attacked]] by rival Airam clan leader [[Ilay]] and the [[Imperial-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]] [[Wasp (Imperial-class)|*Wasp*]]. Fortunately the operation was a success and *Tondar* escaped into [[Hyperspace - Legends|hyperspace]].
+
+## Appearances
+
+- *[[Star Wars - X-Wing vs. TIE Fighter - Balance of Power|Star Wars: X-Wing vs. TIE Fighter: Balance of Power]]* (First appearance)

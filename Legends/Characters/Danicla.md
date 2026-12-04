@@ -1,0 +1,36 @@
+---
+title: "Danicla"
+source: "https://starwars.fandom.com/wiki/Danicla"
+revision: 15763501
+archived: 2026-12-02
+categories:
+  - "[[Category - Chadra-Fan]]"
+  - "[[Category - Con artists]]"
+  - "[[Category - Females]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Danicla** was a [[Chadra-Fan - Legends|Chadra-Fan]] [[Gender - Legends|female]] [[Con artist - Legends|con artist]] who frequented the [[Warehouse district (disambiguation)|warehouse district]] of [[Tal'cara]], the [[Capital - Legends|capital]] [[City - Legends|city]] of the [[Bothan - Legends|Bothan]] colony [[Planet - Legends|world]] of [[Kothlis - Legends|Kothlis]]. She was seen begging and [[Thief - Legends|picking pockets]].[^guide-1]
+
+By [[3 ABY - Legends|3.5 ABY]] she was mature and had some wealth. However she was addicted to the thrill of her her business, and kept dressing with grimy rags, sometimes pretending to be a poor Chadra-Fan child, and stealing or begging. Usually she picked the pockets of the victims who gave her alms.[^guide-1]
+
+She was one of the few beings knowing the location of [[Torel Fey'jia]]'s [[Spynet Facility|Spynet facility]] under the city; whenever she found a [[Serranite - Legends|serranite]] on a victim's left side, she knew that the individual was a contact and had to be guided to the abandoned warehouse, serving as the facility's entrance.[^guide-1]
+
+## Personality and traits
+
+Danicla was a mature Chandra-Fan female, under a [[Meter - Legends|meter]] tall with a slight frame. She spoke rapidly with an annoying high pitch and could pass for a child when she wanted to. She used to wear form-fitting dark clothes, above which she wore her beggar disguise. When not working, she wore a lot of jewels and earrings on her many-pierced ears.[^guide-1]
+
+## Appearances
+
+- "[[Ion Cannon Parts]]" — *[[Shadows of the Empire Planets Guide]]* (First appearance)
+
+## Sources
+
+- *[[Shadows of the Empire Planets Guide]]* (First mentioned)
+
+## Notes and references
+
+[^guide-1]: *[[Shadows of the Empire Planets Guide]]*

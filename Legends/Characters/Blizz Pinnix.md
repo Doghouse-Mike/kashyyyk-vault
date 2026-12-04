@@ -1,0 +1,52 @@
+---
+title: "Blizz Pinnix"
+source: "https://starwars.fandom.com/wiki/Blizz_Pinnix"
+revision: 15509260
+archived: 2026-12-02
+categories:
+  - "[[Category - Business owners and executives]]"
+  - "[[Category - Humanoids]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Swoop racers]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Blizz Pinnix
+> ![Blizz Pinnix|250](https://static.wikia.nocookie.net/starwars/images/8/82/Blizz_Pinnix.jpg/revision/latest/scale-to-width-down/800)
+
+> "*What Blizz can do on that speeder bike is so utterly amazing that words cannot do it justice.*"
+>
+> ―Cohden K'Reye
+>
+
+**Blizz Pinnix** was a retired [[Swoop - Legends|swoop]] and [[Speeder bike - Legends|speeder bike]] racer. They were a veteran of more than forty years of racing, and could always be seen wearing a full-face helmet. This led to many speculations about their gender and [[Species - Legends|species]], although it was generally thought that they were a [[Gender - Legends|male]] [[Human - Legends|Human]]. After retiring from their racing career, Pinnix founded "[[The Pits (cantina)|The Pits]]," a restaurant complex that catered to swoop racers on [[Stend VI]]. Pinnix could often be found striding through The Pits with their expensive racing gear, and zipping around in their ebony swoop, the *[[Black Raptor]]*.
+
+## Biography
+
+A popular racer yet none have seen their face, Blizz was both a legend and a mystery. They were undefeated on the Black Raptor and even after retiring would occasionally enter and win a race. Blizz won a race while [[Cohden K'Reye]], a [[Corellian - Legends|Corellian]] [[Gambler - Legends|gambler]], was in the stands watching. Cohden was so impressed by the speed and skill of Blizz that he dubbed blizz unbeatable.
+
+They founded and decorated a restaurant called "[[The Pits (cantina)|The Pits]]" with all the trophies and awards they had won over four decades of racing. They named the race track outside of their restaurant "[[Raptor Run]]," after their bike. They also employed [[Chugg]], a former [[Speeder bike - Legends|speeder]] racer, as their bouncer. The adjoining building, [[Kuda's Compound]] was owned by [[Kaylo NaKuda]]. Blizz was unaware of the corruption and slaver that Kaylo supported, and would not have tolerated that in their restaurant if they had been aware.
+
+## Skills and abilities
+
+Blizz had mastered the art of racing swoops, and their familiarity with riding on the *Black Raptor* pushed their talents to legendary levels. Given the strength of their skills and the speed of their swoop, there wasn't a question of why they were undefeated. They dabbled in business and kept their ear to the streets to stay informed about the latest swoop racer gossip. Finally, they had decent skills with the [[Blaster - Legends|blaster]] in a general terms.
+
+## Behind the scenes
+
+Blizz Pinnix was designed by [[Paul Danner]] and [[Bill Smith]] for *[[Wretched Hives of Scum & Villainy]]*, a supplement for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* that was published by [[West End Games]] in [[1997]]. They were illustrated by [[Greg Smith (illustrator)|Greg Smith]].
+
+## Sources
+
+- *[[Wretched Hives of Scum & Villainy]]* (First mentioned)
+- *[[The Black Sands of Socorro]]*
+
+## Notes and references
+
+[^Wretched-Hives-of-Scum-Villainy-1]: *[[Wretched Hives of Scum & Villainy]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Blizz_Pinnix)

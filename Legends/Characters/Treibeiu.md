@@ -1,0 +1,79 @@
+---
+title: "Treibeiu"
+source: "https://starwars.fandom.com/wiki/Treibeiu"
+revision: 15807229
+archived: 2026-12-03
+categories:
+  - "[[Category - Almas residents]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals with she - her pronouns]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Post-Ruusan Jedi Knights]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Treibeiu
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^AMA-1] |
+> | Gender | [[Gender - Legends\|Female]][^AMA-1] |
+> | Pronouns | She/her[^AMA-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^AMA-1] |
+
+> "*Come back out alive. Don't believe everything you see. Remember, the pull of the dark side is strong in this place—don't give in.*"
+>
+> ―Treibeiu, to the Heroes of Cularin, just before the freelance agents entered the Almas Sith fortress
+>
+
+**Treibeiu** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Jedi Knight - Legends|Jedi Knight]] who served the [[Jedi Order - Legends|Jedi Order]] during the [[Clone Wars - Legends|Clone Wars]]. Treibeiu was stationed at the [[Almas Academy]], a [[Jedi academy]] located on the [[Planet - Legends|planet]] [[Almas]], and, around [[20 BBY - Legends|20 BBY]], in the aftermath of an [[Raid on the Almas Sith fortress|incursion]] made by the [[Chevin - Legends|Chevin]] [[Slavery - Legends|enslaver]] [[Phylus Mon]] into a [[Almas Sith fortress|Sith fortress]] situated on Almas, Treibeiu discovered the [[Dismemberment - Legends|dismembered]] corpses of three [[Jedi - Legends|Jedi]] whom Mon had [[Death - Legends|slain]]. Treibeiu subsequently helped to oversee a search effort to locate the missing Jedi [[Constanten (Tarasin)|Constanten]], [[Valiri]], and [[Vorlocca]], and she briefed a band of [[Heroes of Cularin|freelance agents]] who had been assigned to look for the Jedi inside the [[Fortress - Legends|fortress]].
+
+## Biography
+
+> "*Much of the evidence has been wiped out; the tent wasn't put up until after the attackers exited. But you will have a chance to search the area, and if you like, I can show you what I found when I arrived from my post… elsewhere.*"
+>
+> ―Treibeiu, to the Heroes of Cularin
+>
+
+![Treibeiu was stationed at Almas' Jedi training facility.|200](https://static.wikia.nocookie.net/starwars/images/8/81/Almas.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Treibeiu was stationed at Almas' Jedi training facility.
+
+Treibeiu was stationed at Almas' Jedi training facility.
+
+Treibeiu was a [[Force-sensitive - Legends|Force-sensitive]] [[Human - Legends|Human]] [[Gender - Legends|female]] who served the [[Jedi Order - Legends|Jedi Order]] during the latter [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. Treibeiu attained the rank of [[Jedi Knight - Legends|Jedi Knight]], and, amid the strife of the [[Clone Wars - Legends|Clone Wars]], she was stationed at the [[Almas Academy]], a [[Jedi - Legends|Jedi]] [[Jedi academy|training facility]] situated on the [[Planet - Legends|planet]] [[Almas]] in the [[Cularin system - Legends|Cularin system]].[^AMA-1] Around [[20 BBY - Legends|20 BBY]],[^20-BBY-2] the [[Chevin - Legends|Chevin]] [[Slavery - Legends|enslaver]] [[Phylus Mon]] and a band of his affiliates made an [[Raid on the Almas Sith fortress|incursion]] into a [[Almas Sith fortress|Sith fortress]] located on Almas. Mon and his minions attacked and defeated a band of Jedi who were standing guard next to the [[Fortress - Legends|fortress]], and roughly two and a half [[Standard hour - Legends|hours]] after the confrontation, Treibeiu ventured to the north entrance of the fortress and stumbled across the [[Dismemberment - Legends|dismembered]] bodies of the Jedi [[Tresten Agai'i]], [[K'kur]], and [[Milak Sonloam]], who had been [[Death - Legends|killed]] in the confrontation. Treibeiu and several other Jedi quickly put up a [[Tent - Legends|tent]] over the corpses, and they used the camp as a base from which to monitor the area surrounding the fortress while they investigated the raid on the citadel.[^AMA-1]
+
+The Jedi [[Constanten (Tarasin)|Constanten]], [[Valiri]], and [[Vorlocca]] were reported absent in the aftermath of the attack, and the Almas Academy dispatched several rescue teams to look for the missing Jedi inside the fortress. Treibeiu remained on site next to the fortress to assist with coordinating the search effort. As she waited, a violent [[Sandstorm - Legends|sandstorm]] erupted. When the [[Heroes of Cularin]], a band of freelance agents who had been hired to assist with the investigation, landed in a [[Shuttle - Legends|shuttle]] near to the fortress entrance, Treibeiu approached the [[Starship - Legends|vessel]] and hammered on the [[Hull - Legends|hull]] until the agents let her in. She then introduced herself and informed them that she was there to escort them to the fortress. Using [[The Force - Legends|the Force]] to [[Telekinesis - Legends|clear a path]] through the sandstorm, Treibeiu led the agents to the tent next to the fortress entrance. When they arrived there, she used the Force to [[Mind trick - Legends|project an illusion]] to show the agents the dismembered bodies that she had found at the site to aid them with their mission. Treibeiu then answered several questions from the freelancers regarding their mission, and she provided them with a map of the portion of the fortress that they had been allocated to search. The agents subsequently entered the fortress.[^AMA-1]
+
+Several hours later, Treibeiu came back on watch to stand guard outside the fortress once more, and she received orders that the agents were to be retrieved and returned to the Almas Academy as soon as possible. The agents emerged from the [[Sith - Legends|Sith]] citadel shortly thereafter, and Treibeiu arranged for them to be transported back to the Academy aboard a shuttle.[^AMA-1]
+
+## Personality and traits
+
+Treibeiu had a rough, hard-featured face and a high-pitched, pleasant-sounding voice that stood in contrast to her gritty physical appearance. She had a serious demeanor and resolutely served the Jedi Order. When dealing with others during her role as a Jedi, she was quick to get down to business.[^AMA-1]
+
+## Powers and abilities
+
+> "*I'm going to create an illusion to guide us, so if you resist, you may not see it.*"
+>
+> ―Treibeiu, to the Heroes of Cularin
+>
+
+As one of the most skilled illusionists based at the Almas Academy, Treibeiu possessed the ability to project images into the minds of others. She was also able to use the Force to temporarily hold back sandstorms.[^AMA-1]
+
+## Behind the scenes
+
+Treibeiu appeared in *[[A Mon Alone]]*, a [[2004]] [[Star Wars Roleplaying Game|roleplaying adventure]] written by [[Morrie Mullins (real person)|Morrie Mullins]] that forms part of the [[Living Force (roleplaying campaign)|*Living Force*]] campaign. During the adventure, the player characters [[Roleplaying game|roleplay]] as the Heroes of Cularin, and they have the opportunity to interact with Treibeiu and to ask her various questions regarding their mission into the Sith fortress.[^AMA-1]
+
+## Appearances
+
+- "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+
+## Notes and references
+
+[^AMA-1]: "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^20-BBY-2]: The *[[Living Force Campaign Guide]]* states that the [[Living Force (roleplaying campaign)|*Living Force*]] campaign is set one [[Standard year - Legends|year]] after the [[Invasion of Naboo - Legends|Invasion of Naboo]], an event that is dated to [[32 BBY - Legends|32 BBY]] by *[[The New Essential Chronology]]*. As the *Living Force* adventure "[[Below the Belt - Philology|Below the Belt: Philology]]" [[Cularin's disappearance|moved]] the campaign forward ten years to the [[Time - Legends|time]] of the [[Clone Wars - Legends|Clone Wars]], and the adventure "[[Night Eyes - Night's Homecoming|Night Eyes: Night's Homecoming]]" established that by Year 4 of the campaign over a year had elapsed since the events of *Philology*, "[[A Mon Alone]]" can therefore be dated to circa [[20 BBY - Legends|20 BBY]].

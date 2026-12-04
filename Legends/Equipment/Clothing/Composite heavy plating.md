@@ -1,0 +1,22 @@
+---
+title: "Composite heavy plating"
+source: "https://starwars.fandom.com/wiki/Composite_heavy_plating"
+revision: 12002712
+archived: 2026-12-02
+categories:
+  - "[[Category - Droid armor]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Clothing"
+tags:
+  - fandom/starwars
+---
+**Composite heavy plating** was a [[Droid - Legends|droid]] [[Armor - Legends|armor]] system that sacrificed mobility in favor of bulk. The huge composite plates that covered the droid did not allow for the range of motion that other armor systems may have had, but in terms of physical protection, this plating was the best in [[The galaxy - Legends|the galaxy]].
+
+## Behind the scenes
+
+A droid must be at upgrade class 3 to be able to equip this item.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)

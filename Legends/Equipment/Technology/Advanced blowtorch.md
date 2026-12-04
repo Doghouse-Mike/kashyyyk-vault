@@ -1,0 +1,28 @@
+---
+title: "Advanced blowtorch"
+source: "https://starwars.fandom.com/wiki/Advanced_blowtorch"
+revision: 14167924
+archived: 2026-12-02
+categories:
+  - "[[Category - Cutting tools]]"
+  - "[[Category - Droid weaponry]]"
+  - "[[Category - Incendiary weaponry]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+The **Advanced blowtorch** was an industrial tool that doubled as an improvised [[Droid - Legends|droid]]-mounted weapon, inflicting heat damage in the immediate vicinity of the droid. This weapon was more damaging than the basic [[Blowtorch - Legends|blowtorch]] due to its [[Hydrocarbon|hydrocarbon]] [[Fuel - Legends|fuel]] closely resembling military-grade incendiaries rather than the more common acetylene.
+
+## Behind the scenes
+
+A droid must be at upgrade class 1 to be able to equip this item.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]

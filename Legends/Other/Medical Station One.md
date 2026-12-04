@@ -1,0 +1,17 @@
+---
+title: "Medical Station One"
+source: "https://starwars.fandom.com/wiki/Medical_Station_One"
+revision: 10167987
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Medical facilities]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Medical Station One** was a [[Medcenter - Legends|medical]] facility on the [[Asteroid - Legends|asteroid]] [[24 Tredway]] in the [[Sil'Lume asteroid belt]]. [[Dena Tredway]] was treated in the facility after the [[Galactic Empire - Legends|Imperial]] assault on the [[Tredway mine]] during the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+## Appearances
+
+- *[[Jedi's Honor]]*

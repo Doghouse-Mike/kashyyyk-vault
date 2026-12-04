@@ -1,0 +1,38 @@
+---
+title: "Maga"
+source: "https://starwars.fandom.com/wiki/Maga"
+revision: 15777456
+archived: 2026-12-02
+categories:
+  - "[[Category - Dantari]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Dantooine - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Maga
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Dantooine - Legends\|Dantooine]] |
+> | **Descriptive information** | |
+> | Species | [[Dantari]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | Black |
+
+**Maga** was a [[Garoo|garoo]] or medicine-man of a [[Dantari]] tribe on [[Dantooine - Legends|Dantooine]]. [[1 ABY - Legends|One year after]] the [[Battle of Yavin - Legends|Battle of Yavin]], [[Mammon Hoole]] and [[Zak Arranda - Legends|Zak]] and [[Tash Arranda - Legends|Tash Arranda]] sought refuge from the [[Galactic Empire - Legends|Galactic Empire]] among Maga's tribe. The Dantari were impressed by Tash Arranda's [[The Force - Legends|Force]] abilities, inciting great jealousy in Maga. In an attempt to rid himself of Tash, Maga directed the young girl to "The Place of Fallen Rocks"—the ruins of an ancient Jedi outpost on Dantooine, supposed to be cursed according to ancient garoo lore.
+
+Maga's tribe was eventually captured by the army of Dantooinian clones, including several clones of Tash Arranda. Maga was convinced that the offworlder had betrayed his people. However, thanks to the unexpected intervention of [[Anakin Skywalker - Legends|Darth Vader]], Tash was able to free Maga and his tribe.
+
+## Appearances
+
+- *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]* (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Reader's Companion]]*

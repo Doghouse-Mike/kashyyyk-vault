@@ -1,0 +1,32 @@
+---
+title: "Guild Council"
+source: "https://starwars.fandom.com/wiki/Guild_Council"
+revision: 15769135
+archived: 2026-12-02
+categories:
+  - "[[Category - Bounty Hunters' Guild]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+The **Guild Council** was once the leading body within the [[Bounty Hunters' Guild - Legends|Bounty Hunters' Guild]]. The organization was made up of the leaders of the respective houses and was led by one respected head. During the height of the [[New Order - Legends|New Order]], the [[Trandoshan - Legends|Trandoshan]] [[Cradossk - Legends|Cradossk]] was head of the council. The council convened in a large building around a crescent table when making decisions, and the same building was also used for celebrations after such meetings. When the [[Bounty hunter - Legends|bounty hunter]] [[Boba Fett - Legends|Boba Fett]] decided to join the guild, Cradossk gathered together the rest of the council to approve Fett's request to join.
+
+After Cradossk's [[Death - Legends|death]], the Bounty Hunters' Guild fragmented and broke into two separate sects. One faction, known as the [[True Guild]], refused to see [[Bossk - Legends|Bossk]], who was Cradossk's son and murderer, as the legitimate heir after his father's death. This faction was led by [[Gleed Ontondon]], one of the former members of the council and official spokesperson for the True Guild. The other sect was led by Bossk who believed himself to be the new leader of the Bounty Hunters' Guild. Known as the [[Guild Reform Committee]], the group was made up of the younger members of the former guild and backed Bossk as the legitimate successor to Cradossk.
+
+## Known members
+
+- [[Cradossk - Legends|Cradossk]]
+- [[Ratak Raam'luk|Ratak Raamluk]]
+- [[Gleed Ontondon]]
+
+## Appearances
+
+- *[[The Mandalorian Armor]]* (First appearance) (In flashback(s))
+- *[[Slave Ship]]* (Mentioned only)
+- *[[Hard Merchandise]]* (Mentioned only)
+
+## Sources
+
+- *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*

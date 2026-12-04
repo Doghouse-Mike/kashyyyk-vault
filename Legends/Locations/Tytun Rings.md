@@ -1,0 +1,28 @@
+---
+title: "Tytun Rings"
+source: "https://starwars.fandom.com/wiki/Tytun_Rings"
+revision: 14870891
+archived: 2026-12-03
+categories:
+  - "[[Category - Fleets]]"
+  - "[[Category - Gacerian system locations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> "*About a century ago, an entrepreneur cyberformed the Tytun Four moon into an enormous databank designed to listen and record. It was operated by droids and protected by mercenary contract. Like all archives, it ran out of space. Thus, the Tytun Rings--a fleet of wrecked starships salvaged for the purpose of data storage. They orbit the moon, still recording, still protected by the mercenaries.*"
+>
+> ―Watcher Three
+>
+
+The **Tytun Rings** was a [[Fleet - Legends|fleet]] of wrecked [[Starship - Legends|starships]] that orbited the [[Moon - Legends|moon]] [[Tytun Four]], acting as a massive data storage unit for the cyberformed moon's recording activities.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+
+## Notes and references
+
+[^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

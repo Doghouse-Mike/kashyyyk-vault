@@ -1,0 +1,24 @@
+---
+title: "Dharus' third observer"
+source: "https://starwars.fandom.com/wiki/Dharus'_third_observer"
+revision: 14462388
+archived: 2026-12-02
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+This **person** was the third [[Alliance observer]] assigned to the [[Privateer - Legends|privateer]] [[Dharus]].
+
+Whenever a [[Pirate - Legends|pirate]] agreed to work for the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] in a mutually-benefical agreement, this pirate received a [[Letter of marque - Legends|Letter of marque and reprisal]] with the terms of the agreement, and was assigned an Alliance observer who would serve as the pirate's contact with the Alliance from the pirate's flagship. The observer was also responsible of the pirate following the terms of the letter. Not being a member of the pirate's crew, the observer did not have real authority over the pirate.
+
+After [[Dharus' first observer|Dharus' first]] and [[Dharus' second observer|second observers]] had requested transfers to different posts, this person was assigned as Dharus' new observer. Being ill-treated by Dharus and his crew, the observer also requested a transfer, and was replaced with [[Moris Malvarra]].
+
+## Sources
+
+- *[[Pirates & Privateers]]* (First mentioned)

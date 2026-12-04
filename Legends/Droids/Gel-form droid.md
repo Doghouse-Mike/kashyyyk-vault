@@ -1,0 +1,34 @@
+---
+title: "Gel-form droid"
+source: "https://starwars.fandom.com/wiki/Gel-form_droid"
+revision: 15768073
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Training droid models]]"
+continuity: "Legends"
+kind: "Droids"
+tags:
+  - fandom/starwars
+---
+A **Gel-form droid** was an advanced [[Training droid - Legends|training droid]] used during the time of the [[Second Galactic Civil War]] to train [[Sniper - Legends|snipers]].[^SACRIFICE-1]
+
+## Characteristics
+
+Made of [[Gel-form]], Gel-form droids were featureless, with translucent gel figures that revealed shadowy internal frameworks of artificial bone within. Able to be tailored to the build, motions, and gait of an intended target, a gel-form lacked any true intelligence - to the point it was barely considered a droid - and instead was designed to mimic everyday activity such as sitting and moving about a room. When shot and damaged, the gel-form was capable of repairing itself after a few moments, and was capable of doing so for several hours before its internal power supply needed recharging.[^SACRIFICE-1]
+
+## History
+
+[[Ben Skywalker]] trained against a gel-form droid while learning to become a sniper for the [[Mission to Vulpter]] to assassinate [[Five World Prime Minister|Prime Minister]] [[Dur Gejjen]]. Ben found the training to be disturbing due to the realistic movement and reactions of the droid.[^SACRIFICE-1]
+
+## Appearances
+
+- *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]* (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^SACRIFICE-1]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*

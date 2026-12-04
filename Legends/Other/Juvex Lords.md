@@ -1,0 +1,22 @@
+---
+title: "Juvex Lords"
+source: "https://starwars.fandom.com/wiki/Juvex_Lords"
+revision: 15792764
+archived: 2026-12-02
+categories:
+  - "[[Category - Heads of government and state]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The Royal Houses in the [[Juvex sector - Legends|Juvex sector]] were led by the **Juvex Lords**. When the former [[Emperor's Hand - Legends|Emperor's Hand]] [[Roganda Ismaren - Legends|Roganda Ismaren]] attempted to use her son, [[Irek Ismaren]], and the *[[Eye of Palpatine]]* to [[Ismaren plot|revitalize]] the [[Galactic Empire - Legends|Empire]] by attacking the [[New Republic - Legends|New Republic]], the Juvex Lords, as well as the [[Senex Lords]] of the nearby [[Senex sector - Legends|Senex sector]], allied with her.
+
+## Appearances
+
+- [[Children of the Jedi (novel)|*Children of the Jedi*]] (First appearance)
+
+## Sources
+
+- [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[The Complete Star Wars Encyclopedia]]*

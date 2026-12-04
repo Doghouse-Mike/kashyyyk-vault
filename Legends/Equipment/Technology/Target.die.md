@@ -1,0 +1,34 @@
+---
+title: "Target.die"
+source: "https://starwars.fandom.com/wiki/Target.die"
+revision: 14443811
+archived: 2026-12-03
+categories:
+  - "[[Category - Documents]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+> "*It's small. I don't see any bacta storage areas or or barracks facilities. What is it?"\
+> "A school.*"\
+> "*School? You mean a training academy?*"\
+> "*No, a school for children.*"
+>
+> ―Kirtan Loor and Fliry Vorru, discussing the contents of "target.die"
+>
+
+**"target.die"** was an electronic document containing a schematic of an unidentified children's school located on the [[Planet - Legends|planet]] of [[Coruscant - Legends|Coruscant]] in [[6 ABY - Legends|6 ABY]].
+
+In addition to detailing the school's architectural features, this document highlighted the structure's stress points and contained a list of matériel that would be required to destroy it. Within a month and a half of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic's]] [[Liberation of Coruscant (Galactic Civil War)|capture]] of Coruscant, [[Fliry Vorru]], the leader of the [[Imperial Center People's Militia]], presented this document to [[Kirtan Loor]], head of the [[Palpatine Counter-Insurgency Front]].
+
+Loor initially balked at the prospect of attacking a school, but Vorru convinced him to carry out the deed. A week after the meeting between Loor and Vorru, the school was bombed by the PCF. Shortly after the bombing, an unidentified individual claimed responsibility for the attack and threatened more to come if the [[Trial of Tycho Celchu|trial]] of [[Tycho Celchu - Legends|Tycho Celchu]] continued.
+
+## Appearances
+
+- *[[X-Wing - The Krytos Trap|X-Wing: The Krytos Trap]]* (and [[X-Wing - The Krytos Trap (unabridged audiobook)|unabridged audiobook]])
+
+## Notes and references
+
+[^X-Wing-The-Krytos-Trap-1]: *[[X-Wing - The Krytos Trap|X-Wing: The Krytos Trap]]*

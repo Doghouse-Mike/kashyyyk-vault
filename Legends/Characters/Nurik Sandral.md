@@ -1,0 +1,91 @@
+---
+title: "Nurik Sandral"
+source: "https://starwars.fandom.com/wiki/Nurik_Sandral"
+revision: 15783152
+archived: 2026-12-02
+categories:
+  - "[[Category - Dantooinians]]"
+  - "[[Category - Farmers]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+homeworld:
+  - "[[Dantooine - Legends]]"
+skin_color:
+  - "Dark"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Nurik Sandral
+> ![Sandral|250](https://static.wikia.nocookie.net/starwars/images/e/e6/Sandral.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Dantooine - Legends\|Dantooine]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Pronouns | He/him |
+> | Hair color | [[Color - Legends\|Black]] |
+> | Eye color | [[Brown (disambiguation)\|Brown]] |
+> | Skin color | Dark |
+> | **Family information** | |
+> | Family | [[Sandral family]] |
+> | Partner(s) | Deceased Wife |
+> | Children | • [[Rahasia Sandral]]<br>• [[Casus Sandral]]<br>• [[Shen Matale]] (son-in-law) |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Sandral family]] |
+
+> "*You must understand that Father has been under a terrible strain. I have no wish to disobey him, but there are matters where even my father's authority is not absolute.*"
+>
+> ―[[Rahasia Sandral]] speaking of [[Shen Matale]]'s kidnapping
+>
+
+**Nurik Sandral** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who moved to [[Dantooine - Legends|Dantooine]] shortly after [[Ahlan Matale]] moved there. The two men owned the largest [[Farm - Legends|farms]] on Dantooine, and soon developed a vicious feud.
+
+## Biography
+
+At some point in his life, Nurik's [[Marriage - Legends|wife]] died, and he raised both his children on his own. He eventually moved his family to Dantooine. There, he met Ahlan Matale and, despite getting along at first, they soon started fighting. Many people, including [[Vandar Tokare]], considered Nurik to be the more sensible of the two.
+
+Nurik's son, [[Casus Sandral|Casus]], was an amateur [[Archaeologist - Legends|archaeologist]], and sought to understand the [[Rakata - Legends|Rakatan]] ruins on Dantooine, but was slain by [[Kath hound - Legends|kath hounds]]. When he failed to re-appear, Nurik assumed Ahlan had kidnapped him, and imprisoned Ahlan's son, [[Shen Matale|Shen]].
+
+When [[Revan - Legends|Revan]] came to the [[Sandral estate]] to inform Nurik of Casus's true fate, Revan met [[Rahasia Sandral|Rahasia]], Nurik's daughter. She was in love with Shen, and asked Revan to rescue him. The two young lovers defied their fathers and ran off together to the outside of the estate. The two bitter old men blamed each other until Revan convinced them to let their children live their own lives, leading the two fathers to purchase an estate for Shen and Rahasia and take steps toward ending their long feud.
+
+[[Terena Adare]], the leader of [[Khoonda]] during the [[First Jedi Purge]], mentioned that Nurik's family was "removed" from Dantooine at some point around the time of the [[Darth Revan's Sith Empire|Sith]] [[Attack on Dantooine (Jedi Civil War)|attack on Dantooine]].
+
+## Behind the scenes
+
+> "*Rahasia, you will not leave with this... this Matale boy!*"\
+> "*I am father, and you can't stop me!*"
+>
+> ―Nurik and Rahasia, seconds before Rahasia runs away
+>
+
+Even if the player tells Nurik of Casus' death, he'll still be convinced Ahlan is responsible for taking him.
+
+If Revan fails to convince Ahlan and Nurik to allow their children to live their own lives, Rahasia runs away with Shen and take up residence in the [[Jedi Enclave]], leaving Nurik enraged.
+
+If the player chooses the [[Dark side of the Force - Legends|dark side]] option, they can lie to Nurik by telling him that Ahlan killed Casus. Then, in a rage, Nurik kills Shen and in response Ahlan kills Rahasia. Nurik then kills Ahlan and Ahlan's droids kill him, then the droids turn on the player character which results in a battle with the droids. The player has the option to talk to the [[Jedi Council - Legends|Jedi Council]] and they will question him about the incident. The player character can lie to the Council and gain dark side points.
+
+It is also possible to convince Shen to leave Rahasia and return home with his father. If this happens, a heartbroken Rahasia is left in Nurik's care.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* (First appearance)
+
+## Sources
+
+- [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Star-Wars-Knights-of-the-Old-Republic-1]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Nurik_Sandral)
+- [polski](https://www.ossus.pl/biblioteka/Nurik_Sandral)

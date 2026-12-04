@@ -1,0 +1,33 @@
+---
+title: "Castellan restraints"
+source: "https://starwars.fandom.com/wiki/Castellan_restraints"
+revision: 13551201
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mind-control technology]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+> "*Summary: The Castellan restraints are designed for limited behavior modification in a high-risk subject. In effect, the subject is programmed to react to a keyword with total obedience. Long-term commands can be implanted, but with lowered effectiveness. Once programming is activated, the subject will be aware of his inability to control his actions but unable to revolt.*"
+>
+> ―Classified report, [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] Archives, [[Dromund Kaas - Legends|Dromund Kaas]]
+>
+
+The **Castellan restraints** were a brainwashing technique employed by the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire's]] [[Imperial Intelligence (Sith Empire)|Intelligence Service]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] and [[Galactic War]]. A candidate for Castellan conditioning was primed using [[IX serum]], distilled from the chemical [[Dimalium-6|dimalium-6]] found on [[Quesh]] and specifically formulated for its subject. It took anywhere from three to thirty days to circulate through the subject, altering their brain chemistry to make them more susceptible; after the serum was fully absorbed, the subject was imprinted with a code word that opened the affected mind and forced them to obey the subsequent commands. The process was believed to be irreversible; Imperial Intelligence's archives indicated that the imprinting process could be used again to reset the programming, but repeated use of the IX serum would prove "inhibiting".
+
+After the [[Eradication Day]], the [[Dark Council]] forced the [[Keeper (Imperial Intelligence)|Keeper]], who would shortly after be appointed [[Minister of Intelligence (Galactic War)|Minister of Intelligence]], to order the Castellan restraints for his rising-star agent, code-named [[Cipher Nine]]. While Nine's defeat of the renegade Dark Councilor [[Darth Jadus]] was commended, the Dark Council found the act of an Imperial Agent opposing a [[Sith Lord - Legends|Sith Lord]] to be unacceptable; the alternative was to order the Agent's execution. With no choice but to obey, Keeper ordered Cipher Nine to undergo Castellan conditioning. The code word, "onomatophobia" was leaked by a [[Star Cabal]] member [[Hunter (Star Cabal)|Hunter]] to [[Ardun Kothe]], an ex-Jedi and spymaster for the [[Galactic Republic - Legends|Galactic Republic's]] [[Republic Strategic Information Service|Strategic Information Service]], for use in Cipher Nine's undercover mission to infiltrate the SIS.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+
+## Notes and references
+
+[^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Kastellan-Sperre)

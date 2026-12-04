@@ -1,0 +1,33 @@
+---
+title: "Shivaz"
+source: "https://starwars.fandom.com/wiki/Shivaz"
+revision: 13583048
+archived: 2026-12-03
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pre-Ruusan Jedi Masters]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> "*What do you mean, "she's not coming back"? Did she die?*"\
+> "*I don't know, sir. Master Shivaz was fine until we hit the Dark Heart.*"\
+> "*We tried to warn her, but she went in… then we heard the screams.*"\
+> "*Sent a man in. Just his body came out. Lightsaber wounds on him.*"\
+> "*The Voss warned us about this. The order needs to be informed.*"
+>
+> ―A Republic soldier reports to an officer on Shivaz's breakdown
+>
+
+**Shivaz** was a [[Gender - Legends|female]] [[Jedi Master - Legends|Jedi Master]] of the [[Jedi Order - Legends|Jedi Order]] who accompanied a group of [[Galactic Republic - Legends|Galactic Republic]] [[Soldier - Legends|soldiers]] into the [[Nightmare Lands]] on the [[Planet - Legends|planet]] [[Voss]]. Shivaz successfully resisted the corrupting influence of the Nightmare Lands as they progressed, but when they reached the [[Dark Heart]], Shivaz ignored the soldiers' warnings and entered—only to be driven completely insane by the entity [[Sel-Makor]] that lived within.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First mentioned)
+
+## Notes and references
+
+[^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

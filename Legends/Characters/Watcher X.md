@@ -1,0 +1,83 @@
+---
+title: "Watcher X"
+aliases:
+  - "Minder Eight"
+  - "Watcher Five"
+source: "https://starwars.fandom.com/wiki/Watcher_X"
+revision: 15779773
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Minders]]"
+  - "[[Category - Watchers]]"
+skin_color:
+  - "Tan"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Watcher X
+> ![Watcher X|250](https://static.wikia.nocookie.net/starwars/images/e/ef/Watcher_X.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | [[3685 BBY]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] (Genetically enhanced) |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Eye color | [[Color - Legends\|Blue]] |
+> | Skin color | Tan |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]]<br>• [[Imperial Intelligence (Sith Empire)\|Imperial Intelligence]] |
+
+> "*You’re brave to come to Shadow Town. This could be your future-a bomb in your head, trapped here like a criminal.*"
+>
+> ―Minder X to [[Cipher Nine]]
+>
+
+**Watcher X**, formerly codenamed **Watcher Five** and codenamed **Minder Eight** before that, was a [[Human - Legends|Human]] [[Gender - Legends|male]] operative of [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]] of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]].
+
+## Biography
+
+Born in [[3685 BBY]], Watcher X was genetically altered while still in the womb as part of a joint initiative by the [[Imperial Science Bureau (Sith Empire)|Imperial Science Bureau]] and [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]]. He joined Intelligence at [[3664 BBY|the age]] of 21 and performed very highly, but [[Operation - Undertow|Operation: Undertow]] resulted in a re-evaluation of his service. He started seeing connections and conspiracies where none existed and had to be forcibly retired. He was put in a section of [[Shadow Town]] on [[Nar Shaddaa - Legends|Nar Shaddaa]], being too dangerous to use but too valuable to dispose of.
+
+**This section of the article assumes that the player chooses only "[[Dark side of the Force - Legends|dark side]]" options in the course of the game. Alternate stories are noted in the "Behind the scenes" section. Note: The events in this section may or may not have been confirmed as [[Canon|canon]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
+
+Around [[3643 BBY]] he was visited by [[Cipher Nine]] and helped the agent bring down the local branch of the [[Eagle's network]]. Watcher X explained to Nine that the terror cell was using [[Cyclone]], a dangerous stimulant. He gave the location of a Cyclone seller in the [[Corellian Sector (Nar Shaddaa) - Legends|Corellian Sector]] and serum to make the agent look like a Cyclone addict so they could track down where the drug was produced. Though Nine failed to obtain any Cyclone from the two [[Nautolan - Legends|Nautolan]] sellers, the agent extracted a blood sample from a deceased [[Evocii]].
+
+At Watcher X's instruction, Nine proceeded to an abandoned medical facility in the [[Duros Sector]] to analyze the sample and sent the data to X, who determined that the technology to develop Cyclone belonged to [[Synchet Industries]], which had declared bankruptcy five years earlier. He identifies a former Synchet executive, [[Jordel Tlan]], who left the company before it was dissolved, and was staying at the [[Star Cluster Casino]] and suggested poisoning his drink and offer the antidote in exchange for his information. Watcher X hacked into Tlan's security systems and overheard Nine obtain the information, learning that Tlan sold off a medical subsidiary, [[VerveGen Corporation]], to unknown buyers, which he suspected to be the terrorists. Watcher X then instructed Nine to hack terminals around VerveGen headquarters before recalling the agent to Shadow Town. There, X gave Cipher Nine a series of implants to holographically disguise themselves as a droid to infiltrate VerveGen, though under Kaliyo's supervision.[^Contract-Negotiations-2]
+
+After Nine infiltrated the building and eliminated the terror cell leaders, Watcher X noted a cyborg survivor and instructed Nine to uplink his cybernetics so he could pinpoint the communication hub to prevent the remainder of the cell from recovering. But while the agent was accomplishing this, Watcher X took advantage of the hub's disruption, knowing it would disrupt Shadow Town, enabling him to escape. But X couldn't resist informing Cipher Nine of this and knowing that Imperial Intelligence would hunt him down, bargained information on Intelligence and [[Kaliyo Djannis]]' true history, in exchange for Nine covering up his escape. Nine accepted.
+
+Assumption ends here.
+
+Unbeknownst to Nine, the implants Watcher X implanted enabled X to manifest within the agent's mind. In [[3642 BBY]], when Nine was sent to infiltrate [[Ardun Kothe]]'s [[Republic Strategic Information Service|Strategic Information Service]] (SIS) team, the spymaster used the agent's own brainwashing code to force the agent to do his bidding, at which X voiced his observations, Nine being unaware of the mysterious voice in his head. After completing a mission for Kothe on [[Taris - Legends|Taris]], Watcher X made his presence known to Nine and explained that brainwashing of this type was an Imperial tactic, not a Republic one—which meant that Imperial Intelligence had betrayed Nine and their information was given to the Republic. Secretly entering the archives in Imperial Intelligence HQ back on Dromund Kaas, Nine discovered that the brainwashing had indeed been ordered by Intelligence. Searching the records, Nine discovered the [[IX serum]] that had been used to condition them could be used again to reset and then shut down the conditioning. The chemicals required for it could be found on the poisonous world of [[Quesh]], and Nine was able to secure a ready supply of the required chemical, [[Dimalium-6|dimalium-6]]. However, the serum would take time to make and circulate through the Agent's system.
+
+After Nine recovered the shuttle *[[Starbreeze]]* on [[Hoth - Legends|Hoth]], the agent returned to Quesh at Kothe's order, and discovered that he had preparing to secure the [[Shadow Arsenal]] as deterrent to prevent further war. As Nine was ordered to remain at the Arsenal facility shield controls, Ardun Kothe determined that Nine's usefulness had reached its end. While the IX serum hadn't fully circulated through Nine's system, Watcher X determined that it was enough to reset the conditioning, at the risk of being put in a permanent vegetative state. As the conditioning reset itself, X gave Nine final orders to stop the SIS and find out how they obtained Imperial brainwashing codes. Before disappearing, Watcher X told Nine that there were truths that must be uncovered.
+
+## Behind the scenes
+
+Cipher Nine can choose to let Watcher X escape ([[Dark side of the Force - Legends|dark-side]] choice) or can stop Watcher X and kill him at the Nar Shaddaa spaceport ([[Light side of the Force - Legends|light-side]] choice). Choosing to kill him will not impact whether he appears later, but does change a few possible dialogue choices.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+- *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Vision)
+- *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (Mentioned only)
+
+## Sources
+
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
+
+## Notes and references
+
+[^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+[^Contract-Negotiations-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "Contract Negotiations" on [[Nar Shaddaa - Legends|Nar Shaddaa]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/W%C3%A4chter_X%23legends)

@@ -1,0 +1,45 @@
+---
+title: "Basal Moor"
+source: "https://starwars.fandom.com/wiki/Basal_Moor"
+revision: 15757497
+archived: 2026-12-02
+categories:
+  - "[[Category - Alliance Intelligence members]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Basal Moor
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^CRO-1] |
+> | Gender | [[Gender - Legends\|Male]][^CRO-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]][^CRO-1] |
+
+**Basal Moor** was an [[Alliance Intelligence - Legends|Alliance Intelligence]] operative who was rescued from [[TransGalMeg Industries, Incorporated]] headquarters on [[Pako Ramoon]] by the [[Xi'Dec - Legends|Xi'Dec]] extraction agents [[K'lial Khzrry|K'lial]] and [[Diskio Khzrry]]. The details of his successful extraction were given in a report written by Rebel agent [[Kara Via]], which [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]] attached to the dossier on the Khzrrys included in *[[Cracken's Rebel Operatives]]*.
+
+## Biography
+
+Basal Moor had been assigned to infiltrate [[TransGalMeg Industries, Incorporated]]'s headquarters, a mission which carried significant risk of capture. Accordingly, the Khzzrys were assigned as backup in case Moor was apprehended. When Moor fell into the hands of TGM's security, the Khzzrys entered the headquarters on a rescue mission.
+
+Using their usual cover as family recruiters, the Khzzrys approached the security guards who were escorting Moor through the lobby of the headquarters. K'lial evaded the guards to put two of its left arms around Moor, claiming that the two Xi'Dec wished to invite Moor to join their family unit, and tried to lead him away to discuss matters in private. Via later surmised that K'lial probably slipped the codekeys to Basal's [[Binders - Legends|arm restraints]] out of the lead guard's pockets at this point.
+
+The guards were confused by K'lial's [[Marriage - Legends|matrimonial]] interest in a [[Human - Legends|Human]], not to mention the fact that K'lial and its spouse Diskio did not appear to be the same [[Species - Legends|species]] either (though this was usually the case for Xi'Dec of different [[Gender - Legends|sexes]].) Via presumed that during this conversation, K'lial freed Moor from his restraints.
+
+Eventually, the guards gave up on the conversation, and attempted to arrest both Xi'Dec. Diskio, however, had used a remote control unit to signal its [[Landspeeder - Legends|ground speeder]] under the pretense of calling a matrimonial [[Lawyer - Legends|lawyer]]. The speeder crashed through the lobby window as Diskio pulled out two concealed [[Blaster - Legends|blasters]] and began to lay down cover fire. The three Rebels entered the vehicle and made their getaway.
+
+As the speeder drove out of the lobby, K'lial stuck its head out out the outer hatch and announced that Moor had accepted the "proposal."
+
+## Sources
+
+- *[[Cracken's Rebel Operatives]]* (First mentioned)
+
+## Notes and references
+
+[^CRO-1]: *[[Cracken's Rebel Operatives]]*

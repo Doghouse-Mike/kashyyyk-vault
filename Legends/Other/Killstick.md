@@ -1,0 +1,21 @@
+---
+title: "Killstick"
+source: "https://starwars.fandom.com/wiki/Killstick"
+revision: 15501749
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Staffs]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **Killstick** was a simple smooth [[Staff - Legends|staff]] of ancient design that was made of wood or a composite of simple alloys. This weapon greatly increased the damage and attack of its wielder.
+
+## Behind the scenes
+
+In the game, this [[Melee weapon - Legends|melee weapon]] is available only through the use of a cheat code. Additionally, the killstick has the potential for instant [[Death - Legends|death]] against an opponent.
+
+## Appearances
+
+- *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*

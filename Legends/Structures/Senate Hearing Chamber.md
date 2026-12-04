@@ -1,0 +1,44 @@
+---
+title: "Senate Hearing Chamber"
+source: "https://starwars.fandom.com/wiki/Senate_Hearing_Chamber"
+revision: 15657038
+archived: 2026-12-03
+categories:
+  - "[[Category - Coruscant rooms]]"
+  - "[[Category - Galactic Republic locations]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Senate Building locations]]"
+affiliation:
+  - "[[Galactic Republic - Legends]]"
+  - "[[Galactic Senate - Legends]]"
+continuity: "Legends"
+kind: "Structures"
+tags:
+  - fandom/starwars
+---
+> [!infobox|structure] Senate Hearing Chamber
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Senate Building - Legends\|Senate Building]], [[Senate District - Legends\|Senate District]], [[Coruscant - Legends\|Coruscant]][^JQ-TFP-1] |
+> | **Chronological and political information** | |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^JQ-TFP-1]<br>• [[Galactic Senate - Legends\|Galactic Senate]][^JQ-TFP-1] |
+
+> "*The Honorable Senator from Alderaan must agree that no matter how unhappy he may be, it cannot be argued that procedure isn't being followed."\
+> "The procedure was changed by the same Senator who has been asked to investigate unfounded charges that suit his own agenda. It is the very definition of unfair. It is also an outrage."\
+> "The presiding official refuses to get bogged down in procedural details. The Honorable Senator from Alderaan will now yield the floor. Your objections will be noted in the log.*"
+>
+> ―Senator Bog Divinian, presiding Senate hearing official, after being vigorously challenged by Bail Organa, orders the Senator from Alderaan to yield the Senate Hearing Chamber floor
+>
+
+The **Senate Hearing Chamber** was a large governmental hearing chamber located within the [[Senate Building - Legends|Galactic Senate Building]] on the galactic capital world of [[Coruscant - Legends|Coruscant]]. Smaller than the [[Grand Convocation Chamber|Galactic Senate Chamber]], the Senate Hearing Chamber boasted 20 tiers, [[Repulsorpod - Legends|repulsorpods]] for several hundred [[Senator - Legends|senators]], and seating for news correspondents and onlookers. As some beings observed, the chamber, due to the nature of the kinds of meetings that were generally held there, was not normally packed with overflow crowds. Senate Hearing Chamber meetings were usually "so dull," according to [[Jedi Knight - Legends|Jedi Knight]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], that "no one attended them."[^JQ-TFP-1]
+
+On occasion, however, such as occurred in [[24 BBY - Legends|24 BBY]], when a sensationalist hearing [[Attack on the Senate Building|took place]] that heard witnesses testify against the [[Jedi Order - Legends|Jedi Order]] for alleged abuses against the [[Galactic Republic - Legends|Republic]], filling the pods, seats and tier aisles, beyond the Senators and their [[Senatorial aide|aides]], were officials of the [[HoloNet - Legends|HoloNet]] news and curious Coruscant natives. Kenobi, accustomed to rather something different for this space, was therefore quite surprised at the turnout.[^JQ-TFP-1]
+
+## Appearances
+
+- *[[Jedi Quest - The False Peace|Jedi Quest: The False Peace]]* (First appearance)
+
+## Notes and references
+
+[^JQ-TFP-1]: *[[Jedi Quest - The False Peace|Jedi Quest: The False Peace]]*

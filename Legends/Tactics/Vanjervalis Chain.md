@@ -1,0 +1,54 @@
+---
+title: "Vanjervalis Chain"
+aliases:
+  - "Vanjervalis chain"
+source: "https://starwars.fandom.com/wiki/Vanjervalis_Chain"
+revision: 15864740
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Naval tactics]]"
+continuity: "Legends"
+kind: "Tactics"
+tags:
+  - fandom/starwars
+---
+![The Swiftsure executes a Vanjervalis chain over Coruscant.|180](https://static.wikia.nocookie.net/starwars/images/d/d2/Swiftsure_formation.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Swiftsure executes a Vanjervalis chain over Coruscant.
+
+The *Swiftsure* executes a Vanjervalis chain over Coruscant.
+
+> "*This is one blockade without any weakpoints!*"
+>
+> ―Admiral Saul Karath
+>
+
+The **Vanjervalis Chain** was a military tactic of the [[Republic Navy - Legends|Republic Navy]], developed during the [[Mandalorian Wars]].
+
+## Characteristics
+
+It involved an [[Inexpugnable-class tactical command ship|*Inexpugnable*-class tactical command ship]], equipped with a sensor package developed after the disastrous [[Battle of Serroco]]. Using the sensor package, a group of [[Hammerhead-class cruiser|*Hammerhead*-class cruisers]] would be slaved to the *Inexpugnable's* controls, forming into a long chain to form a blockade. The sensor package would predict enemy movements and adjust the line accordingly.
+
+## History
+
+Despite reservations about the system, [[Admiral - Legends|Admiral]] [[Saul Karath]] gladly used the tactic in an attempt to capture the fugitive [[Padawan - Legends|Padawan]] [[Zayne Carrick]] over [[Coruscant - Legends|Coruscant]], with the [[Swiftsure (Inexpugnable-class)|*Swiftsure*]] as the command ship used. The tactic was a success as Carrick and his ship, the *[[Moomo Williwaw]]*, were unable to break the blockade. Instead, they were forced to board the *Swiftsure* and steal another ship, sneaking past the blockade instead of forcing their way in.
+
+However, [[Haazen]] was able to hack the chain to control the ships to fire at the skybridge connecting the [[Draay Estate]]. He had the [[Draay Trust]] buy the company and bypass a direct to his mechanical arm unknown to the admiralty. The Republic would find a way to deactivate it soon enough, buying enough time for Haazen to complete his [[Vindication|plans]]. But it proved to be his undoing as Zayne and [[Lucien Draay]] severed his mech arm and had the ships in orbit fire on Haazen.
+
+## Appearances
+
+- [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]] (First appearance)
+- [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]]
+- [[Knights of the Old Republic 33|*Knights of the Old Republic* 33]] (Indirect mention only)
+- [[Knights of the Old Republic 34|*Knights of the Old Republic* 34]]
+- [[Knights of the Old Republic 35|*Knights of the Old Republic* 35]]
+
+## Notes and references
+
+[^Knights-of-the-Old-Republic-31-1]: [[Knights of the Old Republic 31|*Knights of the Old Republic* 31]]
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Cadena_Vanjervalis)

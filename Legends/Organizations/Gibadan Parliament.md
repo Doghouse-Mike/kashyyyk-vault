@@ -1,0 +1,33 @@
+---
+title: "Gibadan Parliament"
+source: "https://starwars.fandom.com/wiki/Gibadan_Parliament"
+revision: 15301654
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Legislatures]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> "*They've told Palps to kiss their collective shebse.*"
+>
+> ―[[Mij Gilamar]] on the Gibadan Parliament's response to [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] ultimatum
+>
+
+The **Gibadan Parliament** was the ruling body on the [[Planet - Legends|planet]] [[Gibad - Legends|Gibad]].[^Imperial-Commando-501st-1]
+
+In [[19 BBY - Legends|19 BBY]], they refused to cooperate with the newly formed [[Galactic Empire - Legends|Galactic Empire]]. They were given a deadline by [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] to stand down and when they did not, Palpatine unleashed a deadly [[FG36|virus]] created by [[Doctor - Legends|Doctor]] [[Ovolot Qail Uthan]], who was a native of the planet.[^Imperial-Commando-501st-1]
+
+## Appearances
+
+- *[[Imperial Commando - 501st|Imperial Commando: 501st]]* (First mentioned)
+
+## Notes and references
+
+[^Imperial-Commando-501st-1]: *[[Imperial Commando - 501st|Imperial Commando: 501st]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Parlamento_Gibadan)

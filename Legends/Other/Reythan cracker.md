@@ -1,0 +1,26 @@
+---
+title: "Reythan cracker"
+source: "https://starwars.fandom.com/wiki/Reythan_cracker"
+revision: 14985245
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Snack foods]]"
+counterpart: "[[Reythan Crackers and Moss Mousse]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Reythan Crackers and Moss Mousse|Canon]]
+
+**Reythan crackers** were crackers from [[Reytha]]. They were a type of food that had a smell that [[Larin Moxla]] did not like, although she did not know the reason why. The crackers were considered to be a very delicious and favorite food during the last years of the [[Galactic Republic - Legends|Galactic Republic]].
+
+## Appearances
+
+- *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]* (and [[The Old Republic - Fatal Alliance (audiobook)|audiobook]]) (Mentioned only)
+- *[[Yoda - Dark Rendezvous|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Reythanischer_Kr%C3%A4cker)
+- [polski](https://www.ossus.pl/biblioteka/Reyta%C5%84ski_krakers)

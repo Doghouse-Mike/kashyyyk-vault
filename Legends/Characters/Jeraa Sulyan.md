@@ -1,0 +1,25 @@
+---
+title: "Jeraa Sulyan"
+source: "https://starwars.fandom.com/wiki/Jeraa_Sulyan"
+revision: 13927662
+archived: 2026-12-02
+categories:
+  - "[[Category - Balmorrans]]"
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Jeraa Sulyan** was a [[Force-sensitive - Legends|Force-sensitive]] native to the [[Planet - Legends|planet]] [[Balmorra - Legends|Balmorra]] who was among those the [[Balmorran resistance]] and the [[Galactic Republic - Legends|Galactic Republic]] attempted to smuggle offworld during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]]. However, Sulyan and the others were captured by the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] when their hiding place in [[Gorinth Brig|Cave 52]] was overrun.
+
+## Behind the scenes
+
+If players choose the light side option and conceal the Force-sensitives' presence in Cave 52, Sulyan will send the player a message. However, Imperial players are assumed to choose the dark side alignment options.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First mentioned)

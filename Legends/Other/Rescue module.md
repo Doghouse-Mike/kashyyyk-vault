@@ -1,0 +1,17 @@
+---
+title: "Rescue module"
+source: "https://starwars.fandom.com/wiki/Rescue_module"
+revision: 13892086
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mission Function Modules]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **rescue module** was a [[Mission Function Module]] designed to be used with the [[Modular taskforce cruiser|modular taskforce cruiser]]. Costing 500,000 [[Galactic Credit Standard - Legends|credits]] and with a cargo capacity of 40,000 [[Metric ton - Legends|metric tons]], cruisers with the rescue module were dispatched to space battle clean-up and recovery duty. Loaded with replacement parts, the primary mission of the rescue module's 2,130 [[Technician - Legends|technicians]] was to repair what ships they could in order for them to transit back to a [[Shipyard - Legends|shipyard]] under their own power. Restoring drive systems and life support systems were a priority in undertaking this mission. For ships unable to be repaired in this manner, an analysis of the resources required to repair the ship was made, with military planners deciding whether or not to attempt the repair, or simply scuttle the ship. The rescue module also carried 140 [[Doctor - Legends|doctors]] in case survivors were found in the wreckage.
+
+## Sources
+
+- *[[Dark Empire Sourcebook]]*

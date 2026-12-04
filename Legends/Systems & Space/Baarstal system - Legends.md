@@ -1,0 +1,46 @@
+---
+title: "Baarstal system/Legends"
+aliases:
+  - "Baarstal system/Legends"
+source: "https://starwars.fandom.com/wiki/Baarstal_system/Legends"
+revision: 15073253
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square N-17]]"
+  - "[[Category - Sanbra sector locations]]"
+  - "[[Category - Star systems in the Outer Rim Territories]]"
+  - "[[Category - Star systems in the Trailing Sectors]]"
+counterpart: "[[Baarstal system]]"
+region:
+  - "[[Outer Rim Territories - Legends]]"
+  - "[[Trailing Sectors - Legends]]"
+sector:
+  - "[[Sanbra sector - Legends]]"
+grid_square: "N-17"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Baarstal system|Canon]]
+
+> [!infobox|astro] Baarstal system
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[Trailing Sectors - Legends\|Trailing Sectors]][^Region-2] |
+> | Sector | [[Sanbra sector - Legends\|Sanbra sector]][^EAOC-1] |
+> | Grid square | N-17[^EAOC-1] |
+> | Other objects | [[Baarstal]] |
+
+The **Baarstal system** was a [[Star system - Legends|star system]] located within the [[Sanbra sector - Legends|Sanbra sector]] in the [[Outer Rim Territories - Legends|Outer Rim]] region of [[The galaxy - Legends|the galaxy]].
+
+## Sources
+
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square N-17 in the [[Trailing Sectors - Legends|Trailing Sectors]].

@@ -1,0 +1,56 @@
+---
+title: "Mal'aa's Kitchens"
+source: "https://starwars.fandom.com/wiki/Mal'aa's_Kitchens"
+revision: 13938429
+archived: 2026-12-02
+categories:
+  - "[[Category - Dining establishments]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Ryloth locations]]"
+affiliation:
+  - "[[Mal'aa]]"
+continuity: "Legends"
+kind: "Structures"
+tags:
+  - fandom/starwars
+---
+> [!infobox|structure] Mal'aa's Kitchens
+> ![Malaa-PlattsStarportGuide|250](https://static.wikia.nocookie.net/starwars/images/3/30/Malaa-PlattsStarportGuide.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Kala'uun - Legends\|Kala'uun]], [[Ryloth - Legends\|Ryloth]] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Mal'aa]] |
+
+> "*If you can befriend Mal'aa or her serving maids, then you've made a valuable friend in the seemingly friendless city of Kala'uun.*"
+>
+> ―Platt Okeefe
+>
+
+**Mal'aa's Kitchens** was a dining establishment in [[Kala'uun - Legends|Kala'uun]] on [[Ryloth - Legends|Ryloth]]. It catered to both locals and natives and was a useful source of information.
+
+## Design
+
+The restaurant was opposite the main landing area in Kala'uun, across the "Procession"—a long thoroughfare. Built into a large cave complex, it was designed to look like a [[Cantina - Legends|cantina]] from the outside. The main dining room was set in a large cave and was filled with long tables and benches. It was lit mostly by [[Fungus - Legends|fungus]] lanterns, although some of the natural red light did filter in through high narrow windows, designed to maximize privacy. Behind this were several other caves, including storage rooms and living quarters for [[Mal'aa]], her immediate family, and the numerous [[Twi'lek - Legends|Twi'lek]] serving maids.
+
+The kitchen itself had four large furnaces and served every kind of food, condiment and seasoning. Most meals cost around five [[Galactic Credit Standard - Legends|credits]], with second helpings available for a further credit. Meals included [[Rycrit stew]], fermented [[Fungus ale|fungus ale]], [[Munch-fungus bread|munch-fungus bread]], and raw [[Munch-fungus - Legends|munch-fungus]] soaked in a warm [[Broth - Legends|broth]].
+
+## Clientèle
+
+Mal'aa's Kitchens was one of the few places to allow offworlders to eat there, and Mal'aa also provided accommodation to [[Spacer - Legends|spacers]] who wanted some time away from their [[Starship - Legends|ships]]. It was a useful place to pick up information, both from other customers and from Mal'aa herself.
+
+Mal'aa once used the caves behind her kitchen to shelter her friend [[Platt Okeefe - Legends|Platt Okeefe]]. A group of Twi'leks suspected Okeefe was going to try and establish [[Tru'eb Cholakk]] as leader of his clan and wanted to attack her. Mal'aa protected Okeefe until they stopped looking for her.
+
+## Sources
+
+- *[[Platt's Starport Guide]]* (First mentioned)
+
+## Notes and references
+
+[^Platt-s-Starport-Guide-1]: *[[Platt's Starport Guide]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Mal%27aa%27s_Kitchens)

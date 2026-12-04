@@ -1,0 +1,28 @@
+---
+title: "Fury Squadron"
+source: "https://starwars.fandom.com/wiki/Fury_Squadron"
+revision: 14209716
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pirate squadrons]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Fury Squadron** was a [[Toscan 8-Q starfighter|Toscan 8-Q]] [[Starfighter - Legends|starfighter]] [[Squadron - Legends|squadron]] operated by a [[Pirate - Legends|pirate]] group in the [[Outer Rim Territories - Legends|Outer Rim Territories]].
+
+Shortly before the [[Battle of Endor - Legends|Battle of Endor]], Fury Squadron and [[Pirate Squadron]] accompanied [[Marauder-class Assault Corvette - Legends|Marauder-class corvette]] [[Vulture (Marauder-class)|*Vulture*]] on a raid against [[Casino - Legends|casino]] owner [[Dunari]]. Unfortunately, Dunari was defended by [[Z-95 Headhunter - Legends|Z-95 Headhunters]] of [[Bandit Squadron]] from the [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Liberty - Legends|*Liberty*]], who fought off the pirates and inflicted heavy losses.
+
+## Appearances
+
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+- *[[Star Wars - X-Wing vs. TIE Fighter|Star Wars: X-Wing vs. TIE Fighter]]* (First appearance) (Simulator appearance only)
+
+## Sources
+
+- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Fury-Staffel)

@@ -1,0 +1,31 @@
+---
+title: "Vibration Chamber"
+source: "https://starwars.fandom.com/wiki/Vibration_Chamber"
+revision: 15496452
+archived: 2026-12-03
+categories:
+  - "[[Category - Components]]"
+  - "[[Category - Legends articles]]"
+type: "Component"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+> [!infobox|device] Vibration Chamber
+> ![Husher Mike Components Front View EGWT|250](https://static.wikia.nocookie.net/starwars/images/a/a6/Husher_Mike_Components_Front_View_EGWT.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Type | Component[^EGWT-1] |
+
+A **Vibration Chamber** was a component used in [[Crozo Industrial Products - Legends|Crozo Industrial Products']] [[At-cyb husher mike]]. The component was located in the part of the implant that was surgically implanted into an individual's throat near the [[Larynx - Legends|larynx]]. It worked alongside the [[Vibration Meter]], [[Vocalizer Transmitter]], and [[Impulse Convertor]] to transmit subvocalized messages.[^EGWT-1]
+
+## Sources
+
+- *[[The Essential Guide to Weapons and Technology]]*
+
+## Notes and references
+
+[^EGWT-1]: *[[The Essential Guide to Weapons and Technology]]*

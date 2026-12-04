@@ -1,0 +1,97 @@
+---
+title: "Mission to Ahakista"
+source: "https://starwars.fandom.com/wiki/Mission_to_Ahakista"
+revision: 15544223
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles in 0 ABY]]"
+  - "[[Category - Battles of Ahakista]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Lightsaber duels]]"
+  - "[[Category - Missions during the Imperial Period]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+> [!infobox|battle300] Mission to Ahakista
+> ![SwRebellion10|250](https://static.wikia.nocookie.net/starwars/images/4/4c/SwRebellion10.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | Previous | [[Disaster at Deepspace Besh]][^Rebellion-2-1] |
+> | Concurrent | [[Attack on Bannistar Station]][^Rebellion-16-2] |
+> | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]] |
+> | Objective | To destroy [[The Hub (computer)\|the Hub]] |
+> | Date | [[0 ABY - Legends\|0 ABY]] (35:12 GrS) |
+> | Place | [[Ahakista - Legends\|Ahakista]] |
+> | Outcome | Mission failed, [[Wyl Tarson]] becomes the agent of [[Anakin Skywalker - Legends\|Darth Vader]] |
+
+The **Mission to Ahakista** was planned by a crime lord [[Raze (criminal)|Raze]] and his associate [[Sardoth]] - the owner of [[Daystar Casino - Legends|Daystar Casino]]. The goal was to gain access to information stored in [[The Hub (computer)|the Hub]], a super computer that was responsible for coordinating the traffic of the entire [[Imperial Navy - Legends|Imperial Fleet]], and to destroy the Hub afterward. Since the Hub was the only reason the Empire had interest in [[Ahakista - Legends|Ahakista]], where it was located, it was believed that after its destruction the Empire would leave the planet. But as the goal of the mission was never accomplished, the accuracy of this assumption remains unknown.
+
+## Prelude to the mission
+
+![Wyl Tarson is sent by Raze on the mission|180](https://static.wikia.nocookie.net/starwars/images/f/f6/Swrebellion6.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Wyl Tarson is sent by Raze on the mission
+
+Wyl Tarson is sent by Raze on the mission
+
+After discovering that his agent [[Wyl Tarson]] was an [[Alliance to Restore the Republic - Legends|Alliance]] spy, the crime lord [[Raze (criminal)|Raze]] choose not to dispose of him immediately, but instead to use him in another way. Raze had him rendered unconscious and had a [[Bomb - Legends|bomb]] implanted inside his skull, in addition the [[Comlink - Legends|comlink]], that allowed Raze and Tarson to communicate with each other. More importantly, the comlink gave Raze the ability to detonate the bomb if the need arose. After Wyl woke up, Raze informed him about what had been done to him and the "new... relationship" that accompanied the bomb. Raze warned Wyl that any insubordination would result in the detonation of the bomb and had forbidden him to tell anyone about this new arrangement.[^rebellion6-3]
+
+A short time later, Raze sent Wyl and another member of his organization named [[Laynara]] on a mission to [[Ahakista - Legends|Ahakista]]. Raze let on very little about the nature of the mission, except for the fact that Tarson was to meet with an associate of his named [[Sardoth]], who would in turn brief him further, and that he would need to build a team of people who were "accustomed to infiltrating... precarious places". Raze allowed Wyl a certain degree of freedom with regard to the formation of this team, since he knew that Wyl was connected to the Alliance.[^rebellion6-3]
+
+But Tarson did not want to expose any agents who were actively working for the Alliance since he felt that this was a problem of his own making, so he chose only to recruit those agents, whom the Rebellion didn't want anymore. Their first one was [[Baco Par]], who was reputed to be "one of the galaxy's best lockbreakers". Instead of convincing Baco to accompany him, Wyl simply kidnapped him. He also tried to recruit an old Alliance agent named [[Darca Nyl]], who, while without Force-sensitivity, had some skill with a red lightsaber he carried. Reluctant at first, Nyl eventually changed his mind and joined Tarson's crew as they went off to Ahakista.[^rebellion7-4]
+
+## Mission planning
+
+After arriving at Ahaksita, Wyl discovered that Raze had lied to him when he had described Ahakista as "a sleepy little backwater". In fact, the planet was in the middle of a [[Ahakistan civil war|civil war]] and the Empire had decided to intervene in the conflict in order to protect the government that it had installed there. To make the matters worse, [[Anakin Skywalker - Legends|Darth Vader]] was personally observing the operation. Upon landing at the [[Daystar Casino - Legends|Daystar Casino]] Wyl and his group were greeted by [[Sardoth]], the business's proprietor. Tarson tried to fish for more details regarding the mission but Sardoth told them that he would apprise them of the details in the morning.[^rebellion7-4]
+
+Next day, the group arrived at the meeting place, where Wyl met [[Rasha Bex]], an Imperial officer who was assisting them because she had asked Raze for information regarding the location of an [[BoShek - Legends|imprisoned smuggler]]. He also met [[Dunlan]], the leader of [[Ahakistan rebels|the local resistance movement]]. Only then did he learn that his team was to target [[The Hub (computer)|The Hub]].[^rebellion8-5]
+
+Tarson's team was to infiltrate [[Pyramid One|the pyramid]] which housed the Hub by making their way though the tunnels beneath the it and then cracking a [[Blast door - Legends|blast door]] that was guarded by a [[Force field - Legends|force field]]. The force field could only be deactivated if the pyramid's power grid was destroyed. According to Sardoth's plan this last part was to be handled by [[Dunlan]] and his people, who had the weaponry to destroy the power control station from outside the pyramid. But Dunlan refused to do his part and stormed out of the meeting. When officer Bex said that she was bailing out on his team, Wyl took exception to this and told Bex in no uncertain terms that she would never see BoShek again if she left. He then announced that they would begin their attack on The Hub immediately.[^rebellion8-5]
+
+## The Mission
+
+Wyl led Laynara, Baco, Nyl, and Sardoth into the tunnels that led to the Hub. After dispatching of the stormtrooper guards, Sardoth led them through the tunnels, eventually reaching the energy barrier that blocked the path to the door they needed to break through. But officer [[Bex]]'s attempt for sabotage was foiled and the force field remained in its place.[^rebellion9-6]
+
+In the meantime Imperial Stormtroopers were wiping out the local Ahakistan rebels. While Vader and his troops were distracted by the task of killing Dunlan's fellow rebels, [[Dunlan]] slipped away and ran.
+After that he chose to do exactly what he had earlier refused to: destroy the power control station on the pyramid's tenth floor with a surface-to-air missile. Just one step ahead of Vader and the stormtroopers, Dunlan stole a [[X-34 landspeeder - Legends|landspeeder]] and found for a place from which he could fire his missile at the pyramid. After Dunlan destroyed the power control station, Vader finally caught up with him and killed him.
+
+![Darca Nyl duels Sardoth|180](https://static.wikia.nocookie.net/starwars/images/e/e0/Darca-Sardoth.jpg/revision/latest/scale-to-width-down/800)
+
+Darca Nyl duels Sardoth
+
+While the others were still waiting for Bex to disable the energy shield, Nyl decided to scout and see if there might be another way around. Sardoth followed him into the tunnels, away from the others, and confronted him, revealing that he had once been an apprentice to Dark Jedi [[Lycan]], whom Darca killed [[32 BBY - Legends|many years ago]]. Sardoth engaged Nyl in a lightsaber duel, and soon Nyl, being non-Force user and less skilled, took a wound to his shoulder. However, sensing Sardoth's tapping into the Force, [[Anakin Skywalker - Legends|Darth Vader]] himself appeared in the tunnels, determined to eliminate both duelists. While Vader concentrated on Sardoth, Nyl was able to land a glancing blow to Vader's helmet. Vader Force-pushed him away, and Nyl watched the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] kill [[Sardoth]] before he fled into the tunnels.
+
+After Dunlan managed to knock out the energy shield, Wyl, Laynara, and Baco proceeded on to the door leading to the Hub. Baco was shot a moment after he had the doors open by arriving Imperial stormtroopers. After Baco made him promise to get the Hub's information to the Rebellion, Wyl and Laynara entered the compound while Baco stayed behind, sealing the doors behind them.[^rebellion10-7]
+
+Wyl and Laynara reached the Hub and Laynara prepared a device that would extract and transmit the data in the computer. At this point, Wyl tried to do the right thing and fulfill his promise to Baco by sending the transmission to the Rebel fleet. Raze, however, had other plans, using the implant to inflict pain on Wyl. When Laynara threatened not to carry out the mission, Raze ceased the torture. The delay, however, gave the Imperials time to get through the blast door, incapacitating Laynara and surrounding her and Wyl. In spite of Raze's urgings, Wyl refused to activate the device that would transmit Raze his precious information, so Raze activated the bomb in Wyl's brain. Surprisingly, Wyl woke moments later to see [[Anakin Skywalker - Legends|Darth Vader]] standing over him, having temporarily deactivated the bomb. When Vader threatened to kill [[Laynara]], Wyl surrendered all information he had about Raze as well as all information he had on the Rebellion's spy network. Appeased, Vader destroyed Raze's bomb and took Tarson into his service.
+
+## Aftermath
+
+Using the information provided by [[Tarson (disambiguation)|Tarson]], the Empire disposed of [[Raze (criminal)|Raze]], using the orbital bombardment to wipe out his stronghold. Tarson continued to provide information for Darth Vader. The only other survivor of the mission was Darca Nyl, who escaped into a pipe system and, seeing Par dead, decided that Tarson had indeed betrayed the group, and vowed vengeance on him.[^rebellion10-7]
+
+## Appearances
+
+- [[Rebellion 6|*Rebellion* 6]]
+- [[Rebellion 7|*Rebellion* 7]]
+- [[Rebellion 8|*Rebellion* 8]]
+- [[Rebellion 9|*Rebellion* 9]]
+- [[Rebellion 10|*Rebellion* 10]]
+
+## Notes and references
+
+[^Rebellion-2-1]: [[Rebellion 2|*Rebellion* 2]]
+[^Rebellion-16-2]: [[Rebellion 16|*Rebellion* 16]]
+[^rebellion6-3]: [[Rebellion 6|*Rebellion* 6]]
+[^rebellion7-4]: [[Rebellion 7|*Rebellion* 7]]
+[^rebellion8-5]: [[Rebellion 8|*Rebellion* 8]]
+[^rebellion9-6]: [[Rebellion 9|*Rebellion* 9]]
+[^rebellion10-7]: [[Rebellion 10|*Rebellion* 10]]
+
+| Galactic Civil War · ( · 2 BBY · – · 19 ABY · ) · Alliance on the Run ( · 0 ABY · – · 3 ABY · ) · Evacuation of Yavin · – · 0.5 ABY · 0 ABY · First Mos Eisley · · · Barkhesh · · · Second Ralltiir · First Graveyard · · · Second Ord Mantell · First Saleucami · · · First Kessel · · · Tatooine (I) · · · Boz Pity · Far Orbit · · · Solar Terrors · · · Ringali Shell (I) · Ringali Shell (II) · · · Esseles (I) · · · Andalia · · · Brentaal (I) · Brentaal (II) · · · Brentaal (III) · · · Ringali Nebula · Esseles (II) · · · Dentaal · · · Lubang Minor · · · Poln Major · Poln · · · Second Jabiim · · · Ejolus · · · Kalist VI · · · First Thila · Second Thila · · · Keskin · Cargo convoy · · · Deepspace Besh · Ahakista · · · First Bannistar Station · · · Troska · · · Roche · Nishr · · · Grain Snatch · · · First Krant · · · Second Krant · Geddes · · · Milvayne · · · Arda I · · · Jagomir · · · Ord Radama · Tatooine (II) · · · Phelarion (I) · · · Phelarion (II) · · · Rion (I) · Rion (II) · · · Little Kessel · · · Arda II · · · Lotide · · · Refrax · Fangol · · · Bundim (I) · · · Bundim (II) · · · Bissillirus · Alderaan (I) · · · Alderaan (II) · · · Alderaan (III) · Heterkus · · · Gobindi (I) · · · Gobindi (II) · Questal · · · Karra · Dark Trooper Project · ( · 0.5 · – · 1 ABY · ) · Related topics and articles · Galactic Empire · · · Rebel Alliance | | |
+| --- | --- | --- |
+|  | \[Source\] |  |

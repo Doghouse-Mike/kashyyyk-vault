@@ -1,0 +1,53 @@
+---
+title: "Dayn"
+source: "https://starwars.fandom.com/wiki/Dayn"
+revision: 14385233
+archived: 2026-12-02
+categories:
+  - "[[Category - Bith]]"
+  - "[[Category - Chefs]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Dayn
+> ![DaynAndNira|250](https://static.wikia.nocookie.net/starwars/images/5/50/DaynAndNira.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Bith - Legends\|Bith]] |
+> | Eye color | [[Color - Legends\|Blue]] or Green |
+> | **Chronological & political information** | |
+> | Masters | [[Kai Hudorra]] |
+
+> "*We're not leaving. Serving you has been an honor. If you stay, we stay.*"
+>
+> ―Dayn and Nira
+>
+
+**Dayn** was a [[Bith - Legends|Bith]] that, along with [[Nira]], served as a [[Chef - Legends|chef]] to [[Jedi Master - Legends|Jedi Master]] [[Kai Hudorra]] following his acquisition of [[The Lucky Twi'lek]] on [[Kestavel]].
+
+## Biography
+
+Both Dayn and Nira had been serving Hudorra for some time when [[Dass Jennir]], [[Beyghor Sahdett]], and the crew of the *[[Uhumele]]* arrived at the casino in search of him.
+
+After Sahdett's [[Duel on Kestavel|betrayal]], the two Bith helped clean up the bodies and debris. When Hudorra tried to force his remaining staff to flee in advance of the upcoming [[Galactic Empire - Legends|Imperial]] attack, Dayn, along with Nira, [[Bryti]], [[Kal (bodyguard)|Kal]], and [[Shaylai Veila]], reaffirmed their loyalty to the Jedi Master, refusing to abandon him. The pair would later prepare a final feast, as there would be little use for the food assuming the casino's destruction in the upcoming attack. The pair would sit between Veila and [[Bomo Greenbark]] during the meal itself, where the [[Bothan - Legends|Bothan]] told everyone that only he and Jennir would be staying.
+
+Later, as [[Anakin Skywalker - Legends|Darth Vader]] and his [[Stormtrooper - Legends|stormtroopers]] marched across the bridge to the casino, Dayn was already aboard the *Uhumele*. Both Dayn and Nira would be witness to Hudorra's final message, recorded on a [[Hologram disc - Legends|holodisc]] given to Jennir by Bryti, wishing that [[May the Force be with you - Legends|the Force be with them]].
+
+## Behind the scenes
+
+The two Bith are both named by Bryti, but it is unclear exactly which one is Dayn and which is Nira. The taller, blue-eyed Bith wore red garments, whereas the shorter green-eyed one wore brown/green ones.
+
+## Appearances
+
+- [[Dark Times—A Spark Remains 4|*Dark Times—A Spark Remains* 4]] (First appearance)
+- [[Dark Times—A Spark Remains 5|*Dark Times—A Spark Remains* 5]]
+
+## Notes and references
+
+[^Dark-Times-A-Spark-Remains-4-1]: [[Dark Times—A Spark Remains 4|*Dark Times—A Spark Remains* 4]]

@@ -1,0 +1,33 @@
+---
+title: "Belai Kaleeg"
+source: "https://starwars.fandom.com/wiki/Belai_Kaleeg"
+revision: 13883739
+archived: 2026-12-02
+categories:
+  - "[[Category - Business owners and executives]]"
+  - "[[Category - Duros]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Belai Kaleeg
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Duros - Legends\|Duros]] |
+> | Gender | [[Gender - Legends\|Male]] |
+
+**Belai Kaleeg** was a [[Gender - Legends|male]] [[Duros - Legends|Duros]] corporate official.
+
+## Biography
+
+When a trade disagreement broke out between the [[Planet - Legends|planets]] [[Iridonia - Legends|Iridonia]] and [[Duro - Legends|Duro]], the [[Zabrak - Legends|Zabrak]] and [[Duros - Legends|Duros]] [[Homeworld - Legends|homeworlds]], Kaleeg was contacted by the [[Gender - Legends|female]] Zabrak [[Koon Odan]], who said that the Iridonian government would like to negotiate a secret treaty to end the disagreement. Kaleeg traveled to [[Cloud City - Legends|Cloud City]], on the planet [[Bespin - Legends|Bespin]], to sign the treaty. Following his arrival there, he met with a group of agents, who were going to act as go-betweens between himself and Odan. He explained to them the situation and then offered to purchase dinner for them at the [[Twin Star restaurant]]. The agents agreed and dined with Kaleeg at the restaurant, but were interrupted when a Zabrak [[Assassin - Legends|assassin]] attempted to [[Death - Legends|kill]] Kaleeg. He was hit in the arm by [[Laser - Legends|laser]] fire and then slid out of his chair and fell to the floor.
+
+Although he was injured, Kaleeg soon began to recover. The next day, the agents escorted him to meet with Odan, to sign the treaty. Kaleeg was suspicious of Odan following the previous days' events, so he requested that the agents search both him and Odan for weapons. Odan then presented Kaleeg with a [[Credit chip - Legends|credit chip]] and a [[Datapad - Legends|datapad]] that displayed the terms of the agreement. However, when Kaleeg attempted to agree to the terms, the datapad's screen went blank. Confused, Kaleeg handed the datapad to the agents, for them to inspect it. All of the datapads' documents had been locked or deleted, while the attached credit chip reported that it no longer had a balance, and that all of the assets stored on it had been transferred to the Iridonians. Not knowing the cause of the problem, Odan believed that she was being set up, she leaped out of the window and ran away. Kaleeg also believed that he was being double-crossed and shouted at the agents to bring Odan back.
+
+## Sources
+
+- *[[Galaxy of Intrigue]]* (First mentioned)

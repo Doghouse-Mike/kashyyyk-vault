@@ -1,0 +1,23 @@
+---
+title: "Temolak Salvage Consortium"
+source: "https://starwars.fandom.com/wiki/Temolak_Salvage_Consortium"
+revision: 14861545
+archived: 2026-12-03
+categories:
+  - "[[Category - Conglomerates]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Salvage companies]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+The **Temolak Salvage Consortium** was a massive conglomerate of salvage crews operated by spacefaring [[Temolak|Temolaks]].
+
+During the [[Old Republic era]], Temolaks expanded out from their homeworld of [[Zirulast]] and claimed whatever scrap they discovered. Temolaks often "colonized" abandoned space stations and then used them as bases of operations for more expansive salvage missions. Their persistence and willingness to salvage literally anything proved successful commercially, and independent Temolak salvage crews began competing with one another, and the competition grew fierce and deadly. Finally, the competition grew so violent and unprofitable that the crews banded together into a single consortium.
+
+Centuries later, the [[Galactic Empire - Legends|Galactic Empire]] imposed strict salvage laws on the Consortium, and many Temolaks left the Consortium, returning to independent salvage.
+
+## Sources
+
+- *[[Ultimate Alien Anthology]]*

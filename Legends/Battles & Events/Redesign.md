@@ -1,0 +1,36 @@
+---
+title: "Redesign"
+source: "https://starwars.fandom.com/wiki/Redesign"
+revision: 14118696
+archived: 2026-12-02
+categories:
+  - "[[Category - Biotechnology]]"
+  - "[[Category - Galactic Empire projects and operations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+> "*Few men deserve a brutal end at an assassin's hands, but many such deserving individuals can be found in Redesign.*"
+>
+> ―[[Dengar - Legends|Dengar]]
+>
+
+**Redesign** was an [[Galactic Empire - Legends|Imperial]] procedure that would surgically remove the parts of the brain responsible for pity and other "weak" emotions. The process was used on pacifist species to make them more aggressive, turning them into brutal savages to serve the [[New Order - Legends|New Order]]. It had also been used previously on [[Dengar - Legends|Dengar]] to make him an Imperial assassin, explaining his animus for it further.
+
+[[Commission for the Preservation of the New Order - Legends|COMPNOR]] was responsible for the "processional orientation experiments" on planets such as [[Aruza - Legends|Aruza]]. It was here that the [[Bounty hunter - Legends|bounty hunter]] Dengar saved [[Manaroo - Legends|Manaroo]] from the operation, which he received at a younger age.
+
+## Appearances
+
+- "[[Payback - The Tale of Dengar|Payback: The Tale of Dengar]]" — *[[Tales of the Bounty Hunters]]* (First appearance)
+
+## Sources
+
+- *[[Star Wars Encyclopedia]]*
+- [[The Official Star Wars Fact File 104|*The Official Star Wars Fact File* 104]] SUR 1-2: The Survival of Boba Fett
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Payback-The-Tale-of-Dengar-1]: "[[Payback - The Tale of Dengar|Payback: The Tale of Dengar]]" — *[[Tales of the Bounty Hunters]]*

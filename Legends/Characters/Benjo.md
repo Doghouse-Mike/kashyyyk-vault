@@ -1,0 +1,47 @@
+---
+title: "Benjo"
+source: "https://starwars.fandom.com/wiki/Benjo"
+revision: 15583834
+archived: 2026-12-02
+categories:
+  - "[[Category - Alpha Squadron members]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Benjo
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^DS-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]][^DS-1]<br>• [[Imperial Navy - Legends\|Imperial Navy]][^DS-1]<br>• [[Alpha Squadron]][^DS-1] |
+
+> "*Aw, Lieutenant, come on, let us have a shot, too.*"
+>
+> ―Benjo
+>
+
+**Benjo**, or [[ST-1-2]], was a [[Human - Legends|Human]] and the the second-in-command of the [[TIE - ln space superiority starfighter - Legends|TIE/LN starfighter]] [[Alpha Squadron]] assigned to the [[Imperial-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]] [[Steel Talon - Legends|*Steel Talon*]]. Benjo flew as the right [[Panelman|panelman]] for the squadron leader [[Villian Dance]].[^DS-1]
+
+Benjo was one of twelve [[Galactic Empire - Legends|Imperial]] pilots sent on a mission to intercept [[RLH-1]], a stolen [[Lambda-class T-4a shuttle - Legends|*Lambda*-class shuttle]] piloted by prison escapees attempting to flee the prison planet [[Despayre]] in the [[Horuz system - Legends|Horuz system]]. Benjo was anxious to participate in some action, but followed orders and led the rest of the squadron into a bracket formation, holding back while his squadron commander went ahead to attempt communication with the stolen ship's pilot. When the RLH-1's pilot refused to return the stolen craft and instead began to engage the squad leader, Benjo witnessed his commander outmaneuver and destroy the shuttle. Having not seen any action except drills since being assigned to the *Steel Talon*, Benjo displayed their satisfaction by congratulating his commander on a good hit.[^DS-1]
+
+## Behind the scenes
+
+Benjo first appeared in the [[2007]] novel [[Death Star (novel)|*Death Star*]] by [[Michael Reaves|Michael Reeves]] and [[Steve Perry]].[^DS-1]
+
+## Appearances
+
+- [[Death Star (novel)|*Death Star*]] (First appearance) (Voice only)
+
+## Notes and references
+
+[^DS-1]: [[Death Star (novel)|*Death Star*]]
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Benjo)
+- [suomi](https://www.jedipedia.fi/wiki/Benjo)

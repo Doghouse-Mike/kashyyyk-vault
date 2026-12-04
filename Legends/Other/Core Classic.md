@@ -1,0 +1,21 @@
+---
+title: "Core Classic"
+source: "https://starwars.fandom.com/wiki/Core_Classic"
+revision: 15761422
+archived: 2026-12-02
+categories:
+  - "[[Category - Architecture]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Core Classic** was a term used to describe the architectural design and structure of the [[Core Worlds - Legends|Core Worlds]]. [[Lieutenant governor - Legends|Lieutenant governor]] [[Wilhuff Tarkin - Legends|Wilhuff Tarkin's]] [[Wilhuff Tarkin's mansion|home]] on the [[Planet - Legends|planet]] [[Eriadu - Legends|Eriadu]] was said to be a blend of "Core Classic and [[Mid Rim Ornate]], which declared itself with huge, domed enclosures, gilded columns, and stone floors polished to a liquid sheen." Core Classic architecture had one or more of these qualities.[^CoD-1]
+
+## Appearances
+
+- *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+
+## Notes and references
+
+[^CoD-1]: *[[Cloak of Deception]]*

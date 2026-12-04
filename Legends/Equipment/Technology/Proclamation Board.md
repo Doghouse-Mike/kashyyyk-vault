@@ -1,0 +1,20 @@
+---
+title: "Proclamation Board"
+aliases:
+  - "Proclamation board"
+source: "https://starwars.fandom.com/wiki/Proclamation_Board"
+revision: 13945266
+archived: 2026-12-02
+categories:
+  - "[[Category - Holographic communications]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Proclamation Boards** were large holographic viewscreens installed in the [[Grand Concourse]] during the [[Clone Wars - Legends|Clone Wars]]. They were designed to keep [[Senator - Legends|senators]] informed of the war's progress and display [[Palpatine - Legends|Palpatine's]] executive decrees.
+
+## Appearances
+
+- [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]] (and [[Star Wars - Revenge of the Sith (unabridged audiobook)|unabridged audiobook]])

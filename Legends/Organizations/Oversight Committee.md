@@ -1,0 +1,19 @@
+---
+title: "Oversight Committee"
+source: "https://starwars.fandom.com/wiki/Oversight_Committee"
+revision: 14371858
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Legislatures]]"
+  - "[[Category - Organizations of Dac]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+The **Oversight Committee** was an elected body that operated in the [[City - Legends|city]] [[Morjanssik]] on the [[Planet - Legends|planet]] [[Dac - Legends|Mon Calamari]] during the [[Time - Legends|time]] of the [[Galactic Civil War - Legends|Galactic Civil War]]. Elections for membership of the Oversight Committee were held every five [[Standard year - Legends|years]] from among the city's adult [[Quarren - Legends|Quarren]] population and the body served the purpose of keeping in check the actions of the [[Chief Manager]], the city's elected leader. The Oversight Committee convened once a week to review the actions of the Chief Manager and if they disagreed with a decision that the Chief Manager had made, they could request that the Manager reconsider the action. If the Chief Manager then refused to overturn the decision, the Oversight Committee could call for a vote of confidence in the Manager to be held among the city's population.
+
+## Appearances
+
+- *[[Death in the Undercity]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*) (Mentioned only)

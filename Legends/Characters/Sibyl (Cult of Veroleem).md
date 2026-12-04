@@ -1,0 +1,31 @@
+---
+title: "Sibyl (Cult of Veroleem)"
+source: "https://starwars.fandom.com/wiki/Sibyl_(Cult_of_Veroleem)"
+revision: 14991295
+archived: 2026-12-03
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Sibyl
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Gender | [[Gender - Legends\|Female]][^The-Finding-of-Lost-Souls-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Cult of Veroleem]][^The-Finding-of-Lost-Souls-1] |
+
+**Sibyl** was an impressionable [[Gender - Legends|female]] individual. At some point during [[The galaxy - Legends|galactic]] history, Sibyl encountered a pair of traveling priests from the [[Cult of Veroleem]] in a [[Spaceport - Legends|starport]] and she agreed to travel to the distant [[Planet - Legends|planet]] [[Veroleem]] and become a new recruit of the cult. However, on arrival on Veroleem, Sibyl and a number of the cult's other new acolytes were taken to a [[Temple (disambiguation)|temple]] in the [[Coreesh Mountains]] on Veroleem and imprisoned, and the cultists planned to [[Death - Legends|kill]] them to manufacture an elixir of immortality. However, one of Sibyl's distant cousins and the individual's associates tracked her to Veroleem and rescued her from the cult's clutches.[^The-Finding-of-Lost-Souls-1]
+
+## Appearances
+
+- "The Finding of Lost Souls" — *[[The Unknown Regions]]* (First appearance)
+
+## Notes and references
+
+[^The-Finding-of-Lost-Souls-1]: *"The Finding of Lost Souls" —* [[The Unknown Regions]]'

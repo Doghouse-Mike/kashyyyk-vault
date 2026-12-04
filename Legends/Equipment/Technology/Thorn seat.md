@@ -1,0 +1,21 @@
+---
+title: "Thorn seat"
+aliases:
+  - "Thorn chair"
+source: "https://starwars.fandom.com/wiki/Thorn_seat"
+revision: 14521567
+archived: 2026-12-03
+categories:
+  - "[[Category - Chairs]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Yuuzhan Vong technology]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+A **thorn seat** was a type of chair used by the [[Yuuzhan Vong]] for the purpose of inflicting pain. It was not used as a method of [[Torture - Legends|torture]] and was only used by top Yuuzhan Vong officers for the purpose of "embracing" pain. The user would sit upon the chair and the thorns in the chair would protrude into and suck [[Blood - Legends|blood]] from the back and buttocks. This was how the chair received energy. [[Tsavong Lah]] owned a thorn seat, and gave it as a gift to [[Nom Anor]] shortly before the [[Battle of Coruscant (Yuuzhan Vong War)|Battle of Coruscant]].
+
+## Appearances
+
+- *[[The New Jedi Order - Star by Star|The New Jedi Order: Star by Star]]* (First appearance)

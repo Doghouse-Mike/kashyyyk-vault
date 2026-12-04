@@ -1,0 +1,31 @@
+---
+title: "Cheryl Trinja"
+source: "https://starwars.fandom.com/wiki/Cheryl_Trinja"
+revision: 13375231
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Cheryl Trinja
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+
+**Cheryl Trinja** was a [[Force-sensitive - Legends|Force-sensitive]] [[Human - Legends|Human]]. She was orphaned on a lightly-populated [[Farm - Legends|farming]] [[Planet - Legends|planet]] when her parents were [[Death - Legends|killed]] during [[Galactic Empire - Legends|Imperial]] military action. She grew up alone in a forest, where her natural [[The Force - Legends|Force]] ability manifested itself in unusual ways. She could easily send thoughts to the forest animals, and as such the animals cared and provided for her as she grew up.
+
+At the age of seven, [[Stormtrooper - Legends|stormtroopers]] tried to capture her, and Cheryl was forced to defend herself using the most brutal carnivores in the forest. In the second such battle, while Cheryl was watching her friends die to protect her, she was rescued from the Imperials by a group of traders.
+
+Cheryl joined up with the traders and left the planet. She was given the nickname "the Natural". Where she later traveled was unknown.
+
+## Appearances
+
+- "[[The Natural]]" — *[[Star Wars Gamemaster Screen]]* (First appearance)

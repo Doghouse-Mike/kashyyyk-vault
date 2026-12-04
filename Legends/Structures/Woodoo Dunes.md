@@ -1,0 +1,39 @@
+---
+title: "Woodoo Dunes"
+source: "https://starwars.fandom.com/wiki/Woodoo_Dunes"
+revision: 13931416
+archived: 2026-12-03
+categories:
+  - "[[Category - Cantinas]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mos Eisley locations]]"
+continuity: "Legends"
+kind: "Structures"
+tags:
+  - fandom/starwars
+---
+> [!infobox|structure] Woodoo Dunes
+> ![Woodoo Dunes Cantina|250](https://static.wikia.nocookie.net/starwars/images/5/50/Woodoo_Dunes_Cantina.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Mos Eisley - Legends\|Mos Eisley]], [[Tatooine - Legends\|Tatooine]] |
+
+The **[[Woodoo - Legends|Woodoo]] Dunes** was a run-down [[Cantina - Legends|cantina]] on the east side of [[Mos Eisley - Legends|Mos Eisley]]. It was frequented by day-shift workers from the [[Hangar - Legends|docking bays]] and low-life ruffians and [[Spice - Legends|spice]] peddlers. The doors were open all day and all night, offering little security for its denizens. At some point, the front window was broken when things inside got a little rough, and it was replaced with plain sand-worn alloy plating.
+
+## History
+
+When [[Prello Anjiliac|Prello]] the [[Hutt - Legends|Hutt]], a member of the [[Anjiliac]] [[Kajidic - Legends|kajidic]], hired a group of individuals to find the [[Fell Star]], a powerful [[Sith artifact - Legends|Sith artifact]], and obtain it for her, their path led them to [[Mos Eisley - Legends|Mos Eisley]]. They were searching for the [[Balosar (species) - Legends|Balosar]] thief [[Barin Trevina]] and had tracked him to the Woodoo Dunes. There they encountered a [[Twi'lek - Legends|Twi'lek]] associate of Trevina's named [[Cel N'ero]]. In questioning N'ero, the group discovered they had just missed catching Trevina, who had departed a mere twelve hours earlier. N'ero claimed not to know where his associate was headed, but with a fair amount of intimidation, revealed that Trevina had left for [[Point Nadir]]. The group then departed the Woodoo Dunes to follow their quarry.
+
+## Behind the scenes
+
+In the image of the cantina, the side of the building has the words "Eat Wookie" written in [[Aurebesh - Legends|Aurebesh]]. Oddly, the artist misspelled [[Wookiee - Legends|Wookiee]].
+
+## Sources
+
+- [[Scum and Villainy (sourcebook)|*Scum and Villainy*]]
+
+In other languages
+
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Woodoo_Dunes_Cantina)

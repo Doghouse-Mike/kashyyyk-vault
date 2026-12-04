@@ -1,0 +1,31 @@
+---
+title: "Nestmothers of the Shashay"
+aliases:
+  - "Nestmothers"
+source: "https://starwars.fandom.com/wiki/Nestmothers_of_the_Shashay"
+revision: 14642513
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Legislatures]]"
+  - "[[Category - Shashay culture]]"
+  - "[[Category - Stubs]]"
+  - "[[Category - Wild Space governments]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+The **Nestmothers of the Shashay** was the ruling body of the [[Bird - Legends|avian]] [[Shashay]].
+
+## History
+
+The Nestmothers feared the [[Galactic Empire - Legends|Galactic Empire]] could discover the exact coordinates of [[Crytal Nest]], and forbid most [[Shashay]] from leaving the planet. They made an exception with [[Crying Dawn Singer]], a famous artist, because the income from his concerts would help the other Shashay. When the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] asked the Nestmothers for permission to place a secret base on Crytal Nest, the Nestmothers initially refused, wanting to know if the Alliance could really defeat the Empire before making such a decision. Soon afterward, Crying Dawn Singer was kidnapped, and the Nestmothers contacted the Alliance to ask for help.[^Abduction-1]
+
+## Appearances
+
+- *[[The Abduction]]* (reprinted in *[[Classic Adventures]]*)
+
+## Notes and references
+
+[^Abduction-1]: *[[The Abduction]]*

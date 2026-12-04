@@ -1,0 +1,31 @@
+---
+title: "Spaceport Expanse"
+source: "https://starwars.fandom.com/wiki/Spaceport_Expanse"
+revision: 15787910
+archived: 2026-12-03
+categories:
+  - "[[Category - Dromund Kaas locations]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Spaceport Expanse
+> ![Spaceport Expanse|250](https://static.wikia.nocookie.net/starwars/images/9/99/Spaceport_Expanse.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Location | [[Dromund Kaas - Legends\|Dromund Kaas]] |
+
+The **Spaceport Expanse** was the name of an area located outside [[Dromund Kaas spaceport|Kaas City spaceport]] on [[Dromund Kaas - Legends|Dromund Kaas]].
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+
+## Sources
+
+- *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*

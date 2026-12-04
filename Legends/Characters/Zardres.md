@@ -1,0 +1,47 @@
+---
+title: "Zardres"
+source: "https://starwars.fandom.com/wiki/Zardres"
+revision: 15781510
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Imperial Army officers of the Sith Empire]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Majors]]"
+  - "[[Category - Males]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Zardres
+> ![Zardres|250](https://static.wikia.nocookie.net/starwars/images/f/fa/Zardres.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Color - Legends\|Brown]] |
+> | Eye color | Blue |
+> | Skin color | Light |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
+
+**Zardres** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Major - Legends|Major]] who served the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]].
+
+## Biography
+
+**This section of the article assumes that the player chooses only "[[Light side of the Force - Legends|light side]]" options in the course of the game. Alternate stories are noted in the "Behind the scenes" section. Note: The events in this section may or may not have been confirmed as [[Canon|canon]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
+
+In [[3643 BBY]], Zardres and his Imperial forces were stationed on [[Nar Shaddaa - Legends|Nar Shaddaa]] where they were forced to work for [[Captain - Legends|Captain]] [[Andrik]] who betrayed the [[Republic Special Task Force - Legends|Republic Special Task Force]] and salvaged a [[Battle droid - Legends|Battle droid]] named [[M1-4X]] to fully activate him on the [[Planet - Legends|planet]].
+
+During the mission, he and his men encountered the new [[Havoc Squad]] captain who infiltrated in the Club Vertica Renthouse. Before Zardres and his men ordered the captain to surrender, they were betrayed by Andrik who planned to double up the Imperial patrols and have them dead. Zardres was furious that Andrik deceived him for his loyalty. The Havoc captain convinced him that Andrik was never loyal to Zardres or the Empire. Zardres agreed and let the Havoc captain go. He eventually provided the captain that Andrik was located in a facility within the Shadow Town district.
+
+Assumption ends here.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)

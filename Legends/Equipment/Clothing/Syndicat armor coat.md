@@ -1,0 +1,18 @@
+---
+title: "Syndicat armor coat"
+source: "https://starwars.fandom.com/wiki/Syndicat_armor_coat"
+revision: 10143129
+archived: 2026-12-03
+categories:
+  - "[[Category - Armor]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Clothing"
+tags:
+  - fandom/starwars
+---
+A **[[Syndicat]] armor coat** was a coat worn by the guards of the [[Syndicat]], a criminal organization that controlled the [[Planet - Legends|planet]] [[Phindar - Legends|Phindar]] during the days of the [[Galactic Republic - Legends|Old Republic]]. The armor included a coat and visor. The only spots that the armor did not protect were the neck and wrists, which [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] exploited in [[44 BBY - Legends|44 BBY]].
+
+## Appearances
+
+- *[[Jedi Apprentice - The Hidden Past|Jedi Apprentice: The Hidden Past]]*

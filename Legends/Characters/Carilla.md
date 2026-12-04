@@ -1,0 +1,37 @@
+---
+title: "Carilla"
+source: "https://starwars.fandom.com/wiki/Carilla"
+revision: 15760213
+archived: 2026-12-02
+categories:
+  - "[[Category - Cularin residents]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Carilla
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+
+**Carilla** was a [[Gender - Legends|female]] [[Human - Legends|Human]] who operated the shop [[Carilla's Catering and Wedding Planning]] in the [[City - Legends|city]] [[Hedrett]] on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. In about [[31 BBY - Legends|31 BBY]], the [[Senator - Legends|senator]] for Cularin, [[Lavina Durada-Vashne Wren|Lavina Wren]], announced that she was getting married, and, in an attempt to profit from the event, Carilla hired some teenagers to paint graffiti on the walls of buildings in Hedrett and the city [[Forard]] on the planet [[Almas]] that denounced the wedding. Carilla then hoped to intervene and "catch" one of the vandals in the act, so that she could launch a series of commercials for her business in which she claimed that she had saved Wren's wedding. Unknown to Carilla, the [[Bounty hunter - Legends|bounty hunter]] [[Melo Centris]] also sought to disrupt the wedding, planning to [[Assassin - Legends|assassinate]] the groom, former [[Jedi - Legends|Jedi]] [[Jarid DeBell]], and she attempted to set Carilla up to take the blame for her upcoming hit. To that end, Centris dispatched some [[Devaronian - Legends|Devaronian]] thugs to Carilla's shop to shoot the wedding planner, in an attempt to make it appear that Carilla was involved in organized crime and had made herself worthy of assassination. Carilla was subsequently hit by a [[Blaster - Legends|blaster]] bolt that was fired by one of the Devaronians, leaving her grievously injured.
+
+**This section of the article assumes a specific path in the roleplaying adventure *[[An Official Engagement]]*. Alternate paths may be noted in the "Behind the scenes" section. Some of the events in this section have not been confirmed as [[Canon|canonical]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
+
+The [[Heroes of Cularin]], a band of freelance agents who were investigating the threat to Wren's wedding, intervened and administered medical assistance, saving Carilla's life. When she recovered, Carilla reacted in an over-dramatic manner to her attempted murder and she convinced herself that her attackers had sought to try and take over her business.
+
+Assumption ends here.
+
+## Behind the scenes
+
+Carilla made her only appearance in [[Star Wars]] [[Canon|canon]] in *[[An Official Engagement]]*, a [[Star Wars Roleplaying Game|role-playing]] adventure written by [[Morrie Mullins (real person)|Morrie Mullins]] that formed part of the [[Living Force (roleplaying campaign)|*Living Force*]] campaign. During the adventure, when Carilla is shot by the Devaronians it is possible either for her to [[Death - Legends|die]] or for the player characters—who [[Roleplaying game|role-play]] as the Heroes of Cularin—to intervene and save her life.
+
+## Appearances
+
+- "[[An Official Engagement]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)

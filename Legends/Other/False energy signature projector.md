@@ -1,0 +1,17 @@
+---
+title: "False energy signature projector"
+source: "https://starwars.fandom.com/wiki/False_energy_signature_projector"
+revision: 15766516
+archived: 2026-12-02
+categories:
+  - "[[Category - Countermeasures]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **false energy signature projector** was a device that fooled [[Sensor - Legends|sensors]]. [[Leger DeMain]]'s [[Starship - Legends|starship]], *[[Siren III]]* had a fake engine that doubled as a secret cargo hold. He used [[Illuminator - Legends|illuminators]] and a false energy signature projector to project the illusion that it was a working engine.
+
+## Sources
+
+- *[[Cracken's Rebel Operatives]]*

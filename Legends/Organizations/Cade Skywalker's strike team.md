@@ -1,0 +1,38 @@
+---
+title: "Cade Skywalker's strike team"
+source: "https://starwars.fandom.com/wiki/Cade_Skywalker's_strike_team"
+revision: 14377816
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Strike teams]]"
+affiliation:
+  - "[[Empire-in-exile]]"
+  - "[[Galactic Alliance Remnant]]"
+  - "[[New Jedi Order]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Cade Skywalker's strike team
+> | | |
+> |---|---|
+> | **General information** | |
+> | Leader(s) | • [[Cade Skywalker]] |
+> | **Historical information** | |
+> | Date founded | [[138 ABY]] |
+> | Date dissolved | [[138 ABY]] |
+> | **Other information** | |
+> | Affiliation | • [[Empire-in-exile]]<br>• [[Galactic Alliance Remnant]]<br>• [[New Jedi Order]] |
+
+This **strike team** led by Cade Skywalker infiltrated [[Coruscant - Legends|Coruscant]] in [[138 ABY]] and brought down the [[Planet - Legends|planet's]] [[Orbit - Legends|orbital]] defenses.
+
+It comprised of [[Morrigan Corde]], [[Wolf Sazen]], [[Shado Vao]], [[Rasi Tuum]], [[Sigel Dare]], [[Ganner Krieg]] and [[Azlyn Rae]]. Thanks to Corde's former position as [[Director of Imperial Intelligence]], Cade's team managed to destroy the orbital defenses around Coruscant and compromise its defense grid. During the operation, [[Morlish Veed]], the head of the [[Darth Krayt's Galactic Empire|Sith-Imperial forces]], was killed by Corde.
+
+The team then made its way to the [[Temple of the Sith]] to accomplish its next objective: kill [[Darth Krayt]]. In the Temple, they were greeted by numerous Sith warriors led by Karyt's lieutenants, [[Darth Talon]] and [[Darth Stryfe]]. Sigel Dare was wounded in the fighting and Wolf Sazen died during his duel with Darth Stryfe but managed to take the Sith Lord with him. Cade managed to defeat Darth Talon who fled to warn Krayt of Skywalker's arrival and his new power in the Force, with Cade following her. Cade knocked her unconscious with a Force push and confronted Krayt. The two engaged in combat. During the fight, Krayt used [[Dark transfer]] to bring Cade to the brink of death. Skywalker saw a vision of Krayt's intentions—Coruscant devastated, his friends dead, and him becoming Krayt's minion and later host body. Krayt admitted to Cade that Roan Fel's plan to use Omega Red on Coruscant was his idea too, for the Sith were unaffected by it. Reviving Cade, Krayt was sure that he had succeeded in turning the young Skywalker to the dark side of the Force. Cade announced that he did understand, that he saw the vision, had no doubts, and now knew his place in the galaxy. He then suddenly summoned his lightsaber and leaped around, [[Shiak|skewering]] Krayt in the heart and killing him for the last time.
+
+## Appearances
+
+- [[Legacy — War 5|*Legacy — War* 5]] (First appearance)
+- [[Legacy — War 6|*Legacy — War* 6]]

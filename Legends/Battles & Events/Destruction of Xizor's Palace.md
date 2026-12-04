@@ -1,0 +1,56 @@
+---
+title: "Destruction of Xizor's Palace"
+source: "https://starwars.fandom.com/wiki/Destruction_of_Xizor's_Palace"
+revision: 15764799
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles during the Imperial Period]]"
+  - "[[Category - Battles in 3 ABY]]"
+  - "[[Category - Battles of Coruscant]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Rescue missions]]"
+continuity: "Legends"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+> [!infobox|battle300] Destruction of Xizor's Palace
+> ![XizorPalaceGoSmash-SOTETC|250](https://static.wikia.nocookie.net/starwars/images/b/b2/XizorPalaceGoSmash-SOTETC.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | Previous | [[Battle of Kothlis]][^SOTE-1] |
+> | Next | [[Battle over Coruscant]][^SOTE-1] |
+> | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]][^SOTE-1] |
+> | Objective | Rescue [[Princess - Legends\|Princess]] [[Leia Organa Solo - Legends\|Leia Organa]] from [[Black Sun - Legends\|Black Sun]][^SOTE-1] |
+> | Date | [[3 ABY - Legends\|3.5 ABY]][^TNEC-2] |
+> | Place | [[Xizor's Palace]], [[Coruscant - Legends\|Coruscant]][^SOTE-1] |
+> | Outcome | • Leia Organa rescued[^SOTE-1]<br>• Xizor's Palace destroyed[^SOTE-1] |
+
+The **Destruction of Xizor's Palace** entailed a mission by [[Luke Skywalker - Legends|Luke Skywalker]] to rescue the imprisoned [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] from the clutches of [[Dark Prince]] [[Xizor - Legends|Xizor]] and the [[Black Sun - Legends|Black Sun]] crime syndicate on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]] in [[3 ABY - Legends|3.5 ABY]]. After rescuing the princess, [[Lando Calrissian - Legends|Lando Calrissian]] dropped a [[Thermal detonator - Legends|thermal detonator]] into one of the [[Xizor's Palace|palace's]] garbage chutes, destroying the structure, and crippling the Black Sun organization.[^SOTE-1]
+
+## Appearances
+
+- [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- [[Star Wars - Shadows of the Empire (abridged audiobook)|*Star Wars: Shadows of the Empire* abridged audiobook]]
+- [[Star Wars - Shadows of the Empire (junior novelization)|*Star Wars: Shadows of the Empire* junior novelization]]
+- [[Return of the Jedi (radio)|*Return of the Jedi* radio drama]] — "[[Prophecies and Destinies]]" (Indirect mention only)
+
+## Sources
+
+| - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Around the Galaxy]]" — [[Star Wars Galaxy Magazine 7\|*Star Wars Galaxy Magazine* 7]] - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Casting Shadows\|Casting *Shadows*]]" — [[Star Wars Galaxy Magazine 7\|*Star Wars Galaxy Magazine* 7]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[The Horse's Mouth\|Straight from the Horse's Mouth: Creating the Shadows Comic Book]]" — [[Star Wars Insider 29\|*Star Wars Insider* 29]] (Indirect mention only) - *[[The Secrets of Star Wars - Shadows of the Empire\|The Secrets of Star Wars: Shadows of the Empire]]*   - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]]   - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Five Minutes Until Impact](https://www.rebelscum.com/photo.asp?image=/sote/soteTC062.jpg)  ([backup link](https://web.archive.org/web/20160912024703/https://www.rebelscum.com/photo.asp?image=/sote/soteTC062.jpg)) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Guri Goes Toe-to-Toe with Luke](https://www.rebelscum.com/photo.asp?image=/sote/soteTC063.jpg)  ([backup link](https://web.archive.org/web/20161010084044/https://www.rebelscum.com/photo.asp?image=/sote/soteTC063.jpg)) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Luke Blocks Xizor's Fire](https://www.rebelscum.com/photo.asp?image=/sote/soteTC060.jpg)  ([backup link](https://web.archive.org/web/20151014093253/https://www.rebelscum.com/photo.asp?image=/sote/soteTC060.jpg)) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Will Xizor Call Luke's Bluff?](https://www.rebelscum.com/photo.asp?image=/sote/soteTC061.jpg)  ([backup link](https://web.archive.org/web/20160411195204/https://www.rebelscum.com/photo.asp?image=/sote/soteTC061.jpg)) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Xizor Narrowly Escapes](https://www.rebelscum.com/photo.asp?image=/sote/soteTC064.jpg)  ([backup link](https://web.archive.org/web/20161010084005/https://www.rebelscum.com/photo.asp?image=/sote/soteTC064.jpg)) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Xizor's Castle Blows Up](https://www.rebelscum.com/photo.asp?image=/sote/soteTC065.jpg)  ([backup link](https://web.archive.org/web/20161010084056/https://www.rebelscum.com/photo.asp?image=/sote/soteTC065.jpg))   - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Use the Force\|Use the Force: Luke Skywalker Trivia Quiz]]" — [[Star Wars Galaxy Magazine 9\|*Star Wars Galaxy Magazine* 9]] (Indirect mention only) - [[Return of the Jedi - The National Public Radio Dramatization\|*Return of the Jedi*: The National Public Radio Dramatization]] (Indirect mention only) - [[Star Wars - Shadows of the Empire Limited Collector's Edition\|*Star Wars: Shadows of the Empire* Limited Collector's Edition]] - [[Micro Machines Star Wars Action Fleet\|*Star Wars Action Fleet*]] (Pack: [Battle Packs #5](https://www.rebelscum.com/soteMMAFbp5.asp))  ([backup link](https://web.archive.org/web/20161010084316/https://www.rebelscum.com/soteMMAFbp5.asp)) - *[[Micro Machines]]* (Pack: [*Shadows of the Empire* Collection II](https://www.rebelscum.com/soteMM2.asp))  ([backup link](https://web.archive.org/web/20161010083833/https://www.rebelscum.com/soteMM2.asp)) - *[[Micro Machines]]* (Pack: [*Shadows of the Empire* Collection III](https://www.rebelscum.com/soteMM3.asp))  ([backup link](https://web.archive.org/web/20160225142312/https://www.rebelscum.com/soteMM3.asp)) - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Star Wars - Shadows of the Empire (toy line)\|*Star Wars: Shadows of the Empire* toy line]] (Pack: [Chewbacca (In Bounty Hunter Disguise)](https://www.rebelscum.com/soteKchewbacca.asp))  ([backup link](https://web.archive.org/web/20190926200521/https://www.rebelscum.com/soteKchewbacca.asp)) (Indirect mention only) - ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)     [[Star Wars - Shadows of the Empire (toy line)\|*Star Wars: Shadows of the Empire* toy line]] (Pack: [Luke Skywalker (In Imperial Guard Disguise)](https://www.rebelscum.com/soteKluke.asp))  ([backup link](https://web.archive.org/web/20180215114237/https://www.rebelscum.com/soteKluke.asp)) (Indirect mention only) - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[Communiqués]]" — [[Star Wars Galaxy Magazine 11\|*Star Wars Galaxy Magazine* 11]] (Indirect mention only) - *[[Star Wars - The Art of the Brothers Hildebrandt\|Star Wars: The Art of the Brothers Hildebrandt]]* - [[Star Wars - Shadows of the Empire Embossed Metal Collector Cards\|*Star Wars: Shadows of the Empire* Embossed Metal Collector Cards]] (Card: [ISSUE 6: Han Delivered](https://www.rebelscum.com/photo.asp?image=/sote/soteMIcards6bk.jpg)) ([backup link](https://web.archive.org/web/20210225100447/https://www.rebelscum.com/photo.asp?image=/sote/soteMIcards6bk.jpg)) - [[The Official Star Wars Fact File 9\|*The Official Star Wars Fact File* 9]] COR 5-8: Coruscant – Imperial City - *[[Coruscant and the Core Worlds]]* - [[The Official Star Wars Fact File 103\|*The Official Star Wars Fact File* 103]] ART 27-30: R2-D2 - [Star Wars Galaxies Most Wanted: Talus](https://web.archive.org/web/20051016022432/http://starwarsgalaxies.station.sony.com/content.jsp?page=Star%20Wars%20Galaxies%20Most%20Wanted:%20Talus) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/content.jsp?page=Star%20Wars%20Galaxies%20Most%20Wanted:%20Talus) is defunct) - *[[The Essential Reader's Companion]]* |
+| --- |
+
+## Notes and references
+
+[^SOTE-1]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
+[^TNEC-2]: *[[The New Essential Chronology]]*
+
+| Galactic Civil War · ( · 2 BBY · – · 19 ABY · ) · Showdown at Endor ( · 3 ABY · – · 4 ABY · ) · Alliance · on the Run and the · Battle of Hoth · – · 3 ABY · 3 ABY · Farboon · · · Stele's picket mission · · · Rebel stronghold · Remitik · · · Aftermath of Hoth · · · Sepan campaign · Frontier · ( · Argoon · · · Pakuuni system (I) · · · (II) · ) · · · Mylok IV · Battle for Honor · ( · Parmel system (I) · · · (II) · · · (III) · · · (IV) · · · (V) · ) · · · Arms Race · ( · Research · (I) · · · Vinzen Neela 5 · · · Research · (II) · · · Pondut · ) · · · Dagobah · · · First Bespin · First Cloud City · · · Hyperdrive components · Haven · · · First Maw · · · First Bakura · · · Fourth Geonosis · Destrillion · · · Dubrillion · · · Third Fondor · · · Mygeeto · Ship of the line · · · Xeron · · · Kligson's Moon · · · Aargau · Red Nebula (I) · · · Red Nebula (II) · · · Aeten II · · · Tarkin · D'rinba · · · K'avor · · · Shiva · · · Second Cloud City · · · Bazarre · Spindrift · · · Chinshassa · · · Secret armada · Krake Data Vault · · · Serphidi · · · Golrath Station · First Mandalore · · · City of Bone · · · Dreighton · · · Arah · Imdaar · · · Hospital · · · Scythe · convoy · Corrupter Task Force · · · Bundil II · · · Saila Na · · · Tinoon · Bettel · · · Anoat Main Sensor Array · · · Nomlis III · · · Liberty · Eidoloni · · · Fourth Tatooine · · · Fourth Ord Mantell · · · Gall · Beggar's Canyon · · · Bajic Shipyards · · · Suprosa · · · Kothlis · Xizor's Palace · · · Third Coruscant · · · Belderone · Gal Milnor · · · Dunari's Rest · · · Corellian Trade Spine · Annamar · · · First Abridon · · · Second Abridon · Second Kalaan · · · Second Ruul · · · Trasse · · · Hurrim Base · Azzameen Station · · · Zhar · · · Organarms · · · Sul-34 · Lomabu III · · · Imperial supply carrier · · · Hargeeva (I) · Hargeeva (II) · · · Qlothos · · · Endor · Iskalon · · · Gamandar · · · Telfrey · Spreading the Rebellion · & · Imperial Task Force Vengeance · – · 3 ABY · Related topics and articles · Galactic Empire · · · Rebel Alliance | | |
+| --- | --- | --- |
+|  | \[Source\] |  |
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Destrucci%C3%B3n_del_Palacio_de_Xizor)

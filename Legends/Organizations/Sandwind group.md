@@ -1,0 +1,36 @@
+---
+title: "Sandwind group"
+aliases:
+  - "Sandwind Team (Tatooine)"
+  - "Sandwind team"
+source: "https://starwars.fandom.com/wiki/Sandwind_group"
+revision: 14988298
+archived: 2026-12-03
+categories:
+  - "[[Category - Alliance to Restore the Republic military units]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Organizations of the Arkanis sector]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+**Sandwind team** was an undercover group in the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]], which was active on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]].[^AIR-1]
+
+This eleven-member team coordinated the Rebel activities in all of [[Arkanis sector - Legends|Arkanis sector]] from a farm on [[Motesta]], [[Tatooine - Legends|Tatooine]]. The team was led by Sandwind leader [[N'tain Xalis]] and included agents [[Carlio]] and [[Swanze]], plus eight more permanent members. It also used contacts and unofficial foster agents.[^AIR-1]
+
+Xalis would have liked a certain stillness to perform his duties, and this is why he chose Tatooine as his headquarters. He eventually discovered that Tatooine was not as quiet as he would like: The search for the [[Death Star - Legends|Death Star]] plans and the hunt of [[Adar Tallon - Legends|Adar Tallon]] almost led to the discovery of the Sandwind team.[^AIR-1]
+
+The Sandwind eventually found a personal nemesis on the [[Jundland Banshee]], a lonely but dangerous [[Tusken Raider - Legends|Tusken Raider]]. With no particular reason, the Banshee performed several acts of vandalism, such as the destruction of Sandwind communication sub-anchors three and twelve. The Banshee's attacks to farmers could even attract the [[Galactic Empire - Legends|Galactic Empire's]] attention, which could easily led to Sandwind being discovered. Although both Carlio and Swanze witnessed the Banshee (on [[Beggar's Canyon - Legends|Beggar's Canyon]] and [[Nomad Gulch - Legends|Nomad Gulch]] respectively), none of them could stop him.[^AIR-1]
+
+For a time, leader Xalis had to go to [[Elus sector - Legends|Elus sector]], and was temporarily replaced by Rebel officer [[Adazian Liebke]], who had some problems with the Banshee. Xalis also helped hiding Rebel agent [[Tay Vanis]] from [[Moff - Legends|Moff]] [[Murquan]]. By doing so, Sandwind won two new, influential friends.[^AIR-1]
+
+Xalis eventually wrote a report about the Banshee for [[Task Force on Alliance Security|The Task Force on Alliance Security]], with the support of friends Liebke and Vanis. Vanis proposed sending a Rebel combat team disguised as farmer-hired [[Bounty hunter - Legends|bounty hunters]].[^AIR-1]
+
+## Sources
+
+- *[[Alliance Intelligence Reports]]*
+
+## Notes and references
+
+[^AIR-1]: *[[Alliance Intelligence Reports]]*

@@ -1,0 +1,31 @@
+---
+title: "Bunkurd Sewer Disorder"
+aliases:
+  - "BSD"
+  - "Bunkard Sewer Disorder"
+source: "https://starwars.fandom.com/wiki/Bunkurd_Sewer_Disorder"
+revision: 13887053
+archived: 2026-12-02
+categories:
+  - "[[Category - Diseases and maladies]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Medicine"
+tags:
+  - fandom/starwars
+---
+**Bunkurd Sewer Disorder** was a disease which was caused by ingesting the bacterium produced from a [[Bunkurd sewer]].
+
+Bunkurd Sewers were first pioneered on [[Coruscant - Legends|Coruscant]] a couple of hundred years before the rise of the [[Galactic Empire - Legends|Galactic Empire]], where genetically modified bacterium were introduced into the sewers to speed up the cleaning of the water. It was estimated that the bacterium sped up the reprocessing time by 30%, which [[Ton Phanan]] remarked was "amazing." Unfortunately, if the bacterium entered into the digestive system of a live being, it produced side-effects akin to food-poisoning. [[Mos Eisley - Legends|Mos Eisley]], on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]] used a Bunkurd Sewer and [[Falynn Sandskimmer]] once contracted the illness. She remarked that she was as "sick as a [[Womp rat - Legends|womp rat]] for a week."
+
+The planet of [[Storinal]] suffered an outbreak of Bunkurd Sewer Disorder some time in or before [[8 ABY - Legends|8 ABY]] and in order to manufacture a cure, some of the bacterium was stored in a hospital. [[Wraith Squadron]] who were then operating on [[Ession Strike|*Night Caller*]] were going to rendezvous with the [[Hawkbat (starship)|*Hawkbat*]], a ship in [[Zsinj]]'s employ. It was decided that the *Hawkbat* should be infected with a mysterious malady so the two crews would never meet face to face. Ton Phanan, [[Kell Tainer]] and [[Tyria Sarkin Tainer|Tyria Sarkin]] were sent to infiltrate Storinal and steal some culture. After Falynn's description, it was decided that Bunkurd Sewer Disorder fit the description nicely.
+
+The bacterium was put in the external air vents of the Hawkbat's shuttle and spread amongst the crew of the ship. When the *Hawkbat* and the Night Caller met a few days later, the *Hawkbat* was under quarantine.
+
+## Appearances
+
+- *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]* (and [[X-Wing - Wraith Squadron (unabridged audiobook)|unabridged audiobook]])
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Bunkurd_Kanalsyndrom)

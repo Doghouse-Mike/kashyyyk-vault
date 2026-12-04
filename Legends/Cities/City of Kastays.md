@@ -1,0 +1,73 @@
+---
+title: "City of Kastays"
+source: "https://starwars.fandom.com/wiki/City_of_Kastays"
+revision: 15121442
+archived: 2026-12-02
+categories:
+  - "[[Category - Archaeological sites]]"
+  - "[[Category - Cities]]"
+  - "[[Category - Legends articles]]"
+points_of_interest:
+  - "[[Place of Kastays]]"
+affiliation:
+  - "[[Aaris]]"
+destroyed: "Several thousand years prior to the Galactic Civil War"
+continuity: "Legends"
+kind: "Cities"
+tags:
+  - fandom/starwars
+---
+> [!infobox|city] City of Kastays
+> | | |
+> |---|---|
+> | **General information** | |
+> | Destroyed | Several thousand [[Standard year - Legends\|years]] prior to the [[Galactic Civil War - Legends\|Galactic Civil War]][^AOA-1] |
+> | **Location information** | |
+> | Celestial body | [[Aaris III]][^AOA-1] |
+> | Points of interest | [[Place of Kastays]][^AOA-1] |
+> | **Societal information** | |
+> | Affiliation | [[Aaris]][^AOA-1] |
+
+The **City of Kastays** was a major [[City - Legends|city]] on the [[Planet - Legends|planet]] [[Aaris III]] in the [[Kathol sector - Legends|Kathol sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]] several thousand [[Standard year - Legends|years]] before the [[Galactic Civil War - Legends|Galactic Civil War]]. Inhabited by the native [[Aaris]], the city was home to the [[Place of Kastays]] and was large enough to require a standing city guard. Several [[Time - Legends|millennia]] prior to the Galactic Civil War, the city was the location to which the [[Plaque of Victory]]—a [[Sentience - Legends|sentient]], inanimate lifeform that had the goal of destroying all life around it by manipulating the feelings of others to do its bidding—was brought to following its discovery. The City of Kastays descended into violence and disorder under the influence of the Plaque, and fell into ruin and disrepair following the [[Aaris civil war|downfall]] of the Aaris civilization.
+
+The ruins of the city were eventually reclaimed by nature and later housed the primitive descendants of the Aaris. In [[8 ABY - Legends|8 ABY]], the ruins were the site of an [[Archaeology - Legends|archaeological]] excavation by the [[Galactic Empire - Legends|Imperial]] [[Scientist - Legends|science]] team [[MS-133]].
+
+## Description
+
+Several thousand [[Standard year - Legends|years]] before the [[Galactic Civil War - Legends|Galactic Civil War]], the [[City - Legends|City]] of [[Kastays]] was a major urban settlement on the [[Planet - Legends|planet]] [[Aaris III]] in the [[Kathol sector - Legends|Kathol sector]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. Built by the native [[Species - Legends|species]], the [[Aaris]], the city's buildings were constructed of metal. A governmental complex stood at the center of the city, which contained a vast storehouse of knowledge, and served as both a seat of government and as a place of learning. The scholar Kastays had a [[Place of Kastays|tower]] of the building for his own use. The city also housed a place of reverence in the Aaris culture known as a *[[Gushaz|gushaz]]*. Several [[Company - Legends|companies]] of guards were stationed within the city.[^AOA-1]
+
+## History
+
+![The Plaque of Victory, harbinger of doom for the city|180](https://static.wikia.nocookie.net/starwars/images/7/7b/Plaque_of_Victory.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Plaque of Victory, harbinger of doom for the city
+
+The Plaque of Victory, harbinger of doom for the city
+
+The City of Kastays was built on the planet Aaris III thousands of years before the Galactic Civil War. One night, a [[Comet - Legends|comet]] was witnessed streaking through the sky; several days later, a [[Legion - Legends|legion]] from an outlying outpost entered the city with an artifact they called the [[Plaque of Victory]]. It was placed in the city's *gushaz*. Six days later, however, the city was plagued with violent acts. Starting off as a simple rise in violent crime that ended with the [[Death - Legends|death]] of the victim, the incidents escalated until street gangs were involved in [[Blood - Legends|bloody]] battles throughout the city and even companies of the city guard were clashing with each other. The only common denominator was the fact that all claimed to be the Plaque of Victory's guardian and that it had spoken to them.[^AOA-1]
+
+Unknown to the residents of the city was the fact that the Plaque was an inanimate [[Sentience - Legends|sentient]] lifeform that fed off the emotions and life energy of those it came into contact with. Its sole purpose was to destroy life around it by influencing their feelings, causing them to act in paranoid and homicidal ways. As the violence intensified, one faction with access to the Plaque took it from the *gushaz* and gave it to Kastays to keep in his tower. They hoped that by placing it high above the city, its effects would be negated. Their plan failed, and the city fell into anarchy. Kastays guarded the Plaque by booby-trapping his tower and set to work recording the [[Aaris civil war|last days]] of the Aaris civilization.[^AOA-1]
+
+The city fell into ruin and was reclaimed by the jungle. The primitive descendants of the Aaris lived in the lower levels of the city's ruins, burrowing tunnels through the fallen metal structures to create elaborate warrens to live in. Many thousands of years later,[^AOA-1] in [[8 ABY - Legends|8 ABY]],[^Date-2] the top of Kastays' tower was discovered by the members of the [[Galactic Empire - Legends|Imperial]] [[Scientist - Legends|science]] team [[MS-133]], who were conducting an [[Archaeology - Legends|archaeological]] dig on the planet. During the expedition, members of the team discovered Kastays' name while translating [[Pictograph|bas-relief pictographs]] in his tower. As the Imperial scientists did not know the name of the city, they named it after Kastays, the only individual Aaris they had identified. Their excavations uncovered the Plaque of Victory, and the artifact once again attempted to use its influence to destroy the life around it, resulting in the near total decimation of MS-133.[^AOA-1]
+
+## Inhabitants
+
+The city was inhabited by the Aaris, the species indigenous to the planet. Kastays, a scholar who worked out of the governmental building in the city, was a resident. In the last days of the Aaris, Kastays hid the Plaque of Victory in a floor safe in his chamber in an effort to negate its influence over the people.[^AOA-1]
+
+## Behind the scenes
+
+The City of Kastays was introduced in the [[Roleplaying game|RPG]] adventure *[[Artifact of Aaris]]* as part of *[[The DarkStryder Campaign]]*, published by [[West End Games]] in [[1995]].[^AOA-1]
+
+The "City of Kastays" is a name given to the city by members of the Imperial research team MS-133 in 8 ABY, named after the Aaris scholar Kastays, whose name they identified when translating ancient pictographs. The actual name of the city as the Aaris knew it is never identified.[^AOA-1]
+
+## Appearances
+
+- ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)
+
+   "[[Artifact of Aaris]]" — *[[The DarkStryder Campaign]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*) (First appearance)
+
+## Notes and references
+
+[^AOA-1]: ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800) "[[Artifact of Aaris]]" — *[[The DarkStryder Campaign]]*
+[^Date-2]: ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800) "[[Artifact of Aaris]]" — *[[The DarkStryder Campaign]]* dates itself to four [[Standard year|years]] after the [[Battle of Endor - Legends|Battle of Endor]], which equates to [[8 ABY - Legends|8 ABY]] per *[[The New Essential Chronology]]*.

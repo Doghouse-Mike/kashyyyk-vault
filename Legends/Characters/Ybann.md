@@ -1,0 +1,67 @@
+---
+title: "Ybann"
+source: "https://starwars.fandom.com/wiki/Ybann"
+revision: 15048641
+archived: 2026-12-03
+categories:
+  - "[[Category - Healers and doctors]]"
+  - "[[Category - Hutt Clan individuals]]"
+  - "[[Category - Hutts]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Information brokers]]"
+  - "[[Category - Legends articles]]"
+skin_color:
+  - "Green and tan"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Ybann
+> ![Ybann the Hutt|250](https://static.wikia.nocookie.net/starwars/images/5/5e/Ybann_the_Hutt.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | c. [[3643 BBY]], [[Nar Shaddaa - Legends\|Nar Shaddaa]] |
+> | **Descriptive information** | |
+> | Species | [[Hutt - Legends\|Hutt]][^BOTE-1] |
+> | Eye color | [[Color - Legends\|Gold]][^BOTE-1] |
+> | Skin color | Green and tan[^BOTE-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Hutt Cartel - Legends\|Hutt Cartel]][^Disrupt-Negotiations-2] |
+
+> "*You stack the odds further against yourself by angering yourself. Not very smart.*"
+>
+> ―Ybann
+>
+
+**Ybann** was the [[Hutt - Legends|Hutt]] [[Baron-Surgeon]] of [[Lenico Colony Blue]], a space station orbiting [[Lenico IV]].
+
+## Biography
+
+During the [[Great Galactic War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]], Ybann worked as a [[Doctor - Legends|surgeon]] in the [[Lenico system - Legends|Lenico system]] where he took over the management of a space station. He was eventually encountered by [[Sith acolyte - Legends|Acolyte]] [[Darth Thanaton|Teneb Kel]] and his companion [[Qawohl]] who were searching for [[Exal Kressh]], a former [[Children of the Emperor|Child of the Sith Emperor]] that betrayed the Empire and her master the [[Tenebrae|Sith Emperor]]. Ybann feared that they might lead a Sith attack on his station and ordered his [[Droid - Legends|droid]] bodyguards to eliminate them. His droids were no match against them, forcing Ybann to provide information on Exal's location.
+
+After providing the information in which Teneb wanted from the Hutt, Ybann offered Kel and his servant to stay, but the Acolyte declined his offer since he was ordered by the [[Dark Council]] to eliminate Exal. Exal discovered Ybann's betrayal and was able to destroy the station. Ybann was able to escape.
+
+Thirty-seven years later, Ybann and [[Qiltakka]] were dealing with Lord [[Rathari]]'s apprentice [[Girik]] on [[Nar Shaddaa - Legends|Nar Shaddaa]], supposedly brokering a treaty between the [[Hutt Cartel - Legends|Hutt Cartel]] and the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]]. During the negotiations, the [[Empire's Wrath|apprentice]] of [[Darth Baras]] barged into the conference, resulting in Ybann stating that the Sith was interrupting a private meeting. Ybann and Qiltakka the suggested that if the intruder defeated Girik, then the Hutts would consider delaying the signing of the treaty. However, the apprentice declined and killed the Hutts.[^Disrupt-Negotiations-2]
+
+## Appearances
+
+- *[[The Old Republic, Blood of the Empire Act 1 - Shades of the Sith|The Old Republic, Blood of the Empire Act 1: Shades of the Sith]]* (First appearance)
+- *[[The Old Republic, Blood of the Empire Act 2 - The Broken World|The Old Republic, Blood of the Empire Act 2: The Broken World]]* (Mentioned only)
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+
+## Notes and references
+
+[^BOTE-1]: *[[The Old Republic, Blood of the Empire Act 1 - Shades of the Sith|The Old Republic, Blood of the Empire Act 1: Shades of the Sith]]*
+[^Disrupt-Negotiations-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Imperial Mission: "Disrupt Negotiations" on Nar Shaddaa
+
+## External links
+
+- [Ybann](https://swtor.fandom.com/wiki/Ybann) on [Star Wars: The Old Republic Wiki](https://swtor.fandom.com/wiki/)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Ybann)
+- [polski](https://www.ossus.pl/biblioteka/Ybann)

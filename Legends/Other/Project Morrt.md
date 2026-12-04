@@ -1,0 +1,44 @@
+---
+title: "Project Morrt"
+source: "https://starwars.fandom.com/wiki/Project_Morrt"
+revision: 14417270
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Zsinj projects]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+> "*They could build up a map of anomalous hits and find all sorts of things. Smugglers' bases. Deep-space assembly points."\
+> "And hidden Alliance bases.*"
+>
+> ―[[Eurrsk Thri'ag|Eurrsk "Grinder" Thri'ag]] and [[Commander - Legends|Commander]] [[Wedge Antilles - Legends|Wedge Antilles]]
+>
+
+**Project Morrt** was a covert operation carried out by [[Admiral - Legends|Admiral]] [[Apwar Trigit]], under the command of [[Warlord - Legends|Warlord]] [[Zsinj]].
+
+Named for the [[Gamorrean - Legends|Gamorrean]] [[Morrt|parasite]], Project Morrt commissioned the creation of the [[Morrt-class parasite-droid|*Morrt*-class parasite-droid]], an espionage [[Droid - Legends|droid]] with a tracking system for [[Starship - Legends|starship]] movements.
+
+The *Morrt* droids would attach themselves to various ships and track their movements over time. The droids would occasionally detach from a ship and move to another, in order to map [[Hyperspace - Legends|hyperspace]] traffic patterns. These patterns would then be used to determine the deployment of [[Empion mine|empion mines]].
+
+Upon detonation, the empion mine would send a signal to Zsinj's forces, which would be investigated by a Zsinj-allied ship like [[Ession Strike|*Night Caller*]] or [[Implacable (Star Destroyer) - Legends|*Implacable*]]. During one of these ambushes, [[Wraith Squadron]] was able to capture *Night Caller* and learn the nature of Project Morrt. The New Republic then located the *Morrt* droids infesting their [[New Republic Defense Fleet - Legends|fleet]], and used them to create a false traffic pattern which would lure Zsinj's forces into a trap.
+
+Although intelligence analyst [[Gara Petothel]] was able to detect the New Republic's misinformation, Wraith Squadron was still able to lure Zsinj's ships *[[Provocateur]]* and *[[Constrictor]]* into a trap and destroy them in the [[Morobe system]]. This event marked the end of Project Morrt.
+
+## Appearances
+
+- *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]* (and [[X-Wing - Wraith Squadron (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]* (and [[X-Wing - Iron Fist (unabridged audiobook)|unabridged audiobook]]) (Mentioned only)
+
+## Sources
+
+- *[[The New Essential Guide to Characters]]*
+
+## Notes and references
+
+[^X-Wing-Wraith-Squadron-1]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Morrt-Projekt)

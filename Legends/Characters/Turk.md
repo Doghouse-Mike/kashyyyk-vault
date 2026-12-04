@@ -1,0 +1,43 @@
+---
+title: "Turk"
+source: "https://starwars.fandom.com/wiki/Turk"
+revision: 14109530
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Stormtroopers of the Galactic Empire]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Turk
+> ![Turk|250](https://static.wikia.nocookie.net/starwars/images/8/84/Turk.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[3 ABY - Legends\|3 ABY]] (38 GrS), [[Krake's Planet]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Galactic Empire - Legends\|Galactic Empire]] |
+
+**Turk** was the proper name of an [[Galactic Empire - Legends|Imperial]] [[Stormtrooper - Legends|stormtrooper]] stationed at an outpost on [[Krake's Planet]]. Turk had a close working relationship with another trooper named [[Grotto]], but more often than not found himself telling his friend to "Shaddup". When [[Anakin Skywalker - Legends|Darth Vader]] learned that [[Luke Skywalker - Legends|Luke Skywalker]] had infiltrated the base in order to steal vital information concerning the identity of an agent named [[Lumiya|Shira Brie]], he ordered Turk and Grotto to seize him "dead or alive." Turk's unit found Skywalker downloading information from a [[Memory bank - Legends|databank]] in the kitchen area of the base and opened fire on him. Luke and his friend [[Chewbacca - Legends|Chewbacca]] retaliated by attacking the troopers directly. Grotto opened fire on Skywalker, but Luke grabbed Turk and used him as a shield against Grotto's blaster fire, killing Turk.
+
+## Behind the scenes
+
+The character of Turk was created by [[Marvel Comics]] writer, [[David Michelinie]].
+
+Turk and Grotto were lampoons of two other Michelinie characters. In the 1980s, the Marvel Comics series, [*Daredevil*](https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics%29), regularly featured two incompetent snitches named *Turk* and *Grotto* who frequently found themselves staring into the business-end of Daredevil's billy-club. Like his Stormtrooper counterpart, Turk was often telling Grotto to "Shaddup".
+
+## Appearances
+
+- [[Star Wars (1977) 63|*Star Wars* (1977) 63]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 4 - Screams in the Void|Star Wars: A Long Time Ago... Volume 4: Screams in the Void]]*) (First appearance)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Turk)

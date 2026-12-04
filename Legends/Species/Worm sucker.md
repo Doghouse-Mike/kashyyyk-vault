@@ -1,0 +1,32 @@
+---
+title: "Worm sucker"
+source: "https://starwars.fandom.com/wiki/Worm_sucker"
+revision: 13931545
+archived: 2026-12-03
+categories:
+  - "[[Category - Creatures of Ansion]]"
+  - "[[Category - Creatures of unspecified biology]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Predatory creatures]]"
+  - "[[Category - Species of undefined sentience]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> "*May Tooqui shrivel in the sun if he ever take a grain crumb from his new friends without asking. May his insides spill out on the ground and run run away like worm suckers. May all his relatives burn in grass fire that cleans the open places and—"\
+> "All right, all right. I get the picture.*"
+>
+> ―[[Tooqui]], to [[Jedi Master - Legends|Jedi Master]] [[Luminara Unduli - Legends|Luminara Unduli]]
+>
+
+**Worm suckers** were animals found on [[Ansion - Legends|Ansion]] that ostensibly ate [[Worm - Legends|worms]], but which, given the nature of the creatures' native [[Gwurran]] describer, were perhaps the worms themselves.
+
+## Appearances
+
+- *[[The Approaching Storm]]*
+- [[The Approaching Storm (abridged audiobook)|*The Approaching Storm* abridged audiobook]]
+
+## Notes and references
+
+[^The-Approaching-Storm-1]: *[[The Approaching Storm]]*

@@ -1,0 +1,30 @@
+---
+title: "Guy Remmington"
+source: "https://starwars.fandom.com/wiki/Guy_Remmington"
+revision: 14676300
+archived: 2026-12-02
+categories:
+  - "[[Category - Architects]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+![Guy Remmington's architect model|250](https://static.wikia.nocookie.net/starwars/images/7/72/GuyRemmingtonsArchitectModel-SWG.jpg/revision/latest/scale-to-width-down/800)
+
+Guy Remmington's architect model
+
+**Guy Remmington** was an [[Architect - Legends|architect]] who created a rendition of a small [[Naboo - Legends|Nabooian]] house sometime following the [[Battle of Yavin - Legends|Battle of Yavin]] in [[0 BBY - Legends|0 BBY]], during the [[Time - Legends|time]] of the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+## Behind the scenes
+
+In the [[2003]] [massively multiplayer online roleplaying game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) [[Star Wars Galaxies|*Star Wars Galaxies: An Empire Divided*]], an item named *Guy Remmington's Architect Model* was made available to some players following the release of [Game Update 9](https://swg.fandom.com/wiki/Game_Update_9) on [[April 30]], [[2009]]. This update allowed players to create homes with working windows, and to commemorate the occasion, a limited time item was made available in the form of a small, windowed Nabooian house. Due to a lack of sources regarding this item, it is not exactly clear how player's would obtain this item. The closure of the [[Star Wars video games|game]] on [[December 15]], [[2011]] makes accessing the [[Sony]] Online Entertainment website and message boards for further information even more difficult.
+
+Nonetheless, from an in-universe perspective, information regarding Guy Remmington is limited. This individual's first and only mention was merely on the description of the item, which could be used a decorative item in player's homes. Given that this item was named in such a way as to be considered a personal rendition of Remmington's doing, it can be deduced that Remmington was an architect. However, this individual's [[Gender - Legends|gender]] and [[Species - Legends|species]] remain unidentified.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First mentioned)

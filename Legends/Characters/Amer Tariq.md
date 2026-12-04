@@ -1,0 +1,39 @@
+---
+title: "Amer Tariq"
+aliases:
+  - "Amer"
+  - "Tariq"
+source: "https://starwars.fandom.com/wiki/Amer_Tariq"
+revision: 14198766
+archived: 2026-12-02
+categories:
+  - "[[Category - Healers and doctors]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - New Republic governors]]"
+  - "[[Category - Rhinnalians]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Amer Tariq
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Gender | [[Gender - Legends\|Male]] |
+
+**Amer Tariq** was an old statesman and former physician who served as [[Governor-General - Legends|Governor-General]] of [[Rhinnal - Legends|Rhinnal]] during the first stages of the [[Yuuzhan Vong War]].
+
+## Biography
+
+Tariq had had a past relationship of some kind with [[Leia Organa Solo - Legends|Leia Organa Solo]], as they addressed each other by their first names, instead of using their surnames or titles.
+
+Once the [[Yuuzhan Vong]] began attacking planets, Rhinnal decided to accept refugees from these planets. Rhinnal easily accepted ten thousand refugees from [[Ord Mantell - Legends|Ord Mantell]] but, while doing so, it had to strain its resources "to the breaking point". Two thousand more refugees were redirected to [[Ruan]] as soon as Tariq discovered that Ruan was accepting refugees.
+
+Leia Organa Solo came to Rhinnal the following day with six thousand more exiles from [[Gyndine - Legends|Gyndine]]. Tariq greeted her and was as gentle as he could be due to the circumstances. Tariq explained to Organa Solo his situation, suggested her to try Ruan, and asked for her forgiveness.
+
+## Appearances
+
+- *[[The New Jedi Order - Agents of Chaos II - Jedi Eclipse|The New Jedi Order: Agents of Chaos II: Jedi Eclipse]]* (First appearance) (Appears in hologram)

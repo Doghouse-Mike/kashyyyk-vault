@@ -1,0 +1,45 @@
+---
+title: "Sweetblossom"
+source: "https://starwars.fandom.com/wiki/Sweetblossom"
+revision: 14997145
+archived: 2026-12-03
+categories:
+  - "[[Category - Drugs and medicine]]"
+  - "[[Category - Flowers]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Medicine"
+tags:
+  - fandom/starwars
+---
+> "*…sometimes there's nothing that'll do it but sweetblossom. It's a good thing the blossom's not addictive... It could grind galactic civilization to a halt in a week flat... Blossom is exactly like sleep. A little of it—two drops, maybe—and it's like you've just woken up, before your mind is in gear to do anything: you just sit around in your pajamas saying, 'I'll take care of business when I'm feeling a bit more like it.' But, of course, you never do. Five drops is good for endless sitting, curled up, comfortable, thinking nothing, watching addercops spin webs or dust motes make patterns. Your mind is perfectly clear, you understand, but the starter won't engage. Seven or eight drops and you're paralyzed. Awake, but unmoving, unable to move, like those mornings when you open your eyes but your entire body's still asleep. A good way to get through—oh—days when things are happening to you that you'd rather not feel.*"
+>
+> ―[[Greglik]] to [[Leia Organa Solo - Legends|Leia Organa]]
+>
+
+![A jar of thick fluid made from Sweetblossom.|200](https://static.wikia.nocookie.net/starwars/images/a/ac/Sweetblossom.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A jar of thick fluid made from Sweetblossom.
+
+A jar of thick fluid made from Sweetblossom.
+
+**Sweetblossom** was a flower whose extract produced a significant narcotic effect. While not addicting, the extract was used nonetheless by abusers who preferred to evade life's demands. While completely aware of their environment, users of sweetblossom had an attitude of procrastination and apathy. [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Pilot - Legends|pilot]] [[Greglik]] spoke highly of the drug.
+
+On [[Nam Chorios - Legends|Nam Chorios]], [[Leia Organa Solo - Legends|Leia Organa Solo]] was drugged with sweetblossom by [[Seti Ashgad - Legends|Seti Ashgad]] and [[Dzym]] the [[Droch - Legends|droch]] in an attempt to prevent her from fleeing their palace.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
+- *[[Planet of Twilight]]* (First appearance)
+- *[[X-Wing - Mercy Kill|X-Wing: Mercy Kill]]* (and [[X-Wing - Mercy Kill (audiobook)|audiobook]]) (Mentioned only)
+
+## Sources
+
+- *[[The Essential Guide to Droids]]*
+- [[Star Wars Galaxies - Jump to Lightspeed - Prima Official Game Guide|*Star Wars Galaxies: Jump to Lightspeed*: Prima Official Game Guide]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Planet-of-Twilight-1]: *[[Planet of Twilight]]*

@@ -1,0 +1,20 @@
+---
+title: "Phononic lattice storage"
+source: "https://starwars.fandom.com/wiki/Phononic_lattice_storage"
+revision: 10900198
+archived: 2026-12-02
+categories:
+  - "[[Category - Data storage mediums]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Phononic lattice storage** was the method of data collection in the [[Death Star Library]], rather than the practice of holding [[Holobook - Legends|holobooks]], tapes, and [[Holocron - Legends|holocrons]]. It allowed for the storage of a large amount of information in a small space, something which the Death Star had only at a premium.
+
+[[Atour Riten]] supervised droids that scanned information into the database from other media, which had extensive files, top-notch broadcast-to-reader circuitry, and retrieval systems thick with memory for faster downloads.
+
+## Appearances
+
+- [[Death Star (novel)|*Death Star*]]

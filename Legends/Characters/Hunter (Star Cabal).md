@@ -1,0 +1,96 @@
+---
+title: "Hunter (Star Cabal)"
+source: "https://starwars.fandom.com/wiki/Hunter_(Star_Cabal)"
+revision: 15770439
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Members of the Star Cabal]]"
+  - "[[Category - Republic Strategic Information Service personnel]]"
+  - "[[Category - Spies]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Hunter
+> ![Hunter true face|250](https://static.wikia.nocookie.net/starwars/images/3/36/Hunter_true_face.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | c. [[3670 BBY]][^Codex-1] |
+> | Died | [[3640 BBY]],[^Time-2] aboard the [[Star Chamber (space station)\|Star Chamber]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^Codex-1] |
+> | Gender | [[Gender - Legends\|Female]] |
+> | Hair color | [[Color - Legends\|Blond]] |
+> | Eye color | Green |
+> | Skin color | Light |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Star Cabal]][^Codex-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Republic Strategic Information Service\|Strategic Information Service]][^Codex-1]<br>• [[Strategic Information Service strike team]][^Codex-1] |
+
+> "*I was a little girl when they found me. They erased my name, my planet… eventually it's easier to make up someone new.*"
+>
+> ―Hunter
+>
+
+**Hunter** was a [[Human - Legends|Human]] [[Gender - Legends|female]] operative for the [[Star Cabal]], who posed as a male [[Agent - Legends|Agent]] with the [[Galactic Republic - Legends|Galactic Republic's]] [[Republic Strategic Information Service|Strategic Information Service]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] and the [[Galactic War]].
+
+## Biography
+
+Little is known about Hunter's early life, other than she was found by [[Star Cabal]] as only a little girl. Using the [[Black Codex]], they erased her name and homeworld from all known records. She underwent training with the [[Old Man (Ghost cell)|Old Man]] on [[Tatooine - Legends|Tatooine]] that would allow her to pass as someone completely different through wearing a holographic disguise. Assuming a Human male persona, Hunter infiltrated the [[Republic Strategic Information Service]] and joined the team of [[Ardun Kothe]]. When Imperial Intelligence agent [[Cipher Nine]] offered to defect, Hunter met the agent on [[Nar Shaddaa - Legends|Nar Shaddaa]] and provided coordinates to the warehouse with the rest of Kothe's team. At this point, Hunter also leaked to Kothe the Imperial [[Castellan restraints|Castellan mind control]] performed on the [[Cipher Agent]] as well as the code word to make him utterly obedient to commands.
+
+Hunter accompanied Cipher Nine on a mission to recover *[[Starbreeze]]* from [[Hoth - Legends|Hoth]]. "He" passed on a SIS dossier on [[Sith Empire (Post–Great Hyperspace War)|Imperial]] [[Ensign - Legends|Ensign]] [[Raina Temple]] to the agent, but when Temple was recruited to Cipher's team, Hunter used the agent's brainwashing code to force the agent to kill Temple if she became a liability. However, Cipher later broke free of the brainwashing with the aid of [[Watcher X]].
+
+![Hunter's male alter-ago, which she wore for most of her life.|180](https://static.wikia.nocookie.net/starwars/images/4/4b/Hunter.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Hunter's male alter-ago, which she wore for most of her life.
+
+Hunter's male alter-ago, which she wore for most of her life.
+
+Hunter later betrayed both Cipher Nine and Ardun Kothe on [[Quesh]], sending a bombing run to destroy the [[Shadow Arsenal]], preventing either side from getting an advantage in the war. Cipher Nine soon learned of the existence of the Star Cabal and worked to stop them. Hunter visited the mining colony on [[Isen IV]] and, pretending to work for the Empire, performed massive sabotage, trying to frame the Empire as attackers. When Nine arrived at the colony, Hunter had left a holorecording, warning the agent against interfering with the Star Cabal's plan, or he would expose the agent's identity to anyone who had an axe to grind with them.
+
+After Nine had uncovered [[Megasecurity Ward 23]] on [[Belsavis - Legends|Belsavis]], Hunter sent [[Pashon Cortess]], who held Nine accountable for his house's fall from grace, to kill the agent but he failed. Hunter later contacted Nine via holo after the agent unknowingly brought a rigged holorecording that rendered Intelligence's genetically enhanced Watchers comatose and started gloating. He then issued another warning for the agent to stop investigating, threatening to destroy everything Nine held dear. Undeterred, Nine promised to stop the conspiracy before that happens and cut the transmission.
+
+As Nine went to [[Voss]] to uncover the conspiracy of the [[Albathius|Shining Man]], Hunter sent [[Voontara Fa'athra]], whom Nine indirectly got exiled from [[Nal Hutta - Legends|Nal Hutta]], to the planet. Fa'athra kidnapped Nine's contact, [[Bas-Ton (imposter)|Bas-Ton]], who held information vital to the agent's mission to lure Nine to him, but the Cipher bested and killed him. With Nine having obtained the information from the Shining Man's starship, the conspiracy retaliates by using their influence to dissolve the Operations branch of [[Imperial Intelligence (Sith Empire)|Imperial Intelligence]]. Hunter then sent Nine a holomessage, revealing the truth behind Intelligence's dismantlement, and that he could not protect the agent from her colleagues anymore.
+
+**This section of the article assumes that the player chooses only "[[Dark side of the Force - Legends|dark side]]" options in the course of the game. Alternate stories are noted in the "Behind the scenes" section. Note: The events in this section may or may not have been confirmed as [[Canon|canon]] within the [[Star Wars Legends|*Star Wars* Legends]] continuity.**
+
+Nine went to [[Corellia - Legends|Corellia]], where a significant battle between Republic and Empire was raging, eventually infiltrating an airship, where Hunter was throwing a "apocalypse party", keeping the wealthy of Corellia from doing anything constructive as their [[Planet - Legends|planet]] burned. Hunter was monitoring the agent's progress via hologram and revealed the Star Cabal's plan. Through use of disinformation, they'd trick both Empire and Republic into annihilating each other, thereby destroying both [[Jedi - Legends|Jedi]] and [[Sith - Legends|Sith]] and allowing the "ordinary" people to rule once more. Nine dismissed the conspiracy's vision as a delusion, stating that the galaxy would remain the same, only with new enemies. Hunter then incapacitated Nine with coma gas and had his mercenaries, formerly of [[Eidolon Security]], to interrogate the agent as to the contents of Moff [[Alvon Zamar|Zamar]]'s report on Imperial forces. But Cipher was actually on the airship to feed false information under torture, thereby upsetting the conspiracy's plan. Cipher then escaped the airship and fled to [[Capitol Square]]. Hunter tipped off [[Neyla Hawkins]], who's [[Mia Hawkins|sister]] Nine killed, who cornered the agent in the [[Military History Museum]], only for Nine to kill her in turn and blew up the museum to fake their death.
+
+With their plan upsetted, the conspiracy convened at the [[Star Chamber (space station)|*Star Chamber*]] to try to adapt. But Cipher, with the aid of the remnants of Intelligence, discovered and infiltrated the station to kill all the conspirators and obtain their secrets. Hunter soon realized his error and as Nine shot [[The Prince|the Prince]], Hunter ran off to arm the station's defenses for fear of outside attack. As the inner circle was slaughtered by the agent, Hunter jammed the agent's transmission with Keeper from the meeting room. Later, coming face-to-face at the [[Black Codex]] core, Hunter remarked that he never expected that a Imperial Cipher could threaten the entire Star Cabal. In turn, Nine called Hunter a "sick man with sick dreams", which he refused to believe and engaged Cipher Nine in battle, ultimately being defeated.
+
+At the mercy of the agent, Hunter shed her disguise. She claimed that they were very much alike and that they played "the game" right. Angered at how she saw manipulating people's lives a game, Nine refused to compare Hunter to the agent and executed her.
+
+Assumption ends here.
+
+## Behind the scenes
+
+In her final moments, Hunter tells Cipher Nine she was, depending on Nine's gender, jealous or infatuated with them. If Cipher Nine is male, he has the option of kissing her (neutral dialogue). She will commit suicide to avoid capture (light side dialogue) or if she is called a freak, which would not grant any light side or dark side points. Nine can also choose to kill her, before or after Hunter reveals her identity (dark side dialogue).
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+- *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Vision)
+
+## Sources
+
+- *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [Hidden Enemies](https://www.swtor.com/info/news/blog/20150910) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20150912014732/https://www.swtor.com/info/news/blog/20150910))
+
+## Notes and references
+
+[^Codex-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Intelligence Profile: Hunter (Agent)"
+[^Time-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)) and *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]* date the finales of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s class storylines in [[3640 BBY]], and place the subsequent [[Battle of Ilum]] at the end of that same [[Standard year - Legends|year]].
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Chasseur_(Cabale_Stellaire%29)

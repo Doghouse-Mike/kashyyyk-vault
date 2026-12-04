@@ -1,0 +1,25 @@
+---
+title: "ActionWorld"
+aliases:
+  - "Action World"
+source: "https://starwars.fandom.com/wiki/ActionWorld"
+revision: 13872800
+archived: 2026-12-02
+categories:
+  - "[[Category - Dorumaa locations]]"
+  - "[[Category - Islands]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**ActionWorld** was a resort island on [[Dorumaa]] with a focus on sporting activities. It was [[Tropix island]]'s closest neighbor, located to the south. During the [[Clone Wars - Legends|Clone Wars]], [[Kaminoan - Legends|Kaminoan]] [[Scientist - Legends|scientist]] [[Ko Sai - Legends|Ko Sai]] had a facility hidden under the island which could only be reached by an underwater entrance. After her capture by [[Kal Skirata]] and [[Mereel Skirata|Mereel]], Skirata set off explosives to destroy the facility. This resulted in one of ActionWorld's sports fields subsiding. [[Delta Squad - Legends|Delta Squad]], also seeking after Ko Sai, spent some time excavating the field, seeking clues of Ko Sai's fate.
+
+## Appearances
+
+- *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*

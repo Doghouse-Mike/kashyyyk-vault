@@ -1,0 +1,46 @@
+---
+title: "Cinzia Xandret"
+source: "https://starwars.fandom.com/wiki/Cinzia_Xandret"
+revision: 14216974
+archived: 2026-12-02
+categories:
+  - "[[Category - Clones]]"
+  - "[[Category - Females]]"
+  - "[[Category - Force-sensitive clones]]"
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Human clones]]"
+  - "[[Category - Legends articles]]"
+homeworld:
+  - "[[Sebaddon]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Cinzia Xandret
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Sebaddon]][^Fatal-Alliance-1] |
+> | Died | c. [[3643 BBY]][^Date-2] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] ([[Cloning - Legends\|clone]])[^Fatal-Alliance-1] |
+> | Gender | [[Gender - Legends\|Female]][^Fatal-Alliance-1] |
+> | Genetic donor(s) | [[Eldon Ax]][^Fatal-Alliance-1] |
+
+The [[Cloning - Legends|clone]] **Cinzia Xandret** was created on [[Sebaddon]] by [[Lema Xandret]], the mother of the original [[Eldon Ax|Cinzia]], after she had been taken by the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] for [[Sith training]]. Lema Xandret also created [[Fastbreeder|hex combat droids]] to protect her cloned daughter at all costs. Cinzia was forced to live in a [[The Force - Legends|Force]]-free [[Bacta tank - Legends|bacta tank]] on Sebaddon that hid her [[Force-sensitive - Legends|Force-sensitivity]]. Being confined within this tank also left her isolated from the rest of the galaxy, having neither heard of the Republic nor the Empire. In the tank, Cinzia was sustained by an amnioid which contained a remnant of Lema Xandret, whom the hexes had [[Death - Legends|killed]].
+
+In [[3643 BBY]], the activities of the hexes drew both the [[Galactic Republic - Legends|Galactic Republic]] and [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] to Sebaddon. Cinzia was more interested in meeting her genetic template, now going by the name Eldon Ax, and wanted to know if they thought alike. Ax was accompanied by [[Grand Master - Legends|Grand Master]] [[Satele Shan]], who began to question Cinzia, before revealing that the hexes were harming people. Lema tried urging Cinzia to summon the hexes and destroy the interlopers, resulting in an argument between mother and daughter. The amnioid started to strangle Cinzia, forcing Ax to destroy the tank holding her. However, Cinzia was not used to breathing oxygen, resulting in her death. Within the last moments of her life she told [[Eldon Ax|the other Cinzia]] to conserve her mother's essence.[^Fatal-Alliance-1]
+
+## Appearances
+
+- *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]* (and [[The Old Republic - Fatal Alliance (audiobook)|audiobook]]) (First appearance)
+
+## Sources
+
+- *[[The Essential Reader's Companion]]*
+
+## Notes and references
+
+[^Fatal-Alliance-1]: *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]*
+[^Date-2]: *[[The Essential Reader's Companion]]* places the events of *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]* around [[3643 BBY]].

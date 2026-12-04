@@ -1,0 +1,24 @@
+---
+title: "Oceke"
+source: "https://starwars.fandom.com/wiki/Oceke"
+revision: 13938947
+archived: 2026-12-02
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Socorrans]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+**Oceke** was a [[Ibhaan'I]] tribesman who lived on [[Socorro - Legends|Socorro]]. While the [[Bounty hunter - Legends|bounty hunter]] [[Trauger]] was on Socorro pursuing a bounty, Trauger threatened to kill Oceke's mother if a member of Oceke's tribe would not lead him to his bounty. Oceke decided to aid Trauger if the bounty hunter would let Oceke's mother go, but instead of leading him to his bounty, Oceke led Trauger into a field of gas, which killed Trauger immediately. That incident gave [[Trauger gas]] its name.
+
+## Appearances
+
+- "Of a Man Called Trauger" — *[[The Black Sands of Socorro]]*
+
+## Sources
+
+- *[[The Black Sands of Socorro]]* (First mentioned)

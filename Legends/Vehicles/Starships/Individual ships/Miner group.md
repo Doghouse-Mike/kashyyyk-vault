@@ -1,0 +1,20 @@
+---
+title: "Miner group"
+source: "https://starwars.fandom.com/wiki/Miner_group"
+revision: 14407516
+archived: 2026-12-02
+categories:
+  - "[[Category - Delta-class DX-9 stormtrooper transports]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Nami starships]]"
+continuity: "Legends"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+***Miner*** was a group of three [[Delta-class DX-9 stormtrooper transport|*Delta*-class DX-9 stormtrooper transports]] used by the [[Nami]]. During a [[Battle of the Eva-T system|battle of the Eva-T system]], the [[Transport - Legends|transports]] were used to deploy [[Space mine - Legends|space mines]] around the [[Strike-class medium cruiser|*Strike*-class medium cruiser]] *[[Nuance]]* in an attempt to defend it against an [[Galactic Empire - Legends|Imperial]] attack led by [[Admiral - Legends|Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]]. The transports and the mines were all destroyed during the battle, and the [[Cruiser - Legends|cruiser]] was captured.
+
+## Appearances
+
+- [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]

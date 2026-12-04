@@ -1,0 +1,22 @@
+---
+title: "Degrade"
+source: "https://starwars.fandom.com/wiki/Degrade"
+revision: 13898248
+archived: 2026-12-02
+categories:
+  - "[[Category - Imperial Military]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+A **degrade** was the term describing any demerits that a trainee at the [[Imperial Naval Academy (Coruscant)|Imperial Naval Academy]] could acquire for poor performance during the [[Galactic Empire - Legends|Galactic Empire's]] rule. Degrades were often given based on the will of the teacher or proctor, although it was meant to be based on the severity of the transgression. Any student that amassed fifty or more degrades was automatically expelled from the Academy and sent to the [[Mining Corps]].
+
+## Appearances
+
+- *[[The Last of the Jedi - Against the Empire|The Last of the Jedi: Against the Empire]]* (First mentioned)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*

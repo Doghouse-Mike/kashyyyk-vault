@@ -1,0 +1,22 @@
+---
+title: "Tribunal of the Black Bha'lir Society"
+source: "https://starwars.fandom.com/wiki/Tribunal_of_the_Black_Bha'lir_Society"
+revision: 14608278
+archived: 2026-12-03
+categories:
+  - "[[Category - Black Bha'lir members]]"
+  - "[[Category - Legal institutions]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+The **Tribunal of the Black Bha'lir Society** was the ruling inner circle of the [[Black Bha'lir]]. Consisting of three members voted into the position by silent ballot, the Tribunal was called upon to make decisions for the Black Bha'lir and to settle disputes between members. Appointments to the Tribunal were a lifetime position, and their identities were a closely guarded secret. Only those members that reached the rank of [[Old Guard (Black Bha'lir)|Old Guard]] could be considered for a position on the Tribunal. Only one member of the Tribunal was ever removed from the body for their transgressions, but their name and deeds were erased from the records.[^BSS-1]
+
+## Sources
+
+- *[[The Black Sands of Socorro]]*
+
+## Notes and references
+
+[^BSS-1]: *[[The Black Sands of Socorro]]*

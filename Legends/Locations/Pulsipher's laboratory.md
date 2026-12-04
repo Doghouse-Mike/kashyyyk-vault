@@ -1,0 +1,24 @@
+---
+title: "Pulsipher's laboratory"
+source: "https://starwars.fandom.com/wiki/Pulsipher's_laboratory"
+revision: 14465487
+archived: 2026-12-02
+categories:
+  - "[[Category - Jebble locations]]"
+  - "[[Category - Laboratories]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Pulsipher's laboratory** was a [[Laboratory - Legends|room]] located near the apex of the [[Ice Citadel]] [[Neo-Crusader War Forge|war forge]] that served as a [[Scientist - Legends|scientific]] repository and area of experimentation for [[Mandalorian - Legends|Mandalorian]] [[Mandalorian Neo-Crusaders - Legends|Neo-Crusader]], [[Pulsipher]], on the [[Planet - Legends|planet]] [[Jebble]]. After bonding with the [[Muur Talisman]] aboard the *[[Mar'eyce]]*, en route to Jebble from [[Taris - Legends|Taris]], Pulsipher was taken to his laboratory to rest once the [[Starship - Legends|ship]] had landed. It was here that the scientist discovered that he had the power to control [[Rakghoul|rakghouls]]—the mindless [[Mutant|mutants]] created by the Talisman.
+
+## Appearances
+
+- [[Knights of the Old Republic 27|*Knights of the Old Republic* 27]] (First appearance)
+- [[Knights of the Old Republic 28|*Knights of the Old Republic* 28]]
+
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Laboratorium_Pulsiphera)

@@ -1,0 +1,49 @@
+---
+title: "Berserker Virus"
+source: "https://starwars.fandom.com/wiki/Berserker_Virus"
+revision: 15661667
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Weaponized plagues and viruses]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+> "*Your are not going to believe what that oozing gravity well Borvo has his hand in. Bioweaponry!*"
+>
+> ―[[Kritus Morven]]
+>
+
+The **Berserker Virus** was a [[Bioweapon - Legends|bioweapon]] developed by a scientist for [[Borvo]] the Hutt. It seemed to influence animals, making them go crazy.
+
+## History
+
+![A sample of the Berserker Virus, obtained from a courier|180](https://static.wikia.nocookie.net/starwars/images/d/d4/Berserker_virus_sample.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A sample of the Berserker Virus, obtained from a courier
+
+A sample of the Berserker Virus, obtained from a courier
+
+When local criminal [[Kritus Morven]] heard rumors of some new project of Borvo's, he paid a [[Spacer - Legends|spacer]] to kidnap Borvo's scientist during a hunting expedition. Interrogating the scientist revealed that he was working on a bioweapon called the Berserker Virus. Shortly thereafter Morven got his hands on a sample of the virus when the spacer intercepted and killed the courier [[Dekker]] on his way to delivering the sample to [[Corellian - Legends|Corellian]] buyers.
+
+Around the same time, a courier was sent to deliver a [[Datacard - Legends|datadisc]] to [[Damalia Korde]] in [[Dee'ja Peak - Legends|Dee'ja Peak]] which contained information about the Berserker Virus.
+
+## Behind the scenes
+
+In the third and fourth mission for Kritus Morven in *[[Star Wars Galaxies]]*, the player has to escort Borvo's scientist to Morven and then kill the courier Dekker. The name of the virus is only revealed when the player examines the sample that is placed in his inventory after killing Dekker.
+
+It is also mentioned by the NPC Damalia Korde at the end of a mission, when the player meets a courier and delivers a datadisc to her.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
+
+## Sources
+
+- [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Welcome On Board|Welcome On Board: Gavyn Sykes]]
+
+## Notes and references
+
+[^SWG-AED-1]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]

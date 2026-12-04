@@ -1,0 +1,25 @@
+---
+title: "Data breaker"
+source: "https://starwars.fandom.com/wiki/Data_breaker"
+revision: 12852824
+archived: 2026-12-02
+categories:
+  - "[[Category - Computer technology]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Data breaker** was the name given to various devices that were used to crack computer security systems and download and store data. Data breakers could be set to automatically, and selectively, download information concerning specific topics. Most came with a series of varying adapters so that they could connect with the myriad of computer interfaces used throughout the galaxy.
+
+[[Boba Fett - Legends|Boba Fett]] used a particularly effective data breaker that could crack most secure systems and download up to 5,000 exabytes of data in a few moments.
+
+## Appearances
+
+- *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
+
+## Sources
+
+- [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
+- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

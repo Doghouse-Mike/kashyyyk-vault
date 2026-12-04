@@ -1,0 +1,43 @@
+---
+title: "Vannim"
+source: "https://starwars.fandom.com/wiki/Vannim"
+revision: 15808226
+archived: 2026-12-03
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Military officers of the Sith Empire]]"
+skin_color:
+  - "Dark"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Vannim
+> ![Vannim|250](https://static.wikia.nocookie.net/starwars/images/c/ce/Vannim.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^TOR-1] |
+> | Gender | [[Gender - Legends\|Female]][^TOR-1] |
+> | Eye color | [[Color - Legends\|Brown]][^TOR-1] |
+> | Skin color | Dark[^TOR-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Imperial Army (Sith Empire)\|Imperial Army]][^TOR-1] |
+
+**Vannim** was a [[Human - Legends|Human]] [[Gender - Legends|female]] [[Lieutenant - Legends|lieutenant]] in the [[Imperial Army (Sith Empire)|Imperial Army]] who served during the [[Galactic War]] between the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] and the [[Galactic Republic - Legends|Galactic Republic]]. Following the Empire's defeat at the [[Battle of Corellia]], Vannim was among the Imperial forces that remained on the [[Planet - Legends|planet]] [[Corellia - Legends|Corellia]] to secure the [[Black Hole (Corellia)|Black Hole]] refinery region, and was stationed at [[Horizon Outpost]].[^TOR-1]
+
+## Behind the scenes
+
+Lieutenant Vannim appears in the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* as a Classic Gear Vendor for the Imperial faction in the Black Hole Daily Area, which was added in Game Update 1.2: Legacy on [[April 12]], [[2012]].[^TOR-1]
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+
+## Notes and references
+
+[^TOR-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*

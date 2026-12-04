@@ -1,0 +1,19 @@
+---
+title: "Weld"
+source: "https://starwars.fandom.com/wiki/Weld"
+revision: 13930449
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Noehon culture]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **Weld** was the basic structure of [[Noehon]] society. Each Weld was held by a physically dominant male known as an "[[Alpha (Noehon)|alpha]]" who ruled over a [[Harem|harem]] of 10 to 50 subservient females. Males borns in the Weld were often chased away once they reached puberty. Females were added to the Weld by being stolen from the alphas of other Welds.
+
+Alphas were usually only deposed when they became weak enough for an adolescent male to challenge him. Females within the Weld organized themselves in a strict hierarchy with the oldest or longest females occupying the top levels.
+
+## Sources
+
+- *[[Galaxy Guide 12 - Aliens — Enemies and Allies|Galaxy Guide 12: Aliens — Enemies and Allies]]*

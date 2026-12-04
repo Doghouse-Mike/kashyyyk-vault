@@ -1,0 +1,74 @@
+---
+title: "Laseel"
+source: "https://starwars.fandom.com/wiki/Laseel"
+revision: 15084929
+archived: 2026-12-02
+categories:
+  - "[[Category - Dathomir system locations]]"
+  - "[[Category - Jungle planets]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square O-6]]"
+  - "[[Category - Planets in the New Territories]]"
+  - "[[Category - Planets in the Outer Rim Territories]]"
+region:
+  - "[[Outer Rim Territories - Legends]]"
+  - "[[New Territories - Legends]]"
+sector:
+  - "[[Quelii sector - Legends]]"
+system:
+  - "[[Dathomir system - Legends]]"
+grid_square: "O-6"
+suns:
+  - "[[Domir - Legends]]"
+orbital_position: "3"
+moons:
+  - "2"
+class:
+  - "Terrestrial"
+climate:
+  - "Hot"
+terrain:
+  - "Jungle"
+continuity: "Legends"
+kind: "Planets"
+tags:
+  - fandom/starwars
+---
+> [!infobox|planet] Laseel
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^TEA-1]<br>• [[New Territories - Legends\|New Territories]][^TEA-1] |
+> | Sector | [[Quelii sector - Legends\|Quelii sector]][^EAOC-2] |
+> | System | [[Dathomir system - Legends\|Dathomir system]][^TEA-1] |
+> | Grid square | O-6[^TEA-1] |
+> | Suns | 1: [[Domir - Legends\|Domir]][^TEA-1] |
+> | Orbital position | 3[^TEA-1] |
+> | Moons | 2[^TEA-1] |
+> | **Physical information** | |
+> | Class | Terrestrial[^TEA-1] |
+> | Climate | [[Temperature - Legends\|Hot]][^TEA-1] |
+> | Terrain | [[Jungle - Legends\|Jungle]][^TEA-1] |
+
+**Laseel** was a [[Temperature - Legends|hot]] [[Jungle - Legends|jungle]] [[Planet - Legends|planet]] in the [[Dathomir system - Legends|Dathomir system]],[^TEA-1] located in the [[Quelii sector - Legends|Quelii sector]][^EAOC-2] in the [[New Territories - Legends|New Territories]] portion of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. Laseel had two [[Moon - Legends|moons]] and occupied the third [[Orbit - Legends|orbital]] position around the [[Star - Legends|star]] [[Domir - Legends|Domir]].[^TEA-1]
+
+## Behind the scenes
+
+Laseel was first mentioned in *[[Geonosis and the Outer Rim Worlds]]*, a [[2004]] sourcebook for the *[[Star Wars Roleplaying Game]]*, published by [[Wizards of the Coast]].[^GatORW-3] The [[2009]] book *[[The Essential Atlas]]* placed the world in grid square O-6.[^TEA-1]
+
+## Sources
+
+- *[[Geonosis and the Outer Rim Worlds]]* (First mentioned)
+- *[[The Essential Atlas]]*
+
+## Notes and references
+
+[^TEA-1]: *[[The Essential Atlas]]*
+[^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Dathomir system - Legends|Dathomir system]]
+[^GatORW-3]: *[[Geonosis and the Outer Rim Worlds]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Laseel)
+- [español](https://starwars.fandom.com/es/wiki/Laseel)
+- [polski](https://www.ossus.pl/biblioteka/Laseel)

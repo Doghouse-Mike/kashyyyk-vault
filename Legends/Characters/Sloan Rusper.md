@@ -1,0 +1,62 @@
+---
+title: "Sloan Rusper"
+source: "https://starwars.fandom.com/wiki/Sloan_Rusper"
+revision: 13972276
+archived: 2026-12-03
+categories:
+  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Hunters]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Naboo]]"
+homeworld:
+  - "[[Naboo - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Sloan Rusper
+> ![SloanRusper|250](https://static.wikia.nocookie.net/starwars/images/a/af/SloanRusper.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Naboo - Legends\|Naboo]] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Brown (disambiguation)\|Brown]] |
+> | Eye color | Brown |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
+
+> "*I'm Lord Sloan Rusper. Maybe you've heard of me? Great Naboo Hunter?*"
+>
+> ―[[Lord - Legends|Lord]] Sloan Rusper
+>
+
+**Lord Sloan Rusper** was a well known, experienced hunter from [[Naboo - Legends|Naboo]], and supporter of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]].
+
+## Biography
+
+During [[1 ABY - Legends|1 ABY]], Sloan Rusper resided in the city of [[Restuss]] on [[Rori - Legends|Rori]]. While here, [[Hefsen Zindalai]] tasked Rusper with making sure the area around Restuss was safe for the [[Restuss Arts Jubilee]]. Rusper soon discovered that something in the water turned predators of Rori into marauding beasts, making them even more dangerous. To help purge this danger, Sloan hired a well-armed, experienced hunter to solve the situation. Sloan had the coordinates from the latest animal attack, and requested that the hunter go to the coordinates. The hunter agreed to go to the coordinates, where he found a deadly [[Bark mite|Forest mite]] guardian. Fortunately, the hunter managed to kill the dangerous creature.
+
+While Sloan was impressed, he had a greater problem for his hunter to deal with. Another fellow [[Unidentified hunter|hunter]] found himself in trouble. While exploring what he thought was an abandoned [[Tusk cat]] den, Ablest uncovered a nest of [[Nightspider|nightspiders]]. Fortunately, he was able to send a final distress call before communications were cut off. Despite the dangers, the hunter agreed to set out and rescue Ablest. When reaching the coordinates, the hunter was forced to kill two spiders, but Ablest was more or less unscathed. The hunter escorted him back to Sloan, who thanked him greatly for courage.
+
+Before the [[Battle of Restuss]] erupted, Sloan was apparently evacuated from the city by the [[Galactic Empire - Legends|Empire]].
+
+## Behind the scenes
+
+Lord Sloan Rusper was a [Non-Player Character](https://en.wikipedia.org/wiki/Non-player_character) (NPC) in the [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) *[[Star Wars Galaxies]]*, located in a small camp just outside the city of Restuss. He gave players two tasks: first to kill a certain creature and then to rescue a hunter and lead him back to Rusper.
+
+He was removed from the game on [[June 27]], [[2006]] due to the new changes that were made to Restuss.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First appearance)
+
+## Notes and references
+
+[^AED-1]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]

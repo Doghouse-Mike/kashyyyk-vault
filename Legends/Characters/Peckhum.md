@@ -1,0 +1,72 @@
+---
+title: "Peckhum"
+aliases:
+  - "Old Peckhum"
+source: "https://starwars.fandom.com/wiki/Peckhum"
+revision: 14978767
+archived: 2026-12-02
+categories:
+  - "[[Category - Coruscanti]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Spacers]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Peckhum
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Color - Legends\|Gray]] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[New Republic - Legends\|New Republic]]<br>• [[New Jedi Order]] |
+
+**Peckhum** was a [[Gender - Legends|male]] [[Spacer - Legends|spacer]] who owned the [[Freighter - Legends|freighters]] *[[Lightning Rod]]* and *[[Thunderbolt]]*.
+
+## Biography
+
+### Supply pilot and caretaker
+
+Peckhum struggled to make ends meet by working as a caretaker for one of the many [[Orbital Solar Energy Transfer Satellite|Orbital Solar Energy Transfer Satellites]] that orbited [[Coruscant - Legends|Coruscant]] through the use of an old [[Freighter - Legends|freighter]], the *[[Lightning Rod]]*. Apart from being a caretaker, Peckhum also ran supplies to the [[Jedi Praxeum|Jedi Academy]], being one of [[Luke Skywalker - Legends|Luke Skywalker's]] trusted workers. During one of his supply runs, while he was on his way to Coruscant, he met a child named [[Zekk]] and took the young orphan under his wing. They became friends, sharing with one another what they were able to earn or obtain.
+
+In Peckhum's absence, Zekk would often leave the apartment to explore [[Coruscant Underworld - Legends|Coruscant's undercity]], where he discovered that he had something of a talent for finding things that were valuable. This talent was hit-and-miss, though. On one occasion Zekk climbed down forty-two stories of an abandoned turbolift shaft to find that what seemed to be a glittering object was actually a piece of foil wrapping stuck to some ooze.
+
+Zekk would give the valuable scraps of metal, trinkets, and lost objects that he found to Peckhum, who knew how to sell them and who to sell them to in order to put food on the table. However, the things that Zekk found were collected faster than Peckhum could sell them and as a result, they accumulated inside their apartment.
+
+On one day in [[23 ABY - Legends|23 ABY]], Peckhum came home from a shift on one of the mirror stations to find Zekk missing. With the help of [[Darth Caedus|Jacen]] and [[Jaina Solo Fel|Jaina Solo]], he discovered that his friend had left him to become a [[Dark Jedi - Legends|Dark Jedi]] at the [[Shadow Academy]], which orbited Coruscant. Along with Jaina and [[Lowbacca]], he used a solar mirror to burn out the Shadow Academy's [[Cloaking device - Legends|cloaking device]], exposing it to the New Republic fleet. However, the station powered its [[Hyperdrive - Legends|hyperdrive]] and escaped into [[Hyperspace - Legends|hyperspace]] before the fleet could inflict any significant harm upon it. Though this development caused him quite a bit of despair and alarm, Peckhum took some solace in the fact that Zekk had defied his new teachers so that he could keep a promise made to Peckhum before he had joined the Shadow Academy.
+
+### The Yuuzhan Vong War
+
+After the Shadow Academy had been defeated and Zekk was redeemed from the [[Dark side of the Force - Legends|dark side]], Peckhum gave Zekk the *Lightning Rod* as a gift, and took on ownership of the state-of-the-art *[[Thunderbolt]]*, a freighter the [[New Republic - Legends|New Republic]] had been trying to give him for years. He continued to run supplies for the Jedi Academy on a regular basis. He also provided supplies to the jungle-confined Imperial pilot [[Qorl]]. His help ended in [[24 ABY - Legends|24 ABY]], when the former pilot asked him not to return. During the [[Yuuzhan Vong]] attack on [[Yavin 4 - Legends|Yavin 4]] in [[26 ABY - Legends|26 ABY]], Peckhum and [[Streen]] were trying to obtain some supplies on [[Corellia - Legends|Corellia]], thus being unable to help with the evacuation of Jedi children.
+
+## Appearances
+
+- [[Rebel Jedi]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100102092341/http://www.wizards.com/default.asp?x=starwars/article/sw20031023rebel)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20031023rebel) is defunct) (Mentioned only)
+- *[[Junior Jedi Knights - Lyric's World|Junior Jedi Knights: Lyric's World]]*
+- *[[Junior Jedi Knights - Promises|Junior Jedi Knights: Promises]]*
+- *[[Junior Jedi Knights - Anakin's Quest|Junior Jedi Knights: Anakin's Quest]]*
+- *[[Junior Jedi Knights - Kenobi's Blade|Junior Jedi Knights: Kenobi's Blade]]*
+- *[[Young Jedi Knights - Heirs of the Force|Young Jedi Knights: Heirs of the Force]]* (First appearance)
+- *[[Young Jedi Knights - The Lost Ones|Young Jedi Knights: The Lost Ones]]*
+- *[[Young Jedi Knights - Lightsabers|Young Jedi Knights: Lightsabers]]* (Mentioned only)
+- *[[Young Jedi Knights - Jedi Under Siege|Young Jedi Knights: Jedi Under Siege]]*
+- *[[Young Jedi Knights - Shards of Alderaan|Young Jedi Knights: Shards of Alderaan]]*
+- *[[Young Jedi Knights - Diversity Alliance|Young Jedi Knights: Diversity Alliance]]* (Mentioned only)
+- *[[Young Jedi Knights - Crisis at Crystal Reef|Young Jedi Knights: Crisis at Crystal Reef]]*
+- *[[The New Jedi Order - Edge of Victory I - Conquest|The New Jedi Order: Edge of Victory I: Conquest]]* (Mentioned only)
+
+## Sources
+
+- ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Deadly Dozen]]" — [[Star Wars Galaxy Magazine 8|*Star Wars Galaxy Magazine* 8]]
+- *[[The Complete Star Wars Encyclopedia]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Peckhum)

@@ -1,0 +1,28 @@
+---
+title: "Jackrab Hole"
+aliases:
+  - "The Jackrab Hole"
+source: "https://starwars.fandom.com/wiki/Jackrab_Hole"
+revision: 15001066
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Point Nadir locations]]"
+continuity: "Legends"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+![Jackrab Hole on the Point Nadir's map.|180](https://static.wikia.nocookie.net/starwars/images/2/24/Point_Nadir.jpg/revision/latest/scale-to-width-down/800)
+
+Jackrab Hole on the Point Nadir's map.
+
+**Jackrab Hole** was a depression located in the [[Point Nadir]], on the [[Comet - Legends|comet]] [[Resh 9376 - Legends|Resh 9376]]. It was a large, cavernous opening in the comet's interior that continued in the tunnel more than two kilometers long. It was more than 500 meters in diameter at the widest point, but narrowed to less than 200 meters in other areas. All incoming [[Starship - Legends|starships]] passed through it, though the exact location was provided to ships from the external landing beacon, which was deactivated once the ship had passed through. This security measure allowed the exact location of the Jackrab Hole to stay hidden from unwanted visitors. Named after a [[Species - Legends|species]] of [[Jakrab - Legends|long-eared mammals]] native to [[Tatooine - Legends|Tatooine]], the Jackrab Hole was also equipped with shielding that allowed the atmosphere to stay inside it rather than being sucked into the vacuum of space.[^SaV-1]
+
+## Sources
+
+- [[Scum and Villainy (sourcebook)|*Scum and Villainy*]]
+
+## Notes and references
+
+[^SaV-1]: [[Scum and Villainy (sourcebook)|*Scum and Villainy*]]

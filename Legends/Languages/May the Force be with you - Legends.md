@@ -1,0 +1,125 @@
+---
+title: "May the Force be with you/Legends"
+aliases:
+  - "May the Force be with you/Legends"
+  - "May the Force Be With You"
+  - "May the force be with you"
+source: "https://starwars.fandom.com/wiki/May_the_Force_be_with_you/Legends"
+revision: 15831533
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Phrases]]"
+counterpart: "[[May the Force be with you]]"
+continuity: "Legends"
+kind: "Languages"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[May the Force be with you|Canon]]
+
+> "*Good bye, old friend. May the Force be with you.*"
+>
+> ―[[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], to his former Padawan [[Anakin Skywalker - Legends|Anakin Skywalker]] before traveling to [[Utapau - Legends|Utapau]]
+>
+
+![Obi-Wan Kenobi was known to use the phrase throughout his career as a Jedi.|250](https://static.wikia.nocookie.net/starwars/images/7/7c/OldBen-PM.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Obi-Wan Kenobi was known to use the phrase throughout his career as a Jedi.
+
+Obi-Wan Kenobi was known to use the phrase throughout his career as a Jedi.
+
+**"May the Force be with you"** was a phrase used to wish luck or good will, generally when individuals parted ways or the object of the expression was facing some sort of imminent challenge. The phrase implied the speaker's wish that the power of [[The Force - Legends|the Force]] would be working alongside the addressee, in order that the addressee's goals would be more effectively accomplished.
+
+## Jedi
+
+The phrase originated with the ancient [[Je'daii Order]] as "May the Force go with you."[^Into-the-Void-2] Sometimes the phrase used was simply "The Force be with you."[^Eruption-3]
+
+"May the Force be with you" was known to be used as a formal "'Goodbye' and 'good luck'" among [[Jedi - Legends|Jedi]], and members of the [[Jedi High Council - Legends|Jedi High Council]] often recited it after assigning missions to their [[Jedi Knight - Legends|Jedi Knights]]. After the [[Great Jedi Purge - Legends|Great Jedi Purge]] it was adopted, even among non-Jedi, as a means of conveying good luck and hope before a battle, as a show of the ongoing struggle against the [[Galactic Empire - Legends|Galactic Empire]] and admiration for the Jedi Order after their failed attempt to survive the corrupt [[Palpatine - Legends|Emperor's]] power struggle.
+
+[[Jedi Master - Legends|Jedi Master]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] was known to have used a variation of this phrase, telling [[Luke Skywalker - Legends|Luke Skywalker]], *"The Force will be with you. Always."* shortly after joining with the Force, and shortly after Luke Skywalker successfully shot a pair of [[Proton torpedo - Legends|proton torpedoes]] into the exhaust port of the [[DS-1 Orbital Battle Station - Legends|first Death Star]], destroying it completely. Another variation was uttered by Luke, when he said "*May the Force be with me*" before entering the [[Cavrilhu Pirates]]' base.
+
+Another variation is also *"Then may the Force be with you"* when [[Juno Eclipse - Legends|Juno Eclipse]] wishes [[Galen Marek]] good luck, when he enters the Emperor's observation dome to free the rebels.
+
+## Non-Jedi
+
+In [[3986 BBY]], [[Zayne Carrick]] did a practice fight with his friend [[Jarael]]. After the duel, Jarael and [[Gorman Vandrayk|Camper]] went in their ship with their droid [[T1-LB]], Jarael said goodbye to Zayne with "*May the Force be with you*".
+
+[[Gar (Dantooine)|Gar]] was saying goodbye to [[Revan - Legends|Revan]] with "*Farewell, then. May the Force be with you, is that how it goes? Yes, may the Force be with you"*.
+
+The [[Bounty hunter - Legends|Bounty hunter]] [[Durge - Legends|Durge]] mockingly said *"May the Force be with you, [[Meatbag - Legends|meatbag]]"* to the [[Jedi Master - Legends|Jedi Master]] [[Glaive (Jedi)|Glaive]] after he was [[Sai cha - Legends|decapitated]] by [[Asajj Ventress - Legends|Asajj Ventress]].[^Republic-51-4]
+
+After explaining the plan to destroy the first [[DS-1 Orbital Battle Station - Legends|Death Star]], [[General - Legends|General]] [[Jan Dodonna - Legends|Jan Dodonna]] said "*May the Force be with you*" to the pilots of [[Red Squadron (Rebel Alliance) - Legends|Red Squadron]] and [[Gold Squadron (Rebel Alliance) - Legends|Gold Squadron]] before the mission.
+
+Although not a firm believer of the Force, [[Han Solo - Legends|Han Solo]], before leaving [[Yavin 4 - Legends|Yavin 4]], said to Luke Skywalker *"May the Force be with you"* as a way of saying "good luck."[^A-New-Hope-5]
+
+Additionally, the phrase was used by [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Gial Ackbar]] just before the mission to destroy the [[Death Star II - Legends|second Death Star]]. To be precise, as Ackbar was personally leading the mission, he said *"May the Force be with **us**"*.[^Return-of-the-Jedi-6]
+
+## Sith
+
+Another similar phrase, which Darth Vader used on [[Bespin - Legends|Bespin]] to greet Luke Skywalker saying "*The Force is with you, young Skywalker,*" which perhaps expresses recognition and estimation of the foe's value and strength. Similarly, Vader insisted to a skeptical [[Wilhuff Tarkin - Legends|Tarkin]] that "[[Obi-Wan Kenobi - Legends|Obi-Wan]] is here ... the Force is with him," before engaging in their last [[Rescue of Princess Leia - Legends#Duel with the Dark Lord|duel]]. On a more negative note, he also states, "May the Force.... give you what you deserve" to Leia Organa on [[Aargau - Legends|Aargau]]. [[Uthar Wynn]] and [[Yuthura Ban]] during a mission in the Sith Academy on [[Korriban - Legends|Korriban]] state a different version of the saying, namely "*May the Force serve you well.* This, along with another variation; "May the Force ever serve you," was utilized three centuries later by the Sith Lord [[Lana Beniko]]. Another Sith variation of this saying was stated by [[Anakin Skywalker - Legends|Darth Vader]] to his [[Galen Marek|apprentice]] shortly after his "death" saying "*Remember that the dark side is always with you.*"
+
+## Behind the scenes
+
+> "*The Force will be with you. Always.*"
+>
+> ―[[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]]
+>
+
+The phrase is used by some characters in (and fans of) the films, meaning something like "good luck," although usually only Jedi and other believers in the Force use the expression. [[Han Solo - Legends|Han Solo]], who expresses his doubt about the Force in [[Star Wars - Episode IV A New Hope|*A New Hope*]], eventually uses this expression to wish [[Luke Skywalker - Legends|Luke]] good luck. In the expanded universe, it is revealed that the Alliance for the Restoration of the Republic used the phrase to call upon the legendary Jedi order, a symbol of the Old Republic, and also to differentiate themselves from the Empire.
+
+![SWDayMay4th-Logo|250](https://static.wikia.nocookie.net/starwars/images/8/85/SWDayMay4th-Logo.svg/revision/latest)
+
+The expression has found its way into popular culture as a result of the popularity of the films. In 2005 it got the 8th position in the *[AFI's 100 years....100 movie quotes](http://www.afi.com/tvevents/100years/quotes.aspx)* ranking.
+
+Some might believe that, as the Force exists between all living things in any case, the phrase reflects a misunderstanding of its nature. In fact, the phrase implies a wish that the power of the Force is working alongside you, in order that your goals are more effectively accomplished. [[Jedi Master - Legends|Jedi Master]] Obi-Wan Kenobi once used a different form that expressed a reminder rather than a wish: "*The Force will be with you, always*", stating that Luke would succeed, as he was working alongside the power of the Force.
+
+Some fans celebrate May 4th as "[Star Wars Day](https://en.wikipedia.org/wiki/Star_Wars_Day#May_4)" by paraphrasing the phrase as "May the fourth be with you".
+
+## Appearances
+
+| - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Eruption]]" — [[Star Wars Insider 141\|*Star Wars Insider* 141]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 1\|Star Wars Insider: The Fiction Collection Volume 1]]*) - *[[Dawn of the Jedi - Into the Void\|Dawn of the Jedi: Into the Void]]* (and [[Dawn of the Jedi - Into the Void (audiobook)\|audiobook]]) - [[Dawn of the Jedi - Force War 1\|*Dawn of the Jedi: Force War* 1]] - [[Knights of the Old Republic 13\|*Knights of the Old Republic* 13]] - [[Knights of the Old Republic 14\|*Knights of the Old Republic* 14]] - *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* - *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* - *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel\|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* - *[[Star Wars - The Old Republic - Shadow of Revan\|Star Wars: The Old Republic: Shadow of Revan]]* - *[[Star Wars - The Old Republic - Knights of the Fallen Empire\|Star Wars: The Old Republic: Knights of the Fallen Empire]]* - *[[Star Wars - The Old Republic - Knights of the Eternal Throne\|Star Wars: The Old Republic: Knights of the Eternal Throne]]* - *[[Star Wars - The Old Republic - Onslaught\|Star Wars: The Old Republic: Onslaught]]* - *[[Star Wars - The Old Republic - Legacy of the Sith\|Star Wars: The Old Republic: Legacy of the Sith]]* - [[Star Wars - Episode I The Phantom Menace\|*Star Wars*: Episode I *The Phantom Menace*]] - [[Star Wars - Episode I The Phantom Menace (video game)\|*Star Wars*: Episode I *The Phantom Menace* video game]] - [[Star Wars (1998) 7\|*Star Wars* (1998) 7]] - [[Star Wars (1998) 8\|*Star Wars* (1998) 8]] - [[Star Wars (1998) 12\|*Star Wars* (1998) 12]] - [[Star Wars (1998) 13\|*Star Wars* (1998) 13]] - [[Star Wars (1998) 17\|*Star Wars* (1998) 17]] - [[Star Wars - Episode II Attack of the Clones\|*Star Wars*: Episode II *Attack of the Clones*]] - *[[Star Wars - Battlefront II\|Star Wars: Battlefront II]]* - [[Republic 51\|*Republic* 51]] - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars - Clone Wars\|Star Wars: Clone Wars]]* — "[[Chapter 2 (Star Wars - Clone Wars)\|Chapter 2]]" - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars - Clone Wars\|Star Wars: Clone Wars]]* — "[[Chapter 5 (Star Wars - Clone Wars)\|Chapter 5]]" - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars - Clone Wars\|Star Wars: Clone Wars]]* — "[[Chapter 21 (Star Wars - Clone Wars)\|Chapter 21]]" - ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)     "[[Spy Girls]]" — [[Star Wars - Clone Wars Adventures Volume 7\|*Star Wars: Clone Wars Adventures* Volume 7]] - *[[SkyeWalkers - A Clone Wars Story\|SkyeWalkers: A Clone Wars Story]]* - [[Republic 67\|*Republic* 67]] - *[[Jedi - Shaak Ti\|Jedi: Shaak Ti]]* - *[[Jedi Trial]]* - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Clone Cadets]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Downfall of a Droid]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]" (As [[Aurebesh - Legends\|Aurebesh]] graffiti) - [[The Clone Wars 10\|*The Clone Wars* 10]] - [[The Clone Wars 11\|*The Clone Wars* 11]] - [[The Clone Wars 12\|*The Clone Wars* 12]] - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Grievous Intrigue]]" - "[[Milk Run to Maarka!]]" — [[Star Wars - The Clone Wars Comic 6.6\|*Star Wars: The Clone Wars Comic* 6.6]] - "[[In the Air]]" — [[Star Wars - The Clone Wars Comic 6.14\|*Star Wars: The Clone Wars Comic* 6.14]] - *[[Star Wars - The New Droid Army\|Star Wars: The New Droid Army]]* - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)\|The Citadel]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]" - *[[The Clone Wars - The Sith Hunters\|The Clone Wars: The Sith Hunters]]* - *[[The Clone Wars - Defenders of the Lost Temple\|The Clone Wars: Defenders of the Lost Temple]]* - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]" - "[[Yoda Uncovered]]" — [[Star Wars Comic 7.8\|*Star Wars Comic* 7.8]] - *[[Yoda - Dark Rendezvous\|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)\|unabridged audiobook]]) - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars - Clone Wars\|Star Wars: Clone Wars]]* — "[[Chapter 22 (Star Wars - Clone Wars)\|Chapter 22]]" - [[Obsession 1\|*Obsession* 1]] - *[[Labyrinth of Evil]]* (and [[Labyrinth of Evil (unabridged audiobook)\|unabridged audiobook]]) - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars - Clone Wars\|Star Wars: Clone Wars]]* — "[[Chapter 23 (Star Wars - Clone Wars)\|Chapter 23]]" - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] - [[Star Wars - Revenge of the Sith (novelization)\|*Star Wars: Revenge of the Sith* novelization]] (and [[Star Wars - Revenge of the Sith (unabridged audiobook)\|unabridged audiobook]]) - [[Star Wars - Episode III Revenge of the Sith (video game)\|*Star Wars*: Episode III *Revenge of the Sith* video game]] - [[Star Wars - Episode III — Revenge of the Sith 2\|*Star Wars: Episode III — Revenge of the Sith* 2]] - [[Republic 83\|*Republic* 83]] - "[[Lone Wolf - A Tale of Obi-Wan and Luke\|Lone Wolf: A Tale of Obi-Wan and Luke]]" — *[[SkyeWalkers - A Clone Wars Story\|SkyeWalkers: A Clone Wars Story]]* - [[Republic 80\|*Republic* 80]] - [[Kenobi (novel)\|*Kenobi*]] (and [[Kenobi (audiobook)\|audiobook]]) - [[Dark Times 4\|*Dark Times* 4]] - *[[Dark Lord - The Rise of Darth Vader\|Dark Lord: The Rise of Darth Vader]]* (and [[Dark Lord - The Rise of Darth Vader (unabridged audiobook)\|unabridged audiobook]]) - [[Dark Times 6\|*Dark Times* 6]] - [[Dark Times 9\|*Dark Times* 9]] - *[[Star Wars - The Force Unleashed\|Star Wars: The Force Unleashed]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Death-Hunter]]" — [[Star Wars Adventure Journal 9\|*Star Wars Adventure Journal* 9]] - *[[Star Wars - The Force Unleashed II\|Star Wars: The Force Unleashed II]]* - [[Star Wars - The Force Unleashed II (novelization)\|*Star Wars: The Force Unleashed II* novelization]] (and [[Star Wars - The Force Unleashed II (audiobook)\|audiobook]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Tinian on Trial]]" — [[Star Wars Adventure Journal 4\|*Star Wars Adventure Journal* 4]] (reprinted in [[The Best of the Star Wars Adventure Journal, Issues 1-4\|*The Best of the Star Wars Adventure Journal*, Issues 1-4]]; *[[Classic Adventures - Volume Four — The Best of the Journal\|Classic Adventures: Volume Four — The Best of the Journal]]*; *[[Tales from the Empire]]*; and [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - *[[Star Wars Journal - The Fight for Justice\|Star Wars Journal: The Fight for Justice]]* - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] (First appearance) - *[[Super Star Wars]]* - [[Star Wars (1977) 5\|*Star Wars* (1977) 5]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld\|Star Wars: A Long Time Ago... Volume 1: Doomworld]]* and [[Star Wars - Episode IV — A New Hope (hardcover)\|*Star Wars: Episode IV — A New Hope*]]) - [[Star Wars (1977) 8\|*Star Wars* (1977) 8]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld\|Star Wars: A Long Time Ago... Volume 1: Doomworld]]*) - "[[Tatooine Sojourn]]" (colorized in [[Classic Star Wars - The Early Adventures 4\|*Classic Star Wars: The Early Adventures* 4]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Uhl Eharl Khoehng (short story)\|Uhl Eharl Khoehng]]" — [[Star Wars Adventure Journal 8\|*Star Wars Adventure Journal* 8]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - *[[Star Wars Galaxies - The Ruins of Dantooine\|Star Wars Galaxies: The Ruins of Dantooine]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Old Corellian - A Guide for the Curious Scholar\|Old Corellian: A Guide for the Curious Scholar]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] - [[Star Wars - Episode V The Empire Strikes Back (junior novelization)\|*Star Wars*: Episode V *The Empire Strikes Back* junior novelization]] - [[Star Wars - The Empire Strikes Back (novelization)\|*Star Wars: The Empire Strikes Back* novelization]] (and [[Star Wars - The Empire Strikes Back (unabridged audiobook)\|unabridged audiobook]]) - [[Star Wars (1977) 44\|*Star Wars* (1977) 44]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 3 - Resurrection of Evil\|Star Wars: A Long Time Ago... Volume 3: Resurrection of Evil]]* and [[Star Wars - Episode V — The Empire Strikes Back (hardcover)\|*Star Wars: Episode V — The Empire Strikes Back*]]) - [[Star Wars (1977) 49\|*Star Wars* (1977) 49]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 3 - Resurrection of Evil\|Star Wars: A Long Time Ago... Volume 3: Resurrection of Evil]]*) - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - [[Star Wars - Return of the Jedi (novelization)\|*Star Wars: Return of the Jedi* novelization]] (and [[Star Wars - Return of the Jedi (unabridged audiobook)\|unabridged audiobook]]) - [[Star Wars - Episode VI Return of the Jedi (junior novelization)\|*Star Wars*: Episode VI *Return of the Jedi* junior novelization]] - "[[Old Friends - Ephant Mon's Tale\|Old Friends: Ephant Mon's Tale]]" — *[[Tales from Jabba's Palace]]* - "[[One Last Night in the Mos Eisley Cantina - The Tale of the Wolfman and the Lamproid\|One Last Night in the Mos Eisley Cantina: The Tale of the Wolfman and the Lamproid]]" — *[[Tales from the Mos Eisley Cantina]]* - *[[The Truce at Bakura]]* - [[X-Wing - Rogue Leader 1\|*X-Wing: Rogue Leader* 1]] - [[X-Wing Rogue Squadron 8\|*X-Wing Rogue Squadron* 8]] - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[One of a Kind (short story)\|One of a Kind]]" — [[Star Wars Adventure Journal 5\|*Star Wars Adventure Journal* 5]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - [[X-Wing Rogue Squadron 28\|*X-Wing Rogue Squadron* 28]] - [[X-Wing Rogue Squadron 34\|*X-Wing Rogue Squadron* 34]] - [[X-Wing Rogue Squadron 35\|*X-Wing Rogue Squadron* 35]] - *[[The Lost City of the Jedi]]* - *[[X-Wing - Rogue Squadron\|X-Wing: Rogue Squadron]]* (and [[X-Wing - Rogue Squadron (unabridged audiobook)\|unabridged audiobook]]) - *[[Tatooine Ghost]]* - *[[X-Wing - Isard's Revenge\|X-Wing: Isard's Revenge]]* (and [[X-Wing - Isard's Revenge (unabridged audiobook)\|unabridged audiobook]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Rendezvous with Destiny]]" — [[Star Wars Adventure Journal 6\|*Star Wars Adventure Journal* 6]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[Retreat from Coruscant]]" — [[Star Wars Adventure Journal 7\|*Star Wars Adventure Journal* 7]] (reprinted in *[[Tales from the Empire]]* and [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace: The Official *Star Wars* Fan Club]]) - *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* - *[[Before the Storm]]* - *[[The New Rebellion]]* - *[[Specter of the Past]]* (and [[Specter of the Past (unabridged audiobook)\|unabridged audiobook]]) - *[[Survivor's Quest]]* (and [[Survivor's Quest (unabridged audiobook)\|unabridged audiobook]]) - *[[Young Jedi Knights - Heirs of the Force\|Young Jedi Knights: Heirs of the Force]]* - *[[Young Jedi Knights - Lightsabers\|Young Jedi Knights: Lightsabers]]* - *[[The New Jedi Order - The Final Prophecy\|The New Jedi Order: The Final Prophecy]]* - *[[The New Jedi Order - The Unifying Force\|The New Jedi Order: The Unifying Force]]* - *[[Legacy of the Force - Betrayal\|Legacy of the Force: Betrayal]]* - *[[Legacy of the Force - Invincible\|Legacy of the Force: Invincible]]* - *[[Crosscurrent]]* - *[[Fate of the Jedi - Outcast\|Fate of the Jedi: Outcast]]* (and [[Fate of the Jedi - Outcast (audiobook)\|audiobook]]) - *[[Fate of the Jedi - Omen\|Fate of the Jedi: Omen]]* (and [[Fate of the Jedi - Omen (audiobook)\|audiobook]]) - [[Legacy (2006) 43\|*Legacy* (2006) 43]] - [[Legacy — War 4\|*Legacy — War* 4]] |
+| --- |
+
+### Non-canon appearances
+
+- "[[Dear Anakin]]" — *[[Star Wars Manga - Black|Star Wars Manga: Black]]*
+
+## Sources
+
+- *[[Star Wars Word Puzzles]]*
+- [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]
+- [[Cracken's Rebel Field Guide (sourcebook)|*Cracken's Rebel Field Guide*]]
+- *[[Flashpoint! Brak Sector]]*
+- *[[Dark Forces Official Player's Guide]]*
+- [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
+- [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
+- *[[Star Wars - Heroes|Star Wars: Heroes]]*
+- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Join Us or Die]]* Card: [May the Force Be With You](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/join-us-or-die/may-the-force-be-with-you-join-us-or-die-112-1)  ([backup link](https://web.archive.org/web/20220524152803/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/join-us-or-die/may-the-force-be-with-you-join-us-or-die-112-1))
+- ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
+
+   [Celebrating #SWTOR7](https://www.swtor.com/info/news/news-article/20181211) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20201108112416/https://www.swtor.com/info/news/news-article/20181211))
+
+### Non-canon sources
+
+- ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Maps (article)|Star Maps: An alternative to the Star Wars™ Astrogation Gazetteer]]" — [[Voyages SF 8|*Voyages SF* 8]] ([[List of unlicensed sources|Unlicensed]])
+
+## Notes and references
+
+[^Episode-3-1]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Into-the-Void-2]: *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]*
+[^Eruption-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Eruption]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
+[^Republic-51-4]: [[Republic 51|*Republic* 51]]
+[^A-New-Hope-5]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Return-of-the-Jedi-6]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Que_la_Fuerza_te_acompa%C3%B1e/Leyendas)
+- [français](https://starwars.fandom.com/fr/wiki/Que_la_Force_soit_avec_vous_!)
+- [한국어](https://starwars.fandom.com/ko/wiki/%ED%8F%AC%EC%8A%A4%EA%B0%80_%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B8)
+- [polski](https://www.ossus.pl/biblioteka/Cytaty:_Niech_Moc_b%C4%99dzie_z_Tob%C4%85)
+- [suomi](https://www.jedipedia.fi/wiki/Olkoon_Voima_kanssasi)

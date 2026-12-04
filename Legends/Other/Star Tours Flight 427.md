@@ -1,0 +1,17 @@
+---
+title: "Star Tours Flight 427"
+source: "https://starwars.fandom.com/wiki/Star_Tours_Flight_427"
+revision: 10154881
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Star Tours flights]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Star Tours Flight 427** was the designation of a [[Star Tours - Legends|Star Tours]] travel agency flight to [[Corellia - Legends|Corellia]]. On the morning of the [[Raid at Spaceport THX1138]] it was stationed at Gate 1J. It was on time, with an estimated time of arrival at 1135 hours. It was scheduled to depart again at 1230.
+
+## Appearances
+
+- *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]* (Mentioned only)

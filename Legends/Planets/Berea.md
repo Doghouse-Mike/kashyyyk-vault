@@ -1,0 +1,96 @@
+---
+title: "Berea"
+source: "https://starwars.fandom.com/wiki/Berea"
+revision: 15085328
+archived: 2026-12-02
+categories:
+  - "[[Category - Elrood sector locations]]"
+  - "[[Category - Galactic Empire planets]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square M-19]]"
+  - "[[Category - Mining planets]]"
+  - "[[Category - Planets in the Outer Rim Territories]]"
+  - "[[Category - Terrestrial planets]]"
+region:
+  - "[[Outer Rim Territories - Legends]]"
+  - "[[Metharian Nebula Territories]]"
+sector:
+  - "[[Elrood sector - Legends]]"
+  - "[[Imperial Interdicted Space]]"
+system:
+  - "[[Berea system - Legends]]"
+grid_square: "M-19"
+class:
+  - "Terrestrial"
+terrain:
+  - "Rocky mountains"
+  - "Snowy tundra"
+fauna:
+  - "[[Chickatili]]"
+  - "[[Sled fox]]"
+  - "[[Snow stork]]"
+other_species:
+  - "Humans"
+languages:
+  - "[[Galactic Basic Standard - Legends]]"
+population:
+  - "1,000"
+exports:
+  - "Ore"
+affiliation:
+  - "[[Confederacy of Independent Systems - Legends]]"
+  - "[[Galactic Empire - Legends]]"
+continuity: "Legends"
+kind: "Planets"
+tags:
+  - fandom/starwars
+---
+> [!infobox|planet] Berea
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[Metharian Nebula Territories]][^PotG3-2] |
+> | Sector | • [[Elrood sector - Legends\|Elrood sector]][^EAOC-1]<br>• [[Imperial Interdicted Space]][^PotG3-2] |
+> | System | [[Berea system - Legends\|Berea system]][^PotG3-2] |
+> | Grid square | M-19[^EAOC-1] |
+> | **Physical information** | |
+> | Class | Terrestrial |
+> | Terrain | • Rocky [[Mountain - Legends\|mountains]]<br>• [[Water - Legends\|Snowy]] tundra |
+> | Fauna | • [[Chickatili]]<br>• [[Sled fox]]<br>• [[Snow stork]][^TTaBS-3] |
+> | **Societal information** | |
+> | Other species | [[Human - Legends\|Humans]] |
+> | Primary language(s) | [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] |
+> | Population | 1,000 |
+> | Major exports | [[Ore - Legends\|Ore]] |
+> | Affiliation | • [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]]<br>• [[Galactic Empire - Legends\|Galactic Empire]] |
+
+The primary [[Planet - Legends|planet]] in the [[Berea system - Legends|Berea system]] in the [[Elrood sector - Legends|Elrood sector]], **Berea** was a rocky, mountainous world which was owned and operated by [[Imperial Mining, Ltd|Imperial Mining, Ltd.]]. Berea was often besieged by hail storms and violent winds, and the nighttime temperature often dropped below freezing. It lay in [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] controlled space during the [[Clone Wars - Legends|Clone Wars]]. Many Imperial prisoners captured during the [[Galactic Civil War - Legends|Galactic Civil War]] were sent to labor camps on Berea. [[Wilek Nereus]] and [[Conn Doruggan]] served the [[Galactic Empire - Legends|Galactic Empire]] on Berea before being reassigned to [[Bakura - Legends|Bakura]].
+
+## Description
+
+Berea had a small spaceport at the main mining complex. Besides the small docking facility, the complex had a small bi-state memory plastic administrative building, a storage shed for mining vehicles, an ore-loading facility, and 20 long barracks buildings (each providing shelter for 50 miners).
+
+## Society and Culture
+
+The mine worker population was about one thousand people, plus several thousand automated mining droids. Access to Berea was strictly controlled by IML, with only corporate ships and Imperial warships allowed into the system. All other ships entering the system were warned that they were trespassing in IML space and told to leave or face being shot down and imprisoned. Merchants and free-traders were not allowed to land or trade on Berea; all of Berea's goods came from IML shuttles from nearby [[Derilyn]]. Security was maintained by 20 private troops contracted by IML.
+
+## Appearances
+
+- [[Operation - Elrood (book)|*Operation: Elrood*]]
+
+## Sources
+
+- *[[Planets of the Galaxy, Volume Three]]*
+- *[[The Star Wars Planets Collection]]*
+- *[[The Truce at Bakura Sourcebook]]*
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^PotG3-2]: *[[Planets of the Galaxy, Volume Three]]*
+[^TTaBS-3]: *[[The Truce at Bakura Sourcebook]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Berea%23legends)
+- [français](https://starwars.fandom.com/fr/wiki/Berea)

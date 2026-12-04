@@ -1,0 +1,51 @@
+---
+title: "Guiteica Militia"
+source: "https://starwars.fandom.com/wiki/Guiteica_Militia"
+revision: 15532287
+archived: 2026-12-02
+categories:
+  - "[[Category - Bitthævrian culture]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Military units]]"
+  - "[[Category - Wild Space organizations]]"
+affiliation:
+  - "[[M'Yalfor'ac Order]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Guiteica Militia
+> | | |
+> |---|---|
+> | **General information** | |
+> | Military unit type | Military |
+> | **Organizational information** | |
+> | Commanding officer(s) | Leader of the [[M'Yalfor'ac Order\|m'Yalfor'ac Order]] |
+> | Headquarters | [[Guiteica - Legends\|Guiteica]] |
+> | **Historical information** | |
+> | Date founded | Sometime before [[50 BBY - Legends\|50 BBY]] |
+> | Date reorganized | [[2 ABY - Legends\|2 ABY]] |
+> | **Other information** | |
+> | Affiliation | [[M'Yalfor'ac Order\|m'Yalfor'ac Order]] |
+
+The **Guiteica Militia** was a [[Bitthævrian - Legends|Bitthævrians]] [[Planet - Legends|planetary]] military force of the [[M'Yalfor'ac Order|m'Yalfor'ac Order]] on [[Guiteica - Legends|Guiteica]], assisted the continued imposing of military rule over the planet.
+
+## History
+
+Around [[50 BBY - Legends|50 BBY]], the Guiteica Militia rebelled against the [[Galactic Republic - Legends|Galactic Republic]] for the perceived interference of the Republic in the [[Kadok Regions - Legends|Kadok Regions]]. After this rebellion, the Republic affected the public opinion, so that Republic-aligned species would believe that Bitthævrian were a big threat. Finally, the Republic defeated them with an army of [[Jedi - Legends|Jedi]] and [[Kaleesh - Legends|Kaleesh]]. The [[M'Yalfor'ac Order|m'Yalfor'ac Order]], one of the biggest Bitthævrian continental armies, defeated and killed several Jedi Knights, but they were eventually defeated.
+
+The Militia was completely rebuilt around [[2 ABY - Legends|2 ABY]], under the leadership of m'Yalfor'ac charismatic Colonel [[Quaal Tavier Catharius]]. At this moment, each of the continents provided gear and troops to the Militia, with each continent being responsible of getting the equipment by any needed means. The m'Yalfor'ac Order, with around 80% of the Militia, was clearly considered the leading organization.
+
+Even though they had some 875,000 fanatically-devoted troops, most of the gear was obsolete, formerly Republic-used equipment.
+
+At this time, the Militia performed guerrilla attacks against the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], considered to be the heir of the hated Galactic Republic, but they also attacked any Imperial ship entering Bitthævrian space (to the chagrin of [[Moff - Legends|Moff]] [[Rhain Towith]]). The Militia also hated [[Force-sensitive - Legends|Force-users]], due to their implication in their defeat, and [[Bothan - Legends|Bothans]], due to cultural reasons. They also ensured that mining operations in Guiteica were controlled by Bitthævrian interests, rejecting any Imperial-backed corporation.
+
+The Rebel Alliance considered the Militia a potential threat to any operative in Guiteica, although, with all of its hatred, they could not threaten the Rebel Alliance as a whole with that equipment.
+
+## Sources
+
+- *[[Alliance Intelligence Reports]]*
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Special Military Unit Intelligence Update]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]

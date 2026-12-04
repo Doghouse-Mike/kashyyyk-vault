@@ -1,0 +1,42 @@
+---
+title: "Unidentified captain (1729)"
+source: "https://starwars.fandom.com/wiki/Unidentified_captain_(1729)"
+revision: 14674924
+archived: 2026-12-03
+categories:
+  - "[[Category - Galactic Republic individuals]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pilots]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Unidentified captain
+> | | |
+> |---|---|
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Republic Correctional Authority - Legends\|Republic Correctional Authority]][^BH-1]<br>• [[Desolation Alley]][^BH-1] |
+
+> "*Captain, uh, my scopes just picked up a ghost image in our sensor wake.*"\
+> "*Probably another glitch like that false biosignature we saw in the cargo hold earlier.*"
+>
+> ―The [[1729's co-pilot|co-pilot]] of *[[1729]]* and the captain
+>
+
+An individual was the **captain** of *[[1729]]*, a [[Supply ship - Legends|supply ship]] for the [[Desolation Alley]] [[Prison - Legends|prison]] on [[Oovo IV - Legends|Oovo IV]]. Their [[1729's co-pilot|co-pilot]] noticed an anomaly in the [[Starship - Legends|starship's]] [[Sensor - Legends|sensor]] wake which the captain assumed would be a glitch, as the sensors of *1729* had malfunctioned before. After checking again, the co-pilot agreed that it was a glitch, but the anomaly was actually [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]] using *1729* to slip [[Jaster's Legacy|his ship]] past the [[Deflector shield - Legends|shields]] surrounding Desolation Alley.[^BH-1]
+
+## Behind the scenes
+
+*1729's* captain's only appearance has been in a cutscene in the [[2002]] [[Star Wars video games|video game]], *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*, in which they were voiced by [[Mel Fair]].
+
+## Appearances
+
+- *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]* (Voice only)
+
+## Notes and references
+
+[^BH-1]: *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*

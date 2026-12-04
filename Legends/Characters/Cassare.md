@@ -1,0 +1,40 @@
+---
+title: "Cassare"
+source: "https://starwars.fandom.com/wiki/Cassare"
+revision: 15211430
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Imperial Army officers of the Sith Empire]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Majors]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Cassare
+> ![Major Cassare|250](https://static.wikia.nocookie.net/starwars/images/2/23/Major_Cassare.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Female]] |
+> | Eye color | [[Color - Legends\|Yellow]] |
+> | Skin color | Light |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
+
+[[Major - Legends|Major]] **Cassare** was a [[Human - Legends|Human]] [[Gender - Legends|female]] who served as [[Imperial soldier]] under the [[Sith Empire (Post–Great Hyperspace War)|reconstituted Sith Empire]]. She was present in the [[Strike Base XR-484|Imperial Command Center]] on [[Ossus - Legends|Ossus]] during the Empire's [[Invasion of Ossus|invasion]] of the [[Planet - Legends|planet]].
+
+## Behind the scenes
+
+Major Cassare serves as a reputation-vendor on the Imperial Side at [[Ossus - Legends|Ossus]] within the game *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (First appearance)

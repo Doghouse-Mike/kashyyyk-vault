@@ -1,0 +1,39 @@
+---
+title: "Unidentified Human apprentice"
+source: "https://starwars.fandom.com/wiki/Unidentified_Human_apprentice"
+revision: 15466876
+archived: 2026-12-03
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Jedi trainees of the Jedi Order]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pre-Ruusan Jedi]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Unidentified Human apprentice
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | c. [[25,000 BBY - Legends\|25,000 BBY]][^JVS-1] |
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^JVS-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^JVS-1] |
+
+A [[Human - Legends|Human]] [[Padawan - Legends|Padawan]] studied with the [[Jedi Order - Legends|Jedi Order]] during its formative in the centuries following the [[Force Wars]] and the abandonment of [[Tython - Legends|Tython]].
+
+## Biography
+
+A [[Force-sensitive - Legends|Force-sensitive]] [[Human - Legends|Human]] was identified as [[Force-sensitive - Legends|Force-sensitive]] and began [[Jedi training - Legends|training]] in the ways of [[The Force - Legends|the Force]] with the [[Jedi Order - Legends|Jedi Order]] circa [[25,000 BBY - Legends|25,000 BBY]]. Stationed at a camp with several other Jedi, the Human sat around a campfire with fellow apprentices [[Cope Shykrill]], a [[Unidentified Fian apprentice|Fian]] and a [[Unidentified Nosaurian apprentice|Nosaurian]]. While listening to a shadow play by Shykrill, the [[Selonian - Legends|Selonian]] apprentice called upon the [[Dark side of the Force - Legends|dark side of the Force]] to send the [[Nosaurian - Legends|Nosaurian]] into a rage and slaughter the Fian and the Human. While Shykrill was injured himself in an attempt to cast suspicion onto the Nosaurian, [[Jedi Master - Legends|Jedi Masters]] [[Sar Agorn]] and [[Nuck Lyu]] saw through the ruse and killed the dark sider.[^JVS-1]
+
+## Sources
+
+- [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] (First appearance)
+
+## Notes and references
+
+[^JVS-1]: [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]

@@ -1,0 +1,26 @@
+---
+title: "Tonvarr pirates"
+source: "https://starwars.fandom.com/wiki/Tonvarr_pirates"
+revision: 14777748
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Pirate organizations]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+![Tonvarr pirates|180](https://static.wikia.nocookie.net/starwars/images/8/8d/Tonvarr_pirates.png/revision/latest/scale-to-width-down/800)
+
+Tonvarr pirates
+
+The **Tonvarr pirates** was a vicious [[Pirate - Legends|pirate]] organization with a base of operations on [[Rishi - Legends|Rishi]], who frequently chose the icy world of [[Ilum - Legends|Ilum]] for their attacks. Their equipment appeared to be similar in style and construction (if not the very same) to the Scalene Sets developed in the [[Gree Enclave - Legends|Gree Enclave]].
+
+Their use of Gree-developed armor and weaponry might imply their targeting of Gree ships and transports. Though they maintained a presence on Rishi, they, and other pirate groups present, had to follow the terms of the [[Nova Blades]] in order to operate within the city of [[Raider's Cove]].
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+- *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*

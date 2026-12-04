@@ -1,0 +1,19 @@
+---
+title: "Darg-3"
+source: "https://starwars.fandom.com/wiki/Darg-3"
+revision: 14188401
+archived: 2026-12-02
+categories:
+  - "[[Category - Hyperspace waypoints and jump points]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Navigational technology]]"
+continuity: "Legends"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Darg-3** was a [[Hyperspace - Legends|hyperspace]] jump point, marked by a [[Navigation buoy - Legends|navigation buoy]], in deep space. The [[Galactic Empire - Legends|Imperial]] [[Dreadnaught-class heavy cruiser - Legends|*Dreadnaught*-class prison ship]] *[[Dargon]]* was attempting to reach this jump point when it was [[Rescue from the Dargon|attacked]] by [[Alliance to Restore the Republic - Legends|Rebel]] forces making a bid to disable and capture the vessel. The *Dargon* is believed to have eventually reached Darg-3, although whether it was under Rebel or Imperial control at the time is uncertain.
+
+## Appearances
+
+- *[[Star Wars - X-Wing vs. TIE Fighter|Star Wars: X-Wing vs. TIE Fighter]]*

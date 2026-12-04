@@ -1,0 +1,49 @@
+---
+title: "Skazz"
+source: "https://starwars.fandom.com/wiki/Skazz"
+revision: 15168308
+archived: 2026-12-03
+categories:
+  - "[[Category - Assassins]]"
+  - "[[Category - Individuals of unidentified species]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Skazz
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | [[1 ABY - Legends\|1.5 ABY]], [[Corellia - Legends\|Corellia]] |
+> | **Descriptive information** | |
+> | Gender | [[Gender - Legends\|Male]] |
+
+> "*You should not interfere with me. Here's why.*"
+>
+> ―Skazz, attacking his killer.
+>
+
+**Skazz** was a [[Gender - Legends|male]] [[Assassin - Legends|assassin]] that lived during the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+In [[1 ABY - Legends|1.5 ABY]] he was hired by [[Black Sun - Legends|Black Sun]] to murder the head of [[Corellian Security Force]] on [[Corellia - Legends|Corellia]]. When a [[Spacer - Legends|spacer]] captured the Black Sun [[Accountant - Legends|accountant]] [[Tessa Wylden]] for [[Garm Bel Iblis - Legends|Garm Bel Iblis]]' second in command, [[Irenez (Twi'lek)|Irenez]] learned about Skazz's mission. The spacer agreed to help Irenez and succeeded in intercepting and killing Skazz.
+
+## Behind the scenes
+
+![Possible depictions of Skazz|250](https://static.wikia.nocookie.net/starwars/images/5/5a/TemplateThug.png/revision/latest/scale-to-width-down/800)
+
+Possible depictions of Skazz
+
+Skazz was a [Non-Player Character](https://en.wikipedia.org/wiki/Non-player_character) (NPC) in [[Sony]] Online Entertainment's [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) *[[Star Wars Galaxies]]*. He was part of a mission given out by Irenez in [[Coronet - Legends|Coronet]] that required the player to travel to a place outside the city and kill Skazz. In 2005 the NPCs Garm Bel Iblis and Irenez were removed from the game and the quest involving Skazz was therefore no longer available.
+
+Due to the way such quests were designed by the developers, the appearance, gender and species of the NPC are different each time a player runs the mission. Therefore there's no canonical description of the character's look and species, while his sex is mentioned by Irenez and therefore canon.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First appearance)
+
+## Notes and references
+
+[^SWG-AED-1]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]

@@ -1,0 +1,47 @@
+---
+title: "Tarlandia system/Legends"
+aliases:
+  - "Tarlandia system/Legends"
+source: "https://starwars.fandom.com/wiki/Tarlandia_system/Legends"
+revision: 15075645
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square L-9]]"
+  - "[[Category - Star systems in the Core Worlds]]"
+counterpart: "[[Tarlandia system]]"
+region:
+  - "[[Core Worlds - Legends]]"
+grid_square: "L-9"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Tarlandia system|Canon]]
+
+> [!infobox|astro] Tarlandia system
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | [[Core Worlds - Legends\|Core Worlds]][^EAOC-1] |
+> | Grid square | L-9[^EAOC-1] |
+
+The **Tarlandia system** was a part of the [[Core Worlds - Legends|Core Worlds]].[^EAOC-1] It shared its name with the [[Battlecruiser - Legends|battlecruiser]] [[Pride of Tarlandia - Legends|*Pride of Tarlandia*]].[^EGTW-2]
+
+## Behind the scenes
+
+The Tarlandia [[Star system - Legends|system]] was mentioned in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]* by [[Daniel Wallace]] and [[Jason Fry]], which placed it in grid square L-9.[^EAOC-1]
+
+## Sources
+
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^EGTW-2]: *[[The Essential Guide to Warfare]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Tarlandia-System)

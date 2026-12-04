@@ -1,0 +1,58 @@
+---
+title: "Unidentified bovid species"
+source: "https://starwars.fandom.com/wiki/Unidentified_bovid_species"
+revision: 15239424
+archived: 2026-12-03
+categories:
+  - "[[Category - Desert creatures]]"
+  - "[[Category - Domesticated creatures]]"
+  - "[[Category - Herbivorous creatures]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Mammals]]"
+  - "[[Category - Non-sentient species]]"
+  - "[[Category - Ungulates]]"
+designation: "Non-sentient"
+homeworld:
+  - "[[Prine]]"
+habitat:
+  - "Desert"
+diet:
+  - "Grasses"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Unidentified bovid species
+> ![PrineAntelope|250](https://static.wikia.nocookie.net/starwars/images/8/81/PrineAntelope.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Designation | [[Sentience - Legends\|Non-sentient]] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Prine]] |
+> | Habitat | Desert |
+> | Diet | Grasses |
+
+> "*You can find water, can't you boy?*"
+>
+> ―[[Dass Jennir]]
+>
+
+A **species** of bovid lived in the [[Wasteland]] of [[Prine]]. Their manes were red and several villi stuck out of their foreheads.
+
+[[Jedi - Legends|Jedi]] fugitive [[Dass Jennir]] utilized one as a mount after being stranded in the region after [[Animal bond|taming]] it through [[The Force - Legends|the Force]]. It was injured during the initial struggle, but Jennir managed to tend to its wounds despite his relatively mediocre [[Force healing - Legends|healing]] abilities. After regenerating its strength with the help of his droid [[H2]], who gathered plenty of green food, Jennir rode the beast into battle against the [[Pirate - Legends|pirate]] [[Unidentified caravan|band]] that had kidnapped his companion [[Ember Chankeli]].
+
+He later gave it to [[Maddie]], a young girl Chankeli befriended in captivity. The Jedi instructed it to lead them to water, as he had initially found it drinking from a small pool. After discovering some, Jennir decided to head back to rescue Chankeli, who had been left behind during the rescue. He gave Maddie the rest of the food, as she would be unable to eat the same stuff as the creature. Jennir instructed the beast to keep her safe and lead her home, which it did successfully. Afterwards Maddie kept the animal on her farm.
+
+## Appearances
+
+- [[Dark Times—Out of the Wilderness 2|*Dark Times—Out of the Wilderness* 2]] (First appearance)
+- [[Dark Times—Out of the Wilderness 3|*Dark Times—Out of the Wilderness* 3]]
+- [[Dark Times—Out of the Wilderness 4|*Dark Times—Out of the Wilderness* 4]]
+- [[Dark Times—Out of the Wilderness 5|*Dark Times—Out of the Wilderness* 5]]
+
+## Notes and references
+
+[^Dark-Times-Out-of-the-Wilderness-4-1]: [[Dark Times—Out of the Wilderness 4|*Dark Times—Out of the Wilderness* 4]]

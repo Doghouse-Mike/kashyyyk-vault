@@ -1,0 +1,156 @@
+---
+title: "Razor Eater"
+aliases:
+  - "Razor eater"
+source: "https://starwars.fandom.com/wiki/Razor_Eater"
+revision: 15789515
+archived: 2026-12-02
+categories:
+  - "[[Category - Assassin droids]]"
+  - "[[Category - Bounty hunters]]"
+  - "[[Category - Hutt Clan individuals]]"
+  - "[[Category - Legends articles]]"
+class:
+  - "Assassin droid"
+affiliation:
+  - "[[Rigorra]]"
+  - "[[Hutt - Legends]]"
+  - "[[Groodo]]"
+  - "[[Bounty hunter - Legends]]"
+  - "[[Jango Fett - Legends]]"
+  - "[[Boba Fett - Legends]]"
+  - "[[Zam Wesell - Legends]]"
+  - "[[Aurra Sing - Legends]]"
+  - "[[Cradossk - Legends]]"
+  - "[[Bossk - Legends]]"
+armament:
+  - "Claw-tipped durasteel arms"
+  - "Razor-teeth jaws"
+homeworld:
+  - "[[Kuat]]"
+  - "[[Balmorra - Legends]]"
+  - "[[Esseles - Legends]]"
+continuity: "Legends"
+kind: "Droids"
+tags:
+  - fandom/starwars
+---
+> [!infobox|droid] Razor Eater
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Homeworld | [[Kuat]], [[Balmorra - Legends\|Balmorra]], [[Esseles - Legends\|Esseles]] |
+> | Date created | c. [[32 BBY]] |
+> | Date destroyed | [[23 BBY - Legends\|23 BBY]] |
+> | Creator | [[Hurlo Holowan]] |
+> | Class | [[Assassin droid - Legends\|Assassin droid]] |
+> | **Technical specifications** | |
+> | Height | 2.25 meters |
+> | Sensor color | [[Color - Legends\|Red]] [[Photoreceptor - Legends\|photoreceptors]] |
+> | Armament | • Claw-tipped [[Durasteel - Legends\|durasteel]] arms<br>• Razor-teeth jaws |
+> | **Chronological and political information** | |
+> | Affiliation | • [[Rigorra]] the [[Hutt - Legends\|Hutt]]<br>• [[Groodo]] the [[Hutt - Legends\|Hutt]]<br>• [[Bounty hunter - Legends\|Bounty hunters]]<br>• [[Jango Fett - Legends\|Jango Fett]]<br>• [[Boba Fett - Legends\|Boba Fett]]<br>• [[Zam Wesell - Legends\|Zam Wesell]]<br>• [[Aurra Sing - Legends\|Aurra Sing]]<br>• [[Cradossk - Legends\|Cradossk]]<br>• [[Bossk - Legends\|Bossk]] |
+
+> "*Holowan probably has guard droids, possibly Razor Eaters."\
+> "Razor Eaters? Like the one that nearly killed you on Balmorra?"\
+> "I wasn't ready that time. Groodo's orbital starship yard and fortress were protected by Razor Eaters. But I dealt with them. They really aren't invincible."\
+> "If that's the case, why don't* I *return Boba to Kamino, and* you *go to Kuat?"\
+> "Because there's something else I have to do on Kamino. If you deliver Holowan alive, I'll pay you one hundred thousand credits.*"
+>
+> ―Bounty hunters Jango Fett and Zam Wesell
+>
+
+**Razor Eaters** were a type of bipedal [[Assassin droid - Legends|assassin droid]] designed by criminal [[Droid - Legends|droid]] [[Engineer - Legends|engineer]] [[Hurlo Holowan]]. Among the fiercest killing machines ever invented, they stood 2.25 meters tall and their two claw-tipped [[Durasteel - Legends|durasteel]] arms were capable of punching holes through armored [[Hull - Legends|hulls]]. They also possessed a wide jutting jaw lined with jagged, razor-sharp teeth. Their [[Photoreceptor - Legends|photoreceptors]] were red, which dimmed to a dull black when the droids were deactivated.[^Star-Wars-Adventures-4-Jango-Fett-vs-the-Razor-Eaters-2]
+
+## History
+
+### Rigorra's Razor Eater
+
+> "*Once, on the planet Balmorra, I had an encounter with one of Hurlo Holowan's creations. An assassin droid."\
+> "The Razor Eater. You told me about it—metal teeth that could bite through anything. It hurt you pretty bad."\*That's putting it mildly *... "Unfortunately, that Eater was not the last of its kind.*"
+>
+> ―Jango and Boba Fett
+>
+
+While working on [[Balmorra - Legends|Balmorra]] in [[31 BBY - Legends|31 BBY]], [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]] was nearly killed by a Razor Eater, which inflicted him with lingering scars and memories. Fett had tracked a wanted [[Spice - Legends|spice]] dealer to the [[Planet - Legends|planet]], and a race through the [[Capital - Legends|capital]] ended just outside [[Rigorra]] the [[Hutt - Legends|Hutt's]] [[Castle - Legends|castle]], where Fett shot and killed the spice dealer. Alerted by the exchange of fire, the Hutt's [[Security guard - Legends (2)|security guards]] deployed one of Rigorra's recently acquired [[Droid - Legends|droids]]—an assassin droid purchased from Holowan. The droid, which Jango later learned was a Razor Eater, nearly took off his head, but he managed to cripple it sufficiently to make it back to *[[Slave I - Legends|Slave I]],* setting his ship to autopilot towards [[Wild Space - Legends|Wild Space]] and his residence at [[Kamino - Legends|Kamino]] before passing out.[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+Holowan had tried to sell more than one Razor Eater to Rigorra, but the Hutt never saw any need to own more than one, especially since he knew it was stronger than the slightly inferior models that his brother [[Groodo]] had purchased for his own fortress on [[Esseles - Legends|Esseles]]. And unlike the other Razor Eaters, Rigorra's was equipped with a [[Vocabulator - Legends|vocabulator]].[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+Fett's recovery time of three months on Kamino certainly wasn't worth the bounty he'd collected on the spice dealer, but the knowledge and experience he gained from his traumatic encounter with the deadly droid *was*: for he'd discovered, through his vicious tangle with it, the Razor Eater's weak spots.[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+### Groodo's Razor Eaters
+
+> "*What did you do?"\
+> "Nothing! I swear! It must have a malfunctioning transceiver!"\
+> "What about a verbal command to make it stop?"\
+> "Oh, yes! It's ... it's ... oh, how does it go? I haven't used it in so long..."\
+> "Think fast, or I'll save my last shot for you."\
+> "*Go to sleep, Ironjaws! *... Darn!"\
+> "I mean it, Boonda. You'll die before me."\
+> "I've got it!* Night-night, Metal-mouth!"*\
+> "I guess it's your lucky day. Now let's get moving!*"
+>
+> ―Jango Fett and Boonda the Hutt
+>
+
+In [[23 BBY - Legends|23 BBY]], Fett again encountered a Razor Eater in the mammoth enclosed [[Hangar - Legends|hangar]] of Groodo Starship Yards, which orbited the planet Esseles (where was fabricated the [[False Sun Runner|replica]] of the ancient colonial [[Transport - Legends|transport]], the *[[Sun Runner]]*). He incapacitated the droid by seizing the controls of the hangar's [[Tractor beam projector - Legends|tractor beam projector]] and trapping the automaton mid-air within the projected [[Force field - Legends|force field]], where he left it suspended.[^Star-Wars-Adventures-1-Hunt-the-Sun-Runner-4][^Star-Wars-Adventures-4-Jango-Fett-vs-the-Razor-Eaters-2]
+
+Groodo the Hutt's palatial compound on Esseles was also patrolled and defended by a squadron of four Razor Eaters, which Fett was forced to contend with in his [[Dooku - Legends|Darth Tyranus]]-commissioned search of the Hutt and his accomplices, Holowan and [[Senator - Legends|Senator]] [[Rodd]] of [[Fondor - Legends|Fondor]]. One of the droids at the compound (named "Sparky") Fett eliminated using an antique [[Music player|music player]] called an [[Audiobulb]], the [[Battery - Legends|battery]] of which was highly combustible; two were deactivated by Fett's pulling of a remote-control switch; and the final droid ceased functioning by a voice-command from Groodo's son [[Boonda - Legends|Boonda]]: "*Night-night, Metal-mouth!"* In the encounter with Groodo's Razor Eaters, Fett captured Senator Rodd.[^Star-Wars-Adventures-4-Jango-Fett-vs-the-Razor-Eaters-2]
+
+### Hurlo's Razor Eater
+
+> "*Your Razor Eater's a goner. Give up.*"
+>
+> ―Bounty hunter Zam Wesell to Razor Eater creator Hurlo Holowan
+>
+
+Bounty hunter [[Zam Wesell - Legends|Zam Wesell]] also encountered one of Holowan's Razor Eaters at the droid engineer's own [[Laboratory - Legends|laboratory]] in the [[House of Holowan]] in [[Kuat City]]. Confronted by Wesell, whom Jango Fett had subcontracted to bring Hurlo in alive at the request of Darth Tyranus, Holowan activated a hidden switch that caused a Razor Eater to ascend from an exposed pit. "*You need a dentist!"* Zam taunted. The droid attacked Wesell, but the [[Clawdite - Legends|Clawdite]] quickly responded. She fired at its photoreceptors to blind it, then jumped at the droid, knocking it off balance. The Razor Eater fell back into the pit and was crushed by the closing floor-hatch door. After Hurlo hurled one last expletive and desperate trick at Zam—unleashing a monstrous, [[DNA - Legends|genetically altered]] [[Felinx - Legends|felinx]] that retreated to its cage when Wesell [[Stun - Legends|stunned]] its jaw and hind leg with her [[KYD-21 blaster pistol - Legends|KYD-21 blaster pistol]]—the bounty hunter clamped Holowan with [[Binder|binders]] and hauled her away to rendezvous with Fett at [[Commenor - Legends|Commenor]] to collect her bounty.[^Star-Wars-Adventures-5-The-Shape-Shifter-Strikes-1]
+
+### The return of Rigorra's Razor Eater
+
+> "*I remember you. Eight years ago. You are the one who got away.*"
+>
+> ―Rigorra's Razor Eater to Jango Fett
+>
+
+For the second time in his life, Fett would again encounter a Razor Eater on Balmorra, at the castle of Groodo's brother, Rigorra. Simply anticipating yet another confrontation with Holowan's twisted creation where he'd first encountered it caused the bounty hunter's stomach to tighten. But the nervous feeling Fett quickly dismissed as being foolish, for since his first run-in with a Razor Eater, he'd battled many others and defeated them without even getting scraped. And while Jango realized he might have benefited by fellow hunter Zam Wesell's offer to accompany him to Balmorra, he was determined "for too many reasons" to capture Groodo on his own. But Fett's initial foreboding did not prove unfounded, for the Razor Eater he later encountered was the very same Razor Eater he'd confronted originally eight years before.[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+Rigorra's prized Razor Eater, despite being hit by Jango's well-placed blaster shots to the knees and torso, was nonplussed, as the energy bolts merely ricocheted away. Gnashing its metal teeth, the hulking droid lurched toward Jango, who was about to aim for its neck when fellow hunter [[Aurra Sing - Legends|Aurra Sing]] appeared and fired her [[Czerka Arms - Legends|Czerka]] [[Adventurer slugthrower rifle - Legends|Adventurer slugthrower rifle]] at the droid. The [[Slug - Legends|projectile]] sailed under Fett, passing between his legs, before it struck the Razor Eater square in the chest and detonated. The Razor Eater's entire body exploded to bits.[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+### Boba and Razor Eaters
+
+> "*You brought Boba back to Kamino? ... When we were on Esseles, you said there was another reason you had to return to Kamino. Something else you had to do. You got me curious. What was your other reason for going back? And don't tell me it was just to get credits for me."\
+> "I had to get something for Cradossk. Something that would end any curiosity he has about Boba's relationship to me."\
+> "You're going to personally give this thing to Cradossk?"\
+> "I'm going to show it to him. If he wants it, he can have it."\
+> "You mean the Kaminoans did* that*? They made that ... that* thing*?"\
+> "That's right."\
+> "And you're hoping that when Cradossk sees it, he'll think it's ... real?"\
+> "I'm not hoping. I'm counting on it. If you were fooled, Cradossk can be, too. And then he'll keep his distance."\
+> "I made a mistake when I allowed Boba to join me on my assignment. I'm determined to correct that mistake. If Boba were your son, you'd do the same thing."\
+> "When do you plan on showing it to Cradossk?"\
+> "Not until I finish this job. After I capture Groodo.*"
+>
+> ―Bounty hunters Zam Wesell and Jango Fett, on Commenor, discuss protecting Boba
+>
+
+Fett had allowed his [[Cloning - Legends|clone]] son Boba to join him on previous hunts, but those had been minor jobs. The hunt for Groodo and his accomplices was one in which Jango had hoped to teach Boba how to fight and survive. And with the distinct possibility of running into more Razor Eaters, though he instinctively wished to protect his son, Jango knew that Boba would definitely learn from seeing a Razor Eater in action. He also knew that Boba was as resourceful as he was brave, and *there wasn't anyone he trusted more: if Jango ever needed help, he'd want it from Boba.* But in the end, the younger Fett's encounter with a Razor Eater would never happen, for Jango was forced to return the boy back to Kamino when he came into contact with the [[Trandoshan - Legends|Trandoshan]] hunter [[Cradossk - Legends|Cradossk]], whose acute olfactory sense affiliated Boba's "scent" with Jango. *Boba was the most important thing in the galaxy to Jango, and the last thing Jango wanted was for word to leak out that the notorious bounty hunter Jango Fett had a son*. Fett would not further endanger his son by the allure that ransom (or being able to get to Jango by hurting or killing Boba) held with those of the [[Bounty Hunters' Guild - Legends|Bounty Hunters' Guild]].[^Star-Wars-Adventures-4-Jango-Fett-vs-the-Razor-Eaters-2]
+
+To further throw Cradossk off the "scent" of his son, Jango commissioned the [[Kaminoan - Legends|Kaminoan]] cloners to create a non-living replica or decoy-clone of Boba, a brainless [[Gene - Legends|genetic]] construct, to make it appear that he was no longer alive and to dissuade the Bounty Hunters' Guild from any further inquiry or pursuit of Boba.[^Star-Wars-Adventures-5-The-Shape-Shifter-Strikes-1][^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3] After Groodo, Holowan, and Rodd were delivered alive to Darth Tyranus on [[Geonosis - Legends|Geonosis]], Jango continued on to [[Trandosha - Legends|Trandosha]] to deliver the bound and unconscious bounty hunters [[Bossk - Legends|Bossk]] and [[Skorr - Legends|Skorr]] to Cradossk. And while the head of the Guild, taking advantage of the situation, again sought to seduce Fett to become a member, Jango once again refused. Fett feigned to entertain, however, Cradossk's outrageous proposition that Jango take on the Trandoshan's son Bossk as an apprentice; this Jango agreed to do if Cradossk, likewise, would take on as an apprentice his own son Boba. Both agreed, and in accord with the exchange, Jango went back to his ship to retrieve a long [[Plastoid - Legends|plastoid]] box that he'd acquired when he took Boba back to Kamino. Peering into the coffin-like container, Cradossk, to his consternation, beheld the lifeless body of what appeared to be Jango's son. When he asked Fett *why*, the bounty hunter explained that the boy had disobeyed an order on Esseles. Jango then asked Craddosk if he was still committed to an exchange. Cradossk's carefully reconsidered response was that he would have to "think about it." Turning away, Fett began to walk back to his ship, when the Trandoshan, in alarm, protested that Jango had left Boba's body-filled coffin behind: "Keep it," Jango replied, without looking back. Because it was blindingly apparent to Jango that Craddosk genuinely believed that Boba was dead, Fett knew his son would thereafter be safe from the Bounty Hunters' Guild. Satisfied with the outcome of his somewhat dramatic, yet superbly protective measure, Jango returned back to Kamino ... and to his son.[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]
+
+## Appearances
+
+- *[[Star Wars Adventures 4 - Jango Fett vs. the Razor Eaters|Star Wars Adventures 4: Jango Fett vs. the Razor Eaters]]* (First appearance)
+- *[[Star Wars Adventures 5 - The Shape-Shifter Strikes|Star Wars Adventures 5: The Shape-Shifter Strikes]]*
+- *[[Star Wars Adventures 6 - The Warlords of Balmorra|Star Wars Adventures 6: The Warlords of Balmorra]]*
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Star-Wars-Adventures-5-The-Shape-Shifter-Strikes-1]: *[[Star Wars Adventures 5 - The Shape-Shifter Strikes|Star Wars Adventures 5: The Shape-Shifter Strikes]]*
+[^Star-Wars-Adventures-4-Jango-Fett-vs-the-Razor-Eaters-2]: *[[Star Wars Adventures 4 - Jango Fett vs. the Razor Eaters|Star Wars Adventures 4: Jango Fett vs. the Razor Eaters]]*
+[^Star-Wars-Adventures-6-The-Warlords-of-Balmorra-3]: *[[Star Wars Adventures 6 - The Warlords of Balmorra|Star Wars Adventures 6: The Warlords of Balmorra]]*
+[^Star-Wars-Adventures-1-Hunt-the-Sun-Runner-4]: *[[Star Wars Adventures 1 - Hunt the Sun Runner|Star Wars Adventures 1: Hunt the Sun Runner]]*

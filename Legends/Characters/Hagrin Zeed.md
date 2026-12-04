@@ -1,0 +1,73 @@
+---
+title: "Hagrin Zeed"
+source: "https://starwars.fandom.com/wiki/Hagrin_Zeed"
+revision: 13917804
+archived: 2026-12-02
+categories:
+  - "[[Category - Heads of government and state]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Talusians]]"
+skin_color:
+  - "Light"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Hagrin Zeed
+> ![HagrinZeed|250](https://static.wikia.nocookie.net/starwars/images/0/06/HagrinZeed.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Hair color | [[Color - Legends\|Black]] |
+> | Eye color | Brown |
+> | Skin color | Light |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[Talus - Legends\|Talusian]] government |
+
+> "*Don't you understand? He's the biggest thief on Talus! You've got to believe me!*"
+>
+> ―An alleged thief to a [[Spacer - Legends|spacer]]
+>
+
+**Hagrin Zeed** was a [[Gender - Legends|male]] [[Human - Legends|Human]] [[Politics - Legends|politician]] who served as the [[Prime Minister - Legends|Prime Minister]] of [[Talus - Legends|Talus]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. Zeed was involved in various criminal activities, including selling stolen [[Galactic Empire - Legends|Imperial]] documents, bribery and murder.
+
+## Biography
+
+> "*Liquidating that traitorous aide of mine should serve as a wonderful example to the rest of my staff. And don't you worry — I'll handle all the paperwork that will make your act nice and legal.*"
+>
+> ―Hagrin Zeed to a [[Spacer - Legends|spacer]]
+>
+
+In [[1 ABY - Legends|1.5 ABY]] Zeed and his [[Minister of Protocol]], [[Haleen Snowline]], employed the services of an unsuspecting [[Spacer - Legends|spacer]] to help them with supposedly official government business.
+
+When the [[Tralus and Talus Liberation Party]] came into possession of evidence of Zeed's wrongdoings, Snowline paid a spacer to deliver a payment to the Liberation Party. But when the Liberation Party kept the evidence, Snowline labeled the party activists as [[Terrorist - Legends|terrorists]] that supposedly stole valuable state secrets. She asked the spacer to attack and kill the "terrorists" and retrieve the evidence, leaving no survivors.
+
+Zeed himself sold copies of Imperial reports he had purchased from a data [[Slicer - Legends|slicer]]. He paid the spacer to deliver the reports to a courier that would deliver it to an former Imperial who according to Zeed was still interested in Imperial projects. Soon after these events the spacer was sent again to meet a courier and bring him a package that turned out to be a credit disc containing bribe money from the [[Corporate Sector Authority - Legends|Corporate Sector Authority]]. Zeed had by now begun to rely on the spacer's services for his criminal activities. Next he sent the spacer to track down one of his employees who had allegedly embezzled [[Galactic Credit Standard - Legends|credits]] from the public trust. He warned the spacer that accomplices of the thief, dressed as [[Corellian Security Force|CorSec]] officers, would try to interfere. The spacer killed these men and brought the thief, who insisted that Zeed was a thief himself, back to Dearic.
+
+It didn't take long before Zeed had another task for the spacer: he paid the adventurer to track down one of Zeed's aides that had run off and tried to blackmail him. He ordered the aide's execution, assuring the spacer that he would handle all the paperwork to make this execution legal. When the spacer returned after killing the aide, Zeed advised him to lay low for a while and not to contact him.
+
+## Behind the scenes
+
+Hagrin Zeed was a [Non-Player Character](https://en.wikipedia.org/wiki/Non-player_character) (NPC) in [[Sony]] Online Entertainment's [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) *[[Star Wars Galaxies]]* prior to its closure on [[December 15]], 2011. He could be found in the capitol building in Dearic where he offered several quests to players.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First appearance)
+
+## Sources
+
+- [[Star Wars Galaxies - Jump to Lightspeed - Prima Official Game Guide|*Star Wars Galaxies: Jump to Lightspeed*: Prima Official Game Guide]]
+
+## Notes and references
+
+[^SWG-AED-1]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
+
+## External links
+
+- [Hagrin Zeed](https://swg.fandom.com/wiki/Hagrin_Zeed) on the [SWG Wiki](https://swg.fandom.com/wiki/)

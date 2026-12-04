@@ -1,0 +1,57 @@
+---
+title: "Ludos"
+source: "https://starwars.fandom.com/wiki/Ludos"
+revision: 15007784
+archived: 2026-12-02
+categories:
+  - "[[Category - Arboreal creatures]]"
+  - "[[Category - Creatures of Ganlihk]]"
+  - "[[Category - Creatures of unspecified diet]]"
+  - "[[Category - Domesticated creatures]]"
+  - "[[Category - Invertebrates]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Species of undefined sentience]]"
+homeworld:
+  - "[[Ganlihk]]"
+skin_color:
+  - "Variable"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Ludos
+> ![Ludos|250](https://static.wikia.nocookie.net/starwars/images/8/89/Ludos.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Average length | 0.30 - 0.45 [[Meter - Legends\|meter]] (diameter), tentacles to 0.80 meters in length[^COG-1] |
+> | Skin color | Variable[^COG-1] |
+> | Distinctions | Bio-luminescence, singing[^COG-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Ganlihk]][^COG-1] |
+
+**Ludos** were [[Tree - Legends|tree]]-dwelling creatures found living near swamps and [[River (disambiguation)|rivers]] on the forested [[Planet - Legends|planet]] [[Ganlihk]].
+
+## Biology and appearance
+
+They had round bodies surrounded by several [[Limb - Legends|tentacles]]. Each tentacle had multiple suckers, and two "fingers" on the end. In water and mud, these agile appendages were used to sift through the silt to catch [[Fish - Legends|fish]] and other small prey. On land, they were used to climb trees and forage for fruit. Ludos typically spent the day basking in the treetops, coming down in the early morning to fish or eat the leftovers discarded by larger predators.[^COG-1]
+
+Ludos had few natural predators, aside from large [[Diet - Legends|carnivorous]] fish and [[Ganlihk ripper|Ganlihk rippers]]. Their main defense mechanism against predators was their natural bio-luminescence. When threatened, ludos would try to scare off predators with a burst of bright light, which varied from red to white. They would also try to confuse predators by playing dead and turning off their luminescence, becoming a dull black in [[Color - Legends|color]].[^COG-1]
+
+Ludos also communicated with one another through a series of trills and piping sounds. These vocalizations were viewed as soothing by many [[Humanoid - Legends|humanoids]]. A young colonist named [[Jasten (Ganlihk)|Jasten Merew]] was one of the first to discover the singing creatures, adopting one of them as a "friend." It was said that when he and his parents applauded the music of the ludos, Jasten's friend glowed a particularly bright red.[^COG-1]
+
+Some of the colonists on Ganlihk, began to take ludos as pets. Their luminescence and their docile temperaments made them particularly popular. While traveling through Ganlihk's forests, hikers often carried ludos on their backs. The glow of the ludos would ward off predators, and keep parties of hikers in sight of one another.[^COG-1]
+
+## Sources
+
+- *[[Creatures of the Galaxy]]*
+
+## Notes and references
+
+[^COG-1]: *[[Creatures of the Galaxy]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Ludos)

@@ -1,0 +1,20 @@
+---
+title: "Battle mastery"
+aliases:
+  - "Battle Mastery"
+source: "https://starwars.fandom.com/wiki/Battle_mastery"
+revision: 13882168
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Ta-Ree spells]]"
+continuity: "Legends"
+kind: "Culture"
+tags:
+  - fandom/starwars
+---
+**Battle mastery** was a [[Ta-Ree]] spell capable of being wielded by [[Ascendant (Kathol)|Ascendants]] on the [[Planet - Legends|planet]] [[Kathol (planet)|Kathol]]. The spell allowed the wielder to use a hand weapon more effectively. The Ascendant's skill with a weapon was increased, allowing them to strike or parry. The spell did not increase the potency or damage of the weapon. In combat, the Ascendant could keep the spell active until they were stunned or wounded. The wielder was required to know the [[Battle sense (Ta-Ree)|battle sense]] Ta-Ree spell to learn the battle mastery spell. The Ascendant could use battle mastery in conjunction with the [[Energy blade|energy blade]] spell to parry [[Blaster - Legends|blaster]] fire.
+
+## Sources
+
+- *[[Endgame]]*

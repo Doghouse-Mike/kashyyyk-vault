@@ -1,0 +1,47 @@
+---
+title: "Market Potential of Known Outer Rim Worlds: A Report to the Galactic Trade Federation"
+aliases:
+  - "Market Potential of Known Outer Rim Worlds: A Report to the Galactic Trade Federation"
+  - "Market Potential of the Known Outer Rim Worlds"
+  - "Market Potential of the Known Outer Rim Worlds: A Report to the Galactic Trade Federation"
+  - "Market Potential of the Known Outer Rim Worlds: A Report to the Galactic Trade Federation by R. Haako, Lieutenant"
+source: "https://starwars.fandom.com/wiki/Market_Potential_of_Known_Outer_Rim_Worlds:_A_Report_to_the_Galactic_Trade_Federation"
+revision: 14404459
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Reports and forms]]"
+  - "[[Category - Stubs]]"
+  - "[[Category - Trade Federation]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+> "*In any event, it is our estimation that, beyond any possible undetermined covert uses, this pitiful, vice-ridden world is of no immediate importance to the Trade Federation.*"
+>
+> ―An excerpt, referring to [[Tatooine - Legends|Tatooine]]
+>
+
+***Market Potential of the Known Outer Rim Worlds: A Report to the Galactic Trade Federation by R. Haako, Lieutenant*** was a report written by [[Lieutenant - Legends|Lieutenant]] [[Rune Haako - Legends|Rune Haako]] for the [[Trade Federation - Legends|Trade Federation]] prior to the [[Invasion of Naboo - Legends|Invasion of Naboo]]. The report detailed the market potential of numerous [[Planet - Legends|planets]] of the [[Outer Rim Territories - Legends|Outer Rim Territories]], including [[Tatooine - Legends|Tatooine]].
+
+## Excerpt
+
+| **Attribution**: The report[^Episode-I-Anakin-Skywalker-1] |
+| --- |
+| The Outer Rim is a forbidden, foreboding, largely unexplored sector—a galactic frontier, lying far from the light and enlightenment of the Republic.  On the farthest cusp of the Rim, the twin suns Tatoo 1 and Tatoo 2 lend their malignant blaze to the planets beneath their sway.  Orbiting the hot inner edge of these suns is a desert world called... Tatooine.  Although it lies in the most remote sector of the Rim, Tatooine is positioned near a prime nexus of hyperspace routes.  Few sentients chose to live on this arid world—but many have business here! Most find the planet easy to get to.  Unfortunately, many do not.  It's hard to believe that any life form could be native to Tatooine. However, a few industrious species seem to thrive on the planet's griddle-hot crags and sun-baked sands.  Some of these creatures are harmless—if crafty.  Others are dangerous indeed!  In truth, any being who survives Tatooine must be counted among the most resourceful in the galaxy.  However, although they might be masters of one of the harshest worlds in the Rim, all of the desert planet's inhabitants are mere slaves...  ...to the lure of the Boonta!  In any event, it is our estimation that, beyond any possible undetermined covert uses, this pitiful, vice-ridden world is of no immediate importance to the Trade Federation. | |
+
+## Behind the scenes
+
+This report serves as the opening narration to *[[Episode I - Anakin Skywalker|Episode I: Anakin Skywalker]]*, presented as an excerpt from the fictional text attributed to [[Rune Haako - Legends|Rune Haako]], and was penned by writer [[Timothy Truman]].
+
+## Appearances
+
+- *[[Episode I - Anakin Skywalker|Episode I: Anakin Skywalker]]* (First appearance)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^Episode-I-Anakin-Skywalker-1]: *[[Episode I - Anakin Skywalker|Episode I: Anakin Skywalker]]*

@@ -1,0 +1,25 @@
+---
+title: "Force in Balance"
+source: "https://starwars.fandom.com/wiki/Force_in_Balance"
+revision: 14752093
+archived: 2026-12-02
+categories:
+  - "[[Category - Force powers]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Religion & Force"
+tags:
+  - fandom/starwars
+---
+**Force in Balance** referred to a [[Force power - Legends|Force ability]] whereby a user healed his or her wounds by inflicting injury upon enemies. A more advanced application of this technique involved employing it in conjunction with [[Force suppression]] to weaken a target's [[Force resistance|resistance]] against [[The Force - Legends|the Force]], ensuring greater potency of the power.
+
+During the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], [[Jedi Sage|Jedi Sages]] and [[Jedi Shadow|Jedi Shadows]] were trained in this power.
+
+## Behind the scenes
+
+Force in Balance is a Force power of the [[Jedi Consular]] class in the massively multiplayer online role-playing [[Star Wars video games|game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. As the [[Galactic Republic - Legends|Republic]] and [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] characters have parallel abilities in the game, Force in Balance serves as the [[Jedi Order - Legends|Jedi Order's]] counterpart to the [[Dark side of the Force - Legends|dark side]] technique of the [[Sith - Legends|Sith]], [[Force drain - Legends|Death Field]]. For this reason, the power's gameplay mechanics is identical to that of Death Field, such that the user essentially "drains" the life of his or her targets. However, since not all abilities with identical effects are meant to be the same power (e.g. [[Telekinesis - Legends|Telekinetic Throw]] and [[Force lightning - Legends|Force Lightning]]) and since Death Field is an infamous dark side power, it is quite possible that Force in Balance and Death Field are not one and the same, achieving similar effects through different means. The game does not provide descriptions of the powers other than their technical gameplay effects, however, so it remains unknown how Force in Balance actually achieves its effects in non-gameplay terms or whether it is merely a [[Light side of the Force - Legends|light side]] variant of Force drain after all. The passive ability "Mental Scarring" that supplements the power may indicate a psychological component to the technique.
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[The Courtship of Princess Leia]]* (and [[The Courtship of Princess Leia (unabridged audiobook)|unabridged audiobook]])

@@ -1,0 +1,31 @@
+---
+title: "Great Flying Snake"
+aliases:
+  - "Giant Flying Snake"
+source: "https://starwars.fandom.com/wiki/Great_Flying_Snake"
+revision: 12871688
+archived: 2026-12-02
+categories:
+  - "[[Category - Creatures of Cularin]]"
+  - "[[Category - Creatures of unspecified diet]]"
+  - "[[Category - Flying creatures]]"
+  - "[[Category - Herd and pack creatures]]"
+  - "[[Category - Jungle and forest creatures]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Snakes]]"
+  - "[[Category - Species of undefined sentience]]"
+  - "[[Category - Venomous and poisonous creatures]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+The **Great Flying Snake** was a type of creature that lived on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]].
+
+## Description
+
+Great Flying Snakes were about three meters long and about half a meter wide, making them resemble large ribbons. They had venomous teeth which they used to hunt small creatures in the jungles of Cularin. They traveled around in large groups, gliding through the trees, and these swarms were very rare outside of deeper parts of the Cularin jungles.
+
+## Appearances
+
+- "[[Heart of Evil - A Plague of Darkness|Heart of Evil: A Plague of Darkness]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

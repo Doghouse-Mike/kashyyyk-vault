@@ -1,0 +1,18 @@
+---
+title: "Universal Conscription Bill"
+source: "https://starwars.fandom.com/wiki/Universal_Conscription_Bill"
+revision: 14413182
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - New Republic laws and acts]]"
+continuity: "Legends"
+kind: "Culture"
+tags:
+  - fandom/starwars
+---
+The **Universal Conscription Bill** was an act passed by [[New Republic Senate - Legends|New Republic Senate]] in [[25 ABY - Legends|25.5 ABY]] in response to the [[Battle of Ithor]]. It provided for widespread mandated drafting into the [[New Republic Defense Force - Legends|New Republic Defense Force]] during the [[Yuuzhan Vong]]'s [[Yuuzhan Vong War|invasion]] of [[The galaxy - Legends|the galaxy]].
+
+## Appearances
+
+- *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]* (Mentioned only)

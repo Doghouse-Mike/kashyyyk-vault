@@ -1,0 +1,17 @@
+---
+title: "Tapani commitment band"
+source: "https://starwars.fandom.com/wiki/Tapani_commitment_band"
+revision: 10204035
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Rings]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+A **[[Tapani (disambiguation)|Tapani]] commitment band** was a ring that was worn by married [[Tapani (disambiguation)|Tapani]] individuals to symbolize their commitment to their spouse. Following her marriage to [[Yaru Korsin]], [[Seelah Korsin]], wore a commitment band, on a finger which bore the [[Korsin family]] seal. Millennia later, in [[2975 BBY]], [[Iliana Hilts]] worse the same ring during her marriage with the new [[Grand Lord]] [[Varner Hilts]] in order to reconcile Seelah's contributions to the [[Lost Tribe of Sith]].
+
+## Appearances
+
+- *[[Lost Tribe of the Sith - Secrets|Lost Tribe of the Sith: Secrets]]* (First appearance)

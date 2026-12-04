@@ -1,0 +1,23 @@
+---
+title: "Life web"
+aliases:
+  - "Life Web"
+source: "https://starwars.fandom.com/wiki/Life_web"
+revision: 15006954
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Sense powers]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Life Web** was a [[Force sense - Legends|sense]]-based [[Force power - Legends|Force power]] which allowed [[Force-sensitive - Legends|Force-sensitives]] to sense the general direction and approximate distance of large concentrations of members of a specific alien species, such as [[Human - Legends|Humans]] or [[Rodian - Legends|Rodians]]. It could not detect populations of less than 100,000. A user would have to be familiar with the alien race in order to detect members of that species, and he or she could only sense one species at a time.
+
+[[Dev Sibwarra]] learned this power from his mother [[Ydra Kilwallen Sibwarra]].
+
+## Sources
+
+- *[[Star Wars Gamemaster Screen, Revised]]*
+- *[[The Truce at Bakura Sourcebook]]*
+- *[[Tales of the Jedi Companion]]*

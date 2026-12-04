@@ -1,0 +1,25 @@
+---
+title: "Dragonfly"
+aliases:
+  - "Jabiimi dragonfly"
+  - "Naboo dragonfly"
+source: "https://starwars.fandom.com/wiki/Dragonfly"
+revision: 14907707
+archived: 2026-12-02
+categories:
+  - "[[Category - Imperial Navy units]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Dragonfly** was a group of two [[Delta-class JV-7 escort shuttle|*Delta*-class JV-7 escort shuttles]] used by the [[Galactic Empire - Legends|Galactic Empire]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. They were sent to assist in the evacuation of a [[XQ3 Platform|facility]] in the [[Parmel system - Legends|Parmel system]] where [[Grand Admiral - Legends|Grand Admiral]] [[Demetrius Zaarin]] had overseen the development of the [[TIE - d 'Defender' Multi-Role Starfighter - Legends|TIE/D Defender]] before his coup against [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] and which was now under attack from Zaarin's forces. Dragonfly group helped ensure that the facility's two remaining TIE Defender prototypes and personnel were safely evacuated on the [[BFF-1 bulk freighter - Legends|BFF-1 bulk freighter]] *[[Mharsup]]* and the [[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a shuttle]] *[[G'nabgib]]*.
+
+## Appearances
+
+- *[[Star Wars - TIE Fighter - Defender of the Empire|Star Wars: TIE Fighter: Defender of the Empire]]* (First appearance)
+
+## Sources
+
+- *[[TIE Fighter - Defender of the Empire - Official Secrets & Solutions|TIE Fighter: Defender of the Empire: Official Secrets & Solutions]]*
+- *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]*

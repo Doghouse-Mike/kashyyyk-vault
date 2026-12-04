@@ -1,0 +1,63 @@
+---
+title: "Wurokkk's musical piece"
+source: "https://starwars.fandom.com/wiki/Wurokkk's_musical_piece"
+revision: 15780511
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Songs]]"
+type: "Music"
+continuity: "Legends"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|iu-media] Wurokkk's musical piece
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Author(s) | [[Wurokkk]][^GATORW-1] |
+> | Performer(s) | [[Shluur]][^GATORW-1] |
+> | **Publication information** | |
+> | Type | [[Music - Legends\|Music]][^GATORW-1] |
+> | **General information** | |
+> | Genre | [[Smazzo - Legends\|Smazzo]][^blog-2] |
+
+The avant-garde [[Wookiee - Legends|Wookiee]] [[Musician - Legends|composer]] [[Wurokkk]] wrote a [[Music - Legends|musical]] **piece** for the touring [[Smazzo - Legends|smazzo]] [[Percussion|percussion]] [[Band - Legends|group]] [[Shluur]] as an experiment meant to subliminally encourage aggression in members of the [[Bith - Legends|Bith]] [[Species - Legends|species]] on their [[Homeworld - Legends|homeworld]] of [[Clak'dor VII - Legends|Clak'dor VII]]. The experiment proved successful when some Bith began behaving erratically, even violently, a [[Standard week - Legends|week]] after attending performances.
+
+## Description
+
+The [[Music - Legends|musical]] piece, composed for a [[Smazzo - Legends|smazzo]] [[Percussion|percussion]] [[Band - Legends|ensemble]],[^blog-2] used vibrations based on [[Bith - Legends|Bith]] biorhythms and [[Brain - Legends|brainwave]] patterns to incite aggressive behavior in members of that [[Species - Legends|species]].[^GATORW-1]
+
+## History
+
+![Wurokkk's piece was performed in the Purghom Musical Performance Hall in the city of Weogar on Clak'dor VII.|200](https://static.wikia.nocookie.net/starwars/images/6/65/PurghomMusicalPerformanceHall-GatORW.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Wurokkk's piece was performed in the Purghom Musical Performance Hall in the city of Weogar on Clak'dor VII.
+
+Wurokkk's piece was performed in the Purghom Musical Performance Hall in the city of Weogar on Clak'dor VII.
+
+The piece was composed by the [[Wookiee - Legends|Wookiee]] [[Gender - Legends|male]] [[Wurokkk]], a dangerously avant-garde[^GATORW-1] [[Musician - Legends|arranger]][^blog-2] for the [[The galaxy - Legends|galactic]] touring[^GATORW-1] smazzo group [[Shluur]].[^blog-2] Created as an experiment, the piece was performed during a two-[[Standard week - Legends|week]] series of sold-out performances by Shluur in the [[Purghom Musical Performance Hall]] on the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Clak'dor VII - Legends|Clak'dor VII]].[^GATORW-1]
+
+The intent of the experiment was to cause violent behavior in members of Clak'dor VII's native Bith species. The experiment succeeded when, after a week of performances, some Bith who had attended the Shluur concerts began shouting and damaging property, with one even throwing a [[Datapad - Legends|datapad]] at another.[^GATORW-1] The violence eventually grew into riots that almost leveled the planetary [[Capital - Legends|capital]] of [[Weogar - Legends|Weogar]].[^blog-2]
+
+**This section of the article assumes completion of a [[Roleplaying game|roleplaying game]] adventure seed or suggestion.**
+
+The resulting aggression from the Bith caused their shocked [[Government Assembly|government]] to investigate Wurokkk. After it was discovered that every Bith showing aggression had attended multiple Shluur concerts, the Bith government had the Wookiee,[^GATORW-1] along with the entire band,[^blog-2] escorted off-planet.[^GATORW-1]
+
+Assumption ends here.
+
+## Behind the scenes
+
+Wurokkk's musical piece was introduced in "Beat of a Different Drum," an adventure hook presented in the *[[Star Wars Roleplaying Game]]* sourcebook *[[Geonosis and the Outer Rim Worlds]]*, which was published in [[March]] [[2004]] by [[Wizards of the Coast]]. In the scenario, players take on the role of investigating the violence caused by the musical piece and escorting Wurokkk off-planet.[^GATORW-1]
+
+## Sources
+
+- *[[Geonosis and the Outer Rim Worlds]]* (First mentioned)
+- [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 1](https://web.archive.org/web/20180311051325/https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) is obsolete)
+
+## Notes and references
+
+[^GATORW-1]: *[[Geonosis and the Outer Rim Worlds]]*
+[^blog-2]: [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 1](https://web.archive.org/web/20180311051325/https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) is obsolete)

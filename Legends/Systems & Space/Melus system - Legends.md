@@ -1,0 +1,54 @@
+---
+title: "Melus system/Legends"
+aliases:
+  - "Melus system/Legends"
+source: "https://starwars.fandom.com/wiki/Melus_system/Legends"
+revision: 15143787
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Locations in grid square L-7]]"
+  - "[[Category - Nicandra sector locations]]"
+  - "[[Category - Star systems in the Mid Rim]]"
+  - "[[Category - Star systems in the New Territories]]"
+counterpart: "[[Melus system]]"
+region:
+  - "[[Mid Rim - Legends]]"
+  - "[[New Territories - Legends]]"
+sector:
+  - "[[Nicandra sector - Legends]]"
+grid_square: "L-7"
+continuity: "Legends"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Melus system|Canon]]
+
+> [!infobox|astro] Melus system
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Mid Rim - Legends\|Mid Rim]][^EAOC-1]<br>• [[New Territories - Legends\|New Territories]][^New-Territories-2] |
+> | Sector | [[Nicandra sector - Legends\|Nicandra sector]][^EAOC-1] |
+> | Grid square | L-7[^EAOC-1] |
+
+The **Melus system** was a [[Star system - Legends|star system]] that was located in the [[Nicandra sector - Legends|Nicandra sector]], within the [[Mid Rim - Legends|Mid Rim]][^EAOC-1] and [[New Territories - Legends|New Territories]] regions of [[The galaxy - Legends|the galaxy]].[^New-Territories-2] The system was the namesake of the [[Melusi Uprising]], a conflict which the [[Judicial Forces - Legends|Judicial Forces]] of the [[Galactic Republic - Legends|Galactic Republic]] ended around [[900 BBY - Legends|900 BBY]].[^TEGtW-3]
+
+## Behind the scenes
+
+The Melus system was established in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, which placed the system in grid square L-7.[^EAOC-1]
+
+## Sources
+
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
+
+## Notes and references
+
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^New-Territories-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the Melus [[Star system - Legends|system]] in grid square L-7. *[[The Essential Atlas]]* depicts territory falling in that grid square as being located in either the [[New Territories - Legends|New Territories]] region of [[The galaxy - Legends|the galaxy]] or the [[Northern Dependencies - Legends|Northern Dependencies]] part of the [[Expansion Region - Legends|Expansion Region]]. Since *The Essential Atlas* Online Companion establishes the Melus system as being part of the Mid Rim (as opposed to the Expansion Region), it therefore must also be part of the New Territories.
+[^TEGtW-3]: *[[The Essential Guide to Warfare]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Melus-System)

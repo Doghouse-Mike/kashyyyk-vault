@@ -1,0 +1,19 @@
+---
+title: "Jubnuk's wife"
+source: "https://starwars.fandom.com/wiki/Jubnuk's_wife"
+revision: 14398470
+archived: 2026-12-02
+categories:
+  - "[[Category - Females]]"
+  - "[[Category - Gamorreans]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+A [[Gamorrean - Legends|Gamorrean]] [[Gender - Legends|sow]] acted as the **wife** of [[Jubnuk - Legends|Jubnuk]], one of the nine Gamorrean guards employed by [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] at his [[Jabba's Palace - Legends|Jabba's Palace]]. She also acted as the mother to some children. On what was ultimately Jubnuk's [[Siege of Jabba's Palace|last day]] under the employment of Jabba, he left for work and bid his wife and children goodbye while they were playing [[Droids and guards]].
+
+## Appearances
+
+- *[[Jabba's Palace Pop-up Book]]* (First appearance)

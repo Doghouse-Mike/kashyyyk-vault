@@ -1,0 +1,23 @@
+---
+title: "Lightning Squadron (New Republic)"
+source: "https://starwars.fandom.com/wiki/Lightning_Squadron_(New_Republic)"
+revision: 15608905
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - New Republic starfighter squadrons]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Lightning Squadron** was a [[BTL Y-wing starfighter - Legends|BTL Y-wing starfighter]] [[Squadron - Legends|squadron]] that served as a part of [[Han Solo - Legends|Han Solo's]] [[Solo Fleet|task force]] during the hunt for [[Warlord - Legends|Warlord]] [[Zsinj]] and his [[Super Star Destroyer - Legends|Super Star Destroyer]] [[Iron Fist (Executor-class)|*Iron Fist*]].
+
+Lightning Squadron was stationed aboard the [[Starfighter - Legends|starfighter]] carrier *[[Battle Dog]]* and flew as a part of [[Wedge Antilles - Legends|Wedge Antilles]]' assault force during the attack on the Iron Fist in the [[Vahaba system - Legends|Vahaba system]]. Later, it formed part of the *[[Mon Remonda - Legends|Mon Remonda]]*'s defensive screen during the [[Battle of Selaggis]] that followed. It was highly likely that the squadron suffered heavy losses when Zsinj's decoy, *[[Second Death]]*, was detonated.
+
+## Appearances
+
+- *[[X-Wing - Solo Command|X-Wing: Solo Command]]* (and [[X-Wing - Solo Command (unabridged audiobook)|unabridged audiobook]])
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Blitzstaffel_(Neue_Republik%29)

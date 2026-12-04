@@ -1,0 +1,20 @@
+---
+title: "Shi'idese"
+source: "https://starwars.fandom.com/wiki/Shi'idese"
+revision: 13900837
+archived: 2026-12-03
+categories:
+  - "[[Category - Languages]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Languages"
+tags:
+  - fandom/starwars
+---
+**Shi'idese** was the native language of the [[Shi'ido]] [[Species - Legends|species]] from [[Lao-mon]]. Shi'idos venturing from their [[Homeworld - Legends|homeworld]] became quickly fluent in [[Galactic Basic Standard - Legends|Basic]].
+
+Some [[Xenobiologist - Legends|xenobiologists]] were still discussing if there was a written form of Shi'idese as of [[0 BBY - Legends|0 BBY]]. It was clear that Shi'ido easily learned to write and read other languages.
+
+## Sources
+
+- *[[Ultimate Alien Anthology]]*

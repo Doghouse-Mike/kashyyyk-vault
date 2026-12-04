@@ -1,0 +1,21 @@
+---
+title: "Woostroid statue"
+source: "https://starwars.fandom.com/wiki/Woostroid_statue"
+revision: 13931496
+archived: 2026-12-03
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Statues]]"
+continuity: "Legends"
+tags:
+  - fandom/starwars
+---
+**Woostroid statues** were one of the pieces of artwork that [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] studied before his attack on [[Woostri - Legends|Woostri]]. Even the insane [[Cloning - Legends|cloned]] [[Jedi - Legends|Jedi]] [[Jedi Master - Legends|Master]] [[Joruus C'baoth]] was interested in one that was displayed on the [[Chimaera - Legends|*Chimaera*]].
+
+## Behind the scenes
+
+In the scene in which it is introduced, Thrawn is looking at a "putrid-looking alien artwork \[display\]..." and C'baoth at the Woostroid statue. Some fans have referred to the latter by the former description, but it is actually unknown if they were intended to be one and the same. Whatever was putrid-looking might have been another Woosti creation, not the statue.
+
+## Appearances
+
+- *[[The Last Command]]* (and [[The Last Command (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book) (hologram)

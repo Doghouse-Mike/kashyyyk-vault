@@ -1,0 +1,20 @@
+---
+title: "Intermatic, R.C."
+aliases:
+  - "Intermatic, R.C."
+source: "https://starwars.fandom.com/wiki/Intermatic,_R.C."
+revision: 10895019
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Transport companies]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+**Intermatic, R.C.** was a shipping company that was in actuality a front for the [[New Republic - Legends|New Republic's]] [[Alpha Blue]] team. The "business" owned two private hangars located in Section 41 of [[Newport]]. The hangars served primarily as a location where the Alpha Blue Technical services could receive important shipments that needed to be kept confidential.
+
+## Appearances
+
+- *[[Tyrant's Test]]*

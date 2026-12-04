@@ -1,0 +1,27 @@
+---
+title: "Brot"
+source: "https://starwars.fandom.com/wiki/Brot"
+revision: 14203654
+archived: 2026-12-02
+categories:
+  - "[[Category - Creatures of unspecified biology]]"
+  - "[[Category - Creatures of unspecified diet]]"
+  - "[[Category - Food creatures]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Species of undefined sentience]]"
+continuity: "Legends"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+A **brot** was an animal which possessed an internal skeletal structure.
+
+Brots were farmed in order to produce the edible delicacy known as [[Brot-rib|brot-rib]]. Three opportunistic [[Squib - Legends|Squibs]] trading material to the [[Killik - Legends|Killiks]] during the [[Swarm War]] asked [[Han Solo - Legends|Han Solo]] and [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa Solo]] to transport crates of brot-rib, in return for assistance finding their daughter [[Jaina Solo Fel|Jaina Solo]] in the [[Chiss - Legends|Chiss]]-Killik war zone.
+
+## Appearances
+
+- *[[Dark Nest III - The Swarm War|Dark Nest III: The Swarm War]]* (Mentioned only)
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Brot)

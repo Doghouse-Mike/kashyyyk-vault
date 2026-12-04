@@ -1,0 +1,26 @@
+---
+title: "Blue Leader (Tatooine)"
+source: "https://starwars.fandom.com/wiki/Blue_Leader_(Tatooine)"
+revision: 15795932
+archived: 2026-12-02
+categories:
+  - "[[Category - Blue Squadron personnel]]"
+  - "[[Category - Legends articles]]"
+continuity: "Legends"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+**Blue Leader** was a fighter pilot in the Rebel Alliance that served as the leader of [[Blue Squadron (Rebel Alliance) - Legends|Blue Squadron]] in the early years of the Galactic Civil War. The leader provided scouting for [[Tantive IV - Legends|Tantive IV]] during [[Operation Skyhook]] in the [[Tatoo system - Legends|Tatoo System]]. But was suprised not to find any [[Pirate - Legends|pirate]] activity. Said pirates had been destroyed by the Empire who then hid in the [[Ghost Tide Nebula]] or another nebula.[^EaW-1]
+
+The decision to deem the system all clear lead to an [[Battle of Tatooine (Galactic Civil War)|Imperial ambush]] where the [[Death Star plans - Legends|Death Star Plans]] were nearly recaptured, Tantive IV was lost and [[Anchorhead Base]] was destroyed with Captain [[Merrick Simms]] barely escaped to take command of Blue Squadron for the [[Battle of Yavin - Legends|Battle of Yavin]].[^RA-manual-2][^ANH-3]
+
+## Appearances
+
+- *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
+
+## Notes and references
+
+[^EaW-1]: *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
+[^RA-manual-2]: *[[Star Wars - Rebel Assault|Star Wars: Rebel Assault]]* manual
+[^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]

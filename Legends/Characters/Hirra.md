@@ -1,0 +1,50 @@
+---
+title: "Hirra"
+source: "https://starwars.fandom.com/wiki/Hirra"
+revision: 14662576
+archived: 2026-12-02
+categories:
+  - "[[Category - Humans]]"
+  - "[[Category - Imperial Army personnel of the Sith Empire]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Males]]"
+  - "[[Category - Merchants]]"
+skin_color:
+  - "Fair"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Hirra
+> ![Hirra|250](https://static.wikia.nocookie.net/starwars/images/9/9d/Hirra.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human - Legends\|Human]][^TOR-1] |
+> | Gender | [[Gender - Legends\|Male]][^TOR-1] |
+> | Hair color | [[Color - Legends\|Black]][^TOR-1] |
+> | Eye color | Blue[^TOR-1] |
+> | Skin color | Fair[^TOR-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^TOR-1]<br>• [[Imperial Army (Sith Empire)\|Imperial Army]][^TOR-1] |
+
+**Hirra** was a [[Gender - Legends|male]] [[Human - Legends|Human]] who was a [[Corporal - Legends|corporal]] in the [[Imperial Army (Sith Empire)|Imperial Army]] of the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] and [[Galactic War]] against the [[Galactic Republic - Legends|Galactic Republic]], when he was stationed on [[Vaiken Spacedock]].[^TOR-1]
+
+## Behind the scenes
+
+Corporal Hirra appears in the [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, released by [[BioWare]] in [[2011]], as the Nar Shaddaa Equipment Commendations vendor on Vaiken Spacedock.[^TOR-1]
+
+## Appearances
+
+- *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+
+## Notes and references
+
+[^TOR-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Hirra)
+- [polski](https://www.ossus.pl/biblioteka/Hirra)

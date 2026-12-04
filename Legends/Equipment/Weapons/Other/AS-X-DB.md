@@ -1,0 +1,35 @@
+---
+title: "AS-X-DB"
+source: "https://starwars.fandom.com/wiki/AS-X-DB"
+revision: 14968752
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends articles]]"
+  - "[[Category - Surface-to-air missiles]]"
+continuity: "Legends"
+kind: "Weapons"
+weapon_class: "Other"
+tags:
+  - fandom/starwars
+---
+**AS-X-DB** was a type of missile developed by the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] during the [[Clone Wars - Legends|Clone Wars]].
+
+## History
+
+The marking found on cases of anti-starfighter missiles was identified by Republic intelligence agent [[Joram Kithe]] and clone trooper [[Tooth (clone)|Tooth]] while investigating Tur Lorkin's [[Spaceport - Legends|spaceport]] during the Pengalan IV operation. Joram Kithe translated the acronym as Anti-Starfighter, Experimental, Diamond Boron. These missiles were deemed dangerous enough by the [[Galactic Republic - Legends|Galactic Republic]] to give the Confederacy the upper hand in the Clone wars.
+
+According to clone trooper [[Wrench (clone trooper)|Wrench]], these prototype missiles had "very simple control interfaces, a choice of targeting criteria, multiple detonation options and no security", allowing for easy bypassing of the controls. Wrench actually managed to wire the controls to his helmet.
+
+## Behind the scenes
+
+The missiles were never actually shown destroying starfighters, as they were still in the test stages at the time of the Pengalan IV. They probably never got to be fully developed after the factory producing them was destroyed by Jorma Kithe's commando. However, one of these missiles was shown to be powerful enough to destroy a shielded [[Droideka - Legends|droideka]] and a set of [[Blast door - Legends|blast doors]] in one shot.
+
+## Appearances
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Pengalan Tradeoff]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]] and *[[Setkání v mlze]]*)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/AS-X-DB_Rakete)

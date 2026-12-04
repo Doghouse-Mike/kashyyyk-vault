@@ -1,0 +1,46 @@
+---
+title: "Lacnor Liawoon"
+aliases:
+  - "Lacnor"
+source: "https://starwars.fandom.com/wiki/Lacnor_Liawoon"
+revision: 14665046
+archived: 2026-12-02
+categories:
+  - "[[Category - Corellians]]"
+  - "[[Category - Females]]"
+  - "[[Category - Legends articles]]"
+  - "[[Category - Selonians]]"
+homeworld:
+  - "[[Corellia - Legends]]"
+continuity: "Legends"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Lacnor Liawoon
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Corellia - Legends\|Corellia]] |
+> | **Descriptive information** | |
+> | Species | [[Selonian - Legends\|Selonian]] |
+> | Gender | [[Gender - Legends\|Female]] |
+
+**Lacnor Liawoon** was a [[Gender - Legends|female]] [[Selonian - Legends|Selonian]] who lived during the [[Galactic Civil War - Legends|Galactic Civil War]].
+
+## Behind the scenes
+
+![Every possible depiction of Lacnor Liawoon|250](https://static.wikia.nocookie.net/starwars/images/7/7f/TemplateSelonianScout.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Every possible depiction of Lacnor Liawoon
+
+Every possible depiction of Lacnor Liawoon
+
+Lacnor Liawoon was a [non-player character](https://en.wikipedia.org/wiki/Non-player_character) in the [[2003]] [[Star Wars video games|video game]] [[Star Wars Galaxies|*Star Wars Galaxies: An Empire Divided*]], a [massively multiplayer online roleplaying game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) developed by [[Sony]] Online Entertainment and published by [[LucasArts]], prior to its closure on [[December 15]], [[2011]].
+
+Although Liawoon consistently spawned as a female Selonian, her appearance was randomized between one of thirty possible depictions.
+
+## Appearances
+
+- *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]] (First appearance)
