@@ -1,0 +1,28 @@
+---
+title: "Battle of Cularin (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Battle_of_Cularin_(disambiguation)"
+revision: 12814794
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles of Cularin]]"
+  - "[[Category - Disambiguation pages]]"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+**Battle of Cularin** may refer to
+
+## [[Canon]]
+
+- **[[Battle of Cularin]]**, a battle in which [[Jedi General]] [[Darrus Jeht]] participated
+
+## [[Star Wars Legends|*Star Wars* Legends]]
+
+- **[[Battle of Cularin (21 BBY)]]**, a battle of the [[Thaereian War]]
+- [[Battle of Cularin - Legends|**Battle of Cularin**]], a battle in which [[Jedi General - Legends|Jedi General]] [[Darrus Jeht - Legends|Darrus Jeht]] participated
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---

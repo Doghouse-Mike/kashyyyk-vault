@@ -1,0 +1,305 @@
+---
+title: "Council (disambiguation)"
+aliases:
+  - "Council"
+  - "Councilman"
+source: "https://starwars.fandom.com/wiki/Council_(disambiguation)"
+revision: 15579597
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+  - "[[Category - Legislatures]]"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+A **council** is a group of people, staffed by councilors and usually those possessing some form of governing power.
+
+## Canon
+
+- **[[Advisory council]]**— a council that operated on the [[Planet|planet]] [[Troithe]] alongside remnants of the [[Galactic Empire]]'s forces.
+- **[[Andelm IV council]]**— a council that controlled the [[Law enforcement agency|law enforcement]] on the planet [[Andelm IV]].
+- **[[Archaeological Research Council]]**— a committee of [[Archaeologist|archaeologists]] on [[Kallidah]].
+- **[[Bahk-tov Council]]**— also known as the **Bardotta Council**, was the ruling body of [[Bardotta]] and comprised members from the [[Dagoyan Order]].
+- **[[Black Sun ruling council]]**— a group of [[Falleen]] [[Noble|nobles]] that controlled the [[Black Sun]] until its massacre by [[Lord]] [[Maul]] and the [[Shadow Collective]].
+- **[[Bromlarch Council]]**— the planetary government council of [[Bromlarch]].
+- **[[Calamari Council]]**— also known as the **Mon Calamari government council**, was a representative legislative body of [[Mon Cala]].
+- **[[Council (Remainders)]]**, the governing body of the [[Remainders]] of [[Moonbender Colony]]
+- **[[Council of Elders]]**— a [[Religion|religious]] body within the [[Elders of the Path]], privy to sacred knowledge.
+- **[[Council of Elders (Ewok)]]**— the ruling body of an [[Ewok]] tribe on the [[Endor|Forest Moon of Endor]].
+- **[[Council of Elders (Path of the Open Hand)]]**— the governing body that oversaw the [[Path of the Open Hand]].
+- **[[Council of First Knowledge]]**— one of four [[Jedi Council|Jedi Councils]] within the [[Jedi Order]], and was responsible for procuring advise and ancient wisdom.
+- **[[Council of Labor Abuses]]**— a body within the [[Imperial Senate]].
+- **[[Council of Moffs]]**— a collective body within the Galactic Empire that was composed of [[Moff|moffs]] and created following the betrayal of [[Vice Admiral]] [[Dodd Rancit]].
+- **[[Council of Mothers]]**— the ruling body on the planet [[Gatalenta]].
+- **[[Council of Neutral Systems]]**— a [[Politics|political faction]] within the [[Galactic Senate]] that was led by [[Mandalorian]] [[Duchess]] [[Satine Kryze]], and made up of 1,500 neutral [[Star system|star systems]].
+- **[[Council of Reassignment]]**— one of four Jedi Councils within the Jedi Order, it managed the [[Jedi Service Corps]] as well as [[Jedi Initiate|Jedi Initiates]] who were chosen to not become [[Padawan|Padawans]].
+- **[[Council of Reconciliation]]**— one of four Jedi Councils within the Jedi Order, it was charged with settling interplanetary disputes, and worked with the [[Republic Diplomatic Corps]] and the Galactic Senate.
+- **[[Defense Hierarchy Council]]**— also known as the **Hierarchy Defense Council**, a military council of the [[Chiss Ascendancy]] which included high-ranking individuals, including [[Supreme Admiral]] [[Ja'fosk]] and [[Supreme General]] [[Ba'kif]].
+- **[[Dug Council]]**— also known as the **Malastarian council**, a government body that represented the [[Dug]] [[Species|species]] on [[Malastare]].
+- **[[Entropian Hive Trading Council]]**— a group that controlled the [[Entropian Hive]] [[Asteroid|asteroid]] trading post.
+- **[[Executive Separatist Council]]**— the executive government body of the [[Confederacy of Independent Systems]], helmed by [[Head of State]] [[Count]] [[Dooku]] and comprising the leaders of major corporations.
+- **[[First Order Supreme Council]]**— alternatively known as the **First Order High Council**, a high-ranking military council of [[First Order High Command]] that was created and chaired by [[Supreme Leader]] of the [[First Order]] [[Ben Solo|Kylo Ren]].
+- **[[Grand Hutt Council]]**— a ruling group of each [[Hutt]] crime family that led the [[Hutt Clan]]. Its leader was [[Jabba Desilijic Tiure]].
+- **[[Gungan High Council]]**— also identified as the **Gungan Rep Council**, was the governing body of [[Gungan]] society on the planet [[Naboo]].
+- **[[Iego council]]**— a guild of residents and officials on [[Iego]].
+- **[[Imperial Future Council]]**— a short-lived group of high ranking Imperial officials, including [[Grand Moff]] [[Valco Pandion]], [[Admiral]] [[Rae Sloane]], [[General]] [[Jylia Shale]], [[Arsin Crassus]], and [[Yupe Tashu]] that attempted to take control of the splintering Empire during the [[Galactic Civil War]].
+- **[[Imperial Ruling Council]]**— also known as the **Imperial Advisory Council**, a collective ruling body of bureaucrats that was made up of the closest [[Advisor|advisors]] of [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]]. The Imperial Rulign Council ran the affairs of the Empire.
+- **[[High Council (Talz)|High Council]]**— the governing group of [[Talz]] on [[Orto Plutonia]] that was led by [[Chief|Chieftain]] [[Thi-Sen]].
+- **[[Imperial Penal Council]]**— a judicial organization within the Galactic Empire.
+- **[[Jedi Council]]**— a governing group within the Jedi Order, including the [[Council of First Knowledge]], the [[Council of Reassignment]], the [[Council of Reconciliation]], and the [[Jedi High Council]].
+- **[[Jedi High Council]]**— a body of twelve high-ranking [[Jedi]] that led the Jedi Order. It was led by the [[Master of the Order]], and spearheaded the Jedi Order's operations.
+- **[[Li-Toran planetary council]]**— a ruling council created by the largest [[Melitto hive]] following the [[Unending Conflict]] to prevent further catastrophe.
+- **[[Mandalorian Government Council]]**— also known as the **New Mandalorian ministry council** or simply as the **Ruling Council**, it was the government body of [[Minister|ministers]] charged with maintaining the [[New Mandalorians|New Mandalorian government]].
+- **[[Naboo Royal Advisory Council]]**— also known as the **Royal Consultative Council**, it was composed of ministers that served as advisors for the [[Monarch of Naboo]].
+- **[[Oba Diah high council]]**— an organization within the [[Pyke Syndicate]] on [[Oba Diah]].
+- **[[Republic High Council]]**— an organization of the [[Galactic Republic]] active during the [[High Republic Era]].
+- **[[Republic Judiciary Council]]**— a judicial organization that held responsibility over the [[Republic Judiciary Central Detention Center]] and its 3,200-strong [[Coruscant Guard]] force.
+- **[[Republic Security Council]]**— a Galactic Senate committee that was responsible for protecting the Republic and oversaw the Republic's war effort during the [[Clone Wars]]. It advised the [[Supreme Chancellor]] and possessed the ability to activate any of the [[Executive Order Codes for the Grand Army of the Republic]].
+- **[[Ruling Council (Kamino)]]**— the governing council that oversaw the [[Kaminoan]] government.
+- **[[Ruling Council (Skako Minor)]]**— a governing planetary council of [[Skako Minor]], until the massacre of its members by the Empire. It was replaced by the [[Skakoan Council]].
+- **[[Security council]]**— a [[New Republic]] committee responsible for security and defense.
+- **[[Shadow Council]]**— a secret council of high-ranking Imperials that was established in the latter stages of the Galactic Civil War and survived [[Standard year|years]] into the [[New Republic Era]]. Originally, it comprised [[Counselor to the Empire]] [[Gallius Rax]], [[Grand Admiral]] [[Rae Sloane]], [[Grand Moff]] [[Randd]], [[General]] [[Hodnar Borrum]], [[Commandant]] [[Brendol Hux]], and [[Chief informational officer]] [[Ferric Obdur]]. During the New Republic Era, it was composed of Grand Admiral [[Mitth'raw'nuruodo]], [[Moff]] [[Gideon]], Commandant Hux, [[Captain]] [[Gilad Pellaeon]], and multiple [[Warlord|warlords]].
+- **[[Special Senator Council on Galactic De-Escalation Strategies]]**— a [[New Republic Senate]] committee.
+- **[[Skakoan Council]]**— a ruling regime that governed Skako Minor that was loyal to the Galactic Empire.
+- **[[Togruta security council]]**— a security and military council within the [[Togruta government]] that was tasked with advising the [[Togruta]] [[Monarch|monarch]] on such issues.
+- **[[Toydarian Ministry Council]]**— a ministerial body of [[Togruta]] that also advised the ruling monarch.
+- **[[Umbaran ruling council]]**— a governing body that ruled the [[Umbaran government|government]] of [[Umbara]].
+- **[[Virujansi council]]**— the government that oversaw [[Virujansi]] until its replacement by an Imperial [[Governor|governorship]].
+- **[[War Council Advisory Panel]]**— a Galactic Republic military body that advised the Supreme Chancellor of matters related to the war effort during the Clone Wars.
+- **[[Wookiee Council]]**— the government that ruled [[Kashyyyk]] and was a member of the Galactic Republic.
+- **[[Yomo Council]]**— a faction that splintered from the Galactic Empire during the final stages of the civil war and based on [[Fedovoi End]] until its destruction.
+
+## *Star Wars* Legends
+
+- [[Abridon Government Council]]
+- [[Adumari Union Council]]
+- [[Advisory Council (Alliance)]]
+- [[Agamarian Council]]
+- [[Ahakistan Council]]
+- [[Alderaanian Council]]
+- [[Almas Council]]
+- [[Anchorhead Municipal Council]]
+- [[Aquilaean Council]]
+- [[Archaeological Research Council - Legends|Archaeological Research Council]]
+- [[Bahk-tov Council - Legends|Bahk-tov Council]]
+- [[Baobab Merchant Council]]
+- [[Barsa sector council]]
+- [[Bartyn's Landing town council]]
+- [[Berchestian Council]]
+- [[Bethal Commerce Council]]
+- [[Black Sun ruling council - Legends|Black Sun ruling council]]
+- [[Borokii Council of Elders]]
+- [[Combined Bothan Clans|Bothan Council]]
+- [[Central Council (Anomid)]]
+- [[Central Council (Genarius)]]
+- [[Chirq Council]]
+- [[City Council]]
+- [[Citizen's Council of Dodz]]
+- [[Commerce Council]]
+- [[Congressional Council]]
+- [[Cooperative Council of Independent Planetary Governments]]
+- [[Corellian Corporate Council]]
+- [[Corellian Council]]
+- [[Council (Phindar)]]
+- [[Council (Sluis Van)]]
+- [[Council Authority]]
+- [[Council of 127]]
+- [[Council of AgriCorps Masters]]
+- [[Council of Alwari Elders]]
+- [[Council of Banking Clans]]
+- [[Council of Chieftains]]
+- [[Council of Clans]]
+- [[Council of Colonists]]
+- [[Council of Eckless]]
+- [[Council of Elders (Alderaan)]]
+- [[Council of Elders (Cerea)]]
+- [[Council of Elders (Ewok) - Legends|Council of Elders (Ewok)]]
+- [[Council of Elders (Glee Anselm)]]
+- [[Council of Elders (Klatooinian)]]
+- [[Council of Elders (Nuiwit)]]
+- [[Council of Elders (Saurton)]]
+- [[Council of Elders (Tasariq)]]
+- [[Council of Elders (Yinchorri)]]
+- [[Council of Enlightened Elders]]
+- [[Council of ExplorCorps Masters]]
+- [[Council of Families]]
+- [[Council of First Knowledge - Legends|Council of First Knowledge]]
+- [[Council of Galactic Rights]]
+- [[Council of Gordek]]
+- [[Council of Human High Culture]]
+- [[Council of Ithorian Elders]]
+- [[Council of Lords]]
+- [[Council of Makers and Spinners]]
+- [[Council of Matrons]]
+- [[Council of Meditation]]
+- [[Council of Merchants]]
+- [[Council of Moffs - Legends|Council of Moffs]]
+- [[Council of Neutral Systems - Legends|Council of Neutral Systems]]
+- [[Council of Reassignment - Legends|Council of Reassignment]]
+- [[Council of Reconciliation - Legends|Council of Reconciliation]]
+- [[Council of Sisters]]
+- [[Council of Spice Lords]]
+- [[Council of Ten]]
+- [[Council of Tenants]]
+- [[Council of the Wise]]
+- [[Council of Three]]
+- [[Council of Tourism and Extra-Planetary Investment]]
+- [[Council on Security and Intelligence]]
+- [[Daan Council]]
+- [[Dantooine Jedi Enclave Council]]
+- [[Dark Council]]
+- [[Senate Defense Council - Legends|Defense Council]]
+- [[Demophon Council]]
+- [[Devon Trade Council]]
+- [[Draenell Planetary Council]]
+- [[Durren Central Planetary Council]]
+- [[Elder Council]]
+- [[Elders' Council]]
+- [[Elite Council]]
+- [[Elomin Council]]
+- [[Farmer's Co-op Council]]
+- [[Fennesa Nerf Herding Council]]
+- [[Finance Council]]
+- [[Galactic Alliance Advisory Council]]
+- [[Galactic Alliance Finance Council]]
+- [[Galactic Chirgotta Awareness Council]]
+- [[Games Council]]
+- [[Governing council of Salline]]
+- [[Gran Youth Council]]
+- [[Grand council]]
+- [[Grandmaster council]]
+- [[Great Council (Tapani Federation)]]
+- [[Great Council (Yuuzhan Vong)]]
+- [[Green Jedi Council]]
+- [[Greenputt Governing Council]]
+- [[Guild council (2)|Guild council]]
+- [[Guild Council]]
+- [[Gungan High Council - Legends|Gungan High Council]]
+- [[Health and Safety Council]]
+- [[Hedrett Council]]
+- [[Heritage Council]]
+- [[High City Council]]
+- [[High Command Advisory Council]]
+- [[High Council (Galactic Alliance)]]
+- [[High Council of Alderaan]]
+- [[Historical Council]]
+- [[Hive Council]]
+- [[Hive Queen Council]]
+- [[Grand Hutt Council - Legends|Hutt Ruling Council]]
+- [[Iego council - Legends|Iego council]]
+- [[Imperial Ruling Council - Legends|Imperial Ruling Council]]
+- [[Indu Council]]
+- [[Infernal Council]]
+- [[Inner Council (Brigia)]]
+- [[Inner Council (New Republic)]]
+- [[Interstellar Travel Council]]
+- [[InterTribal Council]]
+- [[Iotran Braceman Council]]
+- [[Irden Council]]
+- [[Iziz Council]]
+- [[Januul Council of Elders]]
+- [[Jawa Council]]
+- [[Jedi Council - Legends|Jedi Council]]
+- [[Jedi Council of Seers]]
+- [[Jedi High Council - Legends|Jedi High Council/Legends]]
+- [[Jedi High Council (New Jedi Order)]]
+- [[Je'daii Council]]
+- [[Joint Council]]
+- [[Justice Council]]
+- [[Kathol Republic Senatorial Council]]
+- [[Kolatill Council]]
+- [[Krath Council]]
+- [[Krozurbian War Council]]
+- [[Kuat Commerce Council]]
+- [[Kyrouaquian High Council]]
+- [[Magistrate Council]]
+- [[Makeb Business Council]]
+- [[Makeb Provisional Authority Council]]
+- [[Malastarian council - Legends|Malastarian council]]
+- [[Managing Council]]
+- [[Master Designers Council]]
+- [[Masters' Council (disambiguation)|Masters' Council]]
+- [[Melida Council]]
+- [[Mining Council]]
+- [[Ministry Council]]
+- [[Calamari Council - Legends|Mon Calamari Council]]
+- [[Mytaranor Slaving Council]]
+- [[Naboo Royal Advisory Council - Legends|Naboo Royal Advisory Council]]
+- [[Nalroni Merchant Council]]
+- [[New Republic Advisory Council]]
+- [[New Republic Council Research]]
+- [[New Republic High Council]]
+- [[New Republic Provisional Council]]
+- [[New Republic Ruling Council]]
+- [[New Republic Trade Council]]
+- [[Over-council]]
+- [[Pixelito Grand Council]]
+- [[Planetary Council]]
+- [[Policy and Resources Council]]
+- [[Prackla Trade Council]]
+- [[Privy council]]
+- [[Provisional Council of the Alliance of Free Planets]]
+- [[Ralltiiri High Council]]
+- [[Representative Council]]
+- [[Resource Management Council]]
+- [[Revolutionary Purist Council]]
+- [[Rock Council]]
+- [[Rodian Council of Justice]]
+- [[Royal Council]]
+- [[Ruling council (Exocron)]]
+- [[Ruling Council (Kamino) - Legends|Ruling Council (Kamino)]]
+- [[Ruling Council (New Mandalorians) - Legends|Ruling Council (New Mandalorians)]]
+- [[Science and Technology Council]]
+- [[Security and Intelligence Council]]
+- [[Security and Intelligence Council (Galactic Alliance)]]
+- [[Senate Security Council|Security Council]]
+- [[Senate Security Council]]
+- [[Senatorial Council]]
+- [[Separatist Council - Legends|Separatist Council]]
+- [[Sif-Uwana Council]]
+- [[Sith Council]]
+- [[Sith Council (Brotherhood of Darkness)]]
+- [[Soulworks Collective Advisory Council]]
+- [[Stromma council]]
+- [[Sullustan Council]]
+- [[Supreme Council of the Highland Clans]]
+- [[Telosian Council]]
+- [[Terend council]]
+- [[Toydarian ministry council (2)|Toydarian ministry council]]
+- [[Trade Council]]
+- [[Trade Federation Occupation Council]]
+- [[Twi'lek Ruling Council|Twi'lek Clan Council]]
+- [[Typha-Dor High Council]]
+- [[Unidentified council]]
+- [[United Council of Bith Musicians]]
+- [[Unity Council]]
+- [[Vaathkree Council]]
+- [[Virgillian Council]]
+- [[War Council Advisory Panel - Legends|War Council Advisory Panel]]
+- [[Whiplash Council]]
+- [[Wookiee council (2)|Wookiee council]]
+- [[Young advisory council]]
+- [[Zabrak High Council]]
+- [[Zarracina III ruling council]]
+
+## See also
+
+- The planet [[Council (planet) - Legends|Council]]
+- The [[Council system - Legends|Council system]]
+- [[Ruling Council (disambiguation)|Ruling Council]]
+- [[High Council (disambiguation)|High Council]]
+- [[Imperial Council (disambiguation)|Imperial Council]]
+- [[New Republic Council (disambiguation)|New Republic Council]]
+- [[Trade Council]]
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Rat)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E8%A9%95%E8%AD%B0%E4%BC%9A)

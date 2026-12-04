@@ -1,0 +1,149 @@
+---
+title: "Dark side (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Dark_side_(disambiguation)"
+revision: 13959444
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Dark side** or **Dark Side** may refer to:
+
+## [[Canon]]
+
+### Locations
+
+- **[[Cave of Evil]]**, also known as the "**dark-side cave**"
+- **[[Pit of Kerang|Dark side hellscape]]**
+- **[[Well of the Dark Side]]**
+
+### Organizations and titles
+
+- **[[Dark side adept]]**
+
+### Miscellanea
+
+- **[[Dark side artifact]]**
+- **[[Dark side of the Force]]**
+- **[[Dark-side reservoir]]**
+
+## [[Star Wars Legends|Legends]]
+
+### Locations
+
+- **[[Altar of the Dark Side]]**
+- **[[Darkside (sector)]]**
+- **[[Darkside (space station)]]**
+- **[[Cave of Evil - Legends|Dark Side Cave]]**
+- **[[Dark Side pyramids]]**
+- **[[First Church of the Dark Side]]**
+- **[[Nightlands]]**, also known as the **Darkside**
+- **[[The Dark Side of the Planet]]**
+- **[[Well of the Dark Side - Legends|Well of the Dark Side]]**
+
+### Organizations and titles
+
+- **[[Church of the Dark Side]]**
+- **[[Dark side adept - Legends|Dark Side Adept]]**
+  - **[[Senior Dark Side Adept]]**
+- **[[Dark Side Elite]]**
+  - **[[Dark Side Squadron]]**
+    - **[[Dark Side One]]**
+- **[[Dark side marauder]]**
+- **[[Dark Side priests]]**
+- **[[Darksider]]**
+- **[[Hammer of the Dark Side]]**
+- **[[Prophets of the Dark Side]]**
+
+### Vehicles and vessels
+
+- **[[Assault shuttle - Legends|Dark side assault shuttle]]**
+
+### Miscellanea
+
+- **[[Dark side artifact - Legends|Dark side artifact]]**
+- **[[Dark side burst]]**
+- ***[[Dark Side Compendium]]***
+- **[[Dark Side Daiquiri]]**
+- **[[Dark side of the Force - Legends|Dark side of the Force]]**
+- **[[Dark illusion - Legends|Dark side ritual]]**
+- **[[Dark side tendrils]]**
+- **[[Dark Side wraith]]**
+- ***[[Secrets of the Dark Side]]***
+- "**[[See You on the Dark Side]]**"
+
+## Real world
+
+### Canon media
+
+- "**[[A Duel With the Dark Side|A Duel Against the Dark Side]]**"
+- "[[Dark Side (episode)|**Dark Side**]]"
+- "**[[Darth Maul and Other Followers of the Dark Side]]**"
+- "**[[Darth Vader - Power of the Dark Side]]**"
+- "**[[Dave on the Dark Side]]**"
+- "**[[Dominic Monaghan - Decoding the Dark Side|Dominic Monaghan: Decoding the Dark Side]]**"
+- "**[[Driven to the Dark Side]]**"
+- "**[[Kylo Ren and Other Followers of the Dark Side]]**"
+- ***[[Monopoly - Star Wars Dark Side Edition|Monopoly: Star Wars Dark Side Edition]]***
+- ***[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]***
+- **[[Return of the Jedi - Beware the Power of the Dark Side! (audiobook)|*Return of the Jedi: Beware the Power of the Dark Side!* (audiobook)]]**
+- ***[[Star Wars - Dark Side Rising|Star Wars: Dark Side Rising]]***
+- ***[[Star Wars - Galaxy of Stickers - The Dark Side|Star Wars: Galaxy of Stickers: The Dark Side]]***
+- ***[[Star Wars - The Dark Side|Star Wars: The Dark Side]]***
+- ***[[Star Wars - The Dark Side Pocket Expert|Star Wars: The Dark Side Pocket Expert]]***
+- ***[[Star Wars Villainous - Power of the Dark Side|Star Wars Villainous: Power of the Dark Side]]***
+- ***[[Swayed by the Dark Side]]***
+- ***[[The Power of the Dark Side]]***
+
+### Legends media
+
+- "**[[A Tale from the Dark Side]]**"
+- "**[[Back to the Dark Side's Future]]**"
+- ***[[Star Wars - Book of Sith|Book of Sith: Secrets from the Dark Side]]***
+- "**[[Jedi Code - The Dark Side Beckons|Jedi Code: The Dark Side Beckons]]**"
+- "**[[Light Side Dark Side]]**"
+- ***[[Lure of the Dark Side]]***
+- **[[Prophets of the Dark Side (novel)|*Prophets of the Dark Side* (novel)]]**
+- ***[[Star Wars - Beware the Dark Side|Star Wars: Beware the Dark Side]]***
+- ***[[Star Wars - Jedi — The Dark Side|Star Wars: Jedi—The Dark Side]]***
+  - **[[Star Wars - Jedi — The Dark Side (trade paperback)|*Star Wars: Jedi—The Dark Side* (TPB)]]**
+    - **[[Jedi — The Dark Side 1|*Jedi—The Dark Side* 1]]**
+    - **[[Jedi — The Dark Side 2|*Jedi—The Dark Side* 2]]**
+    - **[[Jedi — The Dark Side 3|*Jedi—The Dark Side* 3]]**
+    - **[[Jedi — The Dark Side 4|*Jedi—The Dark Side* 4]]**
+    - **[[Jedi — The Dark Side 5|*Jedi—The Dark Side* 5]]**
+- ***[[Star Wars - Shadows of the Dark Side|Star Wars: Shadows of the Dark Side]]***
+- ***[[The Clone Wars - The Dark Side|The Clone Wars: The Dark Side]]***
+- "**[[The Dark Side (article)|The Dark Side]]**"
+- "**[[The Dark Side Illuminated]]**"
+- ***[[The Dark Side Sourcebook]]***
+- ***[[The Last of the Jedi - Return of the Dark Side|The Last of the Jedi: Return of the Dark Side]]***
+- "**[[Death to the Dark Side! - The Making of Dark Empire – Part III|Death to the Dark Side!: The Making of Dark Empire – Part III]]**"
+
+#### Unlicensed
+
+- "**[[Dangers from the Dark Side - Villains for the Star Wars - New Republic Campaign, Part Two|Dangers from the Dark Side: Villains for the Star Wars: New Republic Campaign, Part Two]]**"
+- "**[[Dark Sides]]**"
+- "**[[Prophets of the Dark Side - Villains for the Star Wars - New Republic Campaign, Part One|Prophets of the Dark Side: Villains for the Star Wars: New Republic Campaign, Part One]]**"
+- "**[[What's so Bad About the Dark Side_ The Ethical Dilemma of Force-Users|What's so Bad About the Dark Side? The Ethical Dilemma of Force-Users]]**"
+
+#### Non-canon
+
+- ***[[Defeat the Dark Side]]***
+- ***[[LEGO Star Wars - The Dark Side|LEGO Star Wars: The Dark Side]]***
+- "**[[The Dark Side Rises]]**"
+
+### Music
+
+- **[[Dark side motif]]**
+
+## See also
+
+- [[Darkside (disambiguation)]]
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---

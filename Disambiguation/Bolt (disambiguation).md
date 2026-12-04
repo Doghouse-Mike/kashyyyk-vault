@@ -1,0 +1,72 @@
+---
+title: "Bolt (disambiguation)"
+aliases:
+  - "Bolt"
+source: "https://starwars.fandom.com/wiki/Bolt_(disambiguation)"
+revision: 15357063
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Bolt** can refer to:
+
+## Canon
+
+- [[B0-LT]]
+- [[Bolthead]]
+- [[Blaster bolts]]
+- [[Brinna's Blasters and Bolts]]
+- [[Class 5 restraining bolt]]
+- [[Command signal bolt]]
+- [[Crimson Bolt]]
+- [[Dud Bolt]]
+- [[Dud Bolt's Podracer]]
+- [[Ion restraining bolt]]
+- [[Plasma bolt]]
+- [[Restraining bolt]]
+- [[Restraining bolt-override signal]]
+- [[Shock bolt]]
+- [[Stability bolt]]
+- [[The Restraining Bolt]]
+- [[Team Crimson Bolt]]
+
+## Legends
+
+- [[Animal Restraining Bolt]]
+- [[Bolt (bartender)]]
+- [[Bolt (clone trooper)]]
+- [[Bolt (transport)]]
+- [[Boltthrower]]
+- [[Bolt-thrower]]
+- [[BO-LT5]]
+- [[C-M Dead Bolt Pistol]]
+- [[Dud Bolt - Legends|Dud Bolt]]
+- [['DN bolt caster' plasma disruptor|"DN bolt caster" plasma disruptor]]
+- [[DTB-27 bolt pistol]]
+- [[Fusion bolt]]
+- [[Fusion-bolt cannon]]
+- [[Jillion Bolts Company]]
+- [['Knack' Restraining bolt|"Knack" Restraining bolt]]
+- [[Restraining bolt - Legends|Restraining bolt]]
+- [[WESTAR-18 bolt pistol]]
+
+## Out of Universe
+
+- [[Anthony Daniels - Nuts and Bolts|Anthony Daniels: Nuts and Bolts]]
+- [[Jean Bolte]]
+
+## Other uses
+
+- [[Bolt Squadron (disambiguation)]]
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Bolzen)

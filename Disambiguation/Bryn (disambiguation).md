@@ -1,0 +1,37 @@
+---
+title: "Bryn (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Bryn_(disambiguation)"
+revision: 15362075
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Bryn** or **Brynn** can refer to:
+
+## [[Canon]]
+
+- **[[Bryn]]**, a [[Alliance to Restore the Republic|Rebel]] operative
+- **[[Bryn (Nihil)|Bryn]]**, a member of the [[Nihil]]
+
+## [[Star Wars Legends|Legends]]
+
+- **[[Bryn (Human)|Bryn]]**, a [[Human - Legends|Human]] [[Captain - Legends|captain]] in [[Imperial Special Forces (Sith Empire)|Imperial Special Forces]]
+- **[[Bryn (Vorzydiak)|Bryn]]**, the [[Marriage - Legends|wife]] of [[Vorzydiak]] [[Chairman - Legends|Chairman]] [[Port]]
+- **[[Bryn Apice]]**, a Human who attempted to rob a [[Bank - Legends|bank]]
+- **[[Bryn Samsin]]**, a [[Twi'lek - Legends|Twi'lek]] native to [[Makeb]]
+- **[[Bryn Shal]]**, the head [[Scientist - Legends|scientist]] of [[Project Wayfarer]]
+- **[[Bryn Shale]]**, a thief who claimed she would steal the *[[Dawn of Light]]*
+- **[[Brynn]]**, an [[Overseer - Legends|overseer]] in the [[Imperial Navy - Legends|Imperial Navy]]
+- **[[Brynn Ryeule]]**, a merchant
+
+## [[In-universe|Out-of-universe]]
+
+- **[[Brynn Metheney]]**, the artist behind the cover of *[[Strongholds of Resistance]]*
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---

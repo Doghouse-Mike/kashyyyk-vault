@@ -1,0 +1,34 @@
+---
+title: "Abyss (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Abyss_(disambiguation)"
+revision: 14190826
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Abyss** has been used to describe various dark, unfathomable regions throughout [[The galaxy - Legends|the galaxy]]. You may be looking for:
+
+## In-universe
+
+- **[[Abyss - Legends|Abyss]]**; the binary star over [[Byss (Abyssin) - Legends|Byss]].
+- **[[Ancient Abyss]]**; a sacred [[Sarlacc - Legends|sarlacc]] pit on [[Felucia - Legends|Felucia]].
+- **[[The Abyss (Coruscant)|The Abyss]]**; a [[Galactic City - Legends|Galactic City]] district on [[Coruscant - Legends|Coruscant]].
+- **[[The Abyss (Vasha)|The Abyss]]**; a cavern on [[Vasha - Legends|Vasha]].
+- **[[Abyss (Ord Ibanna)|The Abyss]]**; a treacherous [[Podracer - Legends|podracer]] course on [[Ord Ibanna]].
+- **[[Naboo Abyss - Legends|Abyss]]**; a body of [[Water - Legends|water]] on [[Naboo - Legends|Naboo]].
+
+## Out-of-universe
+
+- ***[[Fate of the Jedi - Abyss|Fate of the Jedi: Abyss]]***; the third [[Star Wars - Fate of the Jedi|*Fate of the Jedi*]] novel.
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Abyss)

@@ -1,0 +1,106 @@
+---
+title: "Fire (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Fire_(disambiguation)"
+revision: 15650100
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Fire** may refer to the following items:
+
+[[Fire]] was a form of superheated matter in a plasma state. It resulted from combustion or heat, and could be started by [[Magma - Legends|magma]]. They could be put out by [[Fire extinguisher - Legends|fire extinguishers]].
+
+## [[Canon]]
+
+- **[[Fire]]**, a substance.
+- [[Fire (city)|**Fire**]], a [[Space station|space station]] [[City|city]] in the [[Aakaash system]].
+- **[[Fire blade]]**
+- **[[Fire gnat]]**
+- [[Lava meerkat]], also known as a **fire rat**.
+- **[[MS-1 fire-linked heavy laser cannon]]**
+
+## [[Star Wars Legends|Legends]]
+
+### Individuals
+
+- **[[Eater Of Fire Creepers]]**
+- **[[Fire (individual)|Fire]]**
+- **[[Firefolk]]**
+
+### Creatures
+
+- **[[Darellian fire crab]]**
+- **[[Fire creeper]]**
+- **[[Fire gnat - Legends|Fire gnat]]**
+- **[[Fire-kraken]]**
+- **[[Fire wasp - Legends|Fire wasp]]**
+- **[[Firecat]]**
+- **[[Butterfly - Legends|Rylothean fire butterfly]]**
+
+### Locations
+
+- **[[AA-7 Fire Control Room]], on [[Outbound Flight]]**
+- **[[Dorumaa Fire Department]]**
+- **[[Firefist]]**, or *Companion Besh*
+- **[[Fire Rings of Fornax]]**
+- **[[River of Fire]], on [[Kintan - Legends|Kintan]]**
+
+### Substances
+
+- **[[Fire - Legends|Fire]]**
+- **[[Firejelly]]**
+- **[[Fire stew]]**
+- **[[Heart of Fire]]**
+
+### Tools and weapons
+
+- **[[Auto-tracking fire controller]]**
+- **[[Fire blade - Legends|Fire blade]]**
+- **[[Fire extinguisher canister]]**
+- **[[Fire whip]]**
+- **[[Fotia's Fire]]**
+- **[[M102 Fire Arc]]**
+- **[[MS-1 fire-linked heavy laser cannon - Legends|MS-1 fire-linked heavy laser cannon]]**
+
+### Droid models
+
+- **[[Fire suppression droid Mark I]]**
+- **[[IG-227 Hailfire-class droid tank - Legends|IG-227 *Hailfire-class* droid tank]]**
+
+### Vehicles
+
+- ***[[Auriga Fire]]***
+- ***[[Corusca Fire]]***
+- ***[[Fire (speeder bike)|Fire]]***
+- ***[[Fireclaw]]***
+- ***[[Jade's Fire]]***
+- *[[Selonian Fire]]*
+
+### Miscellaneous
+
+- **[[Dantooinian firing squad]]**
+- **[[Fire Ring of Fornax]]**
+- **[[Jedi's Fire]]**
+- **"[[Light the Sky on Fire]]"**
+
+## Real world
+
+- **"[[Christopher Lee - Rings of Fire|Christopher Lee: Rings of Fire]]"**
+- ***[[Adventures in Hyperspace - Fire Ring Race|Adventures in Hyperspace: Fire Ring Race]]***
+- **[[Fireclaw Horde]]**
+- **[[Heart of Fire (comic story)|*Heart of Fire*]]**
+- ***[[Live Fire]]***
+- **[[LiveFire]]**
+- ***[[World of Fire!]]***
+
+## See also
+
+- [[Quasar Fire (disambiguation)]]
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---

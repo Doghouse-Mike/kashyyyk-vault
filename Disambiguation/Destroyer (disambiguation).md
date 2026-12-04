@@ -1,0 +1,49 @@
+---
+title: "Destroyer (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Destroyer_(disambiguation)"
+revision: 14525581
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Destroyer** can refer to
+
+## [[Canon]]
+
+- **[[Destroyer]]**, a designation of [[Warship|warship]] used in [[Fleet|fleets]].
+- **[[Droideka]]**, also known as a **destroyer droid**.
+
+## [[Star Wars Legends|Legends]]
+
+### Vehicles
+
+- **[[Destroyer - Legends|Destroyer]]**, a designation of [[Warship - Legends|warship]] used in spacefleets
+  - **[[Destroyer (Galactic Empire)|Imperial destroyer]]**, an aquatic [[Repulsorcraft - Legends|repulsorcraft]] of the above type utilized by the Galactic Empire
+- **[[Blackhawk Destroyer]]**, a small three-person spacecraft
+- **[[Hunter destroyer]]**, a fast pursuit craft used by the Galactic Empire (cut content)
+
+### Droids
+
+- **[[Droideka - Legends|Droideka]]**, also known as a **destroyer droid**
+- **[[Destroyer (droid)|Destroyer]]**, the [[Battle droid - Legends|war droid]] owned by [[Governor - Legends|Governor]] [[Kugg]]
+
+### Weapons
+
+- **[[Corellian Destroyer]]**
+
+### People
+
+- **[[Mandalore the Destroyer]]**, a rare instance of a [[Gender - Legends|female]] [[Mandalore (title) - Legends|Mandalore]]
+- **[[Hershoon the Destroyer]]**, a legendary being in [[Mizx]] mythology
+
+### Comics
+
+- ***[[Star Wars - Knights of the Old Republic - Destroyer|Destroyer]]***, the fifth story arc of the [[Star Wars - Knights of the Old Republic (comic series)|*Knights of the Old Republic*]] comic series
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---

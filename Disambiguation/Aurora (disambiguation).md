@@ -1,0 +1,65 @@
+---
+title: "Aurora (disambiguation)"
+source: "https://starwars.fandom.com/wiki/Aurora_(disambiguation)"
+revision: 15379007
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Aurora** may refer to:
+
+## Canon
+
+- **[[Aurora]]**, a natural phenomenon
+
+### Individuals
+
+- **[[Aurora (prisoner)|Aurora]], a [[Prisoner|prisoner]]**
+
+### Starships
+
+- The **[[Aurora (fuel tanker)|*Aurora*]]**, a [[Confederacy of Independent Systems|Separatist]] [[Fuel|fuel]] [[Tanker|tanker]]
+- The **[[Aurora (MC80 Star Cruiser)|*Aurora*]]**, an [[MC80 Star Cruiser]]
+- The ***[[Aurora Flare]]***, an [[MC80A Home One Type Heavy Star Cruiser|MC80A *Home One* Type Heavy Star Cruiser]]
+- The ***[[Aurora III]]*** and ***[[Aurora IX]]***, [[Galactic Republic]] [[Longbeam-class corvette]]'s
+
+### Other
+
+- **[[Aurora snowflake pin]]**, a pin that represented the vibrant aurora on [[Kijimi]]
+- **[[Pax Aurora]]**, a project of the [[Galactic Empire]]
+
+## Legends
+
+- **[[Aurora - Legends|Aurora]]**, a natural phenomenon
+
+### Starships
+
+- The **[[Aurora (CR90 corvette)|*Aurora*]]**, a [[CR90 corvette - Legends|CR90 corvette]]
+- The **[[Aurora (fuel tanker) - Legends|*Aurora*]]**, a [[Confederacy of Independent Systems - Legends|Separatist]] [[Tanker - Legends|fuel tanker]]
+- The **[[Aurora (Star Dreadnought)|*Aurora*]]**, an [[Galactic Empire - Legends|Imperial]] [[Star Dreadnought - Legends|Star Dreadnought]]
+- The **[[Aurora (Valor-class)|*Aurora*]]**, a [[Valor-class cruiser|*Valor*-class cruiser]]
+
+### Individuals
+
+- **[[Aurora Adasca]]**, an [[Arkanian - Legends|Arkanian]] [[Jedi - Legends|Jedi]]
+- **[[Odea Aurora]]**, a [[Human - Legends|Human]] [[Merchant - Legends|merchant]]
+
+### Nebulae
+
+- The **[[Ferrous Aurora Nebula - Legends|Ferrous Aurora Nebula]]** in the [[Thesme sector - Legends|Thesme sector]]
+- The **[[Lurid Aurora Nebula]]** in the [[Bright Jewel system - Legends|Bright Jewel system]]
+
+### Other
+
+- The **[[Aurora Cannon]]**, an ancient [[Rakata - Legends|Rakata]] weapon
+- The **[[Aurora Medical Facility]]**, a [[Medcenter - Legends|medical facility]] on [[Obroa-skai - Legends|Obroa-skai]]
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---
+
+\

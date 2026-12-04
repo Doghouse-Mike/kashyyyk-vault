@@ -1,0 +1,42 @@
+---
+title: "Floater (disambiguation)"
+aliases:
+  - "Floater"
+source: "https://starwars.fandom.com/wiki/Floater_(disambiguation)"
+revision: 14212627
+archived: 2026-12-02
+categories:
+  - "[[Category - Disambiguation pages]]"
+tags:
+  - fandom/starwars
+---
+**Floater** can refer to:
+
+## [[Canon]]
+
+- **[[A-1 Deluxe Floater]]**, a capsule-shaped [[Landspeeder|landspeeder]] featuring a pod-like [[Cockpit|cockpit]].
+
+## [[Star Wars Legends|*Star Wars* Legends]]
+
+- [[A-1 Deluxe Floater - Legends|**A-1 Deluxe Floater**]], a landspeeder model produced by [[Mobquet Swoops and Speeders - Legends|Mobquet Swoops and Speeders]].
+- [[Floater (Bouncer)|**Floater**]], a [[Bouncer]] of [[Ruusan - Legends|Ruusan]].
+- **[[Floater-935]]**, an offshoot of the [[Ubrikkian]] [[Desert Sail-20 Skiff]], a type of [[Repulsorlift - Legends|repulsorlift]].
+- [[Floater (creature)|**Floaters**]], an umbrella term for numerous airborne species of animals usually living in the atmospheres of gas giants
+  - **[[Floater shark]]**, one of two [[Diet - Legends|predatory]] subspecies of floaters found in the [[Atmosphere - Legends|atmosphere]] of [[Yavin Prime - Legends|Yavin Prime]].
+  - **[[Floater squid]]**, the other predatory floater that lived in the atmosphere of Yavin Prime.
+- [[Floater (ship)|**Floater**]], an armed air vehicle used on [[Melida - Daan - Legends|Melida/Daan]].
+- **[[Floater flea]]**, a small [[Species - Legends|species]] of [[Insect - Legends|insect]], native to [[Coruscant - Legends|Coruscant]].
+- **[[Floater globe]]**, a form of art, using miniature repulsorlifts
+- **[[Floater pad]]**, a vehicle part found on the underside of [[Airspeeder - Legends|airpseeders]].
+- [[Floater pad (furniture)|**Floater pad**]], a model of chair that had an integrated [[Antigrav unit|antigrav unit]].
+- **[[Floater plat]]**, a repulsorlift platform used by security officials.
+- **[[Floater Vehicles Department]]**, a government agency.
+- **[[Hutt floater]]**, a repulsorlift conveyance designed to move [[Hutt - Legends|Hutts]] around.
+- [[Landspeeder - Legends|**Landspeeder**]], informally known as a floater.
+- **[[V5 medium cargo floater]]**, a type of [[Hoversled - Legends|hoversled]] manufactured by [[Tagge Company - Legends|Tagge Company]].
+
+---
+
+*This is a disambiguation page—a navigational aid that lists other pages that might otherwise share the same title. If an article link referred you here, you might want to go back and fix it to point directly to the intended page.*
+
+---
