@@ -1,0 +1,55 @@
+---
+title: "Unidentified bald diminutive species"
+source: "https://starwars.fandom.com/wiki/Unidentified_bald_diminutive_species"
+revision: 15199479
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Sentient species]]"
+designation: "Sentient"
+skin_color:
+  - "Pale"
+continuity: "Canon"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Unidentified bald diminutive species
+> ![Unidentified-Bald-Diminutive-Species|250](https://static.wikia.nocookie.net/starwars/images/a/a0/Unidentified-Bald-Diminutive-Species.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Designation | [[Sentience\|Sentient]][^Make-It-Stop-1] |
+> | **Physical characteristics** | |
+> | Skin color | [[Color\|Pale]][^Make-It-Stop-1] |
+> | Distinctions | Short stature[^Make-It-Stop-1] |
+
+This **species** was a [[Sentience|sentient]] [[Species|species]] that existed in [[The galaxy|the galaxy]].[^Make-It-Stop-1]
+
+## Biology and appearance
+
+This diminutive bipedal [[Sentience|sentient]] [[Species|species]] was distinguished by their [[Color|pale]] skin and elongated faces.[^Make-It-Stop-1]
+
+## Species in the galaxy
+
+In [[1 BBY]], a member of this species could be found within the [[Lina Soh Hospital]] on the [[Planet|planet]] [[Coruscant]] when [[Kleya Marki]] arrived in search of [[Luthen Rael]].[^Make-It-Stop-1]
+
+## Behind the scenes
+
+The species made their debut in the [[Make It Stop|tenth episode]] of the [[Andor Season 2|second season]] of the television series [[Star Wars - Andor|*Andor*]],[^Make-It-Stop-1] directed by [[Alonso Ruizpalacios]] and aired on [[May 13]], [[2025]].[^Trailer-News-2]
+
+## Appearances
+
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]" (First appearance)
+
+## Notes and references
+
+[^Make-It-Stop-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]"
+[^Trailer-News-2]: [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%9B%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AA%E1%83%A0%E1%83%9D_%E1%83%A0%E1%83%90%E1%83%A1%E1%83%90)

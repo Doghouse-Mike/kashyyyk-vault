@@ -1,0 +1,32 @@
+---
+title: "Smuggler Cache 88"
+source: "https://starwars.fandom.com/wiki/Smuggler_Cache_88"
+revision: 15489088
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Miyuki smuggler caches]]"
+  - "[[Category - Toshara locations]]"
+continuity: "Canon"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+**Smuggler Cache 88** was a cache of materials and valuables for the [[Miyuki Trade League]]. The cache located in a small depression near the [[Water|waterfalls]] west of the [[City|town]] [[Jaunta's Hope]] on the [[Outer Rim Territories]] [[Moon|moon]] [[Toshara]].[^Outlaws-1]
+
+In [[3 ABY]],[^Date-2] the [[Thief|thief]] [[Kay Vess]] discovered and looted the cache with the help of [[Jet Kordo]]'s [[Holotracker|holotracker]].[^Outlaws-1]
+
+Assumption ends here.
+
+## Behind the scenes
+
+Smuggler Cache 88 appeared in the [[2024]] [[Massive Entertainment]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*.[^Outlaws-1]
+
+## Appearances
+
+- *[[Star Wars Outlaws]]* (First mentioned)
+
+## Notes and references
+
+[^Outlaws-1]: *[[Star Wars Outlaws]]*
+[^Date-2]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].

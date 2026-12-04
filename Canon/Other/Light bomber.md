@@ -1,0 +1,38 @@
+---
+title: "Light bomber"
+source: "https://starwars.fandom.com/wiki/Light_bomber"
+revision: 15713087
+archived: 2026-12-02
+categories:
+  - "[[Category - Bomber classes]]"
+  - "[[Category - Canon articles]]"
+continuity: "Canon"
+tags:
+  - fandom/starwars
+---
+![Y-wing light bombers|180](https://static.wikia.nocookie.net/starwars/images/5/5c/Reklam_Y-wings.jpg/revision/latest/scale-to-width-down/800)
+
+Y-wing light bombers
+
+A **light bomber** was a relatively small type of [[Bomber|bomber]] [[Starship|starship]]. The [[Galactic Empire|Imperial]] [[TIE - sa tactical bomber|TIE/sa]][^Model-1] and a [[Galactic Republic|Republic]] model of the [[BTL Y-wing starfighter|Y-wing]] that had a second crewmember but no bubble [[Turret|turret]] fell into that category.[^SIS-2]
+
+## Appearances
+
+| - *[[Star Wars - Force Arena\|Star Wars: Force Arena]]* - *[[Star Wars - Starfighter Missions\|Star Wars: Starfighter Missions]]* - *[[Star Wars Battlefront II]]* - *[[Adventures in Wild Space - The Rescue\|Adventures in Wild Space: The Rescue]]* (and [[Adventures in Wild Space - Books 4–6\|audiobook]]) - [[Han Solo - Imperial Cadet 4\|*Han Solo - Imperial Cadet* 4]] - [[Han Solo - Imperial Cadet 5\|*Han Solo - Imperial Cadet* 5]] - [[A New Dawn (novel)\|*A New Dawn*]] (and [[A New Dawn (audiobook)\|audiobook]]) - *[[Star Wars Rebels - Recon Missions\|Star Wars Rebels: Recon Missions]]* - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Empire Day (episode)\|Empire Day]]" (Appears in hologram) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Homecoming]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Steps Into Shadow]]" (First identified as light bomber) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[The Antilles Extraction]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Hera's Heroes]]" (Wreckage only) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Iron Squadron (episode)\|Iron Squadron]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Zero Hour]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Kindred]]" - *[[Rogue One - A Star Wars Story\|Rogue One: A Star Wars Story]]* - *[[The Adventures of Luke Skywalker, Jedi Knight]]* - [[Chewbacca (2015) 5\|*Chewbacca* (2015) 5]] - [[Han Solo 4\|*Han Solo* 4]] - [[Han Solo 5\|*Han Solo* 5]] - *[[Star Wars - Commander\|Star Wars: Commander]]* - [[Star Wars (2015) 8\|*Star Wars* (2015) 8]] - [[Star Wars (2015) 9\|*Star Wars* (2015) 9]] - [[Darth Vader (2015) 12\|*Darth Vader* (2015) 12]] - [[Darth Vader (2015) 20\|*Darth Vader* (2015) 20]] - [[Darth Vader (2015) 22\|*Darth Vader* (2015) 22]] - [[Darth Vader (2015) 25\|*Darth Vader* (2015) 25]] - [[Star Wars (2015) 43\|*Star Wars* (2015) 43]] - [[Star Wars (2015) 49\|*Star Wars* (2015) 49]] - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] (First appearance) - [[Star Wars - The Empire Strikes Back (paperback novel)\|*Star Wars: The Empire Strikes Back* junior novelization]] - [[Star Wars (2020) 8\|*Star Wars* (2020) 8]] - [[Crimson Reign 2\|*Crimson Reign* 2]] - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - [[TIE Fighter 5\|*TIE Fighter* 5]] - [[Battle of Jakku — Insurgency Rising 2\|*Battle of Jakku — Insurgency Rising* 2]] - [[Shattered Empire 2\|*Shattered Empire* 2]] - *[[Star Wars - Uprising\|Star Wars: Uprising]]* - *[[Star Wars - Squadrons\|Star Wars: Squadrons]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Blade Squadron - Kuat\|Blade Squadron: Kuat]]" — [[Star Wars Insider 168\|*Star Wars Insider* 168]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 1\|Star Wars Insider: The Fiction Collection Volume 1]]*) - *[[Aftermath - Empire's End\|Aftermath: Empire's End]]* (and [[Aftermath - Empire's End (audiobook)\|audiobook]]) - *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" (In flashback(s)) - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 19 - The Convert\|Chapter 19: The Convert]]" - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 23 - The Spies\|Chapter 23: The Spies]]" - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 24 - The Return\|Chapter 24: The Return]]" - [[Age of Resistance - Kylo Ren 1\|*Age of Resistance - Kylo Ren* 1]] (In flashback(s)) - [[Poe Dameron 9\|*Poe Dameron* 9]] (In flashback(s)) - [[Poe Dameron 10\|*Poe Dameron* 10]] - *[[Star Wars - The Last Jedi - Expanded Edition\|Star Wars: The Last Jedi: Expanded Edition]]* (and [[Star Wars - The Last Jedi - Expanded Edition (audiobook)\|audiobook]]) (Appears in hologram) |
+| --- |
+
+## Sources
+
+- *[[IncrediBuilds - Star Wars - TIE Fighter|IncrediBuilds: Star Wars: TIE Fighter]]*
+- "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+- [The Best of *The Book of Boba Fett*: 5 Highlights from "Chapter 5: Return of the Mandalorian"](https://www.starwars.com/news/the-book-of-boba-fett-chapter-5-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220202151208/https://www.starwars.com/news/the-book-of-boba-fett-chapter-5-highlights))
+
+## Notes and references
+
+[^Model-1]: *[[IncrediBuilds - Star Wars - TIE Fighter|IncrediBuilds: Star Wars: TIE Fighter]]*
+[^SIS-2]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Steps Into Shadow]]"
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Bombardero_ligero)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%A1%E1%83%A3%E1%83%91%E1%83%A3%E1%83%A5%E1%83%98_%E1%83%91%E1%83%9D%E1%83%9B%E1%83%91%E1%83%93%E1%83%90%E1%83%9B%E1%83%A8%E1%83%94%E1%83%9C%E1%83%98)

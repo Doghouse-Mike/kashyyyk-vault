@@ -1,0 +1,73 @@
+---
+title: "Chronometer"
+aliases:
+  - "Chronometer/Canon"
+  - "Clock"
+source: "https://starwars.fandom.com/wiki/Chronometer"
+revision: 15705496
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Household appliances]]"
+counterpart: "[[Chronometer - Legends]]"
+purpose:
+  - "Keeping time"
+continuity: "Canon"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Chronometer - Legends|Legends]]
+
+> [!infobox|device] Chronometer
+> ![Chronometers-WF|250](https://static.wikia.nocookie.net/starwars/images/c/cf/Chronometers-WF.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Usage and history** | |
+> | Purpose | Keeping [[Time\|time]][^Weapons-Factory-1] |
+
+> "*We'll monitor your progress on these chronometers. Synchronize on my mark. 3…2…1…mark.*"
+>
+> ―[[Luminara Unduli]]
+>
+
+A **chronometer**, **chrono**,[^Propaganda-2] or **clock**,[^ANH-Illustrated-3] was an electronic device for the keeping of [[Time|time]].
+
+When trying to erase all of evidence of her use of a [[Snooper|snooper]] program, [[Merei Spanjaf]] was foiled by a [[Computer|computer]] terminal that had a bad chronometer. Spanjaf also kept a personal chronometer of her own on her person. She once slept so soundly that when she checked it after waking up, she found it was two hours after dawn.[^secret-4]
+
+The lack of a clock on the wall of [[Leia Skywalker Organa Solo|Leia Organa's]] cell on the [[DS-1 Orbital Battle Station|Death Star]], along with the austere surroundings and lack of company, left her unmoored in time.[^ANH-Illustrated-3]
+
+Mechanical clocks with 12 [[Standard hour|hours]] were used in [[The galaxy|the galaxy]] in ancient times.[^Bomber-Command-5]
+
+## Appearances
+
+| - *[[The High Republic - Convergence\|The High Republic: Convergence]]* (and [[The High Republic - Convergence (audiobook)\|audiobook]]) - *[[The High Republic - Cataclysm\|The High Republic: Cataclysm]]* (and [[The High Republic - Cataclysm (audiobook)\|audiobook]]) (Mentioned only) - "[[What a Jedi Makes]]" — *[[Stories of Jedi and Sith]]* (and [[Stories of Jedi and Sith (audiobook)\|audiobook]]) - *[[The High Republic - Into the Dark\|The High Republic: Into the Dark]]* (and [[The High Republic - Into the Dark (audiobook)\|audiobook]]) - *[[The High Republic - The Rising Storm\|The High Republic: The Rising Storm]]* (and [[The High Republic - The Rising Storm (audiobook)\|audiobook]]) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Starlight - Past Mistakes\|Starlight: Past Mistakes]]" — [[Star Wars Insider 205\|*Star Wars Insider* 205]]–[[Star Wars Insider 206\|206]] - *[[The High Republic - The Eye of Darkness\|The High Republic: The Eye of Darkness]]* (and [[The High Republic - The Eye of Darkness (audiobook)\|audiobook]]) (Mentioned only) - *[[The High Republic - Temptation of the Force\|The High Republic: Temptation of the Force]]* (and [[The High Republic - Temptation of the Force (audiobook)\|audiobook]]) - *[[The High Republic - Tears of the Nameless\|The High Republic: Tears of the Nameless]]* (and [[The High Republic - Tears of the Nameless (audiobook)\|audiobook]]) (Mentioned only) - *[[The High Republic - Tempest Breaker\|The High Republic: Tempest Breaker]]* (Mentioned only) (In flashback(s)) - [[The High Republic - Tempest Breaker (script)\|*The High Republic: Tempest Breaker* script]] (Mentioned only) (In flashback(s)) - *[[The High Republic - Trials of the Jedi\|The High Republic: Trials of the Jedi]]* (and [[The High Republic - Trials of the Jedi (audiobook)\|audiobook]]) (First identified as timepiece) - *[[The Vow of Silver Dawn]]* - *[[The Acolyte - The Crystal Crown\|The Acolyte: The Crystal Crown]]* (and [[The Acolyte - The Crystal Crown (audiobook)\|audiobook]]) (Mentioned only) - *[[Master & Apprentice]]* (and [[Master & Apprentice (audiobook)\|audiobook]]) - ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Tales of the Underworld\|Star Wars: Tales of the Underworld]]* — "[[One Good Deed]]" - *[[Queen's Peril]]* (and [[Queen's Peril (audiobook)\|audiobook]]) - *[[Mace Windu - The Glass Abyss\|Mace Windu: The Glass Abyss]]* (and [[Mace Windu - The Glass Abyss (audiobook)\|audiobook]]) - [[Tales From the Nightlands 1\|*Tales From the Nightlands* 1]] (Mentioned only) - *[[Queen's Shadow]]* (and [[Queen's Shadow (audiobook)\|audiobook]]) - *[[Queen's Hope]]* (and [[Queen's Hope (audiobook)\|audiobook]]) - [[Brotherhood (novel)\|*Brotherhood*]] (and [[Brotherhood (audiobook)\|audiobook]]) - [[Star Wars Adventures - The Clone Wars – Battle Tales 3\|*Star Wars Adventures: The Clone Wars – Battle Tales* 3]] (Mentioned only) (In flashback(s)) - [[Star Wars Adventures - The Clone Wars – Battle Tales 5\|*Star Wars Adventures: The Clone Wars – Battle Tales* 5]] (Mentioned only) (In flashback(s)) - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]" (First appearance) - [[Hyperspace Stories - The Bad Batch—Ghost Agents 1\|*Hyperspace Stories: The Bad Batch—Ghost Agents* 1]] (Mentioned only) - [[Hyperspace Stories 9\|*Hyperspace Stories* 9]] (Mentioned only) - *[[Star Wars Outlaws - Low Red Moon\|Star Wars Outlaws: Low Red Moon]]* (and [[Star Wars Outlaws - Low Red Moon (audiobook)\|audiobook]]) - *[[Master of Evil]]* (and [[Master of Evil (audiobook)\|audiobook]]) - *[[Sanctuary - A Bad Batch Novel\|Sanctuary: A Bad Batch Novel]]* (and [[Sanctuary - A Bad Batch Novel (audiobook)\|audiobook]]) (Mentioned only) - *[[Adventures in Wild Space - The Escape\|Adventures in Wild Space: The Escape]]* (and [[Adventures in Wild Space - Books 1–3\|audiobook]]) - [[Thrawn (novel)\|*Thrawn*]] (and [[Thrawn (audiobook)\|audiobook]]) - "[[Mercy Mission (short story)\|Mercy Mission]]" — *[[The Rise of the Empire]]* (Mentioned only) - *[[Solo - A Star Wars Story - Expanded Edition\|Solo: A Star Wars Story: Expanded Edition]]* (and [[Solo - A Star Wars Story - Expanded Edition (audiobook)\|audiobook]]) (Mentioned only) - [[Solo - A Star Wars Story Adaptation 2\|*Solo: A Star Wars Story Adaptation* 2]] (Mentioned only) - [[Han Solo & Chewbacca 7\|*Han Solo & Chewbacca* 7]] - [[Han Solo & Chewbacca 8\|*Han Solo & Chewbacca* 8]] (Mentioned only) - *[[Lost Stars]]* (and [[Lost Stars (audiobook)\|audiobook]]) - *[[Reign of the Empire - Edge of the Abyss\|Reign of the Empire: Edge of the Abyss]]* (and [[Reign of the Empire - Edge of the Abyss (audiobook)\|audiobook]]) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Aldhani (episode)\|Aldhani]]" (Mentioned only) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Eye]]" - *[[Ezra's Gamble]]* - *[[Forces of Destiny—Hera]]* (Mentioned only) - *[[Servants of the Empire - Imperial Justice\|Servants of the Empire: Imperial Justice]]* (Mentioned only) - *[[Servants of the Empire - The Secret Academy\|Servants of the Empire: The Secret Academy]]* - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)     "[[Ocean Rescue]]" — [[Star Wars Rebels Magazine 12\|*Star Wars Rebels Magazine* 12]] (Mentioned only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Rebel Bluff]]" — [[Star Wars Insider 158\|*Star Wars Insider* 158]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2\|Star Wars Insider: The Fiction Collection Volume 2]]*) - *[[Thrawn - Alliances\|Thrawn: Alliances]]* (and [[Thrawn - Alliances (audiobook)\|audiobook]]) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[In the Name of the Rebellion]]" (Mentioned only) - *[[Thrawn - Treason\|Thrawn: Treason]]* (and [[Thrawn - Treason (audiobook)\|audiobook]]) - *[[Star Wars - Rogue One - A Junior Novel\|Star Wars: Rogue One: A Junior Novel]]* (and [[Star Wars - Rogue One - A Junior Novel (audiobook)\|audiobook]]) (Mentioned only) - *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy\|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]* (and [[A New Hope - The Princess, the Scoundrel, and the Farm Boy (audiobook)\|audiobook]]) (Mentioned only) - "[[Sparks (short story)\|Sparks]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) - *[[Battlefront II - Inferno Squad\|Battlefront II: Inferno Squad]]* (and [[Battlefront II - Inferno Squad (audiobook)\|audiobook]]) - [[Princess Leia 2\|*Princess Leia* 2]] (Mentioned only) - *[[Doctor Aphra - An Audiobook Original\|Doctor Aphra: An Audiobook Original]]* (Mentioned only) - [[Darth Vader (2015) 4\|*Darth Vader* (2015) 4]] (Mentioned only) - [[Star Wars (2015) 64\|*Star Wars* (2015) 64]] (Mentioned only; in the opening crawl) - [[Star Wars - The Empire Strikes Back (paperback novel)\|*Star Wars: The Empire Strikes Back* junior novelization]] (Mentioned only) - "[[Rogue Two (short story)\|Rogue Two]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) (Mentioned only) - "[[Rendezvous Point (short story)\|Rendezvous Point]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - "[[Tooth and Claw]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - "[[Standard Imperial Procedure]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - *[[Star Wars Outlaws]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Galactic Tales - Valnir and Laizhu\|Galactic Tales: Valnir and Laizhu]]" — [[Star Wars Insider 222\|*Star Wars Insider* 222]] (Mentioned only) - [[Star Wars - Return of the Jedi (paperback novel)\|*Star Wars: Return of the Jedi* junior novelization]] - *[[The Princess and the Scoundrel]]* (and [[The Princess and the Scoundrel (audiobook)\|audiobook]]) - [[Alphabet Squadron (novel)\|*Alphabet Squadron*]] (and [[Alphabet Squadron (audiobook)\|audiobook]]) - *[[Shadow Fall - An Alphabet Squadron Novel\|Shadow Fall: An Alphabet Squadron Novel]]* (and [[Shadow Fall - An Alphabet Squadron Novel (audiobook)\|audiobook]]) - *[[Aftermath - Life Debt\|Aftermath: Life Debt]]* (and [[Aftermath - Life Debt (audiobook)\|audiobook]]) (Mentioned only) - *[[Aftermath - Empire's End\|Aftermath: Empire's End]]* (and [[Aftermath - Empire's End (audiobook)\|audiobook]]) (Mentioned only) - [[Doctor Aphra – Chaos Agent 1\|*Doctor Aphra – Chaos Agent* 1]] - [[The Mandalorian 6\|*The Mandalorian* 6]] (Mentioned only) - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 15 - The Believer\|Chapter 15: The Believer]]" (Mentioned only) - *[[Shadow of the Sith]]* (and [[Shadow of the Sith (audiobook)\|audiobook]]) (Mentioned only) - *[[The Legends of Luke Skywalker]]* (and [[The Legends of Luke Skywalker (audiobook)\|audiobook]]) (Mentioned only) - *[[Before the Awakening]]* (and [[Before the Awakening (audiobook)\|audiobook]]) - *[[Eyes Like Stars]]* (and [[Eyes Like Stars (audiobook)\|audiobook]]) - [[Phasma (novel)\|*Phasma*]] (and [[Phasma (audiobook)\|audiobook]]) (Mentioned only) - *[[The Last Jedi - Cobalt Squadron\|The Last Jedi: Cobalt Squadron]]* (and [[The Last Jedi - Cobalt Squadron (audiobook)\|audiobook]]) - *[[Galaxy's Edge - Black Spire\|Galaxy's Edge: Black Spire]]* (and [[Galaxy's Edge - Black Spire (audiobook)\|audiobook]]) (Mentioned only) - "[[Hear Nothing, See Nothing, Say Nothing]]" — *[[Canto Bight (novella collection)\|Canto Bight]]* (and [[Canto Bight (audiobook)\|audiobook]]) - [[The Last Jedi Adaptation 2\|*The Last Jedi Adaptation* 2]] (Mentioned only) - *[[Resistance Reborn]]* (and [[Resistance Reborn (audiobook)\|audiobook]]) - [[Legacy (novel)\|*Legacy*]] (and [[Legacy (audiobook)\|audiobook]]) |
+| --- |
+
+## Sources
+
+- ["Weapons Factory" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/weapons-factory-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191005093411/https://www.starwars.com/series/clone-wars/weapons-factory-episode-guide))
+- *[[Forces of Destiny - Tales of Hope & Courage|Forces of Destiny: Tales of Hope & Courage]]*
+- *[[The Last Jedi - Bomber Command|The Last Jedi: Bomber Command]]* (As clock)
+- *[[Cyphers and Masks]]*
+- *[[Collapse of the Republic]]*
+- *[[Gadgets and Gear]]*
+
+## Notes and references
+
+[^Weapons-Factory-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
+[^Propaganda-2]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
+[^ANH-Illustrated-3]: *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]*
+[^secret-4]: *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]*
+[^Bomber-Command-5]: *[[The Last Jedi - Bomber Command|The Last Jedi: Bomber Command]]*
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Chronometer)
+- [español](https://starwars.fandom.com/es/wiki/Cron%C3%B3metro)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A5%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AD%E3%83%8E%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC)
+
+- Related categories:
+- Chronometers

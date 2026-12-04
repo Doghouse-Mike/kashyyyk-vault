@@ -1,0 +1,107 @@
+---
+title: "Avon Sunvale"
+aliases:
+  - "Avon Starros"
+source: "https://starwars.fandom.com/wiki/Avon_Sunvale"
+revision: 15830337
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals with she - her pronouns]]"
+  - "[[Category - Republic Defense Coalition personnel]]"
+  - "[[Category - Scientists]]"
+  - "[[Category - Starros Clan members]]"
+  - "[[Category - University of Coruscant]]"
+skin_color:
+  - "Dark"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Avon Sunvale
+> ![AvonStarrosConceptArt-THR-Phase3|250](https://static.wikia.nocookie.net/starwars/images/e/ed/AvonStarrosConceptArt-THR-Phase3.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | c. [[244 BBY]][^Date-1] |
+> | Died | Between c. 170 [['ABY-BBY' dating system\|BBY]] and c. [[160 BBY]], [[Ingae]][^Death-Date-2] |
+> | **Descriptive information** | |
+> | Species | [[Human]][^A-Test-of-Courage-3] |
+> | Gender | [[Gender\|Female]][^A-Test-of-Courage-3] |
+> | Pronouns | She/her[^A-Test-of-Courage-3] |
+> | Height | 1.52 [[Meter\|meters]][^Databank-4] |
+> | Hair color | [[Color\|Black]][^A-Test-of-Courage-3] |
+> | Skin color | Dark[^A-Test-of-Courage-3] |
+> | **Family information** | |
+> | Family | [[Starros Clan]][^A-Test-of-Courage-3] |
+> | Parent(s) | • [[Avon Starros' father]][^A-Test-of-Courage-3]<br>• [[Ghirra Starros]][^A-Test-of-Courage-3] |
+> | Children | [[Felix Sunvale]][^Wayseeker-5] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Nihil]] (captive)[^Mission-6]<br>• [[Kara Xoo's Tempest]][^Mission-6]<br>• [[University of Coruscant]][^Defy-the-Storm-7]<br>• [[Galactic Republic]][^Temptation-of-the-Force-8]<br>• [[Stormwall science team]][^Temptation-of-the-Force-8]<br>• [[Galactic Academy of Sciences]][^Into-the-Light-9]<br>• [[Kashyyyk team]][^Into-the-Light-9]<br>• [[Collective (Ingae)\|Collective]][^Wayseeker-5] |
+> | Masters | • [[Glenna Kip]][^Mission-6]<br>• [[Zadina Mkampa]][^Mission-6] |
+
+**Avon Sunvale**,[^Wayseeker-5] also known as[^A-Test-of-Courage-3] and remembered by her family as **Avon Starros**,[^Sana-Starros-2-10] was a [[Human|human]] [[Gender|female]] who was the daughter of [[Galactic Republic]] [[Senator|senator]] [[Ghirra Starros]] and a [[Avon Starros' father|member]] of the [[Starros Clan]].[^A-Test-of-Courage-3] [[Reproduction|Born]] around [[244 BBY]],[^Date-1] Starros was an aspiring inventor who lived during the [[High Republic Era]]. At some point, she was [[Kidnapping of Avon Starros|kidnapped]] but later rescued by her [[Avon Starros' uncles|uncles]], who killed [[Unidentified local group|those]] who had taken her. The incident scared Ghirra and convinced her to keep her daughter close by at all times until she sent Avon to [[Port Haileap]].[^A-Test-of-Courage-3] When Starros was little more than ten, she visited the [[Jedi Archives|Jedi Temple Archives]] on [[Coruscant]] with her mother, where she found their public section on kyber crystal theory to be lacking.[^Defy-the-Storm-7] Sometime after the [[Great Hyperspace Disaster]], Starros, along with her [[Protocol droid|protocol droid]] [[J-6]], was supervised by [[Jedi Knight]] [[Vernestra Rwoh]] on a [[Cruiser|cruiser]] trip to the [[Dedication of the Starlight Beacon|dedication ceremony]] of the new [[Space station|space station]] [[Starlight Beacon]]. However, when [[Bomb|bombs]] [[Attack on the Steady Wing|went off]] aboard the cruiser, Starros, J-6, Rwoh, [[Padawan]] [[Imri Cantaros]], and [[Honesty Weft]] escaped in a [[Shuttle|shuttle]] and wound up stranded on [[Wevo]], a nearby [[Jungle|jungle]] [[Moon|moon]].[^A-Test-of-Courage-3]
+
+After she was [[Attack on Port Haileap|captured]] by the [[Nihil]],[^Mission-to-Disaster-11] Avon began to realize there was those in [[The galaxy|the galaxy]] who would use her and her research to create terrible things, and she grew reluctant to share her discoveries with people. Instead, Avon created a [[Avon's journals|series of journals]] in which she documented all of her research on [[Crystal|crystal]] theory, which she then stored in a [[Data cube|data cube]], along with a message for how it was to be used by anyone who found it, and then left it in her family's vault. To protect the cube, Avon added a pass code.[^Sana-Starros-2-10] During the Nihil's [[Destruction of Starlight Beacon|destruction of Starlight Beacon]], Avon was present on the station alongside Cantaros and J-6. The girl was among those who were assumed to have [[Death|died]],[^Defy-the-Storm-7] though she had actually survived thanks to her mother who ensured Avon escaped the destruction.[^Databank-4]
+
+At some point, Avon went missing, and her descendants were not aware of what happened to her as she was not documented in the family archives. When she was young, [[Thea Starros]] found Avon's data cube and unlocked it, accessing the secrets Avon had left in it. Sometime afterwards, the cube was taken by the [[Galactic Empire]], and[^Sana-Starros-2-10] between [[3 ABY]] and [[4 ABY]],[^Sana-date-12] Thea, along with her daughter [[Mevera Starros]], and her nieces [[Sana Starros]] and [[Aryssha Starros|Aryssha]], set out to recover the data cube from the Empire.[^Sana-Starros-2-10]
+
+After the [[Nihil conflict]], Starros and other scientists fled the most populous parts of the galaxy and traveled to the [[Wild Space]] planet [[Ingae]], co-founding the [[Collective (Ingae)|Collective]], a group who wanted to pursue their experiments for the good of the galaxy, away from those who would like to profit off their breakthroughs. During her time on Ingae, Avon had a child named [[Felix Sunvale]], and taught the girl [[Florinda Jackard]] to build artificial crystal matrices. Eventually, she died and a [[Avon's funeral|funeral]] was held, which was attended by Lompop and Rwoh.[^Wayseeker-5]
+
+## Behind the scenes
+
+Avon Starros first appeared in the junior novel *[[The High Republic - A Test of Courage|The High Republic: A Test of Courage]]*, written by [[Justina Ireland]].[^A-Test-of-Courage-3] The publisher's summary for *A Test of Courage* stated that Avon was eleven years old during the events of the book, whereas Ireland stated in a Comic-Con panel that Avon was twelve years old. Ireland later clarified that Avon was indeed twelve during the events of *A Test of Courage*.[^Avon-Starros-age-13] Ireland stated she considers Starros her favorite character that she created during the multimedia project.[^Justina-14]
+
+## Appearances
+
+- *[[The High Republic - A Test of Courage|The High Republic: A Test of Courage]]* (and [[The High Republic - A Test of Courage (audiobook)|audiobook]]) (First appearance)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Starlight - Hidden Danger|Starlight: Hidden Danger]]" — [[Star Wars Insider 203|*Star Wars Insider* 203]]–[[Star Wars Insider 204|204]]
+- *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]* (and [[The High Republic - Out of the Shadows (audiobook)|audiobook]]) (Mentioned only)
+- *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]* (and [[The High Republic - Mission to Disaster (audiobook)|audiobook]])
+- *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]* (and [[The High Republic - The Fallen Star (audiobook)|audiobook]]) (Mentioned only)
+- "[[The Force Provides]]" — *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]]* (and [[The High Republic - Tales of Light and Life (audiobook)|audiobook]]) (Mentioned only)
+- *[[The High Republic - The Eye of Darkness|The High Republic: The Eye of Darkness]]* (and [[The High Republic - The Eye of Darkness (audiobook)|audiobook]]) (Mentioned only)
+- *[[The High Republic - Defy the Storm|The High Republic: Defy the Storm]]* (and [[The High Republic - Defy the Storm (audiobook)|audiobook]]) (First identified as Avon Sunvale)
+- *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]* (and [[The High Republic - Temptation of the Force (audiobook)|audiobook]])
+- *[[The High Republic - Into the Light|The High Republic: Into the Light]]* (and [[The High Republic - Into the Light (audiobook)|audiobook]])
+- *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]* (and [[The High Republic - Trials of the Jedi (audiobook)|audiobook]]) (Mentioned only)
+- *[[The High Republic - A Valiant Vow|The High Republic: A Valiant Vow]]* (and [[The High Republic - A Valiant Vow (audiobook)|audiobook]]) (Mentioned only)
+- *[[The Acolyte - Wayseeker|The Acolyte: Wayseeker]]* (and [[The Acolyte - Wayseeker (audiobook)|audiobook]]) (Mentioned only)
+- [[Sana Starros 2|*Sana Starros* 2]] (In flashback(s))
+- [[Sana Starros 3|*Sana Starros* 3]] (Mentioned only)
+- [[Sana Starros 5|*Sana Starros* 5]] (Appears in hologram)
+
+## Sources
+
+| - [Comic-Con@Home: *The Lightsaber Collection* Revealed and More from the Lucasfilm Publishing Panel](https://www.starwars.com/news/comic-con-home-lucasfilm-publishing-panel-recap) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200724200300/https://www.starwars.com/news/comic-con-home-lucasfilm-publishing-panel-recap)) - *[[Star Wars A to Z]]*: [Vernestra Rwoh](https://web.archive.org/web/20210625191520/https://www.youtube.com/watch?v=GE-3G05iWT4) on the official [[StarWarsKids.com\|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=GE-3G05iWT4) is obsolete) - *[[Star Wars - The High Republic Show\|Star Wars: The High Republic Show]]*: [High Republic Jedi Council Deep Dive, a Lesson on Wayseekers, and More!](https://www.youtube.com/watch?v=xqBuS4EZ0qE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210728220908/https://www.youtube.com/watch?v=xqBuS4EZ0qE)) ([Posted on StarWars.com](https://web.archive.org/web/20210731100028/https://www.starwars.com/video/high-republic-jedi-council-deep-dive-a-lesson-on-wayseekers-and-more)) - [9 Heroes of *Star Wars: The High Republic* Who Aren't Jedi](https://www.starwars.com/news/9-heroes-to-know-in-star-wars-the-high-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211105151452/https://www.starwars.com/news/9-heroes-to-know-in-star-wars-the-high-republic)) - [5 Reasons You Should Try the *Star Wars: The High Republic* Middle Grade Novels](https://www.starwars.com/news/star-wars-the-high-republic-middle-grade-novels) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220301141104/https://www.starwars.com/news/star-wars-the-high-republic-middle-grade-novels)) - *[[Star Wars - The High Republic Show\|Star Wars: The High Republic Show]]*: [Phase II Exclusive Reveals, a Visit to Dark Horse Comics, and More!](https://www.youtube.com/watch?v=TOVK3G-9vHc) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221221200948/https://www.youtube.com/watch?v=TOVK3G-9vHc)) ([Posted on StarWars.com](https://web.archive.org/web/20221225163805/https://www.starwars.com/video/phase-ii-exclusive-reveals-a-visit-to-dark-horse-comics-and-more)) - [*Star Wars: The High Republic Character Encyclopedia* Revealed on *Star Wars: The High Republic Show*](https://www.starwars.com/news/thrs-205-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221221204739/https://www.starwars.com/news/thrs-205-reveals)) (Picture only) - *[[Star Wars - The High Republic - Chronicles of the Jedi\|Star Wars: The High Republic: Chronicles of the Jedi]]* (Indirect mention only) - *[[Star Wars - The High Republic Show\|Star Wars: The High Republic Show]]*: [High Republic Phase II Deep Dive, Star Wars Celebration, and More!](https://www.youtube.com/watch?v=f0l-OuG3BVg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230308200916/https://www.youtube.com/watch?v=f0l-OuG3BVg)) ([Posted on StarWars.com](https://web.archive.org/web/20230309160531/https://www.starwars.com/video/high-republic-phase-ii-deep-dive-star-wars-celebration-and-more)) (Indirect mention only) - [New Concept Art and More Revealed on *Star Wars: The High Republic Show*](https://www.starwars.com/news/high-republic-show-march-2023) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230308204537/https://www.starwars.com/news/high-republic-show-march-2023)) (Indirect mention only) - [SWCE 2023: 10 Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/swce-2023-lucasfilm-publishing-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230409181328/https://www.starwars.com/news/swce-2023-lucasfilm-publishing-panel)) (Picture only) - *[[Star Wars - Timelines\|Star Wars: Timelines]]* - [SDCC 2023: 10 Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/sdcc-2023-lucasfilm-publishing-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230721210609/https://www.starwars.com/news/sdcc-2023-lucasfilm-publishing-panel)) - *[[Star Wars - The High Republic Character Encyclopedia\|Star Wars: The High Republic Character Encyclopedia]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Launchpad]]" — [[Star Wars Insider 223\|*Star Wars Insider* 223]] (Picture only) - [*The High Republic* Authors on Authors: Tessa Gratton and Justina Ireland](https://www.starwars.com/news/authors-on-authors-justina-ireland-tessa-gratton) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240304142144/https://www.starwars.com/news/authors-on-authors-justina-ireland-tessa-gratton)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Launchpad]]" — [[Star Wars Insider 224\|*Star Wars Insider* 224]] - [*Star Wars: The High Republic: Temptation of the Force* - First Excerpt](https://www.starwars.com/news/temptation-of-the-force) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240520134230/https://www.starwars.com/news/temptation-of-the-force)) - [Who Is Vernestra Rwoh?](https://www.starwars.com/news/who-is-vernestra-rwoh) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240529151955/https://www.starwars.com/news/who-is-vernestra-rwoh)) - ["Lost / Found" Episode Guide \| The Acolyte](https://www.starwars.com/series/the-acolyte/lost-found-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240613105150/https://www.starwars.com/series/the-acolyte/lost-found-episode-guide)) (Picture only) - [Piece Together Your Own Pip Bookmark](https://www.starwars.com/news/pip-bookmark-craft) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240625132611/https://www.starwars.com/news/pip-bookmark-craft)) - [SDCC 2024: *The Acolyte* Publishing Program and Other Reveals from the Lucasfilm Panel](https://www.starwars.com/news/sdcc-2024-lucasfilm-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240722135956/https://www.starwars.com/news/sdcc-2024-lucasfilm-reveals)) (Picture only) - *[[Star Wars - The High Republic - The Lightsaber Collection\|Star Wars: The High Republic: The Lightsaber Collection]]* (Indirect mention only) - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - [[Star Wars - The High Republic - Chronological Reader's Guide\|*Star Wars: The High Republic* Chronological Reader's Guide]] on [[StarWars.com]] ([article](https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series)) ([backup link](https://web.archive.org/web/20250121034957/https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series)) (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Star Wars - The High Republic - Phase III Companion\|*Star Wars: The High Republic*: Phase III Companion]]" — [[Star Wars Insider 234\|*Star Wars Insider* 234]] - [Avon Starros](https://www.starwars.com/databank/avon-starros) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20231103220635/https://www.starwars.com/databank/avon-starros)) - [Ghirra Starros](https://www.starwars.com/databank/ghirra-starros) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20231103182008/https://www.starwars.com/databank/ghirra-starros)) - [Vernestra "Vern" Rwoh](https://www.starwars.com/databank/vernestra-vern-rwoh) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20250425135320/https://www.starwars.com/databank/vernestra-vern-rwoh)) |
+| --- |
+
+## Notes and references
+
+[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - A Test of Courage|The High Republic: A Test of Courage]]* to [[232 BBY]]. As *A Test of Courage* establishes that Avon Starros is twelve [[Standard year|years]] old, she must have been [[Reproduction|born]] around [[244 BBY]].
+[^Death-Date-2]: The events of *[[The Acolyte - Wayseeker|The Acolyte: Wayseeker]]* take place around [[160 BBY]] per the reasoning here. *The Acolyte: Wayseeker* states that Avon Sunvale [[Death|died]] on [[Ingae]] during [[Vernestra Rwoh]]'s travels as a [[Wayseeker]] which began a [[Standard decade|decade]] earlier, therefore meaning she must have passed away between around 170 [['ABY-BBY' dating system|BBY]] and around 160 BBY.
+[^A-Test-of-Courage-3]: *[[The High Republic - A Test of Courage|The High Republic: A Test of Courage]]*
+[^Databank-4]: [Avon Starros](https://www.starwars.com/databank/avon-starros) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20231103220635/https://www.starwars.com/databank/avon-starros))
+[^Wayseeker-5]: *[[The Acolyte - Wayseeker|The Acolyte: Wayseeker]]*
+[^Mission-6]: *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]*
+[^Defy-the-Storm-7]: *[[The High Republic - Defy the Storm|The High Republic: Defy the Storm]]*
+[^Temptation-of-the-Force-8]: *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]*
+[^Into-the-Light-9]: *[[The High Republic - Into the Light|The High Republic: Into the Light]]*
+[^Sana-Starros-2-10]: [[Sana Starros 2|*Sana Starros* 2]]
+[^Mission-to-Disaster-11]: *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]*
+[^Sana-date-12]: The events of *[[Star Wars - Sana Starros|Star Wars: Sana Starros]]* take place between those of [[Doctor Aphra (2020) 31|issue 31]] and [[Doctor Aphra (2020) 38|issue 38]] of the [[2020]] [[Star Wars - Doctor Aphra (2020)|*Star Wars: Doctor Aphra*]] [[Star Wars comic books|comic-book]] series. Issue 31 is also set after *[[Star Wars - War of the Bounty Hunters|Star Wars: War of the Bounty Hunters]]* crossover event, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[3 ABY]], while issue 38 is a part of the *[[Star Wars - Dark Droids|Star Wars: Dark Droids]]* crossover event, which is followed by the events of [[Star Wars (2020) 43|issue 43]] of the 2020 [[Star Wars (2020)|*Star Wars*]] series. Furthermore, the flashbacks of [[Star Wars (2020) 50|issue 50]] of the *Star Wars* series—which follow the events of issue 43—take place approximately twenty-two [[Standard year|years]] after [[Darth Sidious|Sheev Palpatine's]] [[Proclamation of the New Order|ascension]] to the title of [[Galactic Emperor]]. Since *Timelines* dates that event to [[19 BBY]], the flashbacks must occur around 3 [['ABY-BBY' dating system|ABY]] and the events of *Sana Starros* must therefore also take place around the latter year.
+[^Avon-Starros-age-13]: [[Justina Ireland]] ([@justinaireland](https://twitter.com/justinaireland)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justinaireland/status/1287069113567895559)): "Avon's twelve! She had a birthday since that was written. 🎂🎊🎉" (screenshot)
+[^Justina-14]: [[Justina Ireland]] ([@justinaireland.com](https://bsky.app/profile/justinaireland.com)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/justinaireland.com/post/3lkcfocuuyc2l) on [[March 14]], [[2025]]): "One that I created? Avon Starros. One someone else created? Keeve Trennis." ([backup link](https://web.archive.org/web/20260924182330/https://bsky.app/profile/justinaireland.com/post/3lkcfocuuyc2l))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Avon_Starros)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%95%E1%83%9D%E1%83%9C_%E1%83%A1%E1%83%90%E1%83%9C%E1%83%95%E1%83%94%E1%83%98%E1%83%9A%E1%83%98)
+- [polski](https://www.ossus.pl/biblioteka/Avon_Starros)
+- [Türkçe](https://starwarsturkiye.com/wiki/Avon_Sunvale)

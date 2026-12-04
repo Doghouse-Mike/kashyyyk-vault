@@ -1,0 +1,30 @@
+---
+title: "Intercom"
+source: "https://starwars.fandom.com/wiki/Intercom"
+revision: 15711449
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Communications]]"
+counterpart: "[[Intercom - Legends]]"
+continuity: "Canon"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Intercom - Legends|Legends]]
+
+**Intercoms** were communications systems designed to allow communication between different areas of a [[Starship|starship]] or [[Space station|space station]] without the use of [[Comlink|comlinks]].[^Machine-1]
+
+## Appearances
+
+| - *[[The High Republic - Quest for Planet X\|The High Republic: Quest for Planet X]]* (and [[The High Republic - Quest for Planet X (audiobook)\|audiobook]]) - *[[The High Republic - Into the Dark\|The High Republic: Into the Dark]]* (and [[The High Republic - Into the Dark (audiobook)\|audiobook]]) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Starlight - Go Together\|Starlight: Go Together]]" — [[Star Wars Insider 199\|*Star Wars Insider* 199]]–[[Star Wars Insider 200\|200]] - *[[The High Republic - Mission to Disaster\|The High Republic: Mission to Disaster]]* (and [[The High Republic - Mission to Disaster (audiobook)\|audiobook]]) - *[[The High Republic - The Fallen Star\|The High Republic: The Fallen Star]]* (and [[The High Republic - The Fallen Star (audiobook)\|audiobook]]) - *[[The High Republic - Temptation of the Force\|The High Republic: Temptation of the Force]]* (and [[The High Republic - Temptation of the Force (audiobook)\|audiobook]]) - *[[The High Republic - Trials of the Jedi\|The High Republic: Trials of the Jedi]]* (and [[The High Republic - Trials of the Jedi (audiobook)\|audiobook]]) - *[[The Living Force]]* (and [[The Living Force (audiobook)\|audiobook]]) - "[[Dooku Captured (short story)\|Dooku Captured]]" — *[[The Clone Wars - Stories of Light and Dark\|The Clone Wars: Stories of Light and Dark]]* (and [[The Clone Wars - Stories of Light and Dark (audiobook)\|audiobook]]) (Mentioned only) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[That Would Be Me]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Axe Forgets]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Eye]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Announcement]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Nobody's Listening!]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[The Machine in the Ghost]]" - *[[Chopper Saves the Day]]* - *[[Rise of the Rebels]]* - *[[Thrawn - Treason\|Thrawn: Treason]]* (and [[Thrawn - Treason (audiobook)\|audiobook]]) - "[[Sparks (short story)\|Sparks]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] (First appearance) - "[[Ion Control]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - "[[The Man Who Built Cloud City]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - *[[The Princess and the Scoundrel]]* (and [[The Princess and the Scoundrel (audiobook)\|audiobook]]) - *[[Shadow Fall - An Alphabet Squadron Novel\|Shadow Fall: An Alphabet Squadron Novel]]* (and [[Shadow Fall - An Alphabet Squadron Novel (audiobook)\|audiobook]]) - [[The Mandalorian Junior Novel\|*The Mandalorian* Junior Novel]] (and [[The Mandalorian Junior Novel (audiobook)\|audiobook]]) - *[[Force Collector]]* (and [[Force Collector (audiobook)\|audiobook]]) - *[[Eyes Like Stars]]* (and [[Eyes Like Stars (audiobook)\|audiobook]]) - ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars Resistance]]* — "[[The High Tower]]" - *[[Galaxy's Edge - Black Spire\|Galaxy's Edge: Black Spire]]* (and [[Galaxy's Edge - Black Spire (audiobook)\|audiobook]]) - *[[Spark of the Resistance]]* (and [[Spark of the Resistance (audiobook)\|audiobook]]) - [[Legacy (novel)\|*Legacy*]] (and [[Legacy (audiobook)\|audiobook]]) - *[[Star Wars - The Rise of Skywalker - A Junior Novel\|Star Wars: The Rise of Skywalker: A Junior Novel]]* (and [[Star Wars - The Rise of Skywalker - A Junior Novel (audiobook)\|audiobook]]) |
+| --- |
+
+## Notes and references
+
+[^Machine-1]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Machine in the Ghost]]"
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%AE%E1%83%A0%E1%83%98%E1%83%95%E1%83%98_%E1%83%A1%E1%83%90%E1%83%99%E1%83%9D%E1%83%9B%E1%83%A3%E1%83%9C%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%9D_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%90)

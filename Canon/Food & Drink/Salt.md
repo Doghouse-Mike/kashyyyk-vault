@@ -1,0 +1,80 @@
+---
+title: "Salt"
+source: "https://starwars.fandom.com/wiki/Salt"
+revision: 15818612
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Cooking spices]]"
+counterpart: "[[Salt - Legends]]"
+type: "Natural substance; Cooking ingredient"
+continuity: "Canon"
+kind: "Food & Drink"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Salt - Legends|Legends]]
+
+> [!infobox|food] Salt
+> ![With a pinch of salt|250](https://static.wikia.nocookie.net/starwars/images/5/50/With_a_pinch_of_salt.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Historical information** | |
+> | Found | • [[Ahch-To]][^Complete-Visual-New-1]<br>• [[Arkanis]][^TSA-2]<br>• [[Crait]][^TLJ-3]<br>• [[Batuu]][^Cookbook-4]<br>• [[Denon]][^HttJ-5]<br>• [[Dizon Fray]][^Rise-6]<br>• [[Jakku]][^Last-Jedi-Junior-7]<br>• [[Seelos]][^Databank-8]<br>• [[Shakari]][^TMAG-9]<br>• [[Tatooine]][^AEYNTK-10] |
+> | **Food specifications** | |
+> | Type | • Natural substance[^TLJ-3]<br>• Cooking ingredient[^Rebel-Rising-11] |
+> | Physical description | • [[Color\|White]] [[Mineral\|mineral]][^TLJ-3]<br>• Brown powder[^Cookbook-4] |
+> | Edible by | • [[Arcona]] (addictive)[^AEYNTK-10]<br>• [[Human\|Humans]][^Rebel-Rising-11]<br>• [[Nerf\|Nerfs]][^TSA-2] |
+
+> "*This slop is disgusting. I don't know much, but I can do better than this. For starters, let me introduce you to salt.*"
+>
+> ―[[Jyn Erso]], to [[Captain (individual)|Captain]]
+>
+
+**Salt** was a natural substance[^TSA-2] used as an ingredient and [[Spice (seasoning)|spice]] in cooking.[^Rebel-Rising-11] It could be used as a flavoring for [[Noodle|noodles]].[^HttJ-5]
+
+Young [[Nerf|nerfs]] craved salt, and on the [[Planet|planet]] [[Arkanis]], calves from a herd owned by the [[Galactic Empire|Imperial]] [[Arkanis Academy]] sometimes strayed down onto the [[Imperial Academy|Academy's]] [[Beach|beach]] looking for salt.[^TSA-2]
+
+Salt is notoriously addictive among [[Arcona]].[^Alien-Archive-12] [[Hem Dazon]] spent all of his [[Galactic Credit Standard|credits]] on salt and [[Juri juice|juri juice]] while he was on the planet [[Tatooine]].[^AEYNTK-10]
+
+Salt was in short supply on the [[Shakari|moon of Shakari]]. Because of this, it was carefully rationed and its worth was considerably higher than on worlds where salt was readily available.[^TMAG-9]
+
+[[Crait]] was a planet that for a [[Time|time]] hosted an [[Crait outpost|outpost]] of the [[Alliance to Restore the Republic|Rebel Alliance]] and was covered in a sheet of [[Color|white]] salt. It was dominated by white salt flats, but disturbing them exposed the red amirite underneath.[^TLJ-3] [[Halite]] was an [[Ore|ore]] [[Mining|mined]] for salt found on Crait.[^TLJ-VD-13]
+
+The expansive oceans of [[Ahch-To]] gave rise to wildlife on the planet with salt glands as a common evolutionary trait, allowing them to extract sea salt from their [[Foodstuff|food]] and drink.[^Complete-Visual-New-1]
+
+## Appearances
+
+| - "[[The Queen's Bloom]]" — *[[The High Republic - Tales of Light and Life\|The High Republic: Tales of Light and Life]]* (and [[The High Republic - Tales of Light and Life (audiobook)\|audiobook]]) (Mentioned only) - *[[The High Republic - Convergence\|The High Republic: Convergence]]* (and [[The High Republic - Convergence (audiobook)\|audiobook]]) - *[[The High Republic - Quest for the Hidden City\|The High Republic: Quest for the Hidden City]]* (and [[The High Republic - Quest for the Hidden City (audiobook)\|audiobook]]) - *[[The High Republic - Cataclysm\|The High Republic: Cataclysm]]* (and [[The High Republic - Cataclysm (audiobook)\|audiobook]]) - "[[A Closed Fist Has No Claws]]" — *[[The High Republic - Tales of Light and Life\|The High Republic: Tales of Light and Life]]* (and [[The High Republic - Tales of Light and Life (audiobook)\|audiobook]]) (Mentioned only) - *[[The High Republic - Into the Dark\|The High Republic: Into the Dark]]* (and [[The High Republic - Into the Dark (audiobook)\|audiobook]]) (In flashback(s)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Starlight - Hidden Danger\|Starlight: Hidden Danger]]" — [[Star Wars Insider 203\|*Star Wars Insider* 203]]–[[Star Wars Insider 204\|204]] - [[The High Republic – Shadows of Starlight 4\|*The High Republic – Shadows of Starlight* 4]] (Mentioned only) - *[[The High Republic - Temptation of the Force\|The High Republic: Temptation of the Force]]* (and [[The High Republic - Temptation of the Force (audiobook)\|audiobook]]) - *[[The High Republic - Beware the Nameless\|The High Republic: Beware the Nameless]]* (and [[The High Republic - Beware the Nameless (audiobook)\|audiobook]]) - *[[The High Republic - Seeds of Starlight\|The High Republic: Seeds of Starlight]]* (Mentioned only) - *[[The High Republic - Haunted Starlight\|The High Republic: Haunted Starlight]]* - *[[The High Republic - Into the Light\|The High Republic: Into the Light]]* (and [[The High Republic - Into the Light (audiobook)\|audiobook]]) (Mentioned only) - *[[The High Republic - A Valiant Vow\|The High Republic: A Valiant Vow]]* (and [[The High Republic - A Valiant Vow (audiobook)\|audiobook]]) (Mentioned only) - *[[The Vow of Silver Dawn]]* - "[[A Recipe for Death]]" — *[[Tales from a Galaxy Far, Far Away - Aliens - Volume I\|Tales from a Galaxy Far, Far Away: Aliens: Volume I]]* (Mentioned only) - *[[The Acolyte - The Crystal Crown\|The Acolyte: The Crystal Crown]]* (and [[The Acolyte - The Crystal Crown (audiobook)\|audiobook]]) (Mentioned only) - *[[Star Wars Battlefront II]]* ([DLC](https://en.wikipedia.org/wiki/Downloadable_content)) - *[[Inquisitor - Rise of the Red Blade\|Inquisitor: Rise of the Red Blade]]* (and [[Inquisitor - Rise of the Red Blade (audiobook)\|audiobook]]) (Mentioned only) - *[[Master of Evil]]* (and [[Master of Evil (audiobook)\|audiobook]]) - *[[Reign of the Empire - The Mask of Fear\|Reign of the Empire: The Mask of Fear]]* (and [[Reign of the Empire - The Mask of Fear (audiobook)\|audiobook]]) (Mentioned only) - *[[Sanctuary - A Bad Batch Novel\|Sanctuary: A Bad Batch Novel]]* (and [[Sanctuary - A Bad Batch Novel (audiobook)\|audiobook]]) (In flashback(s)) - *[[Adventures in Wild Space - The Steal\|Adventures in Wild Space: The Steal]]* (and [[Adventures in Wild Space - Books 1–3\|audiobook]]) - *[[Most Wanted]]* (and [[Most Wanted (audiobook)\|audiobook]]) - *[[Rebel Rising]]* (and [[Rebel Rising (audiobook)\|audiobook]]) - *[[Star Wars Jedi - Battle Scars\|Star Wars Jedi: Battle Scars]]* (and [[Star Wars Jedi - Battle Scars (audiobook)\|audiobook]]) (Mentioned only) - *[[Star Wars Jedi - Survivor\|Star Wars Jedi: Survivor]]* (Mentioned only) - *[[Reign of the Empire - Edge of the Abyss\|Reign of the Empire: Edge of the Abyss]]* (and [[Reign of the Empire - Edge of the Abyss (audiobook)\|audiobook]]) - *[[Servants of the Empire - The Secret Academy\|Servants of the Empire: The Secret Academy]]* - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[The Lost Commanders]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Relics of the Old Republic]]" - *[[Leia, Princess of Alderaan]]* (and [[Leia, Princess of Alderaan (audiobook)\|audiobook]]) - *[[Leia Organa - Ordeal of the Princess\|Leia Organa: Ordeal of the Princess]]* - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[A Fool's Hope]]" - [[Star Wars Adventures Free Comic Book Day 2019\|*Star Wars Adventures* Free Comic Book Day 2019]] (In flashback(s)) (Mentioned only) - "[[The Baptist]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) - "[[We Don't Serve Their Kind Here]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) (Mentioned only) - *[[Heir to the Jedi]]* (and [[Heir to the Jedi (audiobook)\|audiobook]]) (First appearance) - [[The Last Jedi – The Storms of Crait 1\|*The Last Jedi – The Storms of Crait* 1]] - *[[Choose Your Destiny - An Escape Mission\|Choose Your Destiny: An Escape Mission]]* - "[[When Fire Marked the Sky]]" — *[[From a Certain Point of View - Return of the Jedi\|From a Certain Point of View: Return of the Jedi]]* (and [[From a Certain Point of View - Return of the Jedi (audiobook)\|audiobook]]) (Mentioned only) - *[[The Princess and the Scoundrel]]* (and [[The Princess and the Scoundrel (audiobook)\|audiobook]]) (Mentioned only) - *[[Star Wars - Squadrons\|Star Wars: Squadrons]]* (Mentioned only) - *[[Star Wars - Galactic Racer\|Star Wars: Galactic Racer]]* - *[[Star Wars - The Mandalorian and Grogu\|Star Wars: The Mandalorian and Grogu]]* - *[[Shadow of the Sith]]* (and [[Shadow of the Sith (audiobook)\|audiobook]]) - "[[True Love]]" — *[[Tales from a Galaxy Far, Far Away - Aliens - Volume I\|Tales from a Galaxy Far, Far Away: Aliens: Volume I]]* (Mentioned only) - "[[The Crimson Corsair and the Lost Treasure of Count Dooku]]" (reprinted in *[[Tales from a Galaxy Far, Far Away - Aliens - Volume I\|Tales from a Galaxy Far, Far Away: Aliens: Volume I]]*) (Mentioned only) - *[[Force Collector]]* (and [[Force Collector (audiobook)\|audiobook]]) (Mentioned only) - *[[Eyes Like Stars]]* (and [[Eyes Like Stars (audiobook)\|audiobook]]) (Mentioned only) - [[Phasma (novel)\|*Phasma*]] (and [[Phasma (audiobook)\|audiobook]]) - *[[Star Wars - The Force Awakens - A Junior Novel\|Star Wars: The Force Awakens: A Junior Novel]]* (and [[Star Wars - The Force Awakens - A Junior Novel (audiobook)\|audiobook]]) - *[[Galaxy's Edge - Black Spire\|Galaxy's Edge: Black Spire]]* (and [[Galaxy's Edge - Black Spire (audiobook)\|audiobook]]) - [[Captain Phasma 3\|*Captain Phasma* 3]] - [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]] - *[[Star Wars - The Last Jedi - Expanded Edition\|Star Wars: The Last Jedi: Expanded Edition]]* (and [[Star Wars - The Last Jedi - Expanded Edition (audiobook)\|audiobook]]) - *[[Star Wars - The Last Jedi - A Junior Novel\|Star Wars: The Last Jedi: A Junior Novel]]* (and [[Star Wars - The Last Jedi - A Junior Novel (audiobook)\|audiobook]]) - [[The Last Jedi Adaptation 5\|*The Last Jedi Adaptation* 5]] - [[Legacy (novel)\|*Legacy*]] (and [[Legacy (audiobook)\|audiobook]]) (Mentioned only) - *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]* (and [[Galaxy's Edge - A Crash of Fate (audiobook)\|audiobook]]) (Mentioned only) - "[[The Wanderer (short story)\|The Wanderer]]" — *[[Myths & Fables]]* (and [[Myths & Fables (audiobook)\|audiobook]]) (Mentioned only) (In flashback(s)) - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)     "[[Repair Stop]]" — [[Star Wars Adventures (2020) 13\|*Star Wars Adventures* (2020) 13]] (Mentioned only) - *[[Star Wars - The Rise of Skywalker - Expanded Edition\|Star Wars: The Rise of Skywalker: Expanded Edition]]* (and [[Star Wars - The Rise of Skywalker - Expanded Edition (audiobook)\|audiobook]]) (Mentioned only) - *[[The Last Order]]* (and [[The Last Order (audiobook)\|audiobook]]) (Mentioned only) (In flashback(s)) - *[[Star Wars - Galaxy of Heroes\|Star Wars: Galaxy of Heroes]]* |
+| --- |
+
+## Sources
+
+| - [[Star Wars Helmet Collection 7\|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster - *[[Star Wars - Absolutely Everything You Need to Know\|Star Wars: Absolutely Everything You Need to Know]]* - *[[Star Wars Rebels - Visual Guide - Epic Battles\|Star Wars Rebels: Visual Guide: Epic Battles]]* - [[Star Wars Helmet Collection 66\|*Star Wars Helmet Collection*: Biggs Darklighter]] Weapons & Uniforms: Growing up on Tatooine - [[Star Wars - Complete Locations (2016)\|*Star Wars: Complete Locations*]] - *[[Poe Dameron - Flight Log\|Poe Dameron: Flight Log]]* - [[Star Wars - Build Your Own R2-D2 4\|*Star Wars: Build Your Own R2-D2* 4]] [[Building the Galaxy\|Building the Galaxy: Filming R2-D2, Part 1]] - *[[Star Wars - The Last Jedi - Incredible Cross-Sections\|Star Wars: The Last Jedi: Incredible Cross-Sections]]* - *[[Star Wars - The Last Jedi - The Visual Dictionary\|Star Wars: The Last Jedi: The Visual Dictionary]]* - *[[Star Wars - The Last Jedi - Ultimate Sticker Collection\|Star Wars: The Last Jedi: Ultimate Sticker Collection]]* - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* - *[[The Last Jedi - Rose Tico - Resistance Fighter\|The Last Jedi: Rose Tico: Resistance Fighter]]* - *[[Solo - A Star Wars Story The Official Guide\|Solo: A Star Wars Story The Official Guide]]* - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[TIE Fighter Owners' Workshop Manual]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* (Picture only) - "[[Database]]" — [[Star Wars - Das offizielle Magazin 100\|*Star Wars - Das offizielle Magazin* 100]] - "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy\|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]* - *[[Star Wars - Complete Locations, New Edition\|Star Wars: Complete Locations, New Edition]]* - *[[Star Wars - The Acolyte - The Visual Guide\|Star Wars: The Acolyte: The Visual Guide]]* - [Battering Ram Cannon](https://www.starwars.com/databank/battering-ram-cannon) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190909204347/https://www.starwars.com/databank/battering-ram-cannon)) - [Crait](https://www.starwars.com/databank/crait) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20180626192455/https://www.starwars.com/databank/crait)) - [Seelos](https://www.starwars.com/databank/seelos) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200303125015/https://www.starwars.com/databank/seelos)) |
+| --- |
+
+## Notes and references
+
+[^Complete-Visual-New-1]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^TSA-2]: *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]*
+[^TLJ-3]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^Cookbook-4]: *[[Star Wars - Galaxy's Edge - The Official Black Spire Outpost Cookbook|Star Wars: Galaxy's Edge: The Official Black Spire Outpost Cookbook]]*
+[^HttJ-5]: *[[Heir to the Jedi]]*
+[^Rise-6]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^Last-Jedi-Junior-7]: *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]*
+[^Databank-8]: [Seelos](https://www.starwars.com/databank/seelos) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200303125015/https://www.starwars.com/databank/seelos))
+[^TMAG-9]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^AEYNTK-10]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
+[^Rebel-Rising-11]: *[[Rebel Rising]]*
+[^Alien-Archive-12]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
+[^TLJ-VD-13]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Sal)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E5%A1%A9)
+
+- Related categories:
+- Salts

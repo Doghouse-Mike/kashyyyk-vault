@@ -1,0 +1,26 @@
+---
+title: "Firebird Two"
+source: "https://starwars.fandom.com/wiki/Firebird_Two"
+revision: 15036161
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Squadron callsigns]]"
+continuity: "Canon"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+**Firebird Two** was a [[Callsign|callsign]] in [[Firebird Squadron]], a [[Galactic Republic]] [[Squadron|squadron]] operating from the *[[Aurora IX]]*. During the [[High Republic Era]] the position was held by [[Teff]].[^Tempest-Runner-1]
+
+## Appearances
+
+- *[[The High Republic - Tempest Runner|The High Republic: Tempest Runner]]* (First appearance) (In flashback(s))
+- [[The High Republic - Tempest Runner (script)|*The High Republic: Tempest Runner* script]] (In flashback(s))
+
+## Notes and references
+
+[^Tempest-Runner-1]: *[[Tempest Runner]]*
+
+- Related categories:
+- Republic Defense Coalition pilots

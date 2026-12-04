@@ -1,0 +1,40 @@
+---
+title: "Elebe"
+source: "https://starwars.fandom.com/wiki/Elebe"
+revision: 15172340
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Males]]"
+  - "[[Category - Stormtroopers of the Galactic Empire]]"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Elebe
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Human]][^ECUC-1] |
+> | Gender | [[Gender\|Male]][^Thrawn-Alliances-2] |
+> | Pronouns | He/him[^Thrawn-Alliances-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Empire]][^Thrawn-Alliances-2]<br>• [[Kimmund's unit]][^Thrawn-Alliances-2] |
+
+**Elebe**[^Thrawn-Alliances-2] was a [[Human|human]][^ECUC-1] [[Gender|male]] [[Stormtrooper|stormtrooper]] in the [[1st Legion|First Legion]] during the [[Imperial Era|rule]] of the [[Galactic Empire]]. During his [[Time|time]] with the personal [[Legion|legion]] of the [[Sith Lord]] [[Anakin Skywalker|Darth Vader]], Elebe [[Kimmund's unit|served]] with [[Commander]] [[Kimmund]]'s [[Troop|troops]] as they fought against the hostile [[Grysk|Grysks]] in a conflict that he ultimately survived.[^Thrawn-Alliances-2]
+
+## Appearances
+
+- *[[Thrawn - Alliances|Thrawn: Alliances]]* (and [[Thrawn - Alliances (audiobook)|audiobook]]) (First appearance)
+
+## Notes and references
+
+[^ECUC-1]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]* establishes that the [[Stormtrooper|stormtroopers]] of the [[Galactic Empire]] were all [[Human|humans]].
+[^Thrawn-Alliances-2]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Elebe)

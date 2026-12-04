@@ -1,0 +1,46 @@
+---
+title: "Kirk"
+source: "https://starwars.fandom.com/wiki/Kirk"
+revision: 15042682
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Crossover characters]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> "*Wait…"Starfleet"? Did you just say "Starfleet"? Are Kirk and Spock going to show up next?*"\
+> "*I don't even know what Kirk and Spock are!*"
+>
+> ―Two Whills discussing Kirk and Spock
+>
+
+**Kirk** was a being noted alongside [[Spock]] by the [[Whills]], having been mentioned by a Whill in some relation to a "Starfleet." The other Whill responded that they did not know who Kirk and Spock were.[^FACPOV-1]
+
+## Behind the scenes
+
+![Kirk (yellow shirt) in a panel of .|180](https://static.wikia.nocookie.net/starwars/images/a/af/EnterpriseCrewOnJomark-DFR3.jpg/revision/latest/scale-to-width-down/800)
+
+Kirk (yellow shirt) in a panel of *[[Dark Force Rising 3]]*.
+
+The character Kirk is a reference to Captain [James T. Kirk](https://memory-alpha.fandom.com/wiki/James_T._Kirk). Captain Kirk was a male human who captained the USS Enterprise alongside first officer [Spock](https://memory-alpha.fandom.com/wiki/Spock).[^Star-Trek-2] Kirk had already appeared as easter egg in the [[Star Wars Legends|*Star Wars* Legends]] comic [[Dark Force Rising 3|*Dark Force Rising* 3]], the third issue of the [[Star Wars - Dark Force Rising (trade paperback)|adaptation]] of the novel *[[Dark Force Rising]]*.[^DF3-3]
+
+## Appearances
+
+- "[[The Whills Strike Back]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)|audiobook]]) (First mentioned)
+
+## Notes and references
+
+[^FACPOV-1]: "[[The Whills Strike Back]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
+[^Star-Trek-2]: [James T. Kirk](https://memory-alpha.fandom.com/wiki/James_T._Kirk) on [Memory Alpha](https://en.wikipedia.org/wiki/Memory_Alpha)
+[^DF3-3]: [[Dark Force Rising 3|*Dark Force Rising* 3]]
+
+## External links
+
+- [James T. Kirk](https://en.wikipedia.org/wiki/James_T._Kirk) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+- [James T. Kirk](https://memory-alpha.fandom.com/wiki/James_T._Kirk) on [Memory Alpha](https://en.wikipedia.org/wiki/Memory_Alpha)

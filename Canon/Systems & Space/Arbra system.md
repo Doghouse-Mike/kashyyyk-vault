@@ -1,0 +1,55 @@
+---
+title: "Arbra system"
+source: "https://starwars.fandom.com/wiki/Arbra_system"
+revision: 15202212
+archived: 2026-12-02
+categories:
+  - "[[Category - Bon'nyuw-Luq sector locations]]"
+  - "[[Category - Canon articles]]"
+  - "[[Category - Locations in grid square N-17]]"
+  - "[[Category - Star systems in the Outer Rim Territories]]"
+counterpart: "[[Arbran system]]"
+region:
+  - "[[Outer Rim Territories]]"
+sector:
+  - "[[Bon'nyuw-Luq sector]]"
+grid_square: "N-17"
+continuity: "Canon"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Arbran system|Legends]]
+
+> [!infobox|astro] Arbra system
+> ![Arbra-TheHoojibMenace|250](https://static.wikia.nocookie.net/starwars/images/c/ce/Arbra-TheHoojibMenace.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | [[Outer Rim Territories]][^Appendix-1] |
+> | Sector | [[Bon'nyuw-Luq sector]][^Appendix-1] |
+> | Grid square | [[Standard Galactic Grid\|N-17]][^Appendix-1] |
+> | Orbiting bodies | [[Arbra]][^Origin-2] |
+
+The **Arbra system** was a [[Star system|star system]] located in the [[Bon'nyuw-Luq sector]] of the [[Outer Rim Territories]]. It was located in grid square N-17 on the [[Standard Galactic Grid]][^Appendix-1] and contained the [[Planet|planet]] [[Arbra]].[^Origin-2]
+
+## Appearances
+
+- *[[The High Republic - Tempest Runner|The High Republic: Tempest Runner]]* (First appearance)
+- [[The High Republic Adventures (2023) 6|*The High Republic Adventures* (2023) 6]] (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Hoojib Menace]]" — [[Star Wars Adventures Annual 2021|*Star Wars Adventures Annual* 2021]]
+
+## Sources
+
+- [[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens)) ([backup link](https://web.archive.org/web/20170706053829/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens)) (First mentioned)
+- [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) (First identified as Arbra system)
+
+## Notes and references
+
+[^Appendix-1]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^Origin-2]: [[Where in the Galaxy Are the Worlds of Star Wars - The Force Awakens_|Where in the Galaxy Are the Worlds of *Star Wars: The Force Awakens*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens)) ([backup link](https://web.archive.org/web/20170706053829/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-star-wars-the-force-awakens))

@@ -1,0 +1,65 @@
+---
+title: "Lomi Usqi Noodle Shop"
+source: "https://starwars.fandom.com/wiki/Lomi_Usqi_Noodle_Shop"
+revision: 15713204
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Cantinas]]"
+  - "[[Category - Dining establishments]]"
+  - "[[Category - Ueda locations]]"
+owners:
+  - "[[Lomi Usqi]]"
+  - "[[Cabuck]]"
+continuity: "Canon"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|store] Lomi Usqi Noodle Shop
+> ![LomiUsqiNoodleShop-LostFoundDatabank|250](https://static.wikia.nocookie.net/starwars/images/6/64/LomiUsqiNoodleShop-LostFoundDatabank.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Established | c. 292 BBY[^TVG-1] |
+> | Locations | [[Point Ueda]][^Episode-I-2] |
+> | **Operational information** | |
+> | Owners | • [[Lomi Usqi]][^TVG-1]<br>• [[Cabuck]][^Databank-3] |
+> | Goods | [[Noodle\|Noodles]][^Episode-I-2] |
+
+**Lomi Usqi Noodle Shop** was a [[Noodle|noodle]] [[Restaurant|restaurant]][^Episode-I-2] and [[Cantina (2)|cantina]][^Darth-Vader-96-4] on [[Ueda]][^Episode-I-2] owned by the [[Alien|alien]] barkeep [[Cabuck]].[^Databank-3]
+
+## Behind the scenes
+
+Lomi Usqi Noodle Shop was introduced in "[[Lost - Found|Lost / Found]]," the first episode of the [[2024]] television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.[^Episode-I-2] The shop pays homage to the inn seen in the [Hong Kong](https://en.wikipedia.org/wiki/Cinema_of_Hong_Kong) [Shaw Brothers studio](https://en.wikipedia.org/wiki/Shaw_Brothers_Studio) film [*Come Drink with Me*](https://en.wikipedia.org/wiki/Come_Drink_with_Me),[^Trivia-5] which was directed by [King Hu](https://en.wikipedia.org/wiki/King_Hu), set in the [Ming era](https://en.wikipedia.org/wiki/Ming_dynasty) (1368—1644), and released in [[1960s|1966]] under the [Chinese](https://en.wikipedia.org/wiki/Traditional_Chinese_characters) title 大醉俠. Showrunner [[Leslye Headland]] stated that for *The Acolyte*, she took inspiration from her favorite martial arts films, naming *Come Drink with Me* alongside the [Japanese samurai](https://en.wikipedia.org/wiki/Samurai_cinema) film [*Yojimbo*](https://en.wikipedia.org/wiki/Yojimbo), directed by [Akira Kurosawa](https://en.wikipedia.org/wiki/Akira_Kurosawa) and released under the [Japanese](https://en.wikipedia.org/wiki/Japanese_language) title 用心棒 in 1961.[^Headland-trailer-interview-6]
+
+## Appearances
+
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Lost - Found|Lost / Found]]" (First appearance)
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Revenge - Justice|Revenge / Justice]]" (Mentioned only)
+
+## Sources
+
+| - *[[This Week! in Star Wars]]* [Dispatch: Now THIS is a Star Wars Day Roundup!](https://www.youtube.com/watch?v=bNycOPdb3Ag) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240504200641/https://www.youtube.com/watch?v=bNycOPdb3Ag)) ([Posted on StarWars.com](https://web.archive.org/web/20240528020021/https://www.starwars.com/video/now-this-is-a-star-wars-day-roundup-this-week-in-star-wars-dispatch)) (Video clip only) - [The Acolyte \| Conflict \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=7BCP4JSMoKc) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240511171115/https://www.youtube.com/watch?v=7BCP4JSMoKc)) - [The Acolyte \| Plan \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=Py_IYpy4IlQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240518172857/https://www.youtube.com/watch?v=Py_IYpy4IlQ)) - [The Acolyte \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=JP-PQ8WgIhE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240520190912/https://www.youtube.com/watch?v=JP-PQ8WgIhE)) - [The Acolyte \| Evolve \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=QIrF3elBNS8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240522183126/https://www.youtube.com/watch?v=QIrF3elBNS8)) - [The Acolyte \| Creating the Acolyte \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=zotV8szyesw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240523172135/https://www.youtube.com/watch?v=zotV8szyesw)) (Video clip only) - [The Acolyte \| Exploring Star Wars \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=RXF0IfbgpXQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240529202121/https://www.youtube.com/watch?v=RXF0IfbgpXQ)) (Video clip only) - [The Acolyte \| Awake \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=lIF1B7S6ogY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240531161806/https://www.youtube.com/watch?v=lIF1B7S6ogY)) - [The Acolyte \| It's Coming \| Streaming June 4 on Disney+](https://www.youtube.com/watch?v=6poFQjvrsco) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240601180223/https://www.youtube.com/watch?v=6poFQjvrsco)) - [The Acolyte \| Crafting the Combat \| Streaming Tuesday on Disney+](https://www.youtube.com/watch?v=7Dju63U24m0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240602172345/https://www.youtube.com/watch?v=7Dju63U24m0)) (Video clip only) - [The Acolyte \| Streaming Tomorrow on Disney+](https://www.youtube.com/watch?v=Hl7HG4PbZWE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240603160537/https://www.youtube.com/watch?v=Hl7HG4PbZWE)) - [The Acolyte \| Stunts \| Disney+](https://www.youtube.com/watch?v=gBk-okerzAo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240603224247/https://www.youtube.com/watch?v=gBk-okerzAo)) (Video clip only) - ["Lost / Found" Episode Guide \| The Acolyte](https://www.starwars.com/series/the-acolyte/lost-found-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240613105150/https://www.starwars.com/series/the-acolyte/lost-found-episode-guide)) (First identified as Lomi Usqi Noodle Shop, simultaneous with  [Lomi Usqi Noodle Shop](https://www.starwars.com/databank/lomi-usqi-noodle-shop) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240605180404/https://www.starwars.com/databank/lomi-usqi-noodle-shop))) - [Take a Break from Hunting Jedi With a Bowl of *The Acolyte*-inspired Noodles](https://www.starwars.com/news/the-acolyte-noodle-shop-recipe) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240605193543/https://www.starwars.com/news/the-acolyte-noodle-shop-recipe)) - [The Acolyte \| Lomi Usqi Noodles \| Disney+](https://www.youtube.com/watch?v=AnpAcQ7cxBo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240605194533/https://www.youtube.com/watch?v=AnpAcQ7cxBo)) - [The Acolyte \| Stunts - Noodle Shop \| Disney+](https://www.youtube.com/watch?v=PJJpQCHNFZA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240607230055/https://www.youtube.com/watch?v=PJJpQCHNFZA)) - *[[This Week! in Star Wars]]* [Dispatch: Mysteries Shrouded in Darkness](https://www.youtube.com/watch?v=xZ7nRXzKMmU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240608175025/https://www.youtube.com/watch?v=xZ7nRXzKMmU)) (Video clip only) - [*The Acolyte*'s Amandla Stenberg on Playing Twins, the Sith, and *Star Wars* — Updated](https://www.starwars.com/news/the-acolyte-amandla-stenberg) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240610142845/https://www.starwars.com/news/the-acolyte-amandla-stenberg)) (Picture only) - [The Acolyte \| Michael Abels \| Disney+](https://www.youtube.com/watch?v=kPoBKsu9qXs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240610221911/https://www.youtube.com/watch?v=kPoBKsu9qXs)) - [The Acolyte \| Cast Product Unboxing \| Disney+](https://www.youtube.com/watch?v=arx7huV_X7s) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240611160952/https://www.youtube.com/watch?v=arx7huV_X7s)) (Video clip only) - [Inside *The Acolyte* Creature Shop: Meet Bazil, the Tynnan Tracker - First Details](https://www.starwars.com/news/the-acolyte-creature-shop-bazil-reveal) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240617205906/https://www.starwars.com/news/the-acolyte-creature-shop-bazil-reveal)) - *[[Star Wars - The Acolyte - The Visual Guide\|Star Wars: The Acolyte: The Visual Guide]]* - [[Star Wars - Darth Vader 96\|*Star Wars: Darth Vader* 96]] [[The Dark Side (department)\|The Dark Side: Mae-Ho Aniseya — Rage and Retribution]] - [Indara](https://www.starwars.com/databank/indara) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240319160959/https://www.starwars.com/databank/indara)) (Picture only) - [Indara's lightsaber](https://www.starwars.com/databank/indara-s-lightsaber) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240605191905/https://www.starwars.com/databank/indara-s-lightsaber)) (Picture only) - [Lomi Usqi Noodle Shop](https://www.starwars.com/databank/lomi-usqi-noodle-shop) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240605180404/https://www.starwars.com/databank/lomi-usqi-noodle-shop)) - [Mae's knives](https://www.starwars.com/databank/mae-s-knives) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240605202045/https://www.starwars.com/databank/mae-s-knives)) (Picture only) - [Ueda](https://www.starwars.com/databank/ueda) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240605191740/https://www.starwars.com/databank/ueda)) |
+| --- |
+
+## Notes and references
+
+[^TVG-1]: *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
+[^Episode-I-2]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Lost - Found|Lost / Found]]"
+[^Databank-3]: [Lomi Usqi Noodle Shop](https://www.starwars.com/databank/lomi-usqi-noodle-shop) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20240605180404/https://www.starwars.com/databank/lomi-usqi-noodle-shop))
+[^Darth-Vader-96-4]: [[Star Wars - Darth Vader 96|*Star Wars: Darth Vader* 96]] [[The Dark Side (department)|The Dark Side: Mae-Ho Aniseya — Rage and Retribution]]
+[^Trivia-5]: ["Lost / Found" Trivia Gallery | The Acolyte](https://www.starwars.com/lost-found-trivia-gallery-the-acolyte) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240625012901/https://www.starwars.com/lost-found-trivia-gallery-the-acolyte)) (Slide 1)
+[^Headland-trailer-interview-6]: ["Whatever You Think *The Acolyte* Is, It's Not": *Star Wars* Series Creator Leslye Headland Revels in the First Teaser Trailer](https://www.starwars.com/news/leslye-headland-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240319152456/https://www.starwars.com/news/leslye-headland-interview))
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Lomi_Usqi_Noodle_Shop)
+- [español](https://starwars.fandom.com/es/wiki/Tienda_de_Fideos_Lomi_Usqi)
+- [français](https://starwars.fandom.com/fr/wiki/Magasin_de_nouilles_de_Lomi_Usqi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9A%E1%83%9D%E1%83%9B%E1%83%98_%E1%83%A3%E1%83%A1%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A2%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%93%E1%83%A3%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98)

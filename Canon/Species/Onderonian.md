@@ -1,0 +1,80 @@
+---
+title: "Onderonian"
+source: "https://starwars.fandom.com/wiki/Onderonian"
+revision: 15715123
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Human races]]"
+  - "[[Category - Planetary cultural groups]]"
+counterpart: "[[Onderonian - Legends]]"
+designation: "Human"
+homeworld:
+  - "[[Onderon]]"
+skin_color:
+  - "Light to dark"
+continuity: "Canon"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Onderonian - Legends|Legends]]
+
+> [!infobox|species] Onderonian
+> ![Onderonian humans|250](https://static.wikia.nocookie.net/starwars/images/c/cf/Onderonian_humans.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Designation | [[Human]][^Databank-Onderon-1] |
+> | **Physical characteristics** | |
+> | Skin color | [[Color\|Light]] to dark[^Databank-Onderon-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Onderon]][^RO-UVG-2] |
+
+**Onderonians** were a cultural group of [[Human|human]] [[Homeworld|natives]] who called the [[Inner Rim Territories|Inner Rim]] [[Jungle|jungle]] [[Planet|planet]] [[Onderon]], their [[Homeworld|homeworld]].
+
+## History
+
+The Onderonians were originally primitive [[Human|humans]] who lived near the [[Jungle|jungles]] of [[Onderon]]. To protect themselves, they built fortified settlements to keep the jungle's dangerous predators at bay. Eventually these settlements would become enormous walled cities such as [[Iziz]].[^Databank-Onderon-1] Some [[Onderonian outcasts|outcasts]] ended up living within the world's jungles, where they domesticated and rode [[Ruping|rupings]].[^Ruping-DB-3]
+
+During the [[Separatist Crisis]] and the [[Clone Wars]], the Onderonians were represented in both the [[Galactic Republic]]'s [[Galactic Senate]][^War-on-2-Fronts-4] and the [[Confederacy of Independent Systems]]' [[Separatist Senate|Parliament]] by [[Mina Bonteri]].[^HoBS-5] However, the Onderonians' king, [[Ramsis Dendup]] wished for their homeworld to be neutral during the Clone Wars since both the Republic and the Confederacy were corrupt.[^TVE-6]
+
+At the [[First Battle of Geonosis|onset]] of the [[Clone Wars]], the Separatists put an end to Dendup's monarchy and installed [[Sanjay Rash]] as the new Onderonian king.[^War-on-2-Fronts-4] Additionally, Bonteri, despite having fully joined the Separatist cause,[^HoBS-5] was killed by Separatist [[Agent|agents]] after the [[Confederate–Republic peace initiative]].[^Pursuit-of-Peace-7] A [[Onderon rebels|group]] of Onderonians under the leader of [[Lux Bonteri]], [[Steela Gerrera]] and her brother [[Saw Gerrera]] asked for help from the [[Jedi High Council|Jedi Council]] to help them [[Onderonian Civil War|reclaim]] their home and reinstall Dendup as their true king. With help from the Jedi,[^War-on-2-Fronts-4] the Rebels were able to force the [[Separatist Droid Army]] under General [[Kalani]] to retreat from Onderon.[^TP-8]
+
+Following the reorganization of the Republic into the [[Galactic Empire]] Gerrera, his group and several civilian refugees were branded as insurgents by Admiral [[Wilhuff Tarkin]]. They hid in the jungles to evade the Imperial forces. He sent in [[Clone Force 99]] to deal with Gerra's insurgents, but they refused.[^Aftermath-9] Later, a new Imperial [[Elite Squad]] was sent in, eliminated several of Gerrera's fighters, and killed several of the civilian refugees.[^Replacements-10] Gerrera launched a [[Onderon insurgency|bloodly insurgency]] against the Empire on Onderon[^THO-11] but ultimately declared his homeworld a lost cause and fled.[^Ultimate-New-12]
+
+## Appearances
+
+| - *[[Star Wars - Galactic Defense\|Star Wars: Galactic Defense]]* - *[[Queen's Shadow]]* (and [[Queen's Shadow (audiobook)\|audiobook]]) - *[[Catalyst - A Rogue One Novel\|Catalyst: A Rogue One Novel]]* (and [[Catalyst - A Rogue One Novel (audiobook)\|audiobook]]) - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Front Runners]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[The Soft War]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Tipping Points]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[The Gathering (episode)\|The Gathering]]" (In flashback(s)) - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[Aftermath (episode)\|Aftermath]]" - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[Replacements]]" - *[[Reign of the Empire - The Mask of Fear\|Reign of the Empire: The Mask of Fear]]* (and [[Reign of the Empire - The Mask of Fear (audiobook)\|audiobook]]) - *[[Sanctuary - A Bad Batch Novel\|Sanctuary: A Bad Batch Novel]]* (and [[Sanctuary - A Bad Batch Novel (audiobook)\|audiobook]]) (Appears in hologram) - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[The Summit]]" - *[[Star Wars Jedi - Fallen Order\|Star Wars Jedi: Fallen Order]]* (First identified as Onderonian) - *[[Rebel Rising]]* (and [[Rebel Rising (audiobook)\|audiobook]]) - *[[Solo - A Star Wars Story - Expanded Edition\|Solo: A Star Wars Story: Expanded Edition]]* (and [[Solo - A Star Wars Story - Expanded Edition (audiobook)\|audiobook]]) - *[[Reign of the Empire - Edge of the Abyss\|Reign of the Empire: Edge of the Abyss]]* (and [[Reign of the Empire - Edge of the Abyss (audiobook)\|audiobook]]) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Narkina 5 (episode)\|Narkina 5]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Daughter of Ferrix]]" - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Galaxy of Adventures]]* — "[[Darth Vader vs. the Rebel Fleet - Fearsome Fighter Pilot]]" (Voice only) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Ever Been to Ghorman_\|Ever Been to Ghorman?]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[I Have Friends Everywhere]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Secret Cargo]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[In the Name of the Rebellion]]" - ![SWRA|62](https://static.wikia.nocookie.net/starwars/images/0/03/SWRA.png/revision/latest/scale-to-width-down/800)     "[[Crossing the Line]]" — [[Star Wars Rebels Animation 4\|*Star Wars Rebels Animation* 4]] - [[Guardians of the Whills (novel)\|*Guardians of the Whills*]] - *[[Guardians of the Whills - The Manga\|Guardians of the Whills: The Manga]]* - [[Rogue One – Jyn Erso 1\|*Rogue One – Jyn Erso* 1]] (In flashback(s)) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" - *[[Rogue One - A Star Wars Story\|Rogue One: A Star Wars Story]]* - [[Rogue One - A Star Wars Story (novelization)\|*Rogue One: A Star Wars Story* novelization]] (and [[Rogue One - A Star Wars Story (audiobook)\|audiobook]]) - *[[Star Wars - Rogue One - A Junior Novel\|Star Wars: Rogue One: A Junior Novel]]* (and [[Star Wars - Rogue One - A Junior Novel (audiobook)\|audiobook]]) - [[Rogue One - A Star Wars Story Graphic Novel Adaptation\|*Rogue One: A Star Wars Story* Graphic Novel Adaptation]] - [[Rogue One Adaptation 1\|*Rogue One Adaptation* 1]] (In flashback(s)) - [[Rogue One Adaptation 2\|*Rogue One Adaptation* 2]] - [[Rogue One Adaptation 3\|*Rogue One Adaptation* 3]] - [[Rogue One Adaptation 5\|*Rogue One Adaptation* 5]] (In flashback(s)) - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] (First appearance) - *[[A New Hope - The Princess, the Scoundrel, and the Farm Boy\|A New Hope: The Princess, the Scoundrel, and the Farm Boy]]* (and [[A New Hope - The Princess, the Scoundrel, and the Farm Boy (audiobook)\|audiobook]]) - [[Star Wars - A New Hope (paperback novel)\|*Star Wars: A New Hope* junior novelization]] - *[[Star Wars - The Original Trilogy – A Graphic Novel\|Star Wars: The Original Trilogy – A Graphic Novel]]* (Voice only) - "[[Sparks (short story)\|Sparks]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) - "[[Desert Son]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) (Voice only) - "[[Duty Roster]]" — *[[From a Certain Point of View]]* (and [[From a Certain Point of View (audiobook)\|audiobook]]) (Voice only) - *[[Battlefront II - Inferno Squad\|Battlefront II: Inferno Squad]]* (and [[Battlefront II - Inferno Squad (audiobook)\|audiobook]]) - [[Aftermath (novel)\|*Aftermath*]] (and [[Aftermath (audiobook)\|audiobook]]) - *[[Star Wars - Galaxy of Heroes\|Star Wars: Galaxy of Heroes]]* |
+| --- |
+
+## Sources
+
+| - [[Star Wars Helmet Collection 7\|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster - *[[Ultimate Star Wars]]* - [[Star Wars Helmet Collection 20\|*Star Wars Helmet Collection*: Rebel Trooper]] Databank A-Z: Saw Gerrera–Commander Gree (Picture only)   - [[Star Wars Helmet Collection 26\|*Star Wars Helmet Collection*: Y-wing Pilot]]   - [[Star Wars Helmet Collection 26\|*Star Wars Helmet Collection*: Y-wing Pilot]] Helmets: Y-wing Pilot (Picture only) - [[Star Wars Helmet Collection 26\|*Star Wars Helmet Collection*: Y-wing Pilot]] Weapons & Uniforms: Yavin Base (Picture only)   - *[[Star Wars - Absolutely Everything You Need to Know\|Star Wars: Absolutely Everything You Need to Know]]* - *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy\|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]* - *[[Star Wars - Galactic Atlas\|Star Wars: Galactic Atlas]]* - *[[Art of Coloring - Rogue One - A Star Wars Story\|Art of Coloring: Rogue One: A Star Wars Story]]* (Picture only) - *[[Star Wars - Rogue One - Secret Mission\|Star Wars: Rogue One: Secret Mission]]* - *[[Star Wars - Rogue One - The Ultimate Visual Guide\|Star Wars: Rogue One: The Ultimate Visual Guide]]* - [[Star Wars Helmet Collection 64\|*Star Wars Helmet Collection*: Captain Rex]] Databank A-Z: Valorum–Vassek (Picture only) - [[Star Wars Helmet Collection 80\|*Star Wars Helmet Collection*: Death Trooper]] Highlights of the Saga: A Perilous Mission (Picture only) - [[Star Wars Helmet Collection 55\|*Star Wars Helmet Collection*: Tank Trooper]] Weapons & Uniforms: Saw Gerrera's Partisans - *[[Collapse of the Republic]]* (Picture only) - *[[Rebel Starfighters Owners' Workshop Manual]]* - "[[Republic, Rebel, and Resistance Starfighters]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* (Starfighter only) - ["Aftermath" Episode Guide \| The Bad Batch](https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210507132620/https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide)) - *[[Star Wars 100 Objects]]* - [Dex Tiree](https://www.starwars.com/databank/dex-tiree) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20170419064136/https://www.starwars.com/databank/dex-tiree)) - [General Tandin](https://www.starwars.com/databank/general-tandin) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20170626183734/https://www.starwars.com/databank/general-tandin)) - [Jon "Dutch" Vander](https://www.starwars.com/databank/jon-dutch-vander) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200117213022/https://www.starwars.com/databank/jon-dutch-vander)) - [King Ramsis Dendup](https://www.starwars.com/databank/king-ramsis-dendup) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200220160451/https://www.starwars.com/databank/king-ramsis-dendup)) - [King Sanjay Rash](https://www.starwars.com/databank/king-sanjay-rash) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200415081319/https://www.starwars.com/databank/king-sanjay-rash)) - [Lux Bonteri](https://www.starwars.com/databank/lux-bonteri) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200220155937/https://www.starwars.com/databank/lux-bonteri)) - [Mina Bonteri](https://www.starwars.com/databank/mina-bonteri) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200220155937/https://www.starwars.com/databank/mina-bonteri)) - [Saw Gerrera](https://www.starwars.com/databank/saw-gerrera) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20230329163028/https://www.starwars.com/databank/saw-gerrera)) - [Steela Gerrera](https://www.starwars.com/databank/steela-gerrera) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190910053924/https://www.starwars.com/databank/steela-gerrera)) |
+| --- |
+
+## Notes and references
+
+[^Databank-Onderon-1]: [Onderon](https://www.starwars.com/databank/onderon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910053902/https://www.starwars.com/databank/onderon))
+[^RO-UVG-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
+[^Ruping-DB-3]: [Ruping](https://www.starwars.com/databank/ruping) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200527021603/https://www.starwars.com/databank/ruping))
+[^War-on-2-Fronts-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
+[^HoBS-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
+[^TVE-6]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^Pursuit-of-Peace-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
+[^TP-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
+[^Aftermath-9]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Aftermath (episode)|Aftermath]]"
+[^Replacements-10]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Replacements]]"
+[^THO-11]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Honorable Ones]]"
+[^Ultimate-New-12]: *[[Ultimate Star Wars, New Edition]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Onderoniano)
+- [français](https://starwars.fandom.com/fr/wiki/Ond%C3%A9ronien)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9D%E1%83%9C%E1%83%93%E1%83%94%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Onderonlu)
+
+- Related categories:
+- Onderonians

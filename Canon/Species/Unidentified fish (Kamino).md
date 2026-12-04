@@ -1,0 +1,46 @@
+---
+title: "Unidentified fish (Kamino)"
+source: "https://starwars.fandom.com/wiki/Unidentified_fish_(Kamino)"
+revision: 14953803
+archived: 2026-12-03
+categories:
+  - "[[Category - Aquatic creatures]]"
+  - "[[Category - Canon articles]]"
+  - "[[Category - Creatures of Kamino]]"
+  - "[[Category - Fish]]"
+classification:
+  - "Fish"
+homeworld:
+  - "[[Kamino]]"
+habitat:
+  - "Sea"
+continuity: "Canon"
+kind: "Species"
+tags:
+  - fandom/starwars
+---
+> [!infobox|species] Unidentified fish
+> ![KaminoFish|250](https://static.wikia.nocookie.net/starwars/images/e/eb/KaminoFish.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biological classification** | |
+> | Classification | [[Fish]][^Return-to-Kamino-1] |
+> | **Sociocultural characteristics** | |
+> | Point of origin | [[Kamino]][^Return-to-Kamino-1] |
+> | Habitat | [[Ocean\|Sea]][^Return-to-Kamino-1] |
+
+A type of **[[Fish|fish]]** lived in the [[Ocean|oceans]] of the [[Planet|planet]] [[Kamino]].[^Return-to-Kamino-1]
+
+## Appearances
+
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Return to Kamino]]" (First appearance)
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Kamino Lost]]"
+
+## Notes and references
+
+[^Return-to-Kamino-1]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Return to Kamino]]"
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%97%E1%83%94%E1%83%95%E1%83%96%E1%83%98_(%E1%83%99%E1%83%90%E1%83%9B%E1%83%98%E1%83%9C%E1%83%9D%29)

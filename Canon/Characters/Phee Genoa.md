@@ -1,0 +1,114 @@
+---
+title: "Phee Genoa"
+source: "https://starwars.fandom.com/wiki/Phee_Genoa"
+revision: 15716245
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Collectors]]"
+  - "[[Category - Females]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals with she - her pronouns]]"
+  - "[[Category - Pirates]]"
+homeworld:
+  - "[[Pabu]]"
+skin_color:
+  - "Dark"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Phee Genoa
+> ![PheeGenoa-Prismatic|250](https://static.wikia.nocookie.net/starwars/images/f/fd/PheeGenoa-Prismatic.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Pabu]] (Adopted)[^Pabu-1] |
+> | **Descriptive information** | |
+> | Species | [[Human]][^Spoils-of-War-2] |
+> | Gender | [[Gender\|Female]][^Spoils-of-War-AD-3] |
+> | Pronouns | She/her[^Spoils-of-War-2] |
+> | Hair color | [[Color\|Dark brown]][^Spoils-of-War-2] |
+> | Eye color | Brown[^Spoils-of-War-2] |
+> | Skin color | Dark[^Spoils-of-War-2] |
+
+> "*She's not a pirate. She's a liberator of ancient wonders.*"
+>
+> ―Omega on Phee Genoa
+>
+
+**Phee Genoa** was a [[Gender|female]] [[Human|human]] [[Pirate|pirate]], treasure hunter, explorer, and associate of the [[Ord Mantell|Mantellian]] [[Information broker|information broker]] [[Ciddarin Scaleback]] during the early [[Imperial Era]]. Scaleback considered Genoa to be the most trustworthy pirate she knew.[^Spoils-of-War-2] At some point, she found the [[Belmont diadem]].[^Entombed-4]
+
+Between [[19 BBY]] and [[18 BBY]],[^Date-5] Genoa met [[Clone Force 99]], also known as "the Bad Batch," a group of [[Cloning|clone]] [[Desertion|deserters]]. After observing its variety, Genoa briefly flirted with one of its members, [[Tech]].[^Spoils-of-War-2] After the Bad Batch went to [[Serolonis]], the young clone [[Omega]] discovered a [[Omega's Compass|compass]] in a [[Unidentified junkyard|junkyard]]. When Phee Genoa inspected the compass, she used her droid [[MEL]]-221 and discovered coordinates to [[Skara Nal]] in the uncharted [[Kaldar Trinary system]]. Accompanied by the clones, Genoa traveled to the system and followed the compass to a seemingly dead end at the side of a mountain. She, with the help of one of the clone deserters, [[Wrecker]], unearthed a secret entrance, and explored ancient passageways that led them to the [[Heart of the Mountain]], a valuable [[Crystal|crystalline]] artifact. However, when she removed it, it was revealed to be a key to activating a dangerous ancient [[Walker|walker]] and [[Superweapon|superweapon]]. After the [[Skara Nal Mech|walker]] destroyed the mountain and began incinerating the surrounding area with a [[Superlaser|superlaser]], threatening their ship, the *[[Marauder (Omicron-class)|Marauder]]* in the process, Genoa was convinced to replace the Heart in its original position while the clones battled a [[Chell (creature)|Chell]] that had crept in. After narrowly doing so, a reaction ensued that melted the artifact and permanently disabled the walker.[^Entombed-4]
+
+During or after 18 [['ABY-BBY' dating system|BBY]],[^Date-18-6] Genoa took Clone Force 99 to her adopted homeworld, Pabu. On a [[Pabu island|remote island]], she introduced the clones to [[Mayor|mayor]] [[Shep Hazard]] and his daughter [[Lyana Hazard|Lyana]]. When the island suffered from a [[Tsunami|sea surge]], Genoa helped its residents evacuate to [[Upper Pabu]] with the help of the Bad Batch.[^Pabu-1] When the clones were forced to leave the island to go on a covert mission to [[Eriadu]], Genoa hinted at her feelings for Tech and asked the clone not to see any other pirate or smuggler while he was gone,[^TheSummit-7] both unaware of the [[Bombing of Raven's Peak|fate]] he would soon meet.[^Plan99-8]
+
+When the Bad Batch returned to Pabu, having become aware that the Empire was targeting Omega due to her high [[Midi-chlorian|M-count]], Genoa helped them by asking around about M-count. She later communicated with the Bad Batch via hologram to tell them that she had learned that several class one [[Bounty hunter|bounty hunters]] were targeting the M-count targets. Genoa also helped them track down [[Fennec Shand]].[^Bad-Territory-9]
+
+Later, Genoa landed on an [[Unidentified airless moon (Olly)|airless moon]] to refuel her [[Starship|starship]] *[[Providence]]*. While she and MEL visited the station's shop, [[Clone X trooper]] [[CX-2]] snuck on her ship, installing a [[Computer spike|computer spike]] into the [[Navigation computer|navigation computer]], before fleeing back to his ship undetected. Genoa sensed movement but was distracted by [[Olly]] telling her how much payment was owed. Genoa left the moon, having no idea CX-2 had decrypted her navicomputer's data for Pabu. CX-2 reported his intel to Hemlock, who shortly afterward sent forces to Pabu to apprehend Omega and destroy the *Marauder*.[^Point-of-No-Return-10]
+
+Genoa arrived at Pabu shortly after Omega's arrest. She told the Bad Batch she arrived unnoticed by using the hidden cavern. She then flew them to [[Erebus]] to free former [[Vice Admiral]] [[Edmon Rampart]] from custody and use him to uncover the location of [[Mount Tantiss]]. Upon arriving at Erebus, she set the *Providence* for "stealth mode" by switching off the engines and descended into the planet's atmosphere. Genoa landed near the perimeter of the [[Imperial labor camp]], allowing the Batch to sneak onto the [[HCVw A9 turbo tank]] Rampart was detained onboard. After freeing Rampart, the clones carried an unconscious Rampart onto the *Providence* while Genoa destroyed a [[Low Altitude Assault Transport]] [[Gunship|gunship]]. They made their escape just as the transport fell over the cliff.[^Juggernaut-11] She would later drop both Clone Force 99 and Rampart on [[Bora Vio]] to await transport from Echo.[^Into-the-Breach-12] Genoa was later seen on Pabu after the liberation of Tantiss.[^Cavalry-Has-Arrived-13]
+
+## Behind the scenes
+
+> "*Wanda \[Sykes\] is incredible and she brings so much to this swashbuckling character with so much bravado… a scoundrel that has a little bit more flair. If Scaleback is giving guff to these guys, who's gonna give guff to Cid? It's Phee Genoa. Intentionally, when we filmed her introduction, you get to meet her by her boots up on Cid's desk. And that tells you a lot about this character.*"
+>
+> ―Brad Rau
+>
+
+Phee Genoa first appeared in "[[Spoils of War]]," the first episode of *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* [[The Bad Batch Season 2|Season 2]], voiced by [[Wanda Sykes]].[^Spoils-of-War-2] The character was first shown in a trailer released on [[December 7]], [[2022]].[^Season-2-Trailer-15]
+
+Genoa was described as a cross between [[Han Solo]] from the *[[Star Wars]]* [[Original trilogy|original trilogy]], [Jack Sparrow](https://en.wikipedia.org/wiki/Jack_Sparrow) from [[The Walt Disney Company|Disney]]'s [*Pirates of the Caribbean*](https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(film_series%29) films, and the real-life [[Pirate|pirate]] [Anne Bonny](https://en.wikipedia.org/wiki/Anne_Bonny). Supervisor director and executive producer [[Brad Rau]] said Genoa was created to give guff to Scaleback in the series. The creators had Genoa put her feet on Cid's desk in her introduction to show her character. Rau said that Sykes brought a lot of bravado to voicing Genoa.[^Interview-14] Sykes was envisioned early on to voice the character, consequently making her real-world persona inspire Genoa's character tone.[^Spoils-of-War-episode-guide-16]
+
+The scene of "[[Entombed]]" where Phee and [[Omega]] find the [[Heart of the Mountain]] inside [[Skara Nal]] was a reference to the [[1981]] film *[Raiders of the Lost Ark](https://indianajones.fandom.com/wiki/Raiders_of_the_Lost_Ark)*, also produced by [[Lucasfilm]] When Phee tries to take the Heart, the scene mostly replicates the iconic scene of [[Indiana Jones]] trying to take the [Chachapoyan Fertility Idol](https://indianajones.fandom.com/wiki/Chachapoyan_Fertility_Idol) from the [Temple of the Chachapoyan Warriors](https://indianajones.fandom.com/wiki/Temple_of_the_Chachapoyan_Warriors) while being seen by his guide [Satipo](https://indianajones.fandom.com/wiki/Satipo), with *The Bad Batch* episode having Phee posing like Jones and Omega posing like Satipo.[^Entombed-episode-guide-17]
+
+## Appearances
+
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Spoils of War]]" (First appearance)
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Entombed]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Pabu (episode)|Pabu]]"
+- *[[Sanctuary - A Bad Batch Novel|Sanctuary: A Bad Batch Novel]]* (and [[Sanctuary - A Bad Batch Novel (audiobook)|audiobook]])
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Summit]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Bad Territory]]" (Appears in hologram)
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Identity Crisis]]" (Indirect mention only)
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Point of No Return (The Bad Batch)|Point of No Return]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Juggernaut (episode)|Juggernaut]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Into the Breach]]" (Indirect mention only)
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Cavalry Has Arrived]]"
+
+## Sources
+
+| - [Star Wars: The Bad Batch Season 2 \| Official Trailer \| Disney+](https://www.youtube.com/watch?v=R15uYFpeBG0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221207154359/https://www.youtube.com/watch?v=R15uYFpeBG0)) ([Posted on StarWars.com](https://web.archive.org/web/20220727222838/https://www.starwars.com/video/season-2-official-trailer-star-wars-the-bad-batch)) (First pictured) - [Clone Force 99 Is Back in New *Star Wars: The Bad Batch* Season 2 Trailer](https://www.starwars.com/news/star-wars-the-bad-batch-season-2-trailer-key-art) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221207162347/https://www.starwars.com/news/star-wars-the-bad-batch-season-2-trailer-key-art)) - *[[This Week! in Star Wars]]* [The Bad Batch Trailer, Nicholas Britell Talks Andor Music, and More!](https://www.youtube.com/watch?v=NtY6a57jVZw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221208202200/https://www.youtube.com/watch?v=NtY6a57jVZw)) ([Posted on StarWars.com](https://web.archive.org/web/20221211204041/https://www.starwars.com/video/the-bad-batch-trailer-nicholas-britell-talks-andor-music-and-more)) - [Star Wars: The Bad Batch Season 2 \| Mission \| Disney+](https://www.youtube.com/watch?v=sc6vH4qDvtw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221227202213/https://www.youtube.com/watch?v=sc6vH4qDvtw)) - [Star Wars: The Bad Batch Season 2 \| Team \| Disney+](https://www.youtube.com/watch?v=F4UnmDOPEpM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229201130/https://www.youtube.com/watch?v=F4UnmDOPEpM)) - [Star Wars: The Bad Batch Season 2 \| Meet Phee Genoa \| Disney+](https://www.youtube.com/watch?v=M1POfCj1mOs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230104200902/https://www.youtube.com/watch?v=M1POfCj1mOs)) - ["The Empire Is Everywhere": The Creators of *Star Wars: The Bad Batch* on The Long Road Ahead in Season 2](https://www.starwars.com/news/the-bad-batch-interview-jennifer-corbett-brad-rau) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230104152455/https://www.starwars.com/news/the-bad-batch-interview-jennifer-corbett-brad-rau)) - *[[This Week! in Star Wars]]* [The Bad Batch Returns, The Battle of Jedha, and More!](https://www.youtube.com/watch?v=aNjjWLK6YcQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230112201123/https://www.youtube.com/watch?v=aNjjWLK6YcQ)) ([Posted on StarWars.com](https://web.archive.org/web/20230120101934/https://www.starwars.com/video/the-bad-batch-returns-the-battle-of-jedha-and-more)) - *[[This Week! in Star Wars]]* [Marvel's Sana Starros First Look, Star Wars Celebration Celebrity Guests, and More!](https://www.youtube.com/watch?v=JfAyc-WpqEE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230126200508/https://www.youtube.com/watch?v=JfAyc-WpqEE)) ([Posted on StarWars.com](https://web.archive.org/web/20230129214513/https://www.starwars.com/video/marvel-s-sana-starros-first-look-star-wars-celebration-celebrity-guests-and-more)) - ["Spoils of War" Episode Guide \| The Bad Batch](https://www.starwars.com/series/the-bad-batch/spoils-of-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230208144040/https://www.starwars.com/series/the-bad-batch/spoils-of-war-episode-guide)) - ["Entombed" Episode Guide \| The Bad Batch](https://www.starwars.com/series/the-bad-batch/entombed-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230208144450/https://www.starwars.com/series/the-bad-batch/entombed-episode-guide)) - [Riot Racing, Droidekas, and Crosshair's Sneer: *Star Wars: The Bad Batch* Animation Director Keith Kellogg Talks Season 2 So Far](https://www.starwars.com/news/keith-kellogg-bad-batch-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230213144510/https://www.starwars.com/news/keith-kellogg-bad-batch-interview)) (Picture only) - ["We Keep Pushing": Joel Aron on Elevating the Look of *Star Wars: The Bad Batch*](https://www.starwars.com/news/joel-aron-star-wars-the-bad-batch-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230224142207/https://www.starwars.com/news/joel-aron-star-wars-the-bad-batch-interview)) - *[[This Week! in Star Wars]]* [Jon Favreau and Dave Filoni Talk Mandalore, Jaxxon Returns, and More!](https://www.youtube.com/watch?v=z1pFsP2HaNg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230317004924/https://www.youtube.com/watch?v=z1pFsP2HaNg)) ([Posted on StarWars.com](https://web.archive.org/web/20230317010226/https://www.starwars.com/video/jon-favreau-and-dave-filoni-talk-mandalore-jaxxon-returns-and-more)) - [Designing "The Rise of the Empire": Andre Kirk on the Bleak New Era in *Star Wars: The Bad Batch*](https://www.starwars.com/news/the-bad-batch-andre-kirk-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230322152446/https://www.starwars.com/news/the-bad-batch-andre-kirk-interview)) - [Soldier and Survivor: Michelle Ang on Omega's Story in *Star Wars: The Bad Batch*](https://www.starwars.com/news/michelle-ang-interview-the-bad-batch-season-2) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230324151615/https://www.starwars.com/news/michelle-ang-interview-the-bad-batch-season-2)) - *[[This Week! in Star Wars]]* [The Bad Batch Finale, Ahmed Best Talks Jedi, and More!](https://www.youtube.com/watch?v=9i-0o5ieBLw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230330202535/https://www.youtube.com/watch?v=9i-0o5ieBLw)) ([Posted on StarWars.com](https://web.archive.org/web/20230405173225/https://www.starwars.com/video/the-bad-batch-finale-ahmed-best-talks-jedi-and-more)) - *[[Star Wars - Dawn of Rebellion - The Visual Guide\|Star Wars: Dawn of Rebellion: The Visual Guide]]* - [Watch the *Star Wars: The Bad Batch* Season 3 Trailer](https://www.starwars.com/news/the-bad-batch-season-3-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240122181738/https://www.starwars.com/news/the-bad-batch-season-3-trailer)) - ["Bad Territory" Episode Guide \| Star Wars: The Bad Batch](https://www.starwars.com/series/the-bad-batch/bad-territory-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240321160143/https://www.starwars.com/series/the-bad-batch/bad-territory-episode-guide)) - [*Bad Batch* Declassified: 5 Highlights from "Point of No Return"](https://www.starwars.com/news/bad-batch-declassified-point-of-no-return) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240404161721/https://www.starwars.com/news/bad-batch-declassified-point-of-no-return)) - [*Bad Batch* Declassified: 5 Highlights from "Juggernaut"](https://www.starwars.com/news/bad-batch-declassified-juggernaut) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240411162338/https://www.starwars.com/news/bad-batch-declassified-juggernaut)) - [Brad Rau and Jennifer Corbett Look Back on *Star Wars: The Bad Batch*](https://www.starwars.com/news/the-bad-batch-series-end-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240501174302/https://www.starwars.com/news/the-bad-batch-series-end-interview)) (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Star Wars - The Bad Batch Season Three Companion\|*Star Wars: The Bad Batch* Season Three Companion]]" — [[Star Wars Insider 228\|*Star Wars Insider* 228]] - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - [*The Bad Batch* is Back in *Star Wars: Sanctuary* - Cover Art Reveal](https://www.starwars.com/news/the-bad-batch-sanctuary-novel-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250205144446/https://www.starwars.com/news/the-bad-batch-sanctuary-novel-announce)) - [Never-Before-Seen Art Celebrates 20 Years of Lucasfilm Animation at San Diego Comic-Con 2025](https://www.starwars.com/news/star-wars-san-diego-comic-con-ahsoka-season-2-first-look) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250724143653/https://www.starwars.com/news/star-wars-san-diego-comic-con-ahsoka-season-2-first-look)) (Picture only) - [Phee Genoa](https://www.starwars.com/databank/phee-genoa) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20230104183157/https://www.starwars.com/databank/phee-genoa)) |
+| --- |
+
+## Notes and references
+
+[^Pabu-1]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Pabu (episode)|Pabu]]"
+[^Spoils-of-War-2]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Spoils of War]]"
+[^Spoils-of-War-AD-3]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Spoils of War]]" (Audio description from [[Disney+]])
+[^Entombed-4]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Entombed]]"
+[^Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Kamino Lost]]" to [[19 BBY]]. "[[Truth and Consequences]]" features the official formation of the [[Stormtrooper Corps]], which *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* dates to [[18 BBY]]. Since "[[Spoils of War]]" takes place between these two episodes, it must occur between 19 [['ABY-BBY' dating system|BBY]] and 18 BBY.
+[^Date-18-6]: "[[Truth and Consequences]]" features the official formation of the [[Stormtrooper Corps]], which *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* dates to [[18 BBY]]. Since "[[Pabu (episode)|Pabu]]" takes place after "Truth and Consequences," it must occur during or after 18 [['ABY-BBY' dating system|BBY]].
+[^TheSummit-7]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Summit]]"
+[^Plan99-8]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Plan 99 (episode)|Plan 99]]"
+[^Bad-Territory-9]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Bad Territory]]"
+[^Point-of-No-Return-10]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Point of No Return (The Bad Batch)|Point of No Return]]"
+[^Juggernaut-11]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Juggernaut (episode)|Juggernaut]]"
+[^Into-the-Breach-12]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Into the Breach]]"
+[^Cavalry-Has-Arrived-13]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Cavalry Has Arrived]]"
+[^Interview-14]: ["The Empire Is Everywhere": The Creators of *Star Wars: The Bad Batch* on The Long Road Ahead in Season 2](https://www.starwars.com/news/the-bad-batch-interview-jennifer-corbett-brad-rau) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230104152455/https://www.starwars.com/news/the-bad-batch-interview-jennifer-corbett-brad-rau))
+[^Season-2-Trailer-15]: [Star Wars: The Bad Batch Season 2 | Official Trailer | Disney+](https://www.youtube.com/watch?v=R15uYFpeBG0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221207154359/https://www.youtube.com/watch?v=R15uYFpeBG0)) ([Posted on StarWars.com](https://web.archive.org/web/20220727222838/https://www.starwars.com/video/season-2-official-trailer-star-wars-the-bad-batch))
+[^Spoils-of-War-episode-guide-16]: ["Spoils of War" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/spoils-of-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230208144040/https://www.starwars.com/series/the-bad-batch/spoils-of-war-episode-guide)) (Slide 4)
+[^Entombed-episode-guide-17]: ["Entombed" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/entombed-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230208144450/https://www.starwars.com/series/the-bad-batch/entombed-episode-guide)) (Slide 4)
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Phee_Genoa)
+- [español](https://starwars.fandom.com/es/wiki/Phee_Genoa)
+- [français](https://starwars.fandom.com/fr/wiki/Phee_Genoa)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A4%E1%83%98_%E1%83%AF%E1%83%98%E1%83%9C%E1%83%9D%E1%83%90)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Phee_Genoa)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%8E%E3%82%A2)
+- [polski](https://www.ossus.pl/biblioteka/Phee_Genoa)

@@ -1,0 +1,31 @@
+---
+title: "New Republic Archives"
+source: "https://starwars.fandom.com/wiki/New_Republic_Archives"
+revision: 15714724
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Libraries]]"
+  - "[[Category - New Republic]]"
+continuity: "Canon"
+tags:
+  - fandom/starwars
+---
+The **New Republic Archives** were the archival records of the [[New Republic]]. The New Republic Archives held a depository of reference material used by the [[Historian|historian]] [[Beaumont Kin]], including *[[The Horrors and Spiritual Impact of War]]* in the [[Luke Skywalker]] section and a recording of [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]] accepting the [[Emergency Powers Act]] in the [[Galactic Republic]] section saved as File XS409. Kin cited these materials from the New Republic Archives for his publication *[[The Rise and Fall of the Galactic Empire]]*.[^Rise-1]
+
+## Description
+
+The New Republic Archives was the name of a collection of information held by the [[New Republic]]. The collection was segmented into different sections pertaining to specific subjects, and each section contained various files.[^Rise-1]
+
+Sections and files of the New Republic Archives included:[^Rise-1]
+
+| - **Section: Adelphi Base**   - File: Requisition Form #1837p—Subcontract for fulfillment of refuse collection - **Section: Amnesty Program**   - File: [[Droid]] Programming and Responsibilities - **Section: Attack on Chandrila**   - File: Casualty list - **Section: Bounty Hunters**   - File: [[Xegan Miatt]] Testimony - **Section: Briefings on ex-Imperial Systems**   - File: [[Wobani]] [[Holovid]]   - File: Wobani Notes - **Section: Captured Imperial Weaponry**   - File: [[Battle of Endor]] Audit - **Section: Civilian Casualty Estimates**   - File: [[Operation - Cinder\|Post-Endor Massacres]] - **Section: Corellia**   - File: [[Morgan Elsbeth]] Conspiracy - **Section: Crimson Dawn—The Archivist's Holocron**   - File: [[Crimson Dawn\|Crimson Reign]]   - File: False collaborators list   - File: Overview by [[Leia Skywalker Organa Solo\|Leia Organa]]   - File: [[Qi'ra]]'s motivations - **Section: Emergency Legislation**   - File: Imperial Black Sites - **Section: Ex-Imperial Industry Requisitions**   - File: [[CEC shipyards\|Corellian Shipyards]] - **Section: Galactic Republic**   - File XS409 - **Section: Imperial Analysis**   - File: [[Admiral]] [[Rae Sloane]]—Profile - **Section: Imperial Personnel**   - File: [[Grand Admiral]] Rae Sloane - **Section: Imperial Prisoners**   - File: Assessment Criteria   - File: Interrogations #17, #141, #142, #143, #145, #147, #149, #212, #227 # 231, #284 # 310, #344, #351, #419, #459, #598 # 778, #834     - [[Corf Ferno]] #139-152   - File: [[Jylia Shale]]—Interrogation   - File: [[Mas Amedda]]   - File: Mas Amedda—Interrogation Notes #12-216, #254, #418-501   - File: Report on refusal to surrender in Imperial military personnel   - File: [[Yupe Tashu]] - **Section: Imperial Propaganda Collection**   - File: "[[Endor is A Lie]]" - **Section: Imperial Rehabilitation Program**   - File: [[Penn Pershing\|Amnesty Scientist L52]]—Emergency Medical Assessment   - File: Explanation on the safe use of the [[602 mitigator\|Six-O-Two Mitigator]]   - File: Numeric Identification Protocol   - File: Planning and Development Outlines #11-59 - **Section: Imperial Sleeper Agents**   - File: Postmortem of [[Chandrila]] [[Agent\|Agents]]—chemical signatures - **Section: Intelligence Assets**   - File: [[Gallius Rax\|The Operator]] - **Section: Jakku Observatory**   - File: [[Norra Wexley]] Debriefing   - File: Scientific Assessment - **Section: Legal Framework**   - File: Report for the [[Committee of Democratic Implementation]] - **Section: Capital**   - File: Coruscant Debate #13 - **Section: Mas Amedda**   - File: Additional Legal Immunity Agreements #1-73 - **Section: Chancellor Mon Mothma**   - File: Notes on the [[Military Disarmament Act]] - **Section: Legislation**   - File: [[New Republic Amnesty Program]]   - File: Restrictions for ex-Imperial Personnel - **Section: Luke Skywalker**   - File: *[[The Horrors and Spiritual Impact of War]]* - **Section: Military Disarmament Act**   - File: Proposal for decentralized defensive operations - **Section: Military Intelligence**   - File: Customized [[Sabacc]] Deck   - File: Missing Imperial Personnel—[[Commandant]] [[Brendol Hux]]   - File: Notice Prohibiting Publication #1310   - File: [[First Order]] Surveillance - **Section: Military Intelligence Assessments**   - File: Missing Imperial Assets—[[Eclipse (Executor-class)\|*Eclipse*]] - **Section: Military Operations**   - File: [[Anoat sector\|Anoat Sector]] & [[Moff]] [[Ubrik Adelhard\|Adelhard]]   - File: [[Battle of Galitan]]   - File: [[Battle of Yavin Prime]]   - File: Imperial Communications at [[Kuat]]—Surrender Order   - File: [[Defense of Kuat\|Kuat Offensive]]—Strategic Planning Committee Report   - File: [[Nadiri Dockyards]]—[[General]] [[Hera Syndulla]]   - File: [[Zavian Abyss]]—Report from [[Commander]] [[Lindon Javes]] - Section: Military Planning   - File: Memo of complaint regarding use of Imperial weaponry   - File: Order for requisition of captured Imperial equipment - **Section: Moff Gideon**   - File: Force evaluation - **Section: Mon Mothma Collection**   - File: Memo from [[Senator]] [[Hamato Xiono\|Xiono]] to [[Chancellor (New Republic)\|Chancellor]] [[Mon Mothma]] - **Section: Palpatine's Sentinels**   - File: Partial Deconstruction   - File: Speculation on Operational Processes - **Section: Post-war Tribunals**   - File: [[Gall Trayvis]]   - File: [[Ilb Oyec]] - **Section: Relief Efforts**   - File: [[Alderaanian]] Convoy to Wobani—Leia Organa's Official Request - **Section: Survey of Occupied Coruscant**   - File: [[Hall of Imperial Register\|Imperial Records Database]] - **Section: Veteran Support**   - File: Post-Combat Breakdown Register of Patients from [[4 ABY\|4]]-[[5 ABY]] |
+| --- |
+
+## Sources
+
+- *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* (First mentioned)
+
+## Notes and references
+
+[^Rise-1]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*

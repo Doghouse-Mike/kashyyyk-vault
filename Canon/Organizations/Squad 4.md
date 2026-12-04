@@ -1,0 +1,34 @@
+---
+title: "Squad 4"
+source: "https://starwars.fandom.com/wiki/Squad_4"
+revision: 15533823
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Crimson Dawn]]"
+  - "[[Category - Military units]]"
+affiliation:
+  - "[[Crimson Dawn]]"
+continuity: "Canon"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Squad 4
+> | | |
+> |---|---|
+> | **General information** | |
+> | Formation type | [[Squad]][^Hidden-Empire-5-1] |
+> | **Other information** | |
+> | Affiliation | [[Crimson Dawn]][^Hidden-Empire-5-1] |
+
+**Squad 4** was a [[Squad|squad]] of [[Crimson Dawn]] [[Soldier|soldiers]] that took part in the [[Battle at Amaxine Station]][^Hidden-Empire-5-1] between [[3 ABY]] and [[4 ABY]].[^Date-2] As the [[Dark Lord of the Sith|Sith Lords]] [[Anakin Skywalker|Darth Vader]] and [[Darth Sidious]] made their way through the [[Amaxine Space Station|Amaxine Station]] to the [[Fermata Cage]], a [[Unidentified Crimson Dawn captain|captain]] told squads [[Squad One (Crimson Dawn)|One]] and 4 to keep firing at the advancing [[Galactic Empire|Imperial]] party, as well to [[Death|take out]] the two Sith's escort of [[Death trooper|death troopers]] and [[Emperor's Royal Guard|Royal Guards]].[^Hidden-Empire-5-1]
+
+## Appearances
+
+- [[Hidden Empire 5|*Hidden Empire* 5]] (First mentioned)
+
+## Notes and references
+
+[^Hidden-Empire-5-1]: [[Hidden Empire 5|*Hidden Empire* 5]]
+[^Date-2]: The events of [[Hidden Empire 5|*Hidden Empire* 5]] take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.

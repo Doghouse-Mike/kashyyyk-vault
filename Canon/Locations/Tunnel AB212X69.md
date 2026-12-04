@@ -1,0 +1,43 @@
+---
+title: "Tunnel AB212X69"
+source: "https://starwars.fandom.com/wiki/Tunnel_AB212X69"
+revision: 15876031
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Nevarro locations]]"
+terrain:
+  - "Cavernous"
+type: "Mine tunnel"
+continuity: "Canon"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Tunnel AB212X69
+> ![TunnelAB212X69|250](https://static.wikia.nocookie.net/starwars/images/c/c4/TunnelAB212X69.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Type | Mine tunnel[^NOV-1] |
+> | Location | [[Nevarro]][^NOV-1] |
+> | Terrain | Cavernous[^NOV-1] |
+
+> "*Um, do we know where this track ends up?"*\
+> "*Tunnel AB212X69.*"\
+> "*That's not helpful.*"
+>
+> ―Din Djarin and Niner
+>
+
+**Tunnel AB212X69** was a tunnel within an abandoned [[Valcorium|valcorium]] [[Unidentified abandoned mine|mine]] on [[Nevarro]][^NOV-1] circa [[14 ABY]].[^Date-2]
+
+## Appearances
+
+- *[[The Mandalorian and Grogu - Nightmare on Nevarro|The Mandalorian and Grogu: Nightmare on Nevarro]]* (First appearance)
+
+## Notes and references
+
+[^NOV-1]: *[[The Mandalorian and Grogu - Nightmare on Nevarro|The Mandalorian and Grogu: Nightmare on Nevarro]]*
+[^Date-2]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]]. Since *The Mandalorian and Grogu: Nightmare on Nevarro* takes place directly before *The Mandalorian and Grogu*, the events of the graphic novel must also take place around 14 [['ABY-BBY' dating system|ABY]].

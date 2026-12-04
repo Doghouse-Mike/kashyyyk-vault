@@ -1,0 +1,46 @@
+---
+title: "Unidentified Republic Defense Coalition lieutenant"
+source: "https://starwars.fandom.com/wiki/Unidentified_Republic_Defense_Coalition_lieutenant"
+revision: 14462048
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Galactic Republic military officers]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Republic Defense Coalition personnel]]"
+skin_color:
+  - "Light"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Unidentified Republic Defense Coalition lieutenant
+> ![RDCLieutenant-THREOTS2|250](https://static.wikia.nocookie.net/starwars/images/4/42/RDCLieutenant-THREOTS2.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Died | c. [[230 BBY]][^Date-1] |
+> | **Descriptive information** | |
+> | Species | [[Human]][^EotS2-2] |
+> | Skin color | [[Color\|Light]][^EotS2-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Republic]][^EotS2-2]<br>• [[Republic Defense Coalition Outreach Fleet]][^EotS2-2] |
+
+A **human** [[Gender|male]] was the lieutenant of the flagship of [[Republic Defense Coalition]]. The fleet was traveling to the [[Outer Rim Territories]] but was destroyed in hyperspace when it entered the [[Nihil]]'s occlusion zone by stormseeds.[^EotS2-2]
+
+## Appearances
+
+- [[The High Republic - Eye of the Storm 2|*The High Republic: Eye of the Storm* 2]] (First appearance)
+
+## Notes and references
+
+[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]* to [[230 BBY]]. *The High Republic: Eye of the Storm* 2, including this lieutenant's death, takes place shortly after *The Fallen Star*, therefore placing it around 230 BBY.
+[^EotS2-2]: [[The High Republic - Eye of the Storm 2|*The High Republic: Eye of the Storm* 2]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%97%E1%83%90%E1%83%95%E1%83%93%E1%83%90%E1%83%AA%E1%83%95%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9D%E1%83%90%E1%83%9A%E1%83%98%E1%83%AA%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%9A%E1%83%94%E1%83%98%E1%83%A2%E1%83%94%E1%83%9C%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98)

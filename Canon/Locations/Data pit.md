@@ -1,0 +1,51 @@
+---
+title: "Data pit"
+aliases:
+  - "Bridge pit"
+  - "Crew pit"
+source: "https://starwars.fandom.com/wiki/Data_pit"
+revision: 15802936
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Spacecraft locations]]"
+  - "[[Category - Stubs]]"
+continuity: "Canon"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+![The port side data pit aboard an Imperial-class Star Destroyer|250](https://static.wikia.nocookie.net/starwars/images/5/5f/ISDCrewPit-BTMF23.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The port side data pit aboard an Imperial-class Star Destroyer
+
+The port side data pit aboard an *Imperial*-class Star Destroyer
+
+**Data pits**,[^CVD-1] also known as **command pits**,[^Catalyst-2] **control pits**,[^BTC-3] a **bridge pit**,[^Master-of-Evil-4] or **data warehouses**,[^SotEaR-5] were sunken pits located on either side of an elevated platform that bissected the [[Bridge (starship)|bridge]] of certain [[Galactic Republic|Republic]], later the [[Galactic Empire|Imperial]] [[Capital ship|capital ships]][^CVD-1] like the [[Venator-class Star Destroyer|*Venator*-class]],[^Rising-Malevolence-6] the [[Imperial I-class Star Destroyer|*Imperial I*]][^Part-V-7] and the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyers]][^Shattered-Empire-2-8] and the [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnoughts]]. They contained duty station consoles, and their walls were lined with control panels and monitors.[^Episode-VI-9] Those pits were designed so the flight data officers, [[Tracking officer|tracking systems specialists]], and combat supervisors that worked there could not see the bridge's [[Viewport|viewports]], and thus focused on their consoles without unnecessary distraction.[^CVD-1]
+
+## Appearances
+
+| - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Rising Malevolence\|Rising *Malevolence*]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Destroy Malevolence\|Destroy *Malevolence*]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Rookies (episode)\|Rookies]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Cloak of Darkness]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Children of the Force]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Brain Invaders]]" - *[[Catalyst - A Rogue One Novel\|Catalyst: A Rogue One Novel]]* (and [[Catalyst - A Rogue One Novel (audiobook)\|audiobook]]) (First identified as command pit) - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Death Trap]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[R2 Come Home]]" (Wreckage only) - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)\|Point of No Return]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Deal No Deal]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Old Friends Not Forgotten]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Shattered]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Victory and Death]]" - *[[Master of Evil]]* (and [[Master of Evil (audiobook)\|audiobook]]) (Mentioned only) (First identified as bridge pit) - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[Return to Kamino]]" - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[Kamino Lost]]" - *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* — "[[Truth and Consequences]]" - ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* — "[[Part V]]" - [[Obi-Wan Kenobi 5\|*Obi-Wan Kenobi* 5]] - ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]" - [[Obi-Wan Kenobi 6\|*Obi-Wan Kenobi* 6]] - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Fire Across the Galaxy]]" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[The Antilles Extraction]]" - [[Thrawn - Alliances 1\|*Thrawn: Alliances* 1]] - *[[Thrawn - Treason\|Thrawn: Treason]]* (and [[Thrawn - Treason (audiobook)\|audiobook]]) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars Rebels]]* — "[[Family Reunion – and Farewell]]" - "[[Annihilated]]" — [[Darth Vader – Black, White & Red 3\|*Darth Vader – Black, White & Red* 3]] - [[Rogue One – Darth Vader 1\|*Rogue One – Darth Vader* 1]] - [[Star Wars Adventures - Smuggler's Run 2\|*Star Wars Adventures: Smuggler's Run* 2]] - [[Doctor Aphra (2016) 40\|*Doctor Aphra* (2016) 40]] - *[[Battlefront - Twilight Company\|Battlefront: Twilight Company]]* (and [[Battlefront - Twilight Company (audiobook)\|audiobook]]) (First identified as control pit) - [[Yoda 8\|*Yoda* 8]] (In flashback(s)) (In flashback(s)) - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] (First appearance) - "[[Wait for It]]" — *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)\|audiobook]]) - [[Star Wars (2020) 1\|*Star Wars* (2020) 1]] - [[Darth Vader (2020) 10\|*Darth Vader* (2020) 10]] - [[Star Wars (2020) 7\|*Star Wars* (2020) 7]] - [[Star Wars (2020) 11\|*Star Wars* (2020) 11]] - [[Star Wars (2020) 15\|*Star Wars* (2020) 15]] - [[Star Wars (2020) 16\|*Star Wars* (2020) 16]] - [[War of the Bounty Hunters 5\|*War of the Bounty Hunters* 5]] - [[Bounty Hunters 17\|*Bounty Hunters* 17]] - [[Star Wars (2020) 22\|*Star Wars* (2020) 22]] - [[Darth Vader (2020) 25\|*Darth Vader* (2020) 25]] - [[Darth Vader (2020) 26\|*Darth Vader* (2020) 26]] - [[Crimson Reign 5\|*Crimson Reign* 5]] - [[Hidden Empire 2\|*Hidden Empire* 2]] - [[Hidden Empire 4\|*Hidden Empire* 4]] - [[Bounty Hunters 30\|*Bounty Hunters* 30]] - [[Darth Vader (2020) 29\|*Darth Vader* (2020) 29]] - [[Darth Vader (2020) 32\|*Darth Vader* (2020) 32]] - [[Dark Droids 1\|*Dark Droids* 1]] - [[Dark Droids 2\|*Dark Droids* 2]] - [[Darth Vader (2020) 37\|*Darth Vader* (2020) 37]] - [[Darth Vader (2020) 38\|*Darth Vader* (2020) 38]] - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - [[Battle of Jakku — Insurgency Rising 1\|*Battle of Jakku — Insurgency Rising* 1]] - [[Shattered Empire 2\|*Shattered Empire* 2]] - [[Battle of Jakku — Insurgency Rising 3\|*Battle of Jakku — Insurgency Rising* 3]] - *[[Star Wars - Squadrons\|Star Wars: Squadrons]]* - "[[Consolidation]]" — [[Battle of Jakku — Republic Under Siege 1\|*Battle of Jakku — Republic Under Siege* 1]] - [[Battle of Jakku — Last Stand 1\|*Battle of Jakku — Last Stand* 1]] - [[Battle of Jakku — Last Stand 4\|*Battle of Jakku — Last Stand* 4]] - *[[Shadow of the Sith]]* (and [[Shadow of the Sith (audiobook)\|audiobook]]) - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)     "[[Tales of Villainy - The Crimson Corsair and the Crime Lords of the Barren Rim\|Tales of Villainy: The Crimson Corsair and the Crime Lords of the Barren Rim]]" — [[Star Wars Adventures (2020) 7\|*Star Wars Adventures* (2020) 7]] - [[Hyperspace Stories—Codebreaker 4\|*Hyperspace Stories—Codebreaker* 4]] - ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)     *[[Star Wars Resistance]]* — "[[Into the Unknown]]" - [[Legacy of Vader 4\|*Legacy of Vader* 4]] - [[Legacy of Vader 8\|*Legacy of Vader* 8]] - [[The Fall of Kylo Ren 1\|*The Fall of Kylo Ren* 1]] |
+| --- |
+
+## Sources
+
+- *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]* (First identified as data pit)
+- "[[Starships of the Empire and the Rebellion]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (First identified as data warehouse)
+
+## Notes and references
+
+[^CVD-1]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^Catalyst-2]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
+[^BTC-3]: *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]*
+[^Master-of-Evil-4]: *[[Master of Evil]]*
+[^SotEaR-5]: "[[Starships of the Empire and the Rebellion]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Rising-Malevolence-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rising Malevolence|Rising *Malevolence*]]"
+[^Part-V-7]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part V]]"
+[^Shattered-Empire-2-8]: [[Shattered Empire 2|*Shattered Empire* 2]]
+[^Episode-VI-9]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%AA%E1%83%94%E1%83%9B%E1%83%97%E1%83%90_%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%9D)

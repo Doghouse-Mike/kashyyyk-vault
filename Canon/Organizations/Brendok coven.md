@@ -1,0 +1,100 @@
+---
+title: "Brendok coven"
+aliases:
+  - "Aniseya's coven"
+source: "https://starwars.fandom.com/wiki/Brendok_coven"
+revision: 15704761
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Force-based organizations]]"
+  - "[[Category - Wild Space organizations]]"
+continuity: "Canon"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|group] Brendok coven
+> ![RiteOfAscension-Destiny|250](https://static.wikia.nocookie.net/starwars/images/3/37/RiteOfAscension-Destiny.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Organizational information** | |
+> | Title of leader | [[Mother (title)\|Mother]][^Aniseya-Databank-1] |
+> | Headquarters | [[Brendok fortress]],[^Brendok-Fortress-Databank-2] [[Brendok]][^Destiny-3] |
+> | **Beliefs** | |
+> | Deities | [[The Force\|The Thread]][^Destiny-3] |
+> | Ceremonies | [[Rite of Ascension]][^Destiny-3] |
+> | **Historical information** | |
+> | Date of collapse | [[148 BBY]][^Acolyte-timeline-4] |
+
+The **Brendok coven** was a coven of [[Witch|witches]] led by [[Mother (title)|Mother]] [[Aniseya]] operated from a [[Brendok fortress|fortress]] on the [[Planet|planet]] [[Brendok]] in [[Wild Space]] during the [[High Republic Era]].
+
+## History
+
+Aniseya's coven[^Brendok-coven-Databank-5] resided on the [[Planet|planet]] [[Brendok]][^Aniseya-Databank-1] in [[Wild Space]][^Acolyte-Visual-Guide-6] that possessed a power considered by some to be [[Dark side of the Force|dark]], which eventually led to the coven being [[Annexation of the Brendok fortress|forced into hiding]] on Brendok[^Destiny-3] by [[148 BBY]].[^Acolyte-timeline-4]
+
+In the same [[Standard year|year]], [[Twin|twin]] sisters [[Verosha Aniseya|Verosha]] and [[Mae-ho Aniseya]] were to partake in a ritual called the [[Rite of Ascension]], which had not been performed since the coven's exile. [[Mission to Brendok|The ritual was interrupted]] when four [[Jedi]] arrived at the coven's [[Brendok fortress|fortress]], concerned that the witches were training children. Initially, the coven attempted to hide the twins, and claimed they had no children with them. However, the Jedi soon learned of the two young girls, prompting one of the witches to attack the Jedi, until a truce was agreed to. Verosha expressed interest in becoming a Jedi, much to her sibling's disgust. The Jedi offered to test the twins, Osha asked permission of the coven leader to be tested, and the Jedi reminded the coven that they had the right to test the girls. The coven leader reluctantly agreed to the test.[^Destiny-3]
+
+The coven encouraged the girls to purposefully fail the Jedi's test. When the Jedi saw through this plan, Verosha was convinced to tell the truth and take the test honestly. This frustrated Mae-ho, leading to her stealing her sister's [[Osha's Journal|journal]] and setting fire to it. The [[Fire|fire]] soon grew in size, and began burning the doorway to Verosha's room. After escaping through a hatch, she came to a large room with a generator, which soon exploded.[^Destiny-3] When Sol and Torbin were faced with a squad of witches, tensions rose. As both sides raised their weapons, Aniseya used a Thread power, which Sol mistook for an attack, prompting him to use his saber on the leader of the witches. Combat ensued, where the witches were forced to flee. They pooled their power to dominate Kelnacca and made him try to slay the other Jedi, until Master [[Indara]] suppressed the witchcraft, freeing the enthralled Jedi.[^Choice-7] Verosha then found herself confronted by a screaming Mae-ho on a broken bridge. The bridge collapsed, but [[Jedi Master]] [[Sol]] caught Verosha as she fell. As the two exited the fortress, the bodies of several witches, including Mother Aniseya herself, were strewn across the floor.[^Destiny-3] They had died from the backlash of their shattered mind-control Force power they had used to impel a Wookiee to try to kill other Jedi.[^Choice-7]
+
+The Brendok coven was mentioned by the [[Sith Lord]] [[Darth Sidious]] in his book *[[The Secrets of the Sith]]*, centuries after the High Republic Era. He described the events surrounding Mae and Osha, and how the twins were believed to have born from the Force itself. He described the witches as powerful.[^Secrets-of-the-Sith-8]
+
+## Religion and philosophy
+
+> "*All living things are connected by the same Thread. A Thread woven through all of existence. Some call it a Force and claim to use it. But we know the Thread is not a power you wield.*"
+>
+> ―Mother Aniseya
+>
+
+Aniseya's coven had a distinct view of [[The Force|the Force]], which they referred to as "the Thread." According to Aniseya, The Thread was not something to be used or wielded. Rather, it served as a connection between all living things, and as something that tied one to their destiny. The Thread was called upon by the coven during the Rite of Ascension.[^Destiny-3] Sol found their ways, including the lack of care he felt they showed to their children, to be disturbing. While mistaken as a possible splinter group using dark magic such as the [[Nightsisters]], a difference between them and the Nightsisters of their era was that the Nightsisters did not train younglings.[^Choice-7]
+
+The Thread was depicted as a cooperative and additive power, with more users working together being capable of stronger feats, such as a pair of witches being able to [[Force deflection|actively resist]] a [[Force push|telekinetic push]] that knocked away a single one. They admitted that their powers were classed as dark side and one of their powers was to break the mind and hold a Force-user helpless and on the edge of insanity.[^Destiny-3] Another power that their leaders used was to turn into a black mist and disappeared and the coven by combining their powers could take control over some Jedi and force [[Kelnacca|said Jedi]] to try to kill his allies.[^Choice-7]
+
+## Appearances
+
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Choice]]"
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Destiny (The Acolyte)|Destiny]]" (First appearance)
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]" (Emblem only)
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Night]]" (Indirect mention only)
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[The Acolyte (episode)|The Acolyte]]" (Voice only)
+
+## Sources
+
+| - [Introducing the Cast of *The Acolyte*](https://www.starwars.com/news/the-acolyte-cast-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240610202558/https://www.starwars.com/news/the-acolyte-cast-interview)) - ["Destiny" Episode Guide \| The Acolyte](https://www.starwars.com/series/the-acolyte/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240612162902/https://www.starwars.com/series/the-acolyte/destiny-episode-guide)) - [*The Acolyte* Explained \| Highlights from "Destiny"](https://www.starwars.com/news/the-acolyte-highlights-destiny) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240612163146/https://www.starwars.com/news/the-acolyte-highlights-destiny)) - [In *The Acolyte*, Jodie Turner-Smith's Mother Aniseya is Mothering](https://www.starwars.com/news/the-acolyte-witches) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240613133433/https://www.starwars.com/news/the-acolyte-witches)) - *[[This Week! in Star Wars]]* [Dispatch: Life on Brendok](https://www.youtube.com/watch?v=EGKAmLXOFRM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240613200435/https://www.youtube.com/watch?v=EGKAmLXOFRM)) - [The Acolyte \| Power of Two \| New Episodes Tuesdays on Disney+](https://www.youtube.com/watch?v=-caL_Fhsr4U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240614170442/https://www.youtube.com/watch?v=-caL_Fhsr4U)) - [The Acolyte \| Michael Abels - Ascension Ceremony \| Disney+](https://www.youtube.com/watch?v=WaZsA97XgaE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240614202435/https://www.youtube.com/watch?v=WaZsA97XgaE)) - [The Acolyte \| Jennifer Bryan - Witches Costumes \| Disney+](https://www.youtube.com/watch?v=cH27N_8aNoM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240614225404/https://www.youtube.com/watch?v=cH27N_8aNoM)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Leslye Headland - Acolyte & Architect\|Leslye Headland: Acolyte & Architect]]" — [[Star Wars Insider 226\|*Star Wars Insider* 226]] (reprinted in [[Star Wars - Das offizielle Magazin 115\|*Star Wars - Das offizielle Magazin* 115]]) - [*The Acolyte* Character Posters Debut - Update](https://www.starwars.com/news/the-acolyte-character-posters) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240627222225/https://www.starwars.com/news/the-acolyte-character-posters)) - [Scoring *The Acolyte*: Composing for the Jedi, the Witches, and the Many Moods of the Stranger](https://www.starwars.com/news/the-acolyte-music-michael-abels-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240712150425/https://www.starwars.com/news/the-acolyte-music-michael-abels-interview)) - [*The Acolyte* Explained \| Highlights from Episode 7 "Choice"](https://www.starwars.com/news/the-acolyte-highlights-choice) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240710190507/https://www.starwars.com/news/the-acolyte-highlights-choice)) - ["Choice" Episode Guide \| The Acolyte](https://www.starwars.com/series/the-acolyte/season-1-episode-7-choice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240710175426/https://www.starwars.com/series/the-acolyte/season-1-episode-7-choice-episode-guide)) - *[[This Week! in Star Wars]]* [Dispatch: Lies and Heartbreak](https://www.youtube.com/watch?v=IEy_xzon6BE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240711191411/https://www.youtube.com/watch?v=IEy_xzon6BE)) - [Fight Like a Jedi: Inside *The Acolyte*'s Stunt Sequences and Martial Arts Action](https://www.starwars.com/news/the-acolyte-stunts-and-fights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240715155539/https://www.starwars.com/news/the-acolyte-stunts-and-fights)) (Indirect mention only) - [The Acolyte \| Jennifer Bryan - Duality \| Disney+](https://www.youtube.com/watch?v=VbNum0-BXow) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240716200656/https://www.youtube.com/watch?v=VbNum0-BXow)) - [*The Acolyte* Explained \| Highlights from "The Acolyte"](https://www.starwars.com/news/the-acolyte-highlights-the-acolyte) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240717142543/https://www.starwars.com/news/the-acolyte-highlights-the-acolyte)) - ["The Acolyte" Episode Guide \| The Acolyte](https://www.starwars.com/series/the-acolyte/season-1-episode-8-the-acolyte-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240718085730/https://www.starwars.com/series/the-acolyte/season-1-episode-8-the-acolyte-episode-guide)) - [How *The Acolyte* Challenges How We See Some Members of the Jedi](https://www.starwars.com/news/the-acolyte-jedi-order) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240717142554/https://www.starwars.com/news/the-acolyte-jedi-order)) - [The Characters of The Acolyte \| Now Streaming on Disney+](https://www.youtube.com/watch?v=DmI8K7Cz0jg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240722205055/https://www.youtube.com/watch?v=DmI8K7Cz0jg)) - [An Uncommon Bond: Twins in *Star Wars* Stories](https://www.starwars.com/news/twins-in-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240723220254/https://www.starwars.com/news/twins-in-star-wars)) - [The Acolyte \| The Costumes of The Acolyte \| Disney+](https://www.youtube.com/watch?v=9ajCIM6U5UA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240731180444/https://www.youtube.com/watch?v=9ajCIM6U5UA)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Phantoms of the Space Opera]]" — [[Star Wars Insider 228\|*Star Wars Insider* 228]] - [Marvel Comics and Star Wars Celebrate Black History Month With New Variant Covers](https://www.marvel.com/articles/comics/star-wars-black-history-month-new-variant-covers-2025) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20241207071123/https://www.marvel.com/articles/comics/star-wars-black-history-month-new-variant-covers-2025)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Star Wars - The Acolyte Companion\|*Star Wars: The Acolyte* Companion]]" — [[Star Wars Insider 229\|*Star Wars Insider* 229]] - [Five Films that Inspired *Star Wars* Storytellers](https://www.starwars.com/news/akira-kurosawa-star-wars-influence) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260616022318/https://www.starwars.com/news/akira-kurosawa-star-wars-influence)) - [Phase III of *The High Republic* And All The Lucasfilm Publishing News from *Star Wars* Celebration Japan 2025 – UPDATE](https://www.starwars.com/news/star-wars-celebration-2025-lucasfilm-publishing-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250410183102/https://www.starwars.com/news/star-wars-celebration-2025-lucasfilm-publishing-panel)) - *[[Star Wars - Women of the Galaxy - Updated and Expanded\|Star Wars: Women of the Galaxy: Updated and Expanded]]* - *[[Star Wars - The Acolyte - The Visual Guide\|Star Wars: The Acolyte: The Visual Guide]]* - *[[Star Wars - The Secrets of the Sith - The Chronicles of Emperor Palpatine\|Star Wars: The Secrets of the Sith: The Chronicles of Emperor Palpatine]]* - [Brendok](https://www.starwars.com/databank/brendok) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240612163127/https://www.starwars.com/databank/brendok)) - [Brendok coven](https://www.starwars.com/databank/brendok-coven) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240822095839/https://www.starwars.com/databank/brendok-coven)) (First identified as Brendok coven) - [Brendok fortress](https://www.starwars.com/databank/brendok-fortress) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240612163122/https://www.starwars.com/databank/brendok-fortress)) - [Elder Naasa](https://www.starwars.com/databank/elder-naasa) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240710202440/https://www.starwars.com/databank/elder-naasa)) - [Kelnacca](https://www.starwars.com/databank/kelnacca) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240621224943/https://www.starwars.com/databank/kelnacca)) - [Mother Aniseya](https://www.starwars.com/databank/mother-aniseya) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240319170852/https://www.starwars.com/databank/mother-aniseya)) - [Mother Koril](https://www.starwars.com/databank/mother-koril) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20240612163106/https://www.starwars.com/databank/mother-koril)) |
+| --- |
+
+## Notes and references
+
+[^Aniseya-Databank-1]: [Mother Aniseya](https://www.starwars.com/databank/mother-aniseya) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20240319170852/https://www.starwars.com/databank/mother-aniseya))
+[^Brendok-Fortress-Databank-2]: [Brendok fortress](https://www.starwars.com/databank/brendok-fortress) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20240612163122/https://www.starwars.com/databank/brendok-fortress))
+[^Destiny-3]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Destiny (The Acolyte)|Destiny]]"
+[^Acolyte-timeline-4]: ["Lost/Found" Episode Guide | The Acolyte](https://www.starwars.com/series/the-acolyte/lost-found-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240613105150/https://www.starwars.com/series/the-acolyte/lost-found-episode-guide)) states that the events of *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* take place 100 [[Standard year|years]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[32 BBY]]. Therefore, *The Acolyte* takes place in [[132 BBY]].<br>"[[Destiny (The Acolyte)|Destiny]]" states that the events of [[Mae-ho Aniseya]]'s burning of the coven takes place sixteen years prior to the events of the show, placing the collapse of the coven to [[148 BBY]].
+[^Brendok-coven-Databank-5]: [Brendok coven](https://www.starwars.com/databank/brendok-coven) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20240822095839/https://www.starwars.com/databank/brendok-coven))
+[^Acolyte-Visual-Guide-6]: *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
+[^Choice-7]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Choice]]"
+[^Secrets-of-the-Sith-8]: *[[Star Wars - The Secrets of the Sith - The Chronicles of Emperor Palpatine|Star Wars: The Secrets of the Sith: The Chronicles of Emperor Palpatine]]*
+
+## External links
+
+- [Quiz: Which Character from *The Acolyte* Are You?](https://www.starwars.com/news/the-acolyte-character-quiz) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240716144613/https://www.starwars.com/news/the-acolyte-character-quiz))
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Aquelarre_de_Brendok)
+- [français](https://starwars.fandom.com/fr/wiki/Couvent_d%27Aniseya)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%A0%E1%83%94%E1%83%9C%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Brendok_meclisi)
+
+- Related categories:
+- Members of Brendok coven

@@ -1,0 +1,65 @@
+---
+title: "Charlu Sisi"
+source: "https://starwars.fandom.com/wiki/Charlu_Sisi"
+revision: 15705369
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Dancers]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Kessurians]]"
+skin_color:
+  - "Red"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Charlu Sisi
+> ![CharluSisiTROSVD|250](https://static.wikia.nocookie.net/starwars/images/7/77/CharluSisiTROSVD.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Kessurian]][^TROS-VD-1] |
+> | Hair color | [[Color\|Brown]][^TROS-VD-1] |
+> | Eye color | Black[^TROS-VD-1] |
+> | Skin color | Red[^TROS-VD-1] |
+
+**Charlu Sisi** was a [[Kessurian]] dancer who was a member of a Kessurian dance troupe that included [[Sylphanie Stil]] and [[Vanbec Recliva]]. The dance troupe attended the [[Aki-Aki]] [[Festival of the Ancestors]] during the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^TROS-VD-1]
+
+## Behind the scenes
+
+Charlu Sisi first appeared in the [[2019]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]],[^TROS-2] where they were portrayed by [[Charlotte Louise]],[^Charlu-Sisi-tweet-3] who is listed as "creature and droid puppeteer" in the film's credits.,[^TROS-2] The character was first identified in the accompanying reference book *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*, written by [[Pablo Hidalgo]][^TROS-VD-1] and released alongside the film on [[December 20]], 2019.[^Penguin-Random-House-4] The character's name[^TROS-VD-1] serves as a [[Tuckerization|tuckerization]] of the actress' name.[^Charlu-Sisi-tweet-3]
+
+Costume concept art for the character was created by [[Calum Alexander Watt]] in [[2018]] based on previous concept art created by [[Jake Lunt Davies]][^Costume-concept-5] for a potential [[Kijimi]] resident in the film[^LuntDavies-6] with the production codes "Wizard 56"[^Art-of-TROS-7] and "Anchorage 09c" and the nickname "Red Horn Girl".[^JLD-IG-8] Watt was unaware the characters were meant to be dancers and so drew them armed with [[Rifle|rifles]].[^Artillery-9] The species' look was achieved through prosthetic makeup.[^Makeup-IG-10]
+
+## Appearances
+
+- [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] (First appearance)
+
+## Sources
+
+- *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]* (First identified as Charlu Sisi)
+
+## Notes and references
+
+[^TROS-VD-1]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
+[^TROS-2]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Charlu-Sisi-tweet-3]: Charlotte Louise ([@RealCharLouise](https://twitter.com/RealCharLouise)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/RealCharLouise/status/1210146150570967040) on [[December 26]], [[2019]]): "My CHARLU SISI creature in Rise of Skywalker Visual Dictionary" ([backup link](https://web.archive.org/web/20191226205658/https://twitter.com/RealCharLouise/status/1210146150570967040))
+[^Penguin-Random-House-4]: [Star Wars The Rise of Skywalker The Visual Dictionary](https://www.penguinrandomhouse.com/books/607902/star-wars-the-rise-of-skywalker-the-visual-dictionary-by-pablo-hidalgo) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20250817152438/https://www.penguinrandomhouse.com/books/607902/star-wars-the-rise-of-skywalker-the-visual-dictionary-by-pablo-hidalgo))
+[^Costume-concept-5]: [[Calum Alexander Watt]] ([@CalumAWatt](https://twitter.com/CalumAWatt)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20220204214614/https://twitter.com/CalumAWatt/status/1306907244743847939) on [[September 18]], [[2020]]): "Star Wars: The Rise of Skywalker, costume concept art for Pasaana crowd, Kessurian Dance Troupe, 2018. Original creature design by Jake Lunt Davies. This one doesn't appear in the book, so thanks to @PhilSzostak for permission to share here."  ([original link](https://twitter.com/CalumAWatt/status/1306907244743847939) is obsolete)
+[^LuntDavies-6]: [[Jake Lunt Davies]] ([@JakeLuntDavies](https://twitter.com/JakeLuntDavies)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20200918112855/https://twitter.com/JakeLuntDavies/status/1306917645913133056) on [[September 18]], [[2020]]): "Cool. And cooler with the firepower - shame they weren't a bit more bad ass in the end. I originally drew the design to go into Kijimi so had her all in furs."  ([original link](https://twitter.com/JakeLuntDavies/status/1306917645913133056) is obsolete)
+[^Art-of-TROS-7]: *[[The Art of Star Wars - The Rise of Skywalker|The Art of Star Wars: The Rise of Skywalker]]*
+[^JLD-IG-8]: [[Jake Lunt Davies]] ([@jakeluntdavies](https://instagram.com/jakeluntdavies)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/CDCmt8BjS--) on [[July 24]], [[2020]]): "According to the good old DK Visual Guide she’s a Kessurian. When I drew her she was just Anchorage 09c aka Red Horn Girl. #starwars #theriseofskywalker #conceptdesign #conceptart #conceptartist #prostheticmakeup #alien #girl #red" ([backup link](https://megalodon.jp/2026-1020-2206-39/https://www.instagram.com:443/p/CDCmt8BjS--)) (screenshot)
+[^Artillery-9]: [[Calum Alexander Watt]] ([@CalumAWatt](https://twitter.com/CalumAWatt)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20200918105045/https://twitter.com/CalumAWatt/status/1306908397913214978) on [[September 18]], [[2020]]): "I wasn't aware they were to be dancers, hence all the artillery! The below image is taken from the Visual Dictionary"  ([original link](https://twitter.com/CalumAWatt/status/1306908397913214978) is obsolete)
+[^Makeup-IG-10]: [[Jake Lunt Davies]] ([@jakeluntdavies](https://instagram.com/jakeluntdavies)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/B9z-g9ujWl2) on [[March 17]], [[2020]]): "Alien design by me for Rise of a Skywalker. Not sure she ever made it into the final cut. 🤷♂️. Performed by Latesha Wilson @gingin\_90, prosthetic makeup by @lizbarlowmakeup in 2nd pic. Also should say sculpted by @maudiebradyart." ([backup link](https://megalodon.jp/2026-1030-2355-24/https://www.instagram.com:443/p/B9z-g9ujWl2)) (screenshot)
+
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Charlu_Sisi)
+- [français](https://starwars.fandom.com/fr/wiki/Charlu_Sisi)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A9%E1%83%90%E1%83%A0%E1%83%9A%E1%83%A3_%E1%83%A1%E1%83%98%E1%83%A1%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B7%E3%82%B7)
+- [polski](https://www.ossus.pl/biblioteka/Charlu_Sisi)

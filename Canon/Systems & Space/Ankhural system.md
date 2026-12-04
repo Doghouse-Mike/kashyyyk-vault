@@ -1,0 +1,43 @@
+---
+title: "Ankhural system"
+source: "https://starwars.fandom.com/wiki/Ankhural_system"
+revision: 15172509
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - Locations in grid square R-9]]"
+  - "[[Category - Star systems in Hutt Space]]"
+region:
+  - "[[Hutt Space]]"
+grid_square: "R-9"
+continuity: "Canon"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+> [!infobox|astro] Ankhural system
+> ![Ankhural-SWT|250](https://static.wikia.nocookie.net/starwars/images/9/90/Ankhural-SWT.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | [[Hutt Space]][^Appendix-1] |
+> | Grid square | [[Standard Galactic Grid\|R-9]][^Appendix-1] |
+> | Orbiting bodies | [[Ankhural]][^Twilight-2] |
+
+The **Ankhural system** was a [[Star system|star system]] located within [[Hutt Space]]. It was positioned in grid square R-9 of the [[Standard Galactic Grid]].[^Appendix-1] It contained the [[Planet|planet]] [[Ankhural]].[^Twilight-2]
+
+## Appearances
+
+- *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]* (and [[Battlefront - Twilight Company (audiobook)|audiobook]]) (First appearance)
+
+## Sources
+
+- [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]] ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) (First identified as Ankhural system)
+
+## Notes and references
+
+[^Appendix-1]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^Twilight-2]: *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]*

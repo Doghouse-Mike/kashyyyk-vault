@@ -1,0 +1,65 @@
+---
+title: "New Republic officer"
+source: "https://starwars.fandom.com/wiki/New_Republic_officer"
+revision: 15714737
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - New Republic military specializations]]"
+government:
+  - "New Republic"
+continuity: "Canon"
+kind: "Titles & Ranks"
+tags:
+  - fandom/starwars
+---
+> [!infobox|title] New Republic officer
+> ![ColonelTuttle-SWChrome2024|250](https://static.wikia.nocookie.net/starwars/images/f/fc/ColonelTuttle-SWChrome2024.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Historical information** | |
+> | Established by | [[New Republic]][^Aftermath-1] |
+> | Date established | c. [[4 ABY]][^Aftermath-1] |
+> | **Organizational information** | |
+> | Government | New Republic[^Aftermath-1] |
+> | Organization | • [[New Republic Intelligence]][^Alphabet-Squadron-2]<br>• [[New Republic Defense Force]][^Aftermath-1]<br>• [[New Republic Correctional Corps]][^Chapter-10-3]<br>• [[Requisitions]][^Chapter-23-4] |
+
+> "*I'm a Republic officer, General. I swore an oath to protect the Republic.*"
+>
+> ―Poe Dameron, to Leia Organa
+>
+
+**New Republic officers** were [[Officer|officers]] who served the [[New Republic Defense Force]] as well as other services in the [[New Republic]], such as [[New Republic Intelligence]] and [[Requisitions]].
+
+## Uniforms
+
+In the [[New Republic Era|era of the New Republic]], its [[Officer|officers]] wore [[Color|blue]] tunics with the [[Sigil of the New Republic|sigil of the New Republic]] on the left shoulder, blue trousers and black belts.[^Age-of-Resistance-6] A brown variation of the uniform was also used.[^Missing-Ship-7] They also wore [[Rebel command insignia]], which they were used by the [[Alliance officer|officers]] of the [[Alliance to Restore the Republic]].[^Chapter-23-4]
+
+## Appearances
+
+| - *[[Star Wars Battlefront II]]* - *[[Lost Stars]]* (and [[Lost Stars (audiobook)\|audiobook]]) (First appearance, simultaneous with *Aftermath*) - *[[Star Wars Battlefront]]* - [[Battle of Jakku — Insurgency Rising 2\|*Battle of Jakku — Insurgency Rising* 2]] - [[Battle of Jakku — Insurgency Rising 3\|*Battle of Jakku — Insurgency Rising* 3]] - [[Battle of Jakku — Insurgency Rising 4\|*Battle of Jakku — Insurgency Rising* 4]] - ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800)     "[[Hare-Brained Heist]]" — [[Star Wars Adventures Annual 2019\|*Star Wars Adventures Annual* 2019]] - [[Alphabet Squadron (novel)\|*Alphabet Squadron*]] (and [[Alphabet Squadron (audiobook)\|audiobook]]) - [[Aftermath (novel)\|*Aftermath*]] (and [[Aftermath (audiobook)\|audiobook]]) (First appearance, simultaneous with *Lost Stars*) - [[Star Wars Adventures - Ghosts of Vader's Castle 1\|*Star Wars Adventures: Ghosts of Vader's Castle* 1]] (Appears in hologram) - [[Star Wars Adventures - Ghosts of Vader's Castle 2\|*Star Wars Adventures: Ghosts of Vader's Castle* 2]] - [[Star Wars Adventures - Ghosts of Vader's Castle 3\|*Star Wars Adventures: Ghosts of Vader's Castle* 3]] - [[Star Wars Adventures - Ghosts of Vader's Castle 4\|*Star Wars Adventures: Ghosts of Vader's Castle* 4]] - [[Star Wars Adventures - Ghosts of Vader's Castle 5\|*Star Wars Adventures: Ghosts of Vader's Castle* 5]] - *[[Star Wars - Squadrons\|Star Wars: Squadrons]]* - *[[Shadow Fall - An Alphabet Squadron Novel\|Shadow Fall: An Alphabet Squadron Novel]]* (and [[Shadow Fall - An Alphabet Squadron Novel (audiobook)\|audiobook]]) - *[[Aftermath - Life Debt\|Aftermath: Life Debt]]* (and [[Aftermath - Life Debt (audiobook)\|audiobook]]) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Blade Squadron - Kuat\|Blade Squadron: Kuat]]" — [[Star Wars Insider 168\|*Star Wars Insider* 168]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 1\|Star Wars Insider: The Fiction Collection Volume 1]]*) - [[Battle of Jakku — Republic Under Siege 1\|*Battle of Jakku — Republic Under Siege* 1]] - [[Battle of Jakku — Republic Under Siege 2\|*Battle of Jakku — Republic Under Siege* 2]] - [[Battle of Jakku — Republic Under Siege 3\|*Battle of Jakku — Republic Under Siege* 3]] - "[[The Ghost Ship]]" — *[[Star Wars Adventures - Destroyer Down\|Star Wars Adventures: Destroyer Down]]* - [[Battle of Jakku — Republic Under Siege 4\|*Battle of Jakku — Republic Under Siege* 4]] - [[Battle of Jakku — Last Stand 1\|*Battle of Jakku — Last Stand* 1]] - "[[False Histories]]" — [[Battle of Jakku — Last Stand 1\|*Battle of Jakku — Last Stand* 1]] (In flashback(s)) - [[Battle of Jakku — Last Stand 2\|*Battle of Jakku — Last Stand* 2]] - *[[Victory's Price - An Alphabet Squadron Novel\|Victory's Price: An Alphabet Squadron Novel]]* (and [[Victory's Price - An Alphabet Squadron Novel (audiobook)\|audiobook]]) - *[[Aftermath - Empire's End\|Aftermath: Empire's End]]* (and [[Aftermath - Empire's End (audiobook)\|audiobook]]) - [[Battle of Jakku — Last Stand 3\|*Battle of Jakku — Last Stand* 3]] - [[Battle of Jakku — Last Stand 4\|*Battle of Jakku — Last Stand* 4]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Blade Squadron - Jakku\|Blade Squadron: Jakku]]" — [[Star Wars Insider 172\|*Star Wars Insider* 172]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 1\|Star Wars Insider: The Fiction Collection Volume 1]]*) - [[Doctor Aphra – Chaos Agent 1\|*Doctor Aphra – Chaos Agent* 1]] - [[Doctor Aphra – Chaos Agent 3\|*Doctor Aphra – Chaos Agent* 3]] - [[Doctor Aphra – Chaos Agent 4\|*Doctor Aphra – Chaos Agent* 4]] - [[Doctor Aphra – Chaos Agent 5\|*Doctor Aphra – Chaos Agent* 5]] - [[Star Wars (2025) 1\|*Star Wars* (2025) 1]] - [[Star Wars (2025) 3\|*Star Wars* (2025) 3]] - [[Star Wars (2025) 4\|*Star Wars* (2025) 4]] - [[Star Wars (2025) 5\|*Star Wars* (2025) 5]] - [[Star Wars (2025) 6\|*Star Wars* (2025) 6]] - [[Star Wars (2025) 7\|*Star Wars* (2025) 7]] - [[Star Wars (2025) 8\|*Star Wars* (2025) 8]] - [[Star Wars (2025) 9\|*Star Wars* (2025) 9]] - [[Star Wars (2025) 10\|*Star Wars* (2025) 10]] - *[[Hyperspace Stories Annual—Jaxxon 2023]]* - *[[Last Shot]]* (and [[Last Shot (audiobook)\|audiobook]]) - [[The Mandalorian Junior Novel\|*The Mandalorian* Junior Novel]] (and [[The Mandalorian Junior Novel (audiobook)\|audiobook]]) - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 6 - The Prisoner\|Chapter 6: The Prisoner]]" - [[The Mandalorian 6\|*The Mandalorian* 6]] - [[The Mandalorian Season 2 Junior Novel\|*The Mandalorian Season 2* Junior Novel]] (and [[The Mandalorian Season 2 Junior Novel (audiobook)\|audiobook]]) - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 10 - The Passenger\|Chapter 10: The Passenger]]" - [[The Mandalorian Season 2 2\|*The Mandalorian Season 2* 2]] - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 12 - The Siege\|Chapter 12: The Siege]]" - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 14 - The Tragedy\|Chapter 14: The Tragedy]]" (Mentioned only) - *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" - *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 7 - In the Name of Honor\|Chapter 7: In the Name of Honor]]" (Indirect mention only) - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 21 - The Pirate\|Chapter 21: The Pirate]]" - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 24 - The Return\|Chapter 24: The Return]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice\|Part One: Master and Apprentice]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Two - Toil and Trouble\|Part Two: Toil and Trouble]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Three - Time to Fly\|Part Three: Time to Fly]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Four - Fallen Jedi\|Part Four: Fallen Jedi]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Five - Shadow Warrior\|Part Five: Shadow Warrior]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Seven - Dreams and Madness\|Part Seven: Dreams and Madness]]" - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part Eight - The Jedi, the Witch, and the Warlord\|Part Eight: The Jedi, the Witch, and the Warlord]]" - *[[Poe Dameron - Free Fall\|Poe Dameron: Free Fall]]* (and [[Poe Dameron - Free Fall (audiobook)\|audiobook]]) - *[[Shadow of the Sith]]* (and [[Shadow of the Sith (audiobook)\|audiobook]]) - [[Bloodline (novel)\|*Bloodline*]] (and [[Bloodline (audiobook)\|audiobook]]) - [[Age of Resistance - Poe Dameron 1\|*Age of Resistance - Poe Dameron* 1]] - *[[Before the Awakening]]* (and [[Before the Awakening (audiobook)\|audiobook]]) - *[[Poe and the Missing Ship]]* (and [[Poe and the Missing Ship (audiobook)\|audiobook]]) (reprinted in *[[Galactic Adventures Storybook Collection]]*) - [[Poe Dameron 13\|*Poe Dameron* 13]] (Mentioned only) (First identified as New Republic officer) - "[[Destroyer Down]]" — *[[Star Wars Adventures - Destroyer Down\|Star Wars Adventures: Destroyer Down]]* (Appears in hologram) |
+| --- |
+
+## Sources
+
+- [Resistance Pilots](https://www.starwars.com/databank/resistance-pilots) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200527023956/https://www.starwars.com/databank/resistance-pilots))
+
+## Notes and references
+
+[^Aftermath-1]: [[Aftermath (novel)|*Aftermath*]]
+[^Alphabet-Squadron-2]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
+[^Chapter-10-3]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 10 - The Passenger|Chapter 10: The Passenger]]"
+[^Chapter-23-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 21 - The Pirate|Chapter 21: The Pirate]]"
+[^BTA-5]: *[[Before the Awakening]]*
+[^Age-of-Resistance-6]: [[Age of Resistance - Poe Dameron 1|*Age of Resistance - Poe Dameron* 1]]
+[^Missing-Ship-7]: *[[Poe and the Missing Ship]]*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Oficial_de_la_Nueva_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%94%E1%83%A0%E1%83%98)
+- [Türkçe](https://starwarsturkiye.com/wiki/Yeni_Cumhuriyet_subay%C4%B1)
+
+- Related categories:
+- New Republic Defense Force officers

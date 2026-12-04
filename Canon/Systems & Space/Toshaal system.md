@@ -1,0 +1,67 @@
+---
+title: "Toshaal system"
+aliases:
+  - "Toshara system"
+source: "https://starwars.fandom.com/wiki/Toshaal_system"
+revision: 15612302
+archived: 2026-12-03
+categories:
+  - "[[Category - Cadma sector locations]]"
+  - "[[Category - Canon articles]]"
+  - "[[Category - Locations in grid square T-8]]"
+  - "[[Category - Star systems in the Outer Rim Territories]]"
+  - "[[Category - Star systems in the Slice]]"
+region:
+  - "[[Outer Rim Territories]]"
+  - "[[The Slice]]"
+sector:
+  - "[[Cadma sector]]"
+grid_square: "T-8"
+continuity: "Canon"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+> [!infobox|astro] Toshaal system
+> ![ToshaalSystem-Outlaws|250](https://static.wikia.nocookie.net/starwars/images/a/a6/ToshaalSystem-Outlaws.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [[Outer Rim Territories]][^IGN-First-1]<br>• [[The Slice]][^EV-2] |
+> | Sector | [[Cadma sector]][^Appendix-3] |
+> | Grid square | [[Standard Galactic Grid\|T-8]][^Appendix-3] |
+> | Orbiting bodies | • [[Toshaal]][^Outlaws-4]<br>• [[Toshara]][^Gameplay-5] |
+> | Other objects | • [[Ship graveyard (Toshaal)\|Ship graveyard]][^Outlaws-4]<br>• [[Slygel Hive]][^Outlaws-4]<br>• [[The Crucible (Toshaal)\|The Crucible]][^Outlaws-4]<br>• [[Wreck Cluster]][^Outlaws-4] |
+
+> "*Taxes in the Toshaal system will go up again this year. The increases are necessary to fund new public safety infrastructure.*"
+>
+> ―Kotera Braal, Holonet News Toshara
+>
+
+The **Toshaal system** was a [[Star system|star system]] that contained the [[Planet|planet]] [[Toshaal]] and its [[Moon|moon]], [[Toshara]].[^Outlaws-4] It was located in the [[Cadma sector]], part of [[The Slice|the Slice]] portion of the [[Outer Rim Territories]].[^Appendix-3]
+
+## Appearances
+
+- *[[Star Wars Outlaws]]* (First appearance)
+
+## Sources
+
+| - [Star Wars Outlaws: World Premiere Trailer](https://www.youtube.com/watch?v=XF0kMT39GNY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230611172346/https://www.youtube.com/watch?v=XF0kMT39GNY)) ([Posted on StarWars.com](https://web.archive.org/web/20230611180945/https://www.starwars.com/video/world-premiere-trailer-star-wars-outlaws)) (First pictured) - [Star Wars Outlaws: Official Gameplay Walkthrough \| Ubisoft Forward](https://www.youtube.com/watch?v=c7K2TA0bBpY) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20230612182511/https://www.youtube.com/watch?v=c7K2TA0bBpY)) ([Posted on StarWars.com](https://web.archive.org/web/20230624185330/https://www.starwars.com/video/official-gameplay-walkthrough-star-wars-outlaws)) (First mentioned) - [Ubisoft Forward: Official Livestream – June 2023 \| #UbiForward](https://www.youtube.com/watch?v=ojXzNi1JFlA) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20230612163843/https://www.youtube.com/watch?v=ojXzNi1JFlA)) - [Star Wars Outlaws: Behind The Scenes - Crafting a Galaxy of Opportunity](https://www.youtube.com/watch?v=kP-qOFPg314) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20230723012209/https://www.youtube.com/watch?v=kP-qOFPg314)) - [Star Wars Outlaws: Official Story Trailer](https://www.youtube.com/watch?v=DUyk6D5rgcE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240409165421/https://www.youtube.com/watch?v=DUyk6D5rgcE)) - [Star Wars Outlaws: Story Trailer Developer Breakdown](https://www.youtube.com/watch?v=TT6lHVDts5s) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240409212831/https://www.youtube.com/watch?v=TT6lHVDts5s)) - [Star Wars Outlaws: Official Teaser \| Summer Game Fest 2024](https://www.youtube.com/watch?v=I6tA_o8uzUI) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240608113748/https://www.youtube.com/watch?v=I6tA_o8uzUI)) - [Star Wars Outlaws Official Gameplay: All the Star Wars Lore, Details & Easter Eggs \| Ubisoft Forward](https://www.youtube.com/watch?v=490LVhVGAqo) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240610212439/https://www.youtube.com/watch?v=490LVhVGAqo)) - [Star Wars Outlaws: Official Gameplay Showcase \| Ubisoft Forward](https://www.youtube.com/watch?v=R_O1eqWWbe4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240610190937/https://www.youtube.com/watch?v=R_O1eqWWbe4)) (Mentioned only) - [Star Wars Outlaws: Galaxy Teaser](https://www.youtube.com/watch?v=hvmbHRoRMFc) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250905061039/https://www.youtube.com/watch?v=hvmbHRoRMFc)) - [Star Wars Outlaws: Official PC Gameplay Trailer](https://www.youtube.com/watch?v=cMqqfkLhuZk) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240817000328/https://www.youtube.com/watch?v=cMqqfkLhuZk)) - [Star Wars Outlaws: Season Pass Trailer](https://www.youtube.com/watch?v=bAGrtPp4haU) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240819173331/https://www.youtube.com/watch?v=bAGrtPp4haU)) - [Star Wars Outlaws: Official Launch Trailer](https://www.youtube.com/watch?v=hmj-U_WjJzA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240822144153/https://www.youtube.com/watch?v=hmj-U_WjJzA)) - [Star Wars Outlaws: Building An Open World](https://www.youtube.com/watch?v=42EygZb2sBk) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250905061510/https://www.youtube.com/watch?v=42EygZb2sBk)) - *[[Star Wars Outlaws - A Visual Journey\|Star Wars Outlaws: A Visual Journey]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Launchpad]]" — [[Star Wars Insider 227\|*Star Wars Insider* 227]] (Picture only) - [Star Wars Outlaws: Title Update 1.4 Overview](https://www.youtube.com/watch?v=2-X1YI7WIxM) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250905064510/https://www.youtube.com/watch?v=2-X1YI7WIxM)) - [Star Wars Outlaws: Wild Card \| Story Pack Launch Trailer](https://www.youtube.com/watch?v=oc7FhNxCk8c) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20241122215325/https://www.youtube.com/watch?v=oc7FhNxCk8c)) - *[[This Week! in Star Wars]]* [Dispatch: Wild Card Has Arrived in Star Wars Outlaws](https://www.youtube.com/watch?v=VUMzZVAGZzI) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20241121194046/https://www.youtube.com/watch?v=VUMzZVAGZzI)) - [Star Wars Outlaws - Photomode Contest](https://www.ubisoft.com/en-us/game/star-wars/outlaws/news-updates/3zmGbb5BsZSfGvUIJYsmH0/star-wars-outlaws-photomode-contest) on [[Ubisoft]]'s [official website](https://www.ubisoft.com) ([backup link](https://web.archive.org/web/20241202160946/https://www.ubisoft.com/en-us/game/star-wars/outlaws/news-updates/3zmGbb5BsZSfGvUIJYsmH0/star-wars-outlaws-photomode-contest)) (Picture only) - *[[The Art of Star Wars - Outlaws\|The Art of Star Wars: Outlaws]]* - [Star Wars Outlaws Is Now Available On Nintendo Switch 2](https://www.youtube.com/watch?v=BL-4d2OFPjQ) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250904160939/https://www.youtube.com/watch?v=BL-4d2OFPjQ)) - [Star Wars Outlaws: Nintendo Switch™ 2 Launch Trailer](https://www.youtube.com/watch?v=X4pJCxIUm6Q) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250904161048/https://www.youtube.com/watch?v=X4pJCxIUm6Q)) - [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) - [Toshara](https://www.starwars.com/databank/toshara) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20250912182036/https://www.starwars.com/databank/toshara)) (Picture only) |
+| --- |
+
+## Notes and references
+
+[^IGN-First-1]: [Building a New Star Wars Moon for Outlaws - IGN First](https://www.youtube.com/watch?v=CL1wrZXPLnY) on the official [IGN](https://en.wikipedia.org/wiki/IGN) [YouTube channel](https://www.youtube.com/@IGN) ([backup link](https://web.archive.org/web/20240720034558/https://www.youtube.com/watch?v=CL1wrZXPLnY))
+[^EV-2]: *[[Endless Vigil]]*, based on corresponding data for the [[Shadola sector]]
+[^Appendix-3]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^Outlaws-4]: *[[Star Wars Outlaws]]*
+[^Gameplay-5]: [Star Wars Outlaws: Official Gameplay Walkthrough | Ubisoft Forward](https://www.youtube.com/watch?v=c7K2TA0bBpY) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([[June 12]], [[2023]]) ([backup link](https://web.archive.org/web/20230612182511/https://www.youtube.com/watch?v=c7K2TA0bBpY)) ([Posted on StarWars.com](https://web.archive.org/web/20230624185330/https://www.starwars.com/video/official-gameplay-walkthrough-star-wars-outlaws))
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Sistema_Toshaal)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%88%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%AB%E6%98%9F%E7%B3%BB)
+
+- Related categories:
+- Toshaal system locations

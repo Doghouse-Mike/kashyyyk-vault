@@ -1,0 +1,38 @@
+---
+title: "Death Star City"
+source: "https://starwars.fandom.com/wiki/Death_Star_City"
+revision: 15707405
+archived: 2026-12-02
+categories:
+  - "[[Category - Canon articles]]"
+  - "[[Category - DS-1 Orbital Battle Station locations]]"
+  - "[[Category - Galactic Empire cities]]"
+affiliation:
+  - "[[Galactic Empire]]"
+destroyed: "During the Battle of Yavin"
+continuity: "Canon"
+kind: "Locations"
+tags:
+  - fandom/starwars
+---
+> [!infobox|location] Death Star City
+> | | |
+> |---|---|
+> | **General information** | |
+> | Destroyed | During the [[Battle of Yavin]][^Dawn-1] |
+> | Location | [[DS-1 Orbital Battle Station\|Death Star]][^Dawn-1] |
+> | **Chronological and political information** | |
+> | Affiliation | [[Galactic Empire]][^Dawn-1] |
+
+**Death Star City** was the nickname given to a stretch of personnel housing that was located in the southern hemisphere of the [[DS-1 Orbital Battle Station|Death Star]]. [[Death Star]] [[City]] was spread over hundreds of square [[Kilometer|kilometers]], housing the Death Star's enlisted members as well as civilian contractors finishing the final construction of the Death Star. Residents of Death Star City were housed in small, strict apartments. The berths of [[Star Destroyer|Star Destroyers]] were considered luxurious compared to the apartments.[^Dawn-1]
+
+Death Star City had multiple sectors, with each sector containing a commercial district with various markets, repair shops, [[Cantina (2)|cantinas]], theaters, arcades, and more establishments that served the needs and wants of residents. A [[Black market|black market]] had also taken root in Death Star City, with many types of contraband and illegal entertainment being purchased, despite the attempts by [[Agent|agents]] of the [[Imperial Security Bureau]] and [[Death Star internal security]] personnel to regularly end the underground market.[^Dawn-1] Death Star City was destroyed, along with the rest of the Death Star, during the [[Battle of Yavin]] when [[Luke Skywalker]] of the [[Alliance to Restore the Republic]], managed to launch his [[T-65B X-wing starfighter]]'s [[Proton torpedo|proton torpedoes]] into a 2 [[Meter|meter]] shaft that led to the main [[Reactor|reactor]], destroying the [[Battle station|battle station]].[^Episode-IV-2]
+
+## Sources
+
+- *[[Dawn of Rebellion]]* (First mentioned)
+
+## Notes and references
+
+[^Dawn-1]: *[[Dawn of Rebellion]]*
+[^Episode-IV-2]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]

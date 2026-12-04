@@ -1,0 +1,47 @@
+---
+title: "Attack on the Aurora"
+source: "https://starwars.fandom.com/wiki/Attack_on_the_Aurora"
+revision: 15699811
+archived: 2026-12-02
+categories:
+  - "[[Category - Battles of the Clone Wars]]"
+  - "[[Category - Canon articles]]"
+counterpart: "[[Infiltration of the Starcrusher]]"
+continuity: "Canon"
+kind: "Battles & Events"
+tags:
+  - fandom/starwars
+---
+**Other version:** [[Infiltration of the Starcrusher|Legends]]
+
+> [!infobox|battle300] Attack on the Aurora
+> | | |
+> |---|---|
+> | Conflict | [[Clone Wars]][^BMF-34-1] |
+> | Date | Between [[22 BBY]] and [[19 BBY]][^Date-2] |
+> | Place | A [[Star system\|star system]][^BMF-34-1] |
+> | Outcome | The [[Aurora (fuel tanker)\|*Aurora*]] escapes[^BMF-34-1] |
+
+Sometime between [[22 BBY]] and [[19 BBY]][^Date-2] during the [[Clone Wars]], the [[Galactic Republic]] targeted the [[Aurora (fuel tanker)|*Aurora*]] [[Fuel|fuel]] [[Tanker|tanker]] of the [[Confederacy of Independent Systems]]. Launching a mock **attack** against the tanker, the Republic dispatched a [[Squadron|squadron]] of [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]] to a [[Star system|star system]] to engage the *Aurora*, which the government hoped would draw out the [[Battleship|battleship]] known as the *[[Starcrusher]]*. However, the *Aurora* was able to flee from the [[Star|star]] system and the Republic [[Star Destroyer|Star Destroyers]] before the battleship could be lured into the engagement.[^BMF-34-1]
+
+## Behind the scenes
+
+The attack on the *Aurora* was mentioned in the [[Star Wars - Build the Millennium Falcon 34|thirty-fourth issue]] of [[De Agostini]]'s *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* magazine,[^BMF-34-1] published around [[August 26]], [[2015]].[^BMFdates-3] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Infiltration of the Starcrusher|infiltration on the *Starcrusher*]] was introduced in *[[The Clone Wars - The Starcrusher Trap|The Clone Wars: The Starcrusher Trap]]*, the sixth installment of the [[Star Wars - The Clone Wars (graphic novellas)|*Star Wars: The Clone Wars* graphic novellas]], authored by [[Mike W. Barr]], illustrated by the [[Fillbach Brothers]], and published by [[Dark Horse Comics]][^Starcrusher-4] on [[July 27]], [[2011]].[^Dark-Horse-5]
+
+## Sources
+
+- [[Star Wars - Build the Millennium Falcon 34|*Star Wars: Build the Millennium Falcon* 34]] [[Secrets of Spaceflight|Secrets of Spaceflight: Refuelling]] (First mentioned)
+
+## Notes and references
+
+[^BMF-34-1]: [[Star Wars - Build the Millennium Falcon 34|*Star Wars: Build the Millennium Falcon* 34]] [[Secrets of Spaceflight|Secrets of Spaceflight: Refuelling]]
+[^Date-2]: [[Star Wars - Build the Millennium Falcon 34|*Star Wars: Build the Millennium Falcon* 34]] [[Secrets of Spaceflight|Secrets of Spaceflight: Refuelling]] establishes that the attack on the [[Aurora (fuel tanker)|*Aurora*]] was fought during the [[Clone Wars]], dated from [[22 BBY]] to [[19 BBY]] *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^BMFdates-3]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 34|*Star Wars: Build the Millennium Falcon* 34]] was published around [[August 26]], 2015.
+[^Starcrusher-4]: *[[The Clone Wars - The Starcrusher Trap|The Clone Wars: The Starcrusher Trap]]*
+[^Dark-Horse-5]: [Star Wars: The Clone Wars: The Starcrusher Trap](https://www.darkhorse.com/Books/17-857/Star-Wars-The-Clone-Wars-The-Starcrusher-Trap) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20210308185153/https://www.darkhorse.com/Books/17-857/Star-Wars-The-Clone-Wars-The-Starcrusher-Trap))
+
+\
+
+| Clone Wars · ( · 22 BBY · – · 19 BBY · ) · Galactic timeline · Previous: · Separatist Crisis · Concurrent: · Nikardun conquests · · · Conquests of enlightenment · · · Balith's Civil War · · · War on Quarzite · · · Mandalorian Civil War · · · Campaign against the Shadow Collective · Next: · Early rebellion against the Galactic Empire · · · Great Jedi Purge · · · Ryloth Insurgency · Battles of the Clone Wars · 22 BBY · Geonosis (I) · · · Geonosis (II) · · · Republic transport · · · Antar 4 · · · Nooroyo · · · Hissrich · · · Dantooine · · · Hebekrr Minor · · · Rocky planet · · · Langston · · · Bracca (I) · · · Cato Neimoidia (I) · · · Thule · · · War munitions · · · Unidentified planet · • · Hunt for a Jedi artifact · ( · Bursant · · · Moon of Staggec (I) · · · Moon of Staggec (II) · · · Naboo (I) · ) · · Outpost 716 (I) · · · Outpost 716 (II) · · · Muunilinst · · · Quarmendy · · · Krystar · · · Melagwani · · · Caliban · · · Hisseen · · · Corvair · · · Kudo III · · · Christophsis (I) · · · Teth · · · Jabba's Palace · · · Ziro's Palace · · · Ryloth (I) · ( · Ryloth (II) · ) · · · Rugosa · · · Malevolence · Campaign · ( · Phu system · · · Abregado · · · Ryndellia system · · · Kaliida Nebula (I) · · · Kaliida Nebula (II) · ) · · · Nadiem · · · Mimban · · · Hypori · · · Rishi Moon · · · Abrion Bridge · · · Skytop Station campaign · ( · Outer Rim blockades · · · Falleen · · · Bothawui · · · Confederate space · · · Skytop Station · ) · · · Rodia · · · Alamass · · · Aargonar · (approx.) · · · Antine · (approx.) · 21 BBY · Tranquility · · · Vassek 3 · · · Vanqor (I) · · · Florrum (I) · · · Escander · · · Ridlay · · · Quell · · · Maridun · · · Orto Plutonia · · · Naboo (II) · · · Ryloth (I, continued) · ( · Ryloth (III) · · · Nabat · · · Ryloth IV · · · Jixuan desert · · · Ryloth V · · · Ryloth VI · · · Lessu · ) · · · Felucia (I) · · · Devaron (I) · · · Felucia (II) · · · Malastare · · · Cato Neimoidia (II) · · · Murkhana · · · Dorin · · · Geonosis (III) · · · Geonosis (IV) · · · Merj · · · Vallt · · · Grange · · · Saleucami system · · · Saleucami (I) · · · Republic cruiser · · · Coronet · · · Coruscant (I) · · · Kamino · · · Pantora · · · Secret Research Facility · · · Coruscant (II) · · · Confederate people · 20 BBY · Halcyon · • · Sullust (I) · · · Sarrish · · · Devaron (II) · · · Toydaria · · · Capture of Even Piell · · · Lola Sayu · · · Felucia (III) · · · Mon Cala · · · Naboo (III) · · · Qiilura system · · · Patitite Pattuna · · · Rescue of Adi Gallia · · · Umbara · · · Ledeve Jedi Temple · · · Kiros · · · Kadavo · · · Plan to kidnap Chancellor Palpatine · ( · Theed · ) · · Onderon (I) · ( · Sector S-29 · · · Onderon power generator · · · Yolahn Square · · · Onderon highlands · ) · · · Obi-Wan Kenobi's fleet · · · Florrum (II) · · · Unidentified astronomical object · · · Aut-O's flagship · · · Abafar · · · Carida (I) · · · Olgothon 3 · Approx: · Horain · · · Retta · 19 BBY · ( · Outer Rim Sieges · ) · Agamar · · · Cato Neimoidia (IV) · · · Ringo Vinda · · · Scipio · · · Batuu · · · Mokivj · · · Kashyyyk (I) · · · Utapau (I) · · · Mahranee · · · Serolonis (I) · · · Hunt for Kundri Fathom · ( · Serolonis (II) · · · Courtsilius (I) · ( · Gressan Breakbulk Dockyeard · · · Takali Canal · · · Threetower District · ) · · · Bespin · · · Florrum (III) · · · Luunata · ) · · · Lothal · · · Ryloth (VII) · ( · Ryloth (VIII) · ) · · · Anaxes (I) · · · Gan Tarre · · · Sullust (II) · · · Raxus Secundus · · · Haruun Kal · · · Wrea · · · Vizsla Keep 09 · · · Rescue of Quinlan Vos · · · Separatist storage base · · · Vanqor (II) · · · Christophsis (II) · · · Jedi Temple · · · D'Astan campaign · ( · Serenno · ) · · · Anaxes (II) · · · Skako Minor · · · Kardoa · · · Metalorn · · · Boz Pity · · · Mygeeto (I) · ( · Mygeeto (II) · · · Mygeeto (III) · ) · · · Lokori · · · Geonosis (V) · · · Sentinel Flare · · · Xorrn (II) · · · Space · · · Onderon (II) · · · Yerbana · · · Separatist dreadnought · · · Coruscant (III) · · · Unidentified sector · · · Cato Neimoidia (V) · · · Kashyyyk (II) · · · Bracca (II) · · · Utapau (II) · · · Felucia (IV) · · · Castell · · · Saleucami (II) · · · Slag's Pit · · · Kaller · · · Frong · • · Mustafar · Other · Akiva · • · Arkax Station · · · Atraken · · · Aurora · · · Bavana · · · Bray · · · Cato Neimoidia (III) · · · Clabron · · · Covenanon · · · Crombach Nebula · · · Cularin · · · Devalok · · · Drongar · · · Duro · · · Enthenium · · · Haven · · · Hylanth · · · Katou · · · Khorm · · · Kromus · · · Monta · · · Mrinzebon · · · Nal Kapok · · · Noomis Riga · · · Oktaro · · · Quellor sector · · · Parein II 4 · · · Quermia · · · Republic fleet · · · Rishi · · · Rodia · · · Ruusan system · · · Sedratis · · · Skako · · · Stellar Rise · · · Tofen's Raiders · · · Unidentified town · · · Vjun · · · Xorrn (I) · Related topics and articles · Galactic Republic · · · Jedi Order · · · Sith · · · Confederacy of Independent Systems · · · Grysks · / · Grysk Hegemony · Galactic Empire · · · Alderaan · · · Confederate–Republic peace initiative · Sundari (II) · · · Carida (II) · · · Toydaria · · · Republic Era | | |
+| --- | --- | --- |
+|  | \[Source\] |  |

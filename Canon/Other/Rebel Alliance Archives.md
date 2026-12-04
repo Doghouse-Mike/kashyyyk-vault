@@ -1,0 +1,31 @@
+---
+title: "Rebel Alliance Archives"
+source: "https://starwars.fandom.com/wiki/Rebel_Alliance_Archives"
+revision: 15607974
+archived: 2026-12-02
+categories:
+  - "[[Category - Alliance to Restore the Republic]]"
+  - "[[Category - Canon articles]]"
+  - "[[Category - Libraries]]"
+continuity: "Canon"
+tags:
+  - fandom/starwars
+---
+The **Rebel Alliance Archives** were the archival records of the [[Alliance to Restore the Republic]]. The Rebel Alliance Archive held a trove of reference material used by the [[Historian|historian]] [[Beaumont Kin]] for his publication *[[The Rise and Fall of the Galactic Empire]]*. Such records stored in the Rebel Alliance Archives include File H23—Reflections on the Clone Army in the [[Ahsoka Tano]] section, and File XD461—[[Rex]] in the [[Grand Army of the Republic|Clone Army]] section. Kin cited these sources in his work.[^Rise-1]
+
+## Description
+
+The Rebel Alliance Archives was the name of a collection of information held by the [[Alliance to Restore the Republic]]. The collection was segmented into different sections pertaining to specific subjects, and each section contained various files.[^Rise-1]
+
+Sections and files of the Rebel Alliance Archives included:[^Rise-1]
+
+| - **Section: Ahsoka Tano**[^Rise-1]   - File H23—Reflections on the [[Grand Army of the Republic\|Clone Army]][^Rise-1]   - File P23—Reflections on the [[Jedi Order]][^Rise-1] - **Section: Cassian Andor**[^Rise-1]   - File: [[Ferrix]] #GN12[^Rise-1]   - File: [[Narkina 5]] #2[^Rise-1] - **Section: Clone Army**[^Rise-1]   - File XD461—[[Rex]][^Rise-1] - **Section: Combat Losses**[^Rise-1]   - File: [[Spellhaus attack\|Spellhaus Attack]][^Rise-1] - **Section: Coruscant**[^Rise-1]   - File: [[Riot in Monument Plaza\|Attempted Revolution]]—Eyewitness Reports[^Rise-1] - **Section: Crimson Dawn**[^Rise-1]   - File: [[Han Solo]] Testimony[^Rise-1]   - File: [[Lady]] [[Qi'ra]]—Meeting on the *[[Millennium Falcon]]*[^Rise-1]   - File: Ongoing analysis #25[^Rise-1]   - File: Qi'ra's Background[^Rise-1] - **Section: Defections & Debriefings**[^Rise-1]   - File: [[Adar Tallon]][^Rise-1]   - File: [[Alexsandr Kallus]][^Rise-1]   - File: Alexsandr Kallus #PF23[^Rise-1]   - File: [[Thane Kyrell]][^Rise-1]   - File: Thane Kyrell #17[^Rise-1] - **Section: Endor**[^Rise-1]   - File: Captured Imperial communication logs #YN309[^Rise-1] - **Section: Erso Family**[^Rise-1]   - File: Association with [[Saw Gerrera]][^Rise-1] - **Section: Fleet Operations**[^Rise-1]   - File: Supply [[Convoy]] Activities #DT7425[^Rise-1] - **Section: Hera Syndulla**[^Rise-1]   - File: [[Free Ryloth Movement]][^Rise-1] - **Section: Hutt Cartel**[^Rise-1]   - File: [[Attack on the Executor\|Attack on the *Executor*]]—[[Leia Skywalker Organa Solo\|Leia Organa's]] eyewitness report[^Rise-1] - **Section: Imperial Analysis**[^Rise-1]   - File: [[Admiral]] [[Kassius Konstantine\|Konstantine]]—Shortcomings[^Rise-1] - **Section: Imperial Equipment Analysis**[^Rise-1]   - File: [[TIE - d 'Defender' Multi-Role Starfighter\|TIE defender]][^Rise-1] - **Section: Intelligence Gathering**[^Rise-1]   - File: Seized Imperial Communications #3001881[^Rise-1] - **Section: Intelligence Operations**[^Rise-1]   - File: Imperial Naval Strength—[[Super Star Destroyer]] Estimations[^Rise-1]   - File: [[DS-2 Death Star II Mobile Battle Station\|Second Death Star]][^Rise-1] - **Section: Lando Calrissian**[^Rise-1]   - File: [[Cloud City]][^Rise-1] - **Section: Leia Organa**[^Rise-1]   - File: [[Death Star]] Debriefing[^Rise-1] - **Section: Luke Skywalker**[^Rise-1]   - File: Debriefing after the [[Battle of Endor]][^Rise-1]   - File: Debriefing after the Battle of Endor—[[Emperor]] [[Darth Sidious\|Palpatine]][^Rise-1]   - File: [[Force Wave]][^Rise-1]   - File: [[Tatooine]] [[Standard year\|years]][^Rise-1]   - File: [[Vetine]] Debriefing[^Rise-1] - **Section: Mako-Ta Shipyards**[^Rise-1]   - File: Losses and Debriefing[^Rise-1] - **Section: Military Debriefings**[^Rise-1]   - File: [[Imperial Security Bureau\|ISB]] Activities[^Rise-1] - **Section: Military Intelligence**[^Rise-1]   - File: Shortcomings in the Imperial Training Program[^Rise-1] - **Section: Military Operations**[^Rise-1]   - File: Battle of Endor Briefing[^Rise-1]   - File: Battle of Endor Preparation—[[Ciena Ree]] Debriefing[^Rise-1]   - File: [[Battle of Ponolapo]][^Rise-1]   - File: [[Mutiny on Mon Cala\|Mutiny at Mon Cala]][^Rise-1]   - File: [[Operation Ringbreaker]][^Rise-1]   - File: [[Assault on Cymoon\|Raid on Cymoon 1]][^Rise-1]   - File: [[Scarif]] Debriefing #12[^Rise-1] - **Section: Mission Parameters**[^Rise-1]   - File: Response to ISB Operations[^Rise-1] - **Section: Military Personnel**[^Rise-1]   - File: [[General]] [[Jan Dodonna]][^Rise-1] - **Section: Military Resources**[^Rise-1]   - File: [[Starfighter]] Production[^Rise-1] - **Section: Operation Cinder**[^Rise-1]   - File: [[Burnin Konn]][^Rise-1]   - File: [[Naboo]]—Leia Organa's Account[^Rise-1]   - File: [[Nacronis]][^Rise-1]   - File: [[Vardos]]—[[Iden Versio]]'s Account[^Rise-1] - **Section: Personnel**[^Rise-1]   - File: [[Edi Myrtaan]][^Rise-1] - **Section: Political Thought & Manifestos**[^Rise-1]   - File: [[Karis Nemik]][^Rise-1] - **Section: Resistance Cells**[^Rise-1]   - File: [[Spectres\|Spectre]]—[[Grand Inquisitor]][^Rise-1]   - File: Spectre—[[Inquisitor\|Inquisitors]][^Rise-1]   - File: Spectre—Inquisitors—[[Maul]][^Rise-1]   - File: Spectre—[[Lothal]][^Rise-1]   - File: Spectre—[[Stygeon Prime]][^Rise-1]   - File: Spectre—[[Takobo]][^Rise-1] - **Section: Second Death Star**[^Rise-1]   - File: [[Jon Melton]] and [[Bevelyn]] Debriefing[^Rise-1] - **Section: Separatist Assets**[^Rise-1]   - File: [[Anto Kreegyr]][^Rise-1] - **Section: The Death Star**[^Rise-1]   - File: [[Jyn Erso]] testimony to [[Alliance High Command]] at [[Yavin]][^Rise-1] - **Section: The Dreamers**[^Rise-1]   - File: Iden Versio's account of operations[^Rise-1] - **Section: The Emperor's Court**[^Rise-1]   - File: [[Emperor's adviser\|Palpatine's Advisors]][^Rise-1] |
+| --- |
+
+## Sources
+
+- *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* (First mentioned)
+
+## Notes and references
+
+[^Rise-1]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
