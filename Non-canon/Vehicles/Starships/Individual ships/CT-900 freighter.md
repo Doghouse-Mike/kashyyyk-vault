@@ -1,0 +1,37 @@
+---
+title: "CT-900 freighter"
+source: "https://starwars.fandom.com/wiki/CT-900_freighter"
+revision: 15689587
+archived: 2026-12-02
+categories:
+  - "[[Category - Freighter classes]]"
+  - "[[Category - LEGO content]]"
+  - "[[Category - Non-canon articles]]"
+type: "Freighter"
+model:
+  - "[[Clone Wars]]"
+continuity: "Non-canon"
+kind: "Starships"
+ship_class: "Individual ships"
+tags:
+  - fandom/starwars
+---
+> [!infobox|starship] CT-900 freighter
+> ![StarScavenger|250](https://static.wikia.nocookie.net/starwars/images/5/51/StarScavenger.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Model | From sometime before the [[Clone Wars]][^TOT-1] |
+> | Type | [[Freighter]][^TOT-1] |
+
+A **CT-900 freighter** was a model of [[Freighter|freighter]], that has a distinctive hammerhead. One known CT-900 freighter was the *[[StarScavenger]]*, the [[Starship|starship]] and transport of the [[Freemakers - LEGO|Freemakers]], a family of scavengers who lived during the [[Galactic Civil War]]. The [[Mon Calamari]] starship builder [[Quarrie]] regarded the CT-900 as an antique ship that had not been seen since the [[Clone Wars]]. [[Zander Freemaker]] managed to keep the *StarScavenger* operational by modifying the ship with spare parts.[^TOT-1]
+
+## Appearances
+
+| - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Hero Discovered]]" (First appearance) - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     [[Untitled LEGO Star Wars 15 comic story\|Untitled comic story]] — [[LEGO Star Wars 15\|*LEGO Star Wars* 15]] - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Mines of Graballa]]" - *[[LEGO Star Wars - Scavenger Tales\|LEGO Star Wars: Scavenger Tales]]* - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     "[[A Dangerous Delivery]]" — [[LEGO Star Wars 23\|*LEGO Star Wars* 23]] - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     "[[Swap Meet in Anchorhead]]" — [[LEGO Star Wars 25\|*LEGO Star Wars* 25]] - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     "[[The Best Builder]]" — [[LEGO Star Wars 28\|*LEGO Star Wars* 28]] - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     "[[Caught in a Minefield]]" — [[LEGO Star Wars 30\|*LEGO Star Wars* 30]] - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)     "[[The Shuttle Operation]]" — [[LEGO Star Wars 33\|*LEGO Star Wars* 33]] - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Zander's Joyride]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Lost Treasure of Cloud City]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Peril on Kashyyyk]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Crossing Paths]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Race on Tatooine]]" (Mentioned only) - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Test]]" (First identified as Class-D salvage ship) - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Kyber Saber Crystal Chase]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Maker of Zoh]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Showdown on Hoth]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Duel of Destiny]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return of the Kyber Saber]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[A New Home]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Home One (episode)\|Home One]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Thrown Into Battle]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Beware, the Gamorrean Flu!]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Trouble on Tibalt]]" (First identified as CT-900 freighter) - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Tower of Alistan Nor]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Embersteel Blade]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Storms of Taul]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return to the Wheel]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Lost Crystals of Qalydon]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Pit and the Pinnacle]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Flight of the Arrowhead]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[A Perilous Rescue]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Free Fall]]" - *[[LEGO Star Wars - The Freemaker Adventures\|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return of the Return of the Jedi]]" - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)     *[[LEGO Star Wars - All-Stars\|LEGO Star Wars: All-Stars]]* — "[[From Trenches to Wrenches - The Roger Story (episode)\|From Trenches to Wrenches: The Roger Story]]" (In flashback(s)) - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)     *[[LEGO Star Wars - All-Stars\|LEGO Star Wars: All-Stars]]* — "[[Yub Nub!]]" (In flashback(s)) - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)     *[[LEGO Star Wars - All-Stars\|LEGO Star Wars: All-Stars]]* — "[[What Goes Up... (episode)\|What Goes Up...]]" (In flashback(s)) - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)     *[[LEGO Star Wars - All-Stars\|LEGO Star Wars: All-Stars]]* — "[[The Power at Jakku]]" (In flashback(s)) - *[[LEGO Star Wars - The Force Awakens\|LEGO Star Wars: The Force Awakens]]* ([DLC](https://en.wikipedia.org/wiki/Downloadable_content)) |
+| --- |
+
+## Notes and references
+
+[^TOT-1]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Trouble on Tibalt]]"

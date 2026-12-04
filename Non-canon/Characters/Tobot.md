@@ -1,0 +1,42 @@
+---
+title: "Tobot"
+source: "https://starwars.fandom.com/wiki/Tobot"
+revision: 15223570
+archived: 2026-12-03
+categories:
+  - "[[Category - AJ_6 cyborg construct individuals]]"
+  - "[[Category - Bespinites]]"
+  - "[[Category - Humans]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Males]]"
+  - "[[Category - Non-canon articles]]"
+homeworld:
+  - "[[Bespin]]"
+continuity: "Non-canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Tobot
+> ![Tobot|250](https://static.wikia.nocookie.net/starwars/images/b/b9/Tobot.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Bespin]][^Furball-1] |
+> | **Descriptive information** | |
+> | Species | [[Human]][^Furball-1] |
+> | Gender | [[Gender\|Male]][^Furball-1] |
+> | Cybernetics | [[AJ_6 cyborg construct\|AJ^6 cyborg construct]][^Furball-1] |
+> | **Family information** | |
+> | Sibling(s) | • [[Cobot]][^Furball-1]<br>• [[Drobot]][^Furball-1]<br>• [[Jobot]][^Furball-1]<br>• [[Mobot]][^Furball-1]<br>• 3 unidentified brothers[^Furball-1] |
+
+**Tobot** was a [[Gender|male]] [[Human|human]] who lived in [[Cloud City]] on [[Bespin]].[^Furball-1]
+
+## Appearances
+
+- *[[Jedi Academy - Attack of the Furball|Jedi Academy: Attack of the Furball]]* (First appearance)
+
+## Notes and references
+
+[^Furball-1]: *[[Jedi Academy - Attack of the Furball|Jedi Academy: Attack of the Furball]]*

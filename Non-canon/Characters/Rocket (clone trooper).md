@@ -1,0 +1,48 @@
+---
+title: "Rocket (clone trooper)"
+source: "https://starwars.fandom.com/wiki/Rocket_(clone_trooper)"
+revision: 15686969
+archived: 2026-12-03
+categories:
+  - "[[Category - 41st Elite Corps personnel]]"
+  - "[[Category - Clone troopers]]"
+  - "[[Category - LEGO content]]"
+  - "[[Category - Non-canon articles]]"
+homeworld:
+  - "[[Kamino]]"
+skin_color:
+  - "Tan"
+continuity: "Non-canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Rocket
+> ![Clone Trooper Rocket|250](https://static.wikia.nocookie.net/starwars/images/f/fb/Clone_Trooper_Rocket.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Kamino]][^Clones-1] |
+> | **Descriptive information** | |
+> | Species | [[Human]] ([[Cloning\|clone]])[^LEGO-2] |
+> | Genetic donor(s) | [[Jango Fett]][^Clones-1] |
+> | Height | 1.83 [[Meter\|meters]][^Clones-1] |
+> | Mass | 80 [[Kilogram\|kilograms]][^Weight-3] |
+> | Skin color | [[Color\|Tan]][^Clones-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Galactic Republic]][^LEGO-2]<br>• [[41st Elite Corps]][^LEGO-2] |
+
+**Rocket** was a [[Clone trooper|clone trooper]] who served in the [[41st Elite Corps]] under the command of [[Clone Commander]] [[Gree (clone trooper)|Gree]] and [[Jedi General]] [[Yoda]].[^LEGO-2]
+
+## Appearances
+
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Clash on Kashyyyk]]" — [[LEGO Star Wars 83|*LEGO Star Wars* 83]] (First appearance)
+
+## Notes and references
+
+[^Clones-1]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]
+[^LEGO-2]: ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest) "[[Clash on Kashyyyk]]" — [[LEGO Star Wars 83|*LEGO Star Wars* 83]]
+[^Weight-3]: [[2015 Topps Star Wars Chrome Perspectives|2015 Topps *Star Wars* Chrome Perspectives]] – Jedi Temple Archives Card: [Clone Troopers](https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)  ([backup link](https://web.archive.org/web/20230305210222/https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)) — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]

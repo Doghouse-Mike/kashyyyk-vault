@@ -1,0 +1,59 @@
+---
+title: "Zhen Mirat"
+source: "https://starwars.fandom.com/wiki/Zhen_Mirat"
+revision: 15287626
+archived: 2026-12-03
+categories:
+  - "[[Category - Force-sensitives]]"
+  - "[[Category - Individuals of unidentified species]]"
+  - "[[Category - Males]]"
+  - "[[Category - Non-canon Legends articles]]"
+  - "[[Category - Pirates]]"
+  - "[[Category - Tatooinians]]"
+homeworld:
+  - "[[Tatooine - Legends]]"
+continuity: "Non-canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Zhen Mirat
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Tatooine - Legends\|Tatooine]] |
+> | **Descriptive information** | |
+> | Species | Unknown [[Albino - Legends\|albino]] |
+> | Gender | [[Gender - Legends\|Male]] |
+> | Height | 1.75 meters |
+> | Hair color | White |
+> | Eye color | Pink |
+> | **Chronological & political information** | |
+> | Affiliation(s) | [[The Fatal Visionaries]] |
+
+> "*You'll do things my way—one way or another.*"
+>
+> ―Zhen Mirat
+>
+
+**Zhen Mirat** was an [[Albino - Legends|albino]], with parchment-white skin, close-cropped white hair, and pink [[Eye - Legends|eyes]]. He was slight of build and had slender fingers, and dressed in tailored white pants and jackets.
+
+He was born on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]] to a family of [[Moisture farm - Legends|moisture farmers]], and grew up lonely and bitter. His physical differences made the heat from the planet's twin [[Star - Legends|suns]] unbearable, which often kept him indoors and away from his siblings. At first he started to study books, but then started to focus his studies inwards and discovered that he could access [[The Force - Legends|the Force]] with ease. He chose to walk the darker path, often taking joy in bending the wills of those around him.
+
+Eventually, however, he tired of this reclusive life and set out to see [[The galaxy - Legends|the galaxy]], severing all ties with his family and friends, and using his fledgling powers to secure passage on a [[Freighter - Legends|freighter]] stopped at the [[Mos Eisley - Legends|Mos Eisley]] [[Spaceport - Legends|spaceport]]. After this he traveled through space for some time, studying others and how they lived and often dabbling in various livelihoods.
+
+After some time and thought, Mirat decided that the violent, anti-social lifestyle of a [[Pirate - Legends|pirate]] suited him best. He gathered a group of hand-picked operatives, including [[Chanchaz Iryt]] on [[Bespin - Legends|Bespin]], [[Huggtar]] on [[Ryloth - Legends|Ryloth]] as well as the [[Assassin droid - Legends|assassin droid]], [[X (droid)|X]], whom he snatched up from the [[Black market - Legends|black market]] almost as soon as he was put on it, then secured a ship by kidnapping the wife and child of [[Vazan Felix]]. Once he had kidnapped them, he approached Vazan and held his family ransom for the [[The Fatal Vision|*Tine's Future*]], Vazans ship, which he then renamed *The Fatal Vision*. Zhen had no intention of giving Vazan his family back, however, and instead used them as leverage to gain Felix's help.
+
+Despite his cultured and enigmatic demeanor, Zhen was a ruthless and sadistic man who was often prone to fits of violence. When in battle, he enjoyed picking on a weaker target and toying with him, especially if the target was in a position of authority.
+
+Mirat and his group were eventually approached by the [[Galactic Empire - Legends|Empire]], whom offered them access to restricted technology in order to get them to attack only [[Alliance to Restore the Republic - Legends|Rebel]] and [[Smuggler - Legends|smuggler]] craft, as well as the occasional free-trader. Eventually, a minor [[Jedi - Legends|Jedi]] in the services of the Rebellion was approached by Vazan so that he could free his family. The Jedi soon gathered together a group of rebels who found and freed Vazan's family from the cave they were hidden in, deep within the deserts on Tatooine. Unfortunately, when the group contacted Vazan to inform him that his family was free, he didn't believe them as he had asked the Jedi to erase his short term memory so that Mirat could not learn of the plan through the Force.
+
+Because of this, the group then had to free Vazan from Mirat's clutches also. Mirat was not happy with this, and so he and his group fought the rebels to keep both Vazan and his ship. When the rebels informed Huggtar that Vazan was being forced to comply with Mirat's wishes, the [[Gamorrean - Legends|Gamorrean]] switched sides and Mirat and his group were all killed.
+
+## Sources
+
+- "[[Iron Hands, Captive Hearts]]" — [[Polyhedron 68|*Polyhedron* 68]] ([[List of unlicensed sources|Unlicensed]])
+
+## Notes and references
+
+[^Iron-Hands-Captive-Hearts-1]: "[[Iron Hands, Captive Hearts]]" — [[Polyhedron 68|*Polyhedron* 68]]
