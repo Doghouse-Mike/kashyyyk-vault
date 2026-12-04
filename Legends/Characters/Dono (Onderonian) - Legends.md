@@ -68,25 +68,18 @@ Dono's hair model was the same used for [[Boba Fett - Legends|Boba Fett]].[^SW-F
 ## Sources
 
 - ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Steela Gerrera](https://web.archive.org/web/20130621062125/http://starwars.com/explore/encyclopedia/characters/steelagerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/steelagerrera) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File* Part 44]]
@@ -96,7 +89,7 @@ Dono's hair model was the same used for [[Boba Fett - Legends|Boba Fett]].[^SW-F
 [^War-on-2-Fronts-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
 [^Onderon-date-2]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 43-46: Liberation of Onderon
 [^The-Soft-War-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
-[^SWE-dalgo-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
+[^SWE-dalgo-4]:  [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
 [^SW-Front-Runners-The-Clone-Wars-Episode-Guide-5]: ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete)
 
 In other languages

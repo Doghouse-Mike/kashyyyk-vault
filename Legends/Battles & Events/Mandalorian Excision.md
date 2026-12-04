@@ -154,13 +154,10 @@ Beginning in [[August]] [[2009]] with *[[The Essential Atlas]]*, reference mater
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]* (First pictured)
 - [[Mandalorian Mysteries - The Icons of Mandalore|Mandalorian Mysteries: The Icons of Mandalore]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170717130800/https://www.starwars.com/news/mandalorian-mysteries-the-icons-of-mandalore)) ([original link](https://www.starwars.com/news/mandalorian-mysteries-the-icons-of-mandalore) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 

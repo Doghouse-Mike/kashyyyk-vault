@@ -105,7 +105,6 @@ The galactic map of *[[Star Wars - Timelines|Star Wars: Timelines]]* indicates t
 ## Sources
 
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -128,7 +127,7 @@ The galactic map of *[[Star Wars - Timelines|Star Wars: Timelines]]* indicates t
 [^Timelines-3]: [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 [^Revenge-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revenge (episode)|Revenge]]"
 [^Salin-5]: The [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) places Raydonia along the [[Hyperspace route|hyperspace route]] [[Star Wars - Build the Millennium Falcon 75|*Star Wars: Build the Millennium Falcon* 75]] [[Guide to the Galaxy|Guide to the Galaxy: Lola Sayu and the Citadel]] identifies as the [[Salin Corridor]].
-[^Raydonia-Encyclopedia-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
+[^Raydonia-Encyclopedia-6]:  [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
 [^Aftermath-7]: [[Aftermath (novel)|*Aftermath*]]
 [^TFABG-8]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 

@@ -101,7 +101,6 @@ The design for the DC-17 blaster seen in [[Star Wars - The Clone Wars (film)|*Th
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct) (Picture only)
 

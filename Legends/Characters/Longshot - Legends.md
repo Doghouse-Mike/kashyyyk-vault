@@ -65,7 +65,7 @@ In the episode, Longshot was voiced by [[Dee Bradley Baker]], who voices all clo
 
 ## Notes and references
 
-[^Db-CT-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Db-CT-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^The-Citadel-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
 
 In other languages

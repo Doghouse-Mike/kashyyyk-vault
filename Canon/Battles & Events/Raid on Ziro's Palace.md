@@ -47,13 +47,10 @@ Early in the [[Clone Wars]], the [[Galactic Republic]]'s [[Coruscant Guard]] **r
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziro the Hutt](https://web.archive.org/web/20140427082915/http://starwars.com/explore/encyclopedia/characters/zirothehutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zirothehutt) is defunct)
 - *[[Ultimate Star Wars]]*

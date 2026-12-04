@@ -79,10 +79,8 @@ Lola Sayu was conquered by the [[Confederacy of Independent Systems - Legends|Co
 - *[[Star Wars Character Encyclopedia]]*
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
 
@@ -91,7 +89,7 @@ Lola Sayu was conquered by the [[Confederacy of Independent Systems - Legends|Co
 [^TEAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^The-Citadel-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
 [^CA-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
-[^Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
+[^Encyclopedia-4]:  [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
 [^SWA-2011-5]: *[[Star Wars Annual 2011]]*
 [^CR-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]"
 

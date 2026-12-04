@@ -64,19 +64,16 @@ The design of the Jedi training cruiser was based on the [[Defender-class light 
 
 - ["The Gathering" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121104184758/https://www.starwars.com/explore/the-clone-wars/ep506) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep506) is obsolete) (First identified as Jedi cruiser)
 - ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct) (First identified as Jedi training cruiser)
 
 ## Notes and references
 
-[^SWE--Crucible--1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
+[^SWE--Crucible--1]:  [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
 [^Explore-A-Test-of-Strength-2]: ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete)
 
 In other languages

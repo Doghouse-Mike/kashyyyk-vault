@@ -78,13 +78,10 @@ Lyonie wore a Gungan [[Crown|crown]] on his head.[^GA-1] He also wore a hypnotic
 
 - ["Gungan Attack" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110917084122/https://www.starwars.com/explore/the-clone-wars/ep402) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep402) is obsolete) (First mentioned)
 - ["Shadow Warrior" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110924044038/https://www.starwars.com/explore/the-clone-wars/ep404) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep404) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 - *[[Ultimate Star Wars]]*

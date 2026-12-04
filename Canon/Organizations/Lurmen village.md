@@ -38,7 +38,6 @@ The **Lurmen village** was comprised of a group of [[Lurmen]] who colonized the 
 
 - ["Jedi Crash" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031449/https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide))
 - ["Defenders of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/defenders-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024841/https://www.starwars.com/series/clone-wars/defenders-of-peace-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 - [[Star Wars Helmet Collection 30|*Star Wars Helmet Collection*: Senate Guard]] Databank A-Z: Tee Watt Kaa–Kamino

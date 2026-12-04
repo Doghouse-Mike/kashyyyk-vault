@@ -85,10 +85,8 @@ The base of the Holographic disguise matrix was based off the Jedi [[Imagecaster
 ## Sources
 
 - ["Crisis on Naboo" Concept Art Gallery](https://www.starwars.com/series/clone-wars/crisis-on-naboo-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418023321/https://www.starwars.com/series/clone-wars/crisis-on-naboo-concept-art-gallery)) (Slide 3)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 - [[Star Wars Helmet Collection 39|*Star Wars Helmet Collection*: Zam Wesell]] Highlights of the Saga: Raid on the Jedi Temple

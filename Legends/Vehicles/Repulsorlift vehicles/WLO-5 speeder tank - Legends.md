@@ -138,10 +138,8 @@ The WLO-5 speeder tanks first appeared in *[[Star Wars - The Clone Wars|Star War
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - ["A Necessary Bond" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121125204536/https://www.starwars.com/explore/the-clone-wars/ep509) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep509) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pirate Speeder Tank](https://web.archive.org/web/20140531011651/http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
@@ -158,7 +156,7 @@ The WLO-5 speeder tanks first appeared in *[[Star Wars - The Clone Wars|Star War
 [^GAW-1]: *[[Galaxy at War]]*
 [^The-Gungan-General-Episode-Guide-2]: ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
 [^TCW-Incredible-Vehicles-3]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-[^SWE-entry-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pirate Speeder Tank](https://web.archive.org/web/20140531011651/http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) is defunct)
+[^SWE-entry-4]:  [Pirate Speeder Tank](https://web.archive.org/web/20140531011651/http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) is defunct)
 [^TGG-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
 [^LoNH-6]: *[[Lords of Nal Hutta]]*
 [^Bounty-Hunters-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty Hunters (episode)|Bounty Hunters]]"

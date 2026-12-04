@@ -111,14 +111,13 @@ Raydonia's terrain.
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide))
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
+[^SWE-1]:  [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
 [^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Revenge-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revenge (episode)|Revenge]]"
 

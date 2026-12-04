@@ -60,10 +60,8 @@ The freedom fighters fought against the [[Droid - Legends|forces]] of the [[Conf
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Liberty on Ryloth](https://web.archive.org/web/20110717065909/https://www.starwars.com/theclonewars/guide/episode021.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode021.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cham Syndulla](https://web.archive.org/web/20140222202909/http://starwars.com/explore/encyclopedia/characters/chamsyndulla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chamsyndulla) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct) (as "Ryloth freedom fighter")
 - [[Stay on Target (sourcebook)|*Stay on Target*]]

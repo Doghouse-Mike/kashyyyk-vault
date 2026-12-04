@@ -41,7 +41,6 @@ The **Analysis Rooms** were the analysis spaces of the [[Imperial Palace|Jedi Te
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] (First identified as Analysis Rooms)

@@ -151,6 +151,6 @@ The [[1999]] [[Crimson Empire (audio drama)|audio dramatization of *Crimson Empi
 [^Empire-s-End-4]: [[Empire's End 2|*Empire's End* 2]]
 [^EE-1-5]: [[Empire's End 1|*Empire's End* 1]]
 [^Crimson-Empire-0-6]: [[Crimson Empire 0|*Crimson Empire* 0]]
-[^Onderon-SWE-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
+[^Onderon-SWE-7]:  [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
 [^Crimson-Empire-6-8]: [[Crimson Empire 6|*Crimson Empire* 6]]
 [^CE-audio-9]: [[Crimson Empire (audio drama)|*Crimson Empire* audio drama]]

@@ -72,7 +72,6 @@ The [[Blob racing|Umgulian blob races]] happened on a sinkhole stadium.
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]]
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 - *[[Strongholds of Resistance]]*

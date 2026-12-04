@@ -140,7 +140,6 @@ Shaeeah's final model was designed by [[Darren Marshall]] and finished on [[May 
 ## Sources
 
 - [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cut Lawquane](https://web.archive.org/web/20130430205558/http://starwars.com/explore/encyclopedia/characters/cutlawquane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cutlawquane) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

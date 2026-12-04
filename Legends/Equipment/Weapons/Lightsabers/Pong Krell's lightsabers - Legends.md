@@ -74,7 +74,6 @@ The lightsabers could be activated whilst in the folded position as shown when G
 ## Sources
 
 - ["Carnage of Krell" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111113224829/https://www.starwars.com/explore/the-clone-wars/ep410) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep410) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
 

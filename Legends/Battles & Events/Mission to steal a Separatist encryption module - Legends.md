@@ -45,7 +45,6 @@ A **mission** was carried out by the [[D-Squad - Legends|D-Squad]] to infiltrate
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist encryption module](https://web.archive.org/web/20131212100244/http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) is defunct) (Indirect mention only)
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide))

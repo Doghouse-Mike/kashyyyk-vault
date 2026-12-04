@@ -71,7 +71,7 @@ tags:
 [^Cyphers-and-Masks-2]: *[[Cyphers and Masks]]*
 [^Battle-Droid-3]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid))
 [^1138-List-4]: [Beyond a Cell Block: References to *THX 1138* in *Star Wars*](https://web.archive.org/web/20170821032722/https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) on [[StarWars.com]] ([[September 15]], [[2015]])  ([original link](https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) is obsolete)
-[^battle-droid-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-5]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 
 In other languages
 

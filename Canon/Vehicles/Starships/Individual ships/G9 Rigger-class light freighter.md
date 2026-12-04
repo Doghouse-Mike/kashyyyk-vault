@@ -86,7 +86,6 @@ During the [[Imperial Era]], the [[Bridger family]] used a G9 called the *[[Sunb
 - ["Downfall of a Droid" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/downfall-of-a-droid-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232326/https://www.starwars.com/series/clone-wars/downfall-of-a-droid-episode-guide)) (Picture only)
 - ["Dooku Captured" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031451/https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide)) (Picture only)
 - ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Databank A-Z: Hydroid Medusas–Imperial Academies (Picture only)
@@ -115,7 +114,7 @@ During the [[Imperial Era]], the [[Bridger family]] used a G9 called the *[[Sunb
 [^Starfighters-2]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^DB-Twilight-3]: [*Twilight*](https://www.starwars.com/databank/twilight) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170806144553/https://www.starwars.com/databank/twilight))
 [^TCW-film-4]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
+[^SWE-5]:  [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 [^Commander-6]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^Thrawn-V-7]: [[Thrawn 5|*Thrawn* 5]]
 [^Free-Fall-8]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*

@@ -54,7 +54,6 @@ A large amount of the uniforms used by the Rebels were in fact the uniforms prev
 - *[[The Rebel Alliance Sourcebook]]*
 - [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct)
 - *[[Strongholds of Resistance]]*

@@ -108,13 +108,10 @@ Originally, the episode "[[The Box]]" would have included a storyline in which A
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -139,7 +136,7 @@ Originally, the episode "[[The Box]]" would have included a storyline in which A
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
+[^Encyclopedia-1]:  [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
 [^Join-the-Battle-2]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Deception-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 [^Ultimate-Star-Wars-4]: *[[Ultimate Star Wars, New Edition]]*

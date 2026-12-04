@@ -133,10 +133,8 @@ During the [[Clone Wars - Legends|Clone Wars]], several bounty hunters took on a
 
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 - *[[Endless Vigil]]*
@@ -144,7 +142,7 @@ During the [[Clone Wars - Legends|Clone Wars]], several bounty hunters took on a
 ## Notes and references
 
 [^EV-1]: *[[Endless Vigil]]*
-[^SWE-Holographic-disguise-matrix-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
+[^SWE-Holographic-disguise-matrix-2]:  [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
 [^Crisis-on-Naboo-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
 [^The-Box-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 

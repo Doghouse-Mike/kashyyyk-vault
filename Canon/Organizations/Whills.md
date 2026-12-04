@@ -55,7 +55,6 @@ George Lucas' concept of the Whills aligns with the [[Canon|canon]] concept of t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct) (First mentioned)
 - [Qui-Gon Jinn](https://www.starwars.com/databank/qui-gon-jinn) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042334/https://www.starwars.com/databank/qui-gon-jinn))

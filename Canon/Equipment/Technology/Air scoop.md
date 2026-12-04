@@ -55,10 +55,8 @@ Air scoops first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]] fi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct) (Picture only)
 - [[Star Wars - Star Pilot (2015)|*Star Wars: Star Pilot*]] (Picture only)

@@ -73,7 +73,7 @@ The old episode guide on [[StarWars.com]] states that although it was designated
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
 [^Databank-AT-TE-2]: [AT-TE Walker](https://www.starwars.com/databank/at-te-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124222759/https://www.starwars.com/databank/at-te-walker))
 [^Galactic-Defense-3]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
-[^SWE-AT-TE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
+[^SWE-AT-TE-4]:  [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 [^Cargo-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
 [^Cargo-OEG-6]: [*The Clone Wars* Episode Guide: Cargo of Doom](https://web.archive.org/web/20110717064612/https://www.starwars.com/theclonewars/guide/episode202.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode202.html) is defunct)
 

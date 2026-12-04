@@ -187,7 +187,6 @@ The Darksaber was subsequently featured in the [[Star Wars - Clone Wars Adventur
    "[[Classic Moment|Classic Moment: Jedi vs. Mandalorian!]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]]
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75022 Mandalorian Speeder](https://brickipedia.fandom.com/wiki/75022_Mandalorian_Speeder))
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 

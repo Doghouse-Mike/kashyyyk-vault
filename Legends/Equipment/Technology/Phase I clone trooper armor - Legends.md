@@ -166,7 +166,7 @@ Concept art from [[The Art of Star Wars Episode II - Attack of the Clones|The Ar
 
 ## Notes and references
 
-[^Height-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper - Legends|clone troopers]] are 1.83 [[Meter - Legends|meters]] tall, which means that their [[Armor - Legends|armor]] must be around that height.
+[^Height-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper - Legends|clone troopers]] are 1.83 [[Meter - Legends|meters]] tall, which means that their [[Armor - Legends|armor]] must be around that height.
 [^AOTC-2]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Republic-78-3]: [[Republic 78|*Republic* 78]]
 [^Battlefront-II-4]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*

@@ -189,7 +189,6 @@ Dex's Diner advertisement in [[HoloNet News - Legends|HoloNet News]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Dexter Jettster](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★)) (Indirect mention only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Dexter Jettster](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
 

@@ -48,7 +48,6 @@ The **Kiffar** were a [[Near-human (2)|near-human]] [[Species|species]][^VosSWE-
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
 - [[Star Wars Helmet Collection 68|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos
@@ -66,7 +65,7 @@ The **Kiffar** were a [[Near-human (2)|near-human]] [[Species|species]][^VosSWE-
 
 ## Notes and references
 
-[^VosSWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
+[^VosSWE-1]:  [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
 [^Dark-Disciple-2]: *[[Dark Disciple]]*
 [^Kiffar-3]: [Kiffar](https://www.starwars.com/databank/kiffar) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160616112035/https://www.starwars.com/databank/kiffar))
 [^VosDB-4]: [Quinlan Vos](https://www.starwars.com/databank/quinlan-vos) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200604175223/https://www.starwars.com/databank/quinlan-vos))

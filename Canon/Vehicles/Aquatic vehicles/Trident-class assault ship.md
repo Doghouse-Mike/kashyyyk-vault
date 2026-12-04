@@ -118,7 +118,6 @@ The *Trident*-class assault ship first appeared in the [[2008]] animated theatri
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trident drill assault craft](https://web.archive.org/web/20140428201820/http://starwars.com/explore/encyclopedia/technology/trident) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/trident) is defunct) (First identified as Trident drill assault craft)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan

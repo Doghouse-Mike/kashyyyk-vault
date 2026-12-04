@@ -92,7 +92,6 @@ While Wag Too's entry on the [[Databank (original)|Databank]] stated that he was
 
    [Too, Wag](https://web.archive.org/web/20100903020848/http://starwars.com/databank/character/wagtoo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/wagtoo/index.html) is defunct)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
@@ -108,7 +107,7 @@ While Wag Too's entry on the [[Databank (original)|Databank]] stated that he was
 [^jc-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]"
 [^Defenders-of-Peace-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Defenders of Peace]]"
 [^The-Clone-Wars-Neighbors-6]: *[[The Clone Wars - Neighbors|The Clone Wars: Neighbors]]*
-[^SWE-Lurmen-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
+[^SWE-Lurmen-7]:  [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
 In other languages
 

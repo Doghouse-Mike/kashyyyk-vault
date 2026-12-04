@@ -84,7 +84,6 @@ Kalifa appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]
 - [[Star Wars - The Clone Wars Magazine 5|*Star Wars: The Clone Wars Magazine* 5]]
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kalifa](https://web.archive.org/web/20131213012824/http://starwars.com/explore/encyclopedia/characters/kalifa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kalifa) is defunct)
 

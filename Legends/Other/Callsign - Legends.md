@@ -33,7 +33,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
 

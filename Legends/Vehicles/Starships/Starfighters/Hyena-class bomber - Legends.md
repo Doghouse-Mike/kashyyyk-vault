@@ -175,7 +175,6 @@ The *Hyena* droid bomber was first revealed through images of its [[LEGO Star Wa
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
 
@@ -183,7 +182,7 @@ The *Hyena* droid bomber was first revealed through images of its [[LEGO Star Wa
 
 [^TCWCG-1]: *[[The Clone Wars Campaign Guide]]*
 [^TCW-Incredible-Vehicles-2]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
+[^Encyclopedia-3]:  [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
 [^Liberty-on-Ryloth-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
 [^CaM-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cat and Mouse]]"
 [^Slaves6-6]: [[The Clone Wars 6|*The Clone Wars* 6]]

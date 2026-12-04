@@ -38,10 +38,8 @@ A Gungan submarine
 ## Sources
 
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct) (First identified as submarine)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster
@@ -65,7 +63,7 @@ A Gungan submarine
 [^SW-EOSAOV-SE--1]: [[Star Wars Encyclopedia of Starfighters and Other Vehicles (second edition)|*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition]]
 [^DB-2]: [Gungan Bongo Submarine](https://www.starwars.com/databank/gungan-bongo-submarine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170205232730/https://www.starwars.com/databank/gungan-bongo-submarine))
 [^MT-3]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
-[^EncyNass-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
+[^EncyNass-4]:  [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
 [^Water-War-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 
 In other languages

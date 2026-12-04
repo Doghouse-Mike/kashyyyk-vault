@@ -106,10 +106,8 @@ Though Greedo's attempt to murder Solo went forward, this was hampered by the ar
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct) (Picture only)
 - *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]* (First identified as Lirin Car'n)

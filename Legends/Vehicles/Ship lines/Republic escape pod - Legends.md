@@ -39,7 +39,6 @@ The **Republic escape pod** was a type of [[Escape pod - Legends|escape pod]] us
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [escape pod](https://web.archive.org/web/20140108205740/http://starwars.com/explore/encyclopedia/technology/escapepod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/escapepod) is defunct)
 

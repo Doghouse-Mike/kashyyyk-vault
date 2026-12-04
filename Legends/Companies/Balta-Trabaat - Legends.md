@@ -40,7 +40,6 @@ tags:
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Quadinaros, Ben](https://web.archive.org/web/20100210030930/http://starwars.com/databank/character/benquadinaros/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/benquadinaros/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
 - *[[Endless Vigil]]*

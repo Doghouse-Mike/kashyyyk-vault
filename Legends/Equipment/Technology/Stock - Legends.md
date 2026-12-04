@@ -51,7 +51,6 @@ A **stock** was a part of a [[Pistol - Legends|pistol]] or [[Rifle - Legends|rif
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Enter the Unknown]]*
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct)
 - *[[Strongholds of Resistance]]*
@@ -59,7 +58,7 @@ A **stock** was a part of a [[Pistol - Legends|pistol]] or [[Rifle - Legends|rif
 ## Notes and references
 
 [^Saga-Edition-Core-Rulebook-1]: *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
-[^SWE-Blasters-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct)
+[^SWE-Blasters-2]:  [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct)
 
 ## External links
 

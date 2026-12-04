@@ -37,7 +37,7 @@ tags:
 ## Notes and references
 
 [^Missing-in-Action-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [eopie](https://web.archive.org/web/20140223005308/http://starwars.com/explore/encyclopedia/characters/eopie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/eopie) is defunct)
+[^SWE-2]:  [eopie](https://web.archive.org/web/20140223005308/http://starwars.com/explore/encyclopedia/characters/eopie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/eopie) is defunct)
 
 In other languages
 

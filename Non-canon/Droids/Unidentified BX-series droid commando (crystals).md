@@ -50,7 +50,7 @@ After creating a [[Vespula Fighter]] the droid launched an attack on Commander G
 ## Notes and references
 
 [^TCWCG-1]: *[[The Clone Wars Campaign Guide]]*
-[^SWECommando-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^SWECommando-2]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 [^TCW-H2H-3]: *[[Star Wars - The Clone Wars - Head-to-Head|Star Wars: The Clone Wars: Head-to-Head]]*
 [^TCWRookies-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
 [^Brickmaster-5]: *[[LEGO Star Wars Brickmaster - Battle for the Stolen Crystals|LEGO Star Wars Brickmaster: Battle for the Stolen Crystals]]*

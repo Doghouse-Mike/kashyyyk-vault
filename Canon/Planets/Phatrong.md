@@ -120,7 +120,6 @@ Phatrong was originally created as the homeworld of the Kyuzo [[Bounty|bounty]] 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct) (First mentioned)
 - *[[Ultimate Star Wars]]*
@@ -154,7 +153,7 @@ Phatrong was originally created as the homeworld of the Kyuzo [[Bounty|bounty]] 
 [^Ultimate-Star-Wars-11]: *[[Ultimate Star Wars]]*
 [^The-Clone-Wars-Character-Encyclopedia-12]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^Legends-13]: [The Legendary Star Wars Expanded Universe Turns a New Page](https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170723213245/https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page))
-[^Embo-Encyclopedia-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
+[^Embo-Encyclopedia-14]:  [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
 
 In other languages
 

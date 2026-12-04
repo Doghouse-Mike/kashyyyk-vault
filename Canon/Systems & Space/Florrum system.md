@@ -72,10 +72,8 @@ The **Florrum system** was a [[Star system|star system]] located within the [[Se
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct) (First identified as Florrum system)
 

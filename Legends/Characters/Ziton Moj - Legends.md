@@ -82,10 +82,8 @@ Now allied with Maul's [[Shadow Collective - Legends|Shadow Collective]], Moj wo
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Comic 6.50|*Star Wars: The Clone Wars* Comic 6.50]]
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
 - [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 47-50: Maul on Mandalore

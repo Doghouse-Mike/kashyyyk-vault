@@ -44,7 +44,6 @@ The [[2017]] Japanese reference book *[[Sutā Wōzu Batoru Taizen I EPISODE I・
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct) (First mentioned)
 - [[Star Wars - Build the Millennium Falcon 31|*Star Wars: Build the Millennium Falcon* 31]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Cato Neimoidia]]

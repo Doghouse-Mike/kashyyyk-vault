@@ -49,7 +49,6 @@ Vek Drow was created for the [[1983]] [[Original trilogy|original trilogy]] film
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 - [[Star Wars - Build the Millennium Falcon 24|*Star Wars: Build the Millennium Falcon* 24]] [[Starship Fact File|Starship Fact File: Mon Calamari Star Cruiser]] (Picture only)

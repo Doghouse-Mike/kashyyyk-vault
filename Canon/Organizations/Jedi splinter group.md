@@ -37,7 +37,6 @@ A **splinter group** of the [[Jedi Order]] was active prior to[^Star-Wars-Book-3
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First mentioned)
 - *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]* (Indirect mention only)
@@ -49,7 +48,7 @@ A **splinter group** of the [[Jedi Order]] was active prior to[^Star-Wars-Book-3
 
 ## Notes and references
 
-[^Sith-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-1]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Date-2]: *[[The Star Wars Book]]* states that the [[Sith]] fought against the [[Jedi Order]] in a great era of conflicts around five thousand before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[5000 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. As *The Star Wars Book* also states that the splinter group founded the Sith, they must have been active before around 5000 [['ABY-BBY' dating system|BBY]].
 [^Star-Wars-Book-3]: *[[The Star Wars Book]]*
 [^Star-Wars-9-4]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]

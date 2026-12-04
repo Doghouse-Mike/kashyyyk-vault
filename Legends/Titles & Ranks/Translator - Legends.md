@@ -49,13 +49,10 @@ tags:
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Lure of the Dark Side]]* Card: [4-LOM](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/lure-of-the-dark-side/4-lom-lure-of-the-dark-side-106-3)  ([backup link](https://web.archive.org/web/20220811082343/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/lure-of-the-dark-side/4-lom-lure-of-the-dark-side-106-3))
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [C-3PO](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (as "translator")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct) (as "translator")
 - [[Stay on Target (sourcebook)|*Stay on Target*]]

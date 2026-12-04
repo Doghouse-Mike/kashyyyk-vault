@@ -88,7 +88,6 @@ Rys on Rugosa
    [Rys](https://web.archive.org/web/20100330032117/http://starwars.com/databank/character/rys/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/rys/index.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Star Wars - The Clone Wars Comic 6.45|*Star Wars: The Clone Wars* Comic 6.45]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
 - ["Ambush" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/ambush-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/ambush-episode-guide))

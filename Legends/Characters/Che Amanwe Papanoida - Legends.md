@@ -82,7 +82,6 @@ Che Amanwe Papanoida is based on [[George Lucas]]' daughter, [[Amanda Lucas]] an
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 16|*The Official Star Wars Fact File Part* 16]] JAB 1-4: Jabba the Hutt
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct) (Indirect mention only)
 - [[The Official Star Wars Fact File Part 27|*The Official Star Wars Fact File Part* 27]] CHU 1-2: Riyo Chuchi (Indirect mention only)

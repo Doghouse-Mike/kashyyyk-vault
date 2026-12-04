@@ -66,7 +66,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Four Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220145613/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-four-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-four-bestiary) is obsolete)

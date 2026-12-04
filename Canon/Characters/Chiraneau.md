@@ -88,7 +88,6 @@ Footage of Vader's arrival on the second Death Star was reused for his return fr
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - [Epic Tactics](https://web.archive.org/web/20171229171032/https://www.fantasyflightgames.com/en/news/2015/11/20/epic-tactics) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2015/11/20/epic-tactics) is obsolete) (First identified as Chiraneau)

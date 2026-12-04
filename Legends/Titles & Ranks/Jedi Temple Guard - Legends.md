@@ -111,7 +111,6 @@ The Guards later appeared in two subsequent episodes of the series, "[[The Wrong
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - [[Star Wars Comic 7.3|*Star Wars* Comic 7.3]] (Picture only)
 - ["Voices" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140317173724/https://www.starwars.com/explore/the-clone-wars/ep611) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep611) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide)) (First identified as Jedi Temple Guard)
@@ -124,7 +123,7 @@ The Guards later appeared in two subsequent episodes of the series, "[[The Wrong
 
 [^TORWeb-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Cartel Market Specials: Week of February 13, 2017](https://www.swtor.com/info/news/news-article/20170214) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20171006132742/https://www.swtor.com/info/news/news-article/20170214))
 [^Sabotage-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"
-[^JTG-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
+[^JTG-3]:  [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 [^TWJ-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
 [^TOR-5]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 [^NEC-6]: *[[The New Essential Chronology]]*

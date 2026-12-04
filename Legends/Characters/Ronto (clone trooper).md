@@ -57,7 +57,7 @@ Ronto was originally created by [[Jason Fry]] for *[[The Essential Guide to Warf
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^DB-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^EGTW-AC-3]: [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 8: Tales of the Clone Wars](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211202193211/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut))
 [^SWE2-4]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]

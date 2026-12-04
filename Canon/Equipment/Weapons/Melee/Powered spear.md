@@ -38,10 +38,9 @@ A **powered spear** was a type of electrifited [[Polearm|polearm]] used by [[Pat
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct) (First identified as powered spear)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
+[^Encyclopedia-1]:  [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)

@@ -75,7 +75,6 @@ Another hunter by the name of [[Twazzi - Legends|Twazzi]], was part of the [[Con
 - [[Star Wars - The Clone Wars Comic 6.44|*Star Wars: The Clone Wars* Comic 6.44]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 18|*Star Wars: The Clone Wars Magazine* 18]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
 - [[The Official Star Wars Fact File Part 36|*The Official Star Wars Fact File Part* 36]] SUG 1-6: Sugi and her bounty hunters
@@ -84,7 +83,7 @@ Another hunter by the name of [[Twazzi - Legends|Twazzi]], was part of the [[Con
 ## Notes and references
 
 [^BH-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty Hunters (episode)|Bounty Hunters]]"
-[^Twazzi-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
+[^Twazzi-2]:  [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
 [^TCWCE-3]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 
 In other languages

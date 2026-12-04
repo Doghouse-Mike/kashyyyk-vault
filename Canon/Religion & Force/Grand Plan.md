@@ -259,7 +259,7 @@ The Grand Plan first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]
 
 | [^Darth-Maul-Son-of-Dathomir-4-1]: [[Darth Maul — Son of Dathomir 4|*Darth Maul — Son of Dathomir* 4]]
 [^DV-20-2]: [[Darth Vader (2015) 20|*Darth Vader* (2015) 20]]
-[^Sith-SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-SWE-3]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Showdown-on-the-Smuggler-s-Moon-Part-II-4]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^Rise-5]: *[[Rise of the Separatists]]*
 [^Sacrifice-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sacrifice (episode)|Sacrifice]]"
@@ -272,10 +272,10 @@ The Grand Plan first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]
 [^The-Dark-Side-13]: *[[Star Wars - The Dark Side|Star Wars: The Dark Side]]*
 [^TROS-EE-14]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
 [^HC-2-15]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
-[^Bane-Encyclopedia-16]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^Bane-Encyclopedia-16]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^Darth-Sidious-DB-17]: [Emperor Palpatine/Darth Sidious](https://www.starwars.com/databank/emperor-palpatine-darth-sidious) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150427/https://www.starwars.com/databank/emperor-palpatine-darth-sidious))
 [^Sith-DB-18]: [Sith](https://www.starwars.com/databank/sith) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042909/https://www.starwars.com/databank/sith))
-[^Darth-Sidious-SWE-19]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
+[^Darth-Sidious-SWE-19]:  [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
 [^Obi-Ani-1-20]: [[Obi-Wan and Anakin 1|*Obi-Wan and Anakin* 1]]
 [^AOTC-21]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^The-Sith-Lord-22]: *[[Star Wars - Tales of the Jedi (television series)|Star Wars: Tales of the Jedi]]* — "[[The Sith Lord]]"
@@ -285,7 +285,7 @@ The Grand Plan first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]
 [^Age-of-Republic---Count-Dooku-1-26]: [[Age of Republic - Count Dooku 1|*Age of Republic - Count Dooku* 1]]
 [^GA-27]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Crisis-28]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"
-[^Bail-Organa-SWE-29]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^Bail-Organa-SWE-29]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^Shadow-Warrior-30]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
 [^The-Lawless-31]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 [^The-Unknown-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Unknown]]"

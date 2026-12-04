@@ -144,10 +144,8 @@ Pantorans are playable characters on the massively multiplayer online [[Star War
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
 - [[Barely Tolerable - Alien Henchmen of the Empire|Barely Tolerable: Alien Henchmen of the Empire]]: [Part 1](https://web.archive.org/web/20170422000139/https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-1) is obsolete)
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 - *[[Savage Spirits]]* (Picture only)

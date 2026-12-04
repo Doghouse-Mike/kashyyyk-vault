@@ -62,7 +62,6 @@ A **philosopher** was an individual who studied **philosophy**. [[Sio Bibble - L
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 

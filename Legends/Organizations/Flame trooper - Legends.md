@@ -57,7 +57,6 @@ During the [[Second Battle of Geonosis - Legends|Second Battle of Geonosis]], [[
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2010 Basic Figure: [#26: Clone Trooper (Flametrower)](https://www.rebelscum.com/TCW26-CloneFlame.asp))  ([backup link](https://web.archive.org/web/20200714013536/https://www.rebelscum.com/TCW26-CloneFlame.asp))
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))

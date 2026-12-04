@@ -81,7 +81,6 @@ However, Windu unintentionally activated the station's intruder alert system upo
 - [[The Official Star Wars Fact File Part 2 (2013)|*The Official Star Wars Fact File Part* 2 (2013)]] COD 1-4: Commander Cody
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 2 (2014)|*The Official Star Wars Fact File Part* 2 (2014)]] COD 1-4: Commander Cody
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))

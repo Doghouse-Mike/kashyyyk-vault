@@ -113,7 +113,6 @@ Muse later appeared as a [non-player character](https://en.wikipedia.org/wiki/No
    "[[The Evolution of Star Wars - Exploring the Lost Cut|The Evolution of *Star Wars*: Exploring the Lost Cut]]" — [[Star Wars Insider 41|*Star Wars Insider* 41]] (reprinted in [[Star Wars - The Original Trilogy|The Original Trilogy]]) (Picture only)
 - [[Star Wars Galaxies - Jump to Lightspeed - Prima Official Game Guide|*Star Wars Galaxies: Jump to Lightspeed*: Prima Official Game Guide]]
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 2](https://web.archive.org/web/20180414233101/https://www.starwars.com/news/slugthrowers-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-part-2) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct) (Picture only)
 - [Yavin 4 Rebels: Guardians of the Hidden Fortress](https://web.archive.org/web/20170707050631/https://www.starwars.com/news/yavin-4-rebels-guardians-of-the-hidden-fortress) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/yavin-4-rebels-guardians-of-the-hidden-fortress) is obsolete)

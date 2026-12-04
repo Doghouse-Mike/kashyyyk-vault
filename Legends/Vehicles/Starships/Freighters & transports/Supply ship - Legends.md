@@ -54,7 +54,6 @@ A **supply ship** was a [[Starship - Legends|starship]] carrying a variety of su
 - *[[The Truce at Bakura Sourcebook]]*
 - *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 - *[[Strongholds of Resistance]]*

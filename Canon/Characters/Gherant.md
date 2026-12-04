@@ -85,7 +85,6 @@ Gherant also appeared in the [[Star Wars - Return of the Jedi (paperback novel)|
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 75|*Star Wars Helmet Collection*: A-wing Fighter Pilot]] Helmets: A-wing Fighter Pilot (Picture only)

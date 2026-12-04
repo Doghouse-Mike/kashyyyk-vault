@@ -193,7 +193,6 @@ Bean is an unlockable character for the First Order faction in the [[2020]] [[St
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Commander Jerjerrod](https://web.archive.org/web/20140531062124/http://starwars.com/explore/encyclopedia/characters/commander-jerjerrod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/commander-jerjerrod) is defunct) (Picture only)
 - *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[TIE - fo Fighter Expansion Pack|TIE/fo Fighter Expansion Pack]] Card: ["Zeta Leader" — TIE/fo Fighter](https://xwing-miniatures.fandom.com/wiki/%22Zeta_Leader%22) ([[Retroactive continuity|Retcon]])

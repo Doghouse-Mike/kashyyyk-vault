@@ -39,7 +39,6 @@ A **Rhydonium mining installation** was constructed on the remote [[Outer Rim Te
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct) (First identified as Rhydonium mining installation)
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))

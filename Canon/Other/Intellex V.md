@@ -46,7 +46,7 @@ The **Intellex V** was the overclocked [[Droid|droid]] [[Processor|processor]] u
 ## Notes and references
 
 [^Rogue-One-Visual-Guide-1]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
+[^Encyclopedia-2]:  [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
 
 In other languages
 

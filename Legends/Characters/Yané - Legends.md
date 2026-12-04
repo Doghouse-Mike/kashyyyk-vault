@@ -111,7 +111,6 @@ Yané was cut from the [[2003]] [[Star Wars video games|video game]] *[[Star War
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[50 Greatest Reasons to Love the Star Wars Prequels!|50 Greatest Reasons to Love the *Star Wars* Prequels!]]" — [[Star Wars Insider 147|*Star Wars Insider* 147]] (reprinted in [[Star Wars Insider Special Edition 2015|Special Edition 2015]] and [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 

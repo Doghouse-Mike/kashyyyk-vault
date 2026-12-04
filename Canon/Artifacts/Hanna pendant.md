@@ -104,7 +104,6 @@ In the [[2023]] [[Ahsoka Season 1|first season]] of the live-action TV series *[
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - [[From Concept to Screen|From Concept to Screen: Mon Mothma, Rebel Leader]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422212813/https://www.starwars.com/news/from-concept-to-screen-mon-mothma-rebel-leader)) ([original link](https://www.starwars.com/news/from-concept-to-screen-mon-mothma-rebel-leader) is obsolete)

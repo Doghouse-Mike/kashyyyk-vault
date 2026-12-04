@@ -71,7 +71,6 @@ Veertag was first created for the *[[Star Wars Legends]]* [[Star Wars comic book
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (Picture only)
 - *[[Star Wars Galaxy of Sounds]]* — "[[Connections (Star Wars Galaxy of Sounds)|Connections]]"

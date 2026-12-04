@@ -111,7 +111,6 @@ Bulduga first appeared in the [[Star Wars - The Clone Wars|*Star Wars: The Clone
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct) (First identified as Bulduga)
 - [[Star Wars Helmet Collection 27|*Star Wars Helmet Collection*: Commander Gree]] Databank A-Z: InterGalactic Banking Clan–Jakku

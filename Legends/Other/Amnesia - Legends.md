@@ -54,7 +54,6 @@ tags:
 
 - *[[The Essential Guide to Characters]]*
 - [Quinlan Vos: Jedi Without a Past](https://web.archive.org/web/20090826231749/http://www.wizards.com/starwars/article.asp?x=sw20010621b_quinlanvos&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010621b_quinlanvos&c=rpg) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 

@@ -421,7 +421,7 @@ In part six of his Endnotes to *[[The Essential Guide to Warfare]]*, Jason Fry a
 
 ## Notes and references
 
-| [^EncyclopediaRA-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
+| [^EncyclopediaRA-1]:  [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
 [^TFUvg-2]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 [^MothmaDB-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Mothma, Mon](https://web.archive.org/web/20101020235958/http://starwars.com/databank/character/monmothma/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/monmothma/index.html) is defunct)
 [^RAS-4]: *[[The Rebel Alliance Sourcebook]]*

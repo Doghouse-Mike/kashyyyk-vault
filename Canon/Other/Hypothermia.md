@@ -44,7 +44,6 @@ Hypothermia first appeared in the [[1980]] movie [[Star Wars - Episode V The Emp
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct) (Indirect mention only)
 - *[[Star Wars - How Not to Get Eaten by Ewoks and Other Galactic Survival Skills|Star Wars: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills]]*

@@ -54,7 +54,7 @@ The **militiagungs** were the [[Soldier|soldiers]] of the [[Gungan Grand Army]].
 
 [^Episode-1-1]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^On-the-Front-Lines-2]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
-[^SWE-Gungan-Weaponry-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
+[^SWE-Gungan-Weaponry-3]:  [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
 
 In other languages
 

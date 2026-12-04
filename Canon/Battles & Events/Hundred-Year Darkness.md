@@ -92,10 +92,8 @@ The Hundred-Year Darkness was first mentioned in the current [[Canon|canon]] con
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (First mentioned) (Indirect mention only) (Concurrent with the entry for Sith)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First mentioned) (Indirect mention only) (Concurrent with the entry for Jedi Order)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)
@@ -113,7 +111,7 @@ The Hundred-Year Darkness was first mentioned in the current [[Canon|canon]] con
 
 [^Timelines-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Showdown-on-the-Smuggler-s-Moon-Part-II-2]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
-[^Sith-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-3]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^TSWB-4]: *[[The Star Wars Book]]*
 [^Secrets-of-the-Sith-5]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^3rd-Grade-and-Writing-6]: *[[Star Wars Workbook - 3rd Grade Reading and Writing|Star Wars Workbook: 3rd Grade Reading and Writing]]*

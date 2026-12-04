@@ -54,7 +54,6 @@ In the new *[[Star Wars]]* [[Canon|canon]], the sun's name was revealed in the [
 ## Sources
 
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)

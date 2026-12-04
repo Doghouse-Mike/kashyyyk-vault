@@ -125,7 +125,6 @@ While her surname was first used on a card in the [[2001]] *[[Coruscant Limited]
 ## Sources
 
 - [*Star Wars: The Phantom Menace* Story Gallery](https://www.starwars.com/films/star-wars-episode-1-the-phantom-manace-story-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200408111520/https://www.starwars.com/films/star-wars-episode-1-the-phantom-manace-story-gallery)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 29|*Star Wars Helmet Collection*: Snowtrooper]] Databank A-Z: Jelucan–Lord Junn (Picture only)

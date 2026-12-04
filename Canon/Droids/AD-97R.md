@@ -52,4 +52,4 @@ tags:
 [^Updated-and-Expanded-1]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
 [^Aydee-2]: *[[Star Wars - Uprising|Star Wars: Uprising]]*—Crew Member: "AD-97R"
 [^Databank-Imperial-probe-droid-3]: [Imperial Probe Droid](https://www.starwars.com/databank/imperial-probe-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042516/https://www.starwars.com/databank/imperial-probe-droid))
-[^SWE-Imperial-probe-droid-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
+[^SWE-Imperial-probe-droid-4]:  [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)

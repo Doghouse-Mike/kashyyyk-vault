@@ -93,10 +93,8 @@ Returning to his castle, Grievous contacted Dooku and told him that the Jedi had
 ## Sources
 
 - ["Lair of Grievous" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lair-of-grievous-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200421171827/https://www.starwars.com/series/clone-wars/lair-of-grievous-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous](https://web.archive.org/web/20140108174208/http://starwars.com/explore/encyclopedia/characters/generalgrievous) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalgrievous) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kit Fisto](https://web.archive.org/web/20140115050254/http://starwars.com/explore/encyclopedia/characters/kitfisto) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kitfisto) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Nahdar Vebb - Jedi Padawan](https://starwarscardtrader.fandom.com/wiki/Nahdar_Vebb_-_Jedi_Padawan_-_Base_Series_1)

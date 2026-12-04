@@ -336,7 +336,7 @@ The MC80 *Liberty* Type Heavy Star Cruiser first appeared in the third and final
 [^Visual-Encyclopedia-10]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^Rebel-Files-11]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 [^Battlefront-II-12]: *[[Star Wars Battlefront II]]*
-[^Ency-13]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
+[^Ency-13]:  [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
 [^BMF-24-14]: [[Star Wars - Build the Millennium Falcon 24|*Star Wars: Build the Millennium Falcon* 24]] [[Starship Fact File|Starship Fact File: Mon Calamari Star Cruiser]]
 [^Episode-VI-15]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Tarkin-16]: [[Tarkin (novel)|*Tarkin*]]

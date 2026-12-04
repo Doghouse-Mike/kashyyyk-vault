@@ -58,12 +58,11 @@ Around [[20 BBY - Legends|20 BBY]],[^DS1-3] [[Grievous - Legends|Grievous]] used
 ## Sources
 
 - ["A Necessary Bond" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121125204536/https://www.starwars.com/explore/the-clone-wars/ep509) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep509) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
 
 ## Notes and references
 
-[^SWE-entry-1]: '![[_attachments/Encyclopedia-Logo.jpg|81]] [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
+[^SWE-entry-1]: ' [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
 [^ANB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]"
 [^DS1-3]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]

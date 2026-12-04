@@ -94,13 +94,10 @@ Karina was voiced by [[Dee Bradley Baker]], who also voices all of the [[Clone t
 - [[The Official Star Wars Fact File Part 2 (2013)|*The Official Star Wars Fact File Part* 2 (2013)]] COD 1-4: Commander Cody
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Poggle the Lesser](https://web.archive.org/web/20140117011656/http://starwars.com/explore/encyclopedia/characters/pogglethelesser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/pogglethelesser) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Karina the Great](https://web.archive.org/web/20140129080721/http://starwars.com/explore/encyclopedia/characters/queenkarina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenkarina) is defunct)
 - [[The Official Star Wars Fact File Part 24|*The Official Star Wars Fact File Part* 24]] KAR 1-2: Queen Karina the Great
@@ -108,7 +105,7 @@ Karina was voiced by [[Dee Bradley Baker]], who also voices all of the [[Clone t
 ## Notes and references
 
 [^LoT-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Legacy of Terror]]"
-[^Encyclopedia-Geonosis-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
+[^Encyclopedia-Geonosis-2]:  [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
 [^tcwce-3]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^LoT-Ep-Guide-4]: [*The Clone Wars* Episode Guide: Legacy of Terror](https://web.archive.org/web/20110905150705/https://www.starwars.com/theclonewars/guide/episode207.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode207.html) is defunct)
 

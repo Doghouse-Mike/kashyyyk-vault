@@ -49,7 +49,6 @@ This [[DUM-series pit droid|**DUM-series pit droid**]] was present on the [[Plan
 ## Sources
 
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha (Indirect mention only)

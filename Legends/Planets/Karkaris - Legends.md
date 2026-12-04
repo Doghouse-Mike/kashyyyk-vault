@@ -84,10 +84,8 @@ When the [[Clone Wars - Legends|Clone Wars]] erupted, the Karkarodons, particula
 
 - ["Water War" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110916225829/https://www.starwars.com/explore/the-clone-wars/ep401) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep401) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct) (First mentioned)
 
@@ -97,9 +95,9 @@ When the [[Clone Wars - Legends|Clone Wars]] erupted, the Karkarodons, particula
 [^Region-2]: [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Extra: Outer Rim Sectors]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) ([backup link](https://web.archive.org/web/20180325111127/https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) places the [[Nilgaard sector - Legends|Nilgaard sector]] in both the [[Trans-Hydian - Legends|Trans-Hydian]] and [[The Slice - Legends|the Slice]] as defined by *[[The Essential Atlas]]*
 [^WD-3]: *[[The Clone Wars - Warriors of the Deep|The Clone Wars: Warriors of the Deep]]*
 [^WW-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^RT-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
+[^RT-5]:  [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
 [^CWG-6]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-[^HM-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
+[^HM-7]:  [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
 
 In other languages
 

@@ -47,7 +47,6 @@ Eugroothwa first appeared in the film [[Star Wars - Episode III Revenge of the S
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (First identified as Eugroothwa)

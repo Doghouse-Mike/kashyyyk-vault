@@ -45,7 +45,6 @@ The Obsidian Sphere was first mentioned in "[[The Box]],"[^Box-1] the seventeent
 
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 
@@ -53,6 +52,6 @@ The Obsidian Sphere was first mentioned in "[[The Box]],"[^Box-1] the seventeent
 
 [^Box-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^21BBY-2]: [[The Official Star Wars Fact File Part 57|*The Official Star Wars Fact File Part* 57]] EVA 1-2: Moralo Eval dates the events of "[[The Box]]" to [[21 BBY - Legends|21 BBY]].
-[^Dooku-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
+[^Dooku-3]:  [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
 [^Trivia-Gallery-4]: ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete) (Trivia Gallery: slide 2)
 [^EpG-5]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*

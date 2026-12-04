@@ -86,25 +86,18 @@ Although the Zygerrian Slave Empire had no organized military, they used [[Shock
 ## Sources
 
 - ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerria](https://web.archive.org/web/20131112041146/http://starwars.com/explore/encyclopedia/locations/zygerria) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zygerria) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 

@@ -123,28 +123,20 @@ Vowing to not let Beezee's sacrifice be in vain, Gascon came up with a plan to t
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]] (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Neyo](https://web.archive.org/web/20140110101247/http://starwars.com/explore/encyclopedia/characters/clone-commander-neyo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-neyo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [M5-BZ](https://web.archive.org/web/20131212102146/http://starwars.com/explore/encyclopedia/characters/m5-bz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/m5-bz) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [QT-KT](https://web.archive.org/web/20131212094752/http://starwars.com/explore/encyclopedia/characters/qt-kt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/qt-kt) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [WAC-47](https://web.archive.org/web/20131217012757/http://starwars.com/explore/encyclopedia/characters/wac-47) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wac-47) is defunct)
 - [[The Official Star Wars Fact File Part 19|*The Official Star Wars Fact File Part* 19]] NEY 1-4: Commander Neyo
@@ -158,7 +150,7 @@ Vowing to not let Beezee's sacrifice be in vain, Gascon came up with a plan to t
 ## Notes and references
 
 [^Secret-Weapons-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]"
-[^WAC-47-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [WAC-47](https://web.archive.org/web/20131217012757/http://starwars.com/explore/encyclopedia/characters/wac-47) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wac-47) is defunct)
+[^WAC-47-2]:  [WAC-47](https://web.archive.org/web/20131217012757/http://starwars.com/explore/encyclopedia/characters/wac-47) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wac-47) is defunct)
 [^A-Sunny-Day-in-the-Void-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Sunny Day in the Void]]"
 [^Missing-in-Action-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 [^Point-of-No-Return-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"

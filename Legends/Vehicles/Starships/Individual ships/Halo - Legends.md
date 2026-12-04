@@ -118,10 +118,8 @@ Assassin Droid. It was featured later that year in the [[Star Wars video games|v
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #7]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-7)) ([backup link](https://web.archive.org/web/20190910010842/https://www.starwars.com/news/chronicling-the-clone-wars-7))
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sugi](https://web.archive.org/web/20140530012327/http://starwars.com/explore/encyclopedia/characters/sugi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sugi) is defunct)
 - ["Bounty Hunters" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323042206/https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide))

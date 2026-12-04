@@ -134,25 +134,22 @@ Miraj Scintel first appeared in the [[The Clone Wars 3|third issue]] of the [[Da
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Star Wars - The Clone Wars Comic 6.39|*Star Wars: The Clone Wars* Comic 6.39]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 
 ## Notes and references
 
-[^SWE-Queen-Miraj-Scintel-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
+[^SWE-Queen-Miraj-Scintel-1]:  [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
 [^Death-date-2]: [[The Official Star Wars Fact File Part 59|*The Official Star Wars Fact File Part* 59]] 20 BBY 29-32: Slaves of Zygerria dates the events of "[[Escape from Kadavo]]" to [[20 BBY - Legends|20 BBY]].
 [^EFK-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^SOTR-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
 [^The-Clone-Wars-2-5]: [[The Clone Wars 2|*The Clone Wars* 2]]
 [^Kidnapped-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
-[^SWE-brezak-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
+[^SWE-brezak-7]:  [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
 [^The-Clone-Wars-4-8]: [[The Clone Wars 4|*The Clone Wars* 4]]
 [^The-Clone-Wars-5-9]: [[The Clone Wars 5|*The Clone Wars* 5]]
 [^SW-Slaves-of-the-Republic---The-Clone-Wars-Episode-Guide-10]: ["Slaves of the Republic" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111127070552/https://www.starwars.com/explore/the-clone-wars/ep412) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep412) is obsolete)

@@ -148,7 +148,7 @@ N1-ZX first appeared in the [[2017]] [[Marvel Comics|comic]] [[Poe Dameron 10|*P
 [^Ultimate-Star-Wars-2]: *[[Ultimate Star Wars]]*
 [^Poe-Dameron-10-3]: [[Poe Dameron 10|*Poe Dameron* 10]]
 [^TCWRookies-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
-[^CommandoDroidSWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-5]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 [^Poe-Dameron-8-6]: [[Poe Dameron 8|*Poe Dameron* 8]]
 [^Poe-Dameron-12-7]: [[Poe Dameron 12|*Poe Dameron* 12]]
 [^Poe-Dameron-11-8]: [[Poe Dameron 11|*Poe Dameron* 11]]

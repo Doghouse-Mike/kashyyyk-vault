@@ -77,10 +77,8 @@ The [[Bounty hunter|bounty hunter]] [[Jango Fett]] had [[Retractable wrist blade
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 - *[[Star Wars Rebels - Head to Head|Star Wars Rebels: Head to Head]]* (First mentioned)

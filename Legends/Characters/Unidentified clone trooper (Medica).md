@@ -44,6 +44,6 @@ This **unidentified clone trooper** was a [[Clone trooper - Legends|clone troope
 
 ## Notes and references
 
-[^Encyclopedia-Clones-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-Clones-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^BR-2]: "[[Bacta Raid]]" — [[Star Wars - The Clone Wars Comic 6.35|*Star Wars: The Clone Wars Comic* 6.35]]
 [^AotC-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]

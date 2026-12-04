@@ -83,7 +83,6 @@ Blaster lances were used by several members of [[Hondo Ohnaka - Legends|Hondo Oh
 
 - *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]* (as ancient blaster rifle)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct) (as long-barreled blaster rifle)
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide)) (as Weequay Rifle)

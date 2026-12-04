@@ -79,7 +79,6 @@ The real life base gun for this was made from a Rexim Favor SMG and a 4x18 rifle
 - [[Star Wars Battlefront II - Prima Official Game Guide|*Star Wars Battlefront II*: Prima Official Game Guide]]
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Dangerous Covenants]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Picture only)
 - *[[Forged in Battle]]*

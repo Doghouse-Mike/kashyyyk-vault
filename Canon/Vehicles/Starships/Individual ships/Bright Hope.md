@@ -107,7 +107,6 @@ In [[Star Wars Legends|*Star Wars* Legends]] continuity, the *Bright Hope* was f
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Princess Leia Organa](https://web.archive.org/web/20140101043148/http://starwars.com/explore/encyclopedia/characters/princessleia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princessleia) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]* (First identified as *Bright Hope*)

@@ -57,7 +57,6 @@ The **Sertar sector** was a sector[^Revival-11] located in the [[Outer Rim Terri
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 - *[[Forged in Battle]]* (Picture only)

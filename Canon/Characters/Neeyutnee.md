@@ -118,7 +118,6 @@ Neeyutnee was voiced by [[Jameelah McMillan]] in her debut for the *[[Star Wars 
 
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
 - ["Shadow Warrior" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shadow-warrior-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429050349/https://www.starwars.com/series/clone-wars/shadow-warrior-episode-guide)) (as Neyutnee)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Neeyutnee](https://web.archive.org/web/20130618110658/http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) is defunct)
 - *[[Ultimate Star Wars]]*

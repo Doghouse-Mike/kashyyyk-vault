@@ -60,10 +60,8 @@ The domed architecture of Tipoca City was first described in the [[2002]] [[Star
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kamino](https://web.archive.org/web/20140222214836/http://starwars.com/explore/encyclopedia/locations/kamino) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kamino) is defunct) (Picture only)
 

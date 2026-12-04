@@ -75,10 +75,8 @@ A **laser turret** was a [[Turret - Legends|turret]]-mounted [[Laser - Legends|l
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [Republic Fighter Tank](https://web.archive.org/web/20091119015612/http://www.wizards.com/default.asp?x=starwars/article/sw20040115tank) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040115tank) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -86,4 +84,4 @@ A **laser turret** was a [[Turret - Legends|turret]]-mounted [[Laser - Legends|l
 
 ## Notes and references
 
-[^SWE-Millennium-Falcon-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)
+[^SWE-Millennium-Falcon-1]:  [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)

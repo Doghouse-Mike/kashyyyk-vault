@@ -61,7 +61,6 @@ A group of flame [[Trooper|troopers]] under the command of [[Jedi General]] [[Ki
 - [*The Clone Wars* Episode Guide: Landing at Point Rain](https://web.archive.org/web/20110621114454/https://www.starwars.com/theclonewars/guide/episode205.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode205.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Weapons & Uniforms: Ready for Action (Picture only)
@@ -81,7 +80,7 @@ A group of flame [[Trooper|troopers]] under the command of [[Jedi General]] [[Ki
 [^Rise-2]: *[[Rise of the Separatists]]*
 [^Join-the-Battle-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^clonetroopers-4]: [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))
-[^Encyclopedia-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
+[^Encyclopedia-5]:  [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 
 In other languages
 

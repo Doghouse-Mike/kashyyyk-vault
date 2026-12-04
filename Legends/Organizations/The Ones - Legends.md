@@ -143,13 +143,10 @@ In the release of "[[Star Wars - The Clone Wars The Complete Season Three|Star W
 - *[[The Essential Reader's Companion]]*
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 1](https://web.archive.org/web/20170614210901/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) is obsolete) (Indirect mention only)
 - [[Galactic Architecture 101 and the History of Centerpoint Station]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170826220124/https://www.starwars.com/news/the-world-puller-the-history-of-centerpoint-station-needs-author-entry)) ([original link](https://www.starwars.com/news/the-world-puller-the-history-of-centerpoint-station-needs-author-entry) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Daughter](https://web.archive.org/web/20140222101610/http://starwars.com/explore/encyclopedia/characters/daughter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daughter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Father](https://web.archive.org/web/20131016135340/http://starwars.com/explore/encyclopedia/characters/father) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/father) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Son](https://web.archive.org/web/20140222215337/http://starwars.com/explore/encyclopedia/characters/son) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/son) is defunct)
 

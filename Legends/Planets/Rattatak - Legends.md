@@ -183,7 +183,6 @@ On the profile page for Rattatak in the Essential Atlas, it is erroneously said 
    [Rattatak](https://web.archive.org/web/20110111042702/http://starwars.com/databank/location/rattatak/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/rattatak/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

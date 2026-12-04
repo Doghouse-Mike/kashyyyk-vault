@@ -52,7 +52,6 @@ The **Personal Luxury Yacht 3000**, also known as the **SoroSuub 3000**, the **L
 ## Sources
 
 - ["Friends and Enemies" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422174157/https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luxury 3000 space yacht](https://web.archive.org/web/20140108201632/http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -68,7 +67,7 @@ The **Personal Luxury Yacht 3000**, also known as the **SoroSuub 3000**, the **L
 
 [^WoaJ-1]: *[[The Weapon of a Jedi - A Luke Skywalker Adventure|The Weapon of a Jedi: A Luke Skywalker Adventure]]*
 [^Encyclopedia-of-Starfighters-and-Other-Vehicles-2]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^SWE-Yacht-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Luxury 3000 space yacht](https://web.archive.org/web/20140108201632/http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) is defunct)
+[^SWE-Yacht-3]:  [Luxury 3000 space yacht](https://web.archive.org/web/20140108201632/http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) is defunct)
 [^Friends-and-Enemies-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]"
 [^Ships-and-Vehicles-II-5]: "[[Miscellaneous Ships and Vehicles (2)]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^SW-AEYNTK-6]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

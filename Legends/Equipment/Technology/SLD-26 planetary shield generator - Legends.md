@@ -71,7 +71,6 @@ This shield projected an energy screen around the [[Realspace - Legends|space]] 
 - *[[The New Essential Guide to Weapons and Technology]]*
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Edge of Darkness]]* Card: Protection (Picture only)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: Endor Shield Generator (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Indirect mention only)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*

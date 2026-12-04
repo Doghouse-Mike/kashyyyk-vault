@@ -78,10 +78,8 @@ A **droid starfighter** was any [[Starfighter - Legends|starfighter]] powered by
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[In Command|In Command: Commerce Guild Destroyer]]
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[Did You Know_|Did You Know?]]
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
 - *[[Strongholds of Resistance]]*

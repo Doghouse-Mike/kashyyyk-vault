@@ -102,7 +102,6 @@ Midge first appeared as a background Rebel character during the *Home One* brief
 
    [[Sideshow Collectibles|Militaries of Star Wars]] (Sixth Scale Figure: [Rebel Commando (Sergeant: Endor)](https://www.rebelscum.com/SSC16endorsergeant.asp))  ([backup link](https://web.archive.org/web/20210420225154/https://www.rebelscum.com/SSC16endorsergeant.asp)) (Picture only)
 - [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (Pack: [#20: Major Panno](https://www.rebelscum.com/TLCBD20Panno.asp))  ([backup link](https://web.archive.org/web/20230323200342/https://www.rebelscum.com/TLCBD20Panno.asp)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 

@@ -77,7 +77,6 @@ The Box was later acquired by the [[Bounty Hunters' Guild - Legends|Bounty Hunte
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 

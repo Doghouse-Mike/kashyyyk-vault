@@ -82,7 +82,7 @@ Until his death in [[19 BBY - Legends|19 BBY]], [[Battlemaster - Legends|Jedi Ba
 
 ## Notes and references
 
-[^DatabankCin-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^DatabankCin-1]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 
 In other languages
 

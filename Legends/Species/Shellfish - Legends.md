@@ -56,7 +56,6 @@ The [[Sedrian|Sedrians]] of the [[Planet - Legends|planet]] [[Sedri - Legends|Se
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[Galactic Gazetteer - Hoth and the Greater Javin|Galactic Gazetteer: Hoth and the Greater Javin]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040402095521/http://www.wizards.com/default.asp?x=starwars/article/sw20040325web)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040325web) is defunct)
 - *[[The Essential Atlas]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 

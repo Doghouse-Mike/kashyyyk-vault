@@ -106,7 +106,6 @@ Although Durd's attempt to use the Defoliator on the Lurmen on Maridun was foile
 ## Sources
 
 - ["Defenders of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/defenders-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024841/https://www.starwars.com/series/clone-wars/defenders-of-peace-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 - [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Databank A-Z: Dooku–Dwarf Spider Droids (Indirect mention only)

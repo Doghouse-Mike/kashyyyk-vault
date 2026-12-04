@@ -45,5 +45,5 @@ A **DRK-1 Dark Eye probe droid** served the [[Sith apprentice]] [[Maul|Darth Mau
 ## Notes and references
 
 [^Episode-I-1]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
+[^SWE-2]:  [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
 [^EP1Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] to [[32 BBY]].

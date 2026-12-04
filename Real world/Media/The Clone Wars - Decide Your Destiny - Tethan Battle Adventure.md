@@ -200,7 +200,7 @@ Miscellanea
 [^StarsEnd-22]: *[[Han Solo at Stars' End]]*
 [^Crossfire-23]: *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 [^TCWgame-24]: [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars* video game]]
-[^SWEfox-25]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
+[^SWEfox-25]:  [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
 [^TatooineMap-26]: [The World of *Star Wars: Kenobi*](https://web.archive.org/web/20200220163622/https://www.starwars.com/news/the-world-of-star-wars-kenobi) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-world-of-star-wars-kenobi) is obsolete)
 
 ## External links

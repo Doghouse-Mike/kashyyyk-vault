@@ -62,7 +62,6 @@ A bio-dome first appeared in "[[The Mandalore Plot]]," the twelfth episode of th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct) (First identified as bio-cube)
 - *[[Ultimate Star Wars]]* (First identified as bio-dome)
@@ -71,7 +70,7 @@ A bio-dome first appeared in "[[The Mandalore Plot]]," the twelfth episode of th
 
 ## Notes and references
 
-[^Mandalore-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
+[^Mandalore-1]:  [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
 [^Ultimate-Star-Wars-2]: *[[Ultimate Star Wars]]*
 [^The-Mandalore-Plot-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 

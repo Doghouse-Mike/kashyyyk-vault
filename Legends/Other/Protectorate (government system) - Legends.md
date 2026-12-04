@@ -29,7 +29,6 @@ A **protectorate** was a system of government where a territory was controlled b
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Trespass](https://web.archive.org/web/20110629042347/https://www.starwars.com/theclonewars/guide/episode015.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode015.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 

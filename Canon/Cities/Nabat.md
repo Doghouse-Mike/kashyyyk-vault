@@ -61,10 +61,8 @@ Boil and Waxer would encounter a surviving Twi'lek, a girl named [[Numa]], while
 ## Sources
 
 - ["Innocents of Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323100303/https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

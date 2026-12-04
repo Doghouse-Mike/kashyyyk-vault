@@ -33,7 +33,6 @@ An elite **military force** was marshaled by the [[Belugan]] [[Lord]] [[Otua Bla
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - [Otua Blank](https://www.starwars.com/databank/otua-blank) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171105025157/https://www.starwars.com/databank/otua-blank))

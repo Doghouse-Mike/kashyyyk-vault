@@ -39,7 +39,6 @@ The **mother** of [[Moralo Eval]] was a [[Gender|female]] [[Phindian]] who was [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
 - *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*

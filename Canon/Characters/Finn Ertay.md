@@ -80,7 +80,6 @@ Finn Ertay first appeared, albeit unnamed, in "[[Grievous Intrigue]]," the ninth
 - [*The Clone Wars* Episode Guide: Grievous Intrigue](https://web.archive.org/web/20110618103518/https://www.starwars.com/theclonewars/guide/episode209.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode209.html) is defunct) (First identified as Finn Ertay)
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide))
 - ["Revival" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revival-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220160330/https://www.starwars.com/series/clone-wars/revival-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct) (Picture only)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

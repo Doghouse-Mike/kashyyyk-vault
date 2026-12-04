@@ -72,7 +72,7 @@ The Eighteenth Army was first mentioned in the [[2009]] [[Star Wars - Essential 
 
 [^TEGTW-1]: *[[The Essential Guide to Warfare]]*
 [^Databank-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tarkin, Grand Moff](https://web.archive.org/web/20110513234510/http://starwars.com/databank/character/grandmofftarkin/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/grandmofftarkin/index.html) is defunct)
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tarkin](https://web.archive.org/web/20140102014840/http://starwars.com/explore/encyclopedia/characters/tarkin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarkin) is defunct)
+[^Encyclopedia-3]:  [Tarkin](https://web.archive.org/web/20140102014840/http://starwars.com/explore/encyclopedia/characters/tarkin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarkin) is defunct)
 [^TEA-4]: *[[The Essential Atlas]]*
 
 In other languages

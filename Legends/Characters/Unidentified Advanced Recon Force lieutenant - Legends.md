@@ -68,5 +68,5 @@ The [[Clone Lieutenant - Legends|lieutenant]] was referred to by Mace Windu as "
 
 ## Notes and references
 
-[^Enc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Enc-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Star-Wars-The-Clone-Wars-film--2]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]

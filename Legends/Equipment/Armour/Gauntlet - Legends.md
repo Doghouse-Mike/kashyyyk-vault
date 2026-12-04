@@ -94,7 +94,6 @@ A **gauntlet** was a heavy-duty [[Glove - Legends|glove]] that extended past the
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct)
 - *[[Star Wars Character Encyclopedia]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

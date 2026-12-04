@@ -101,7 +101,6 @@ The *Endurance* first appeared in [[Death Trap]], the twentieth episode of the [
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack cruiser](https://web.archive.org/web/20140108214711/http://starwars.com/explore/encyclopedia/technology/republiccruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republiccruiser) is defunct)
 

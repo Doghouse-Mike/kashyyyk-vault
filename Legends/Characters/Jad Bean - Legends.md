@@ -82,7 +82,6 @@ Although he appeared in *Return of the Jedi*, the character was not given an ide
 - *[[Star Wars - The Complete Saga|Star Wars: The Complete Saga]]*
 - *[[The Making of Return of the Jedi]]* (as Operator)
 - *[[Death Star Owner's Technical Manual]]* (First identified as Jad Bean)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Commander Jerjerrod](https://web.archive.org/web/20140531062124/http://starwars.com/explore/encyclopedia/characters/commander-jerjerrod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/commander-jerjerrod) is defunct) (Picture only)
 - [Death Star II Personnel: An Imperial Human Resources Guide](https://web.archive.org/web/20200306133014/https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) is obsolete)

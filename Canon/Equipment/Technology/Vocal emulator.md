@@ -44,10 +44,8 @@ tags:
 
 - ["Deception" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/deception-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200131224959/https://www.starwars.com/series/clone-wars/deception-episode-guide))
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct) (First identified as Vocal emulator)
 - [Holographic Disguise Matrix](https://www.starwars.com/databank/holographic-disguise-matrix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170830181032/https://www.starwars.com/databank/holographic-disguise-matrix))

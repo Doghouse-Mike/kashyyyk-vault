@@ -172,10 +172,8 @@ The *Triumphant* was first mentioned in the *[[Star Wars - The Clone Wars - The 
 
    [Koon, Plo](https://web.archive.org/web/20110821031340/http://starwars.com/databank/character/plokoon/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/plokoon/index.html) is defunct)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
 

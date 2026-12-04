@@ -54,7 +54,6 @@ The city served as the capital of Umbara during the Clone Wars. At one point, th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 

@@ -45,7 +45,6 @@ It was said to be accomplished only through compassion and love, thus the [[Sith
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Secrets of the Force]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]] and [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
 

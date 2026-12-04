@@ -47,6 +47,5 @@ The **Security Officer** or **Security Guard** was the highest ranking group wit
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Royal Naboo Security Officer](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/royalnaboosecurityofficer.gif) ([backup link](https://web.archive.org/web/20220801110928/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/royalnaboosecurityofficer.gif))
 
 - [Soldiers of Fortune](https://web.archive.org/web/20091016032904/http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (First identified as Security Guard)

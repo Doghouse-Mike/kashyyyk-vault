@@ -54,7 +54,6 @@ According to the episode guide, Nysillin is farmed in the "spice farming village
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 18|*Star Wars: The Clone Wars Magazine* 18]]
 - [[The Official Star Wars Fact File Part 1 (2014)|*The Official Star Wars Fact File Part* 1 (2014)]] FEL 1-4: Felucia (as nysillim)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct) (as nysillim)
 - ["Bounty Hunters" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323042206/https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide))

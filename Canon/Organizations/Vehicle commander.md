@@ -57,7 +57,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Veers](https://web.archive.org/web/20131230204902/http://starwars.com/explore/encyclopedia/characters/general-veers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-veers) is defunct)
 - *[[Star Wars Costumes - The Original Trilogy|Star Wars Costumes: The Original Trilogy]]*

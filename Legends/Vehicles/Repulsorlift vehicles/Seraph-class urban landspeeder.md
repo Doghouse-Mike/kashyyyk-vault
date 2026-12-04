@@ -176,10 +176,8 @@ A Flash speeder deed was a special pre-order reward from [GameStop](https://en.w
 
    [Flash speeder](https://web.archive.org/web/20110525001850/http://starwars.com/databank/vehicle/flashspeeder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/flashspeeder/index.html) is defunct)
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 
@@ -190,7 +188,7 @@ A Flash speeder deed was a special pre-order reward from [GameStop](https://en.w
 [^EIICS-3]: *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*
 [^FF-4]: ° *[[The Official Star Wars Fact File]]*
 [^TCSWE-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flash speeder")
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
+[^SWE-6]:  [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
 [^Republic-Commando-Triple-Zero-7]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 
 ## External links

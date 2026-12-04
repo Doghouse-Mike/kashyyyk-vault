@@ -690,7 +690,7 @@ Lucas himself was quoted in an interview conducted in 2005 at Skywalker Ranch th
 [^DSTC-48]: *[[Death Star Technical Companion]]*
 [^DL-TRODV-49]: *[[Dark Lord - The Rise of Darth Vader|Dark Lord: The Rise of Darth Vader]]*
 [^SW56-50]: [[Star Wars (1977) 56|*Star Wars* (1977) 56]]
-[^EncyclopediaMaul-51]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+[^EncyclopediaMaul-51]:  [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
 [^Darth-Plaguies-52]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
 [^COTJ-53]: [[Children of the Jedi (novel)|*Children of the Jedi*]]
 [^ISB-54]: *[[Imperial Sourcebook]]*

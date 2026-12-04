@@ -592,12 +592,12 @@ Different from a [[Dark Jedi - Legends|Dark Jedi]] [[Dark Acolyte - Legends|acol
 [^BoS-32]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 [^BountyHunter-33]: *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
 [^The-Lawless-34]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
-[^EncyclopediaVader-35]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct)
+[^EncyclopediaVader-35]:  [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct)
 [^EpisodeIIIn-36]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^DV-a3DRL-37]: *[[Star Wars - Darth Vader - A 3-D Reconstruction Log|Star Wars: Darth Vader: A 3-D Reconstruction Log]]*
 [^RODV-38]: *[[Dark Lord - The Rise of Darth Vader|Dark Lord: The Rise of Darth Vader]]*
 [^BattlefrontII-39]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
-[^EncyclopediaEmpire-40]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
+[^EncyclopediaEmpire-40]:  [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
 [^TFUvg-41]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 [^TFUIIvg-42]: *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]*
 [^EpisodeIV-43]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]

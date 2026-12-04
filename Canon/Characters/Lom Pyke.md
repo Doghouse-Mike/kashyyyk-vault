@@ -131,7 +131,6 @@ Lom Pyke first appeared in the episode "[[Eminence (episode)|Eminence]]" of the 
 ## Sources
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 - *[[Ultimate Star Wars]]* (First identified as Lom Pyke)
@@ -154,7 +153,7 @@ Lom Pyke first appeared in the episode "[[Eminence (episode)|Eminence]]" of the 
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
+[^Encyclopedia-1]:  [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[The Lost One]]," including Lom Pyke's [[Death|death]] on [[Oba Diah]] to [[19 BBY]].
 [^EM-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Join-the-Battle-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

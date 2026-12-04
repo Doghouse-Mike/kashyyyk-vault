@@ -41,7 +41,6 @@ The annexation of the Qiilura system was mentioned within the opening newsreel o
 ## Sources
 
 - ["Mercy Mission" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150519/https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct) (Indirect mention only)
 - [Clone Commander Wolffe](https://www.starwars.com/databank/clone-commander-wolffe) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170605012138/https://www.starwars.com/databank/clone-commander-wolffe)) (Indirect mention only)

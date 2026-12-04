@@ -75,10 +75,8 @@ Following the [[Battle of Kashyyyk (19 BBY)|Battle of Kashyyyk]], half the Deleg
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Tills, Meena](https://web.archive.org/web/20100427064835/http://starwars.com/databank/character/meenatills/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/meenatills/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Indirect mention only)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*

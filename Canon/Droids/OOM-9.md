@@ -181,7 +181,6 @@ While *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct)
 - *[[Ultimate Star Wars]]*

@@ -66,7 +66,6 @@ Pacifist senators like [[Bail Prestor Organa - Legends|Bail Prestor Organa]], [[
 
 - [*The Clone Wars* Episode Guide: Heroes on Both Sides](https://web.archive.org/web/20110629044901/https://www.starwars.com/theclonewars/guide/episode310.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode310.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 
@@ -75,9 +74,9 @@ Pacifist senators like [[Bail Prestor Organa - Legends|Bail Prestor Organa]], [[
 [^HOBS-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
 [^TERC-2]: *[[The Essential Reader's Companion]]*
 [^POP-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^Mina-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Mina-4]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 [^BSEG-5]: [*The Clone Wars* Episode Guide: Heroes on Both Sides](https://web.archive.org/web/20110629044901/https://www.starwars.com/theclonewars/guide/episode310.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode310.html) is defunct)
-[^Naboo-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
+[^Naboo-6]:  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 [^Bail-DB-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Organa, Bail](https://web.archive.org/web/20110209094446/http://starwars.com/databank/character/bailorgana/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bailorgana/index.html) is defunct)
 [^Farr-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Farr, Onaconda](https://web.archive.org/web/20100602093217/http://starwars.com/databank/character/onacondafarr/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/onacondafarr/index.html) is defunct)
 [^TUR-9]: *[[The Unknown Regions]]*
@@ -85,8 +84,8 @@ Pacifist senators like [[Bail Prestor Organa - Legends|Bail Prestor Organa]], [[
 [^CoD-11]: *[[Cloak of Deception]]*
 [^Clone-Burtoni-12]: [Clone Card: Halle Burtoni](https://www.starwars.com/clonewars/tradingcards/cards/lg_halleburtoni.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 [^card-13]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Edcel Bar Gane](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Dark/large/edcelbargane.gif) ([backup link](https://web.archive.org/web/20220801152451/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Dark/large/edcelbargane.gif))
-[^Ryloth-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
-[^Umbara-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Ryloth-14]:  [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
+[^Umbara-15]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^Amedda-DB-16]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Amedda, Mas](https://web.archive.org/web/20110517075222/http://starwars.com/databank/character/masamedda/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/masamedda/index.html) is defunct)
 
 In other languages

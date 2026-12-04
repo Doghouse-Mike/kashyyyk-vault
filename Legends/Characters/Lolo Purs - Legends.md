@@ -80,7 +80,6 @@ Purs was voiced by [[Jennifer Hale]], who also portrayed [[Jedi Knight - Legends
 - [[Star Wars - The Clone Wars Comic 6.7|*Star Wars: The Clone Wars* Comic 6.7]] (Picture only)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
 

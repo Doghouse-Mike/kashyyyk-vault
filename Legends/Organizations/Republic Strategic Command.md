@@ -38,7 +38,6 @@ The Republic Strategic Command is mentioned in *[[Star Wars - The Old Republic -
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Republic Strategic Command)
 

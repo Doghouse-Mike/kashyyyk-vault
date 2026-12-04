@@ -47,7 +47,6 @@ The **Trade Federation laboratory** was a secret [[Biological warfare|bioweapons
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
 - ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Nuvo Vindi](https://web.archive.org/web/20140211221827/http://starwars.com/explore/encyclopedia/characters/nuvovindi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuvovindi) is defunct)
 - [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Databank A-Z: Dooku–Dwarf Spider Droids (Picture only)

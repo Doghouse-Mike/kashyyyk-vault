@@ -223,7 +223,6 @@ In the [[2023]] reference book *[[Star Wars - Timelines|Star Wars: Timelines]]*,
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Senate Murders](https://web.archive.org/web/20110621111732/https://www.starwars.com/theclonewars/guide/episode215.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode215.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
 - [[Star Wars Helmet Collection 20|*Star Wars Helmet Collection*: Rebel Trooper]] Weapons & Uniforms: Leaders of the Rebel Alliance (Picture only)

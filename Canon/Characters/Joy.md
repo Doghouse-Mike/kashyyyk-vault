@@ -106,10 +106,8 @@ Joy, like the other priestesses, was voiced by [[Jaime King]], who recorded the 
 
 - ["Destiny" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171334/https://www.starwars.com/series/clone-wars/destiny-episode-guide))
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - [Force Priestesses - The Lost Missions Q&A | Star Wars: The Clone Wars](https://www.youtube.com/watch?v=QdcWbbG8omw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20180921194222/https://www.youtube.com/watch?v=QdcWbbG8omw)) ([Posted on StarWars.com](https://web.archive.org/web/20191012050937/https://www.starwars.com/video/the-lost-missions-q-and-a-force-priestesses))

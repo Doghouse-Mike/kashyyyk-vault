@@ -50,7 +50,6 @@ During the battle in the [[Great Grass Plains]], when the Federation's [[B1-seri
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tarpals](https://web.archive.org/web/20140222212426/http://starwars.com/explore/encyclopedia/characters/tarpals) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarpals) is defunct) (Indirect mention only)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]* (First identified as Binks' forces)

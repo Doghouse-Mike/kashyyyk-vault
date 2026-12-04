@@ -65,12 +65,11 @@ The supply ship appeared in *[[Plan of Dissent]]*, an episode of [[The Clone War
 ## Sources
 
 - ["Plan of Dissent" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111107162727/https://www.starwars.com/explore/the-clone-wars/ep409) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep409) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
+[^Encyclopedia-1]:  [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 [^Annual-2]: The Battle of Umbara takes place after the [[Battle of Christophsis - Legends|Battle of Christophsis]], which *[[Star Wars Annual 2011]]* places in [[21 BBY - Legends|21 BBY]].
 [^Plan-of-Dissent-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"

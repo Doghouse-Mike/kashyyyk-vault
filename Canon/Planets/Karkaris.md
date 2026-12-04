@@ -94,7 +94,6 @@ During the [[Republic Era]], Karkaris was a member of the [[Galactic Republic]],
 ## Sources
 
 - ["Water War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/water-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232305/https://www.starwars.com/series/clone-wars/water-war-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct) (First identified as Karkaris)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Databank A-Z: Hydroid Medusas–Imperial Academies

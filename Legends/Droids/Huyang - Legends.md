@@ -170,19 +170,16 @@ Huyang was voiced in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* 
 - [*Star Wars: The Clone Wars* Wins Two Daytime Emmy Awards](https://www.starwars.com/news/star-wars-the-clone-wars-wins-two-daytime-emmy-awards) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910010912/https://www.starwars.com/news/star-wars-the-clone-wars-wins-two-daytime-emmy-awards))
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - [[The Art of Star Wars - The Clone Wars (booklet)|*The Art of Star Wars: The Clone Wars*]] — [[Star Wars - The Clone Wars Seasons 1-5 Collector's Edition|*Star Wars: The Clone Wars* Seasons 1-5 Collector's Edition]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ilum](https://web.archive.org/web/20131112024702/http://starwars.com/explore/encyclopedia/locations/ilum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ilum) is defunct) (First mentioned)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
+[^Encyclopedia-1]:  [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
 [^A-Test-of-Strength-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^Bound-for-Rescue-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bound for Rescue]]"
 [^Timeline-17-4]: [[Timeline 17 - The Jedi Order is Established|Timeline 17: The Jedi Order is Established]]

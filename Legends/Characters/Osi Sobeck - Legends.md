@@ -153,7 +153,6 @@ In the script for "[[Citadel Rescue]]", Osi Sobeck was going to be killed by Tar
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Osi Sobeck](https://web.archive.org/web/20140107230510/http://starwars.com/explore/encyclopedia/characters/osisobeck) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/osisobeck) is defunct)
 
@@ -163,7 +162,7 @@ In the script for "[[Citadel Rescue]]", Osi Sobeck was going to be killed by Tar
 [^Legends-Date-2]: [[The Official Star Wars Fact File Part 45|*The Official Star Wars Fact File Part* 45]] 20 BBY 15-18: The Citadel dates the events of "[[Citadel Rescue]]" to [[20 BBY - Legends|20 BBY]].
 [^Citadel-Rescue-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]"
 [^TC-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
-[^SWE-Osi-Sobeck-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Osi Sobeck](https://web.archive.org/web/20140107230510/http://starwars.com/explore/encyclopedia/characters/osisobeck) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/osisobeck) is defunct)
+[^SWE-Osi-Sobeck-5]:  [Osi Sobeck](https://web.archive.org/web/20140107230510/http://starwars.com/explore/encyclopedia/characters/osisobeck) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/osisobeck) is defunct)
 [^Star-Wars-The-Ultimate-Visual-Guide-Updated-and-Expanded-6]: *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 [^Citadel-Date-7]: [[The Official Star Wars Fact File Part 45|*The Official Star Wars Fact File Part* 45]] 20 BBY 15-18: The Citadel dates the events of "[[The Citadel (episode)|The Citadel]]" to [[20 BBY - Legends|20 BBY]].
 [^Star-Wars-The-Clone-Wars-Episode-Guide-8]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*

@@ -69,7 +69,6 @@ Coruscant also had its own subtram system.
 
 - ["Bounty" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120227223300/https://www.starwars.com/explore/the-clone-wars/ep420) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep420) is obsolete)
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct) (First appearance)
 

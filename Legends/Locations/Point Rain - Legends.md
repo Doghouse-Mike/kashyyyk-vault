@@ -41,7 +41,6 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 

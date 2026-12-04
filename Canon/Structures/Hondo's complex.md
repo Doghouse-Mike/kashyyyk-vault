@@ -82,7 +82,6 @@ In the aftermath of the conflict, Ohnaka and his pirates set up [[Hondo's Salvag
 - [*The Clone Wars* Episode Guide: Dooku Captured](https://web.archive.org/web/20110615075647/https://www.starwars.com/theclonewars/guide/episode011.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode011.html) is defunct)
 - ["Dooku Captured" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031451/https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide))
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 41|*Star Wars Helmet Collection*: Jango Fett]] Databank A-Z: 'Occupier' Tank–Oola

@@ -79,10 +79,8 @@ Zill Kartay first appeared, though unnamed, in the [[Terry Brooks]]'s [[Star War
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Devious Neimoidians Revealed]]" — [[Star Wars Insider 147|*Star Wars Insider* 147]] (First identified as Zill Kartay)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct) (Picture only)
 - [The Trade Federation and Neimoidians: A History](https://web.archive.org/web/20190909220616/https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) is obsolete)

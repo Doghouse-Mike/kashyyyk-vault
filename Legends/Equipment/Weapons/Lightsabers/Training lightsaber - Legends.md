@@ -71,10 +71,8 @@ Training lightsabers were also used by the [[Lost Tribe of Sith]] on the [[Plane
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Champions of the Force (SWGTCG)|Champions of the Force]]* Card: [Training Lightsaber](https://swg.fandom.com/wiki/Special:Redirect/file/Training_Lightsaber_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Training_Lightsaber_(card%29.JPG))
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lightsaber](https://web.archive.org/web/20131231162357/http://starwars.com/explore/encyclopedia/technology/lightsaber) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber) is defunct)
 - *[[Keeping the Peace]]*

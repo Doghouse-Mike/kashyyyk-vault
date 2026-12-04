@@ -71,7 +71,6 @@ Borkus
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - [[Star Wars Helmet Collection 21|*Star Wars Helmet Collection*: Kylo Ren]] Databank A-Z: Greedo–Gundarks

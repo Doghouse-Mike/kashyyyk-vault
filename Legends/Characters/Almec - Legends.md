@@ -146,19 +146,14 @@ Almec is voiced by actor [[Julian Holloway]].[^TA-8]
 - [[Star Wars - The Clone Wars Comic 6.20|*Star Wars: The Clone Wars* Comic 6.20]]
 - [[Star Wars - The Clone Wars Magazine 5|*Star Wars: The Clone Wars Magazine* 5]]
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prime Minister Almec](https://web.archive.org/web/20140108161618/http://starwars.com/explore/encyclopedia/characters/almec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/almec) is defunct)
 
@@ -172,7 +167,7 @@ Almec is voiced by actor [[Julian Holloway]].[^TA-8]
 [^O66-6]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 [^DoM-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
 [^TA-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Academy]]"
-[^SWE-Mandalorian-Guard-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
+[^SWE-Mandalorian-Guard-9]:  [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 [^SoR-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
 [^Lawless-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 [^TEA-12]: *[[The Essential Atlas]]*

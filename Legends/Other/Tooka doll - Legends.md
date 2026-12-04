@@ -44,7 +44,6 @@ Pictured on the [[Halo - Legends|*Halo*]] was an image of a tattered tooka doll 
 - [Tooka Doll Craft](https://web.archive.org/web/20090310145528/https://www.starwars.com/kids/do/crafts/f20090306.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/kids/do/crafts/f20090306.html) is defunct)
 - [*The Clone Wars* Episode Guide: Wookiee Hunt](https://web.archive.org/web/20110630162442/https://www.starwars.com/theclonewars/guide/episode322.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode322.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 

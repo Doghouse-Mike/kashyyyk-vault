@@ -49,7 +49,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wald](https://web.archive.org/web/20140112073602/http://starwars.com/explore/encyclopedia/characters/wald) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wald) is defunct) (First mentioned)
 - [[Star Wars - Build the Millennium Falcon 47|*Star Wars: Build the Millennium Falcon* 47]] [[Starship Fact File|Starship Fact File: Naboo J-Type 327 Nubian]]

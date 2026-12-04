@@ -76,16 +76,12 @@ The Umbaran Militia used a wide variety of vehicles to wreak havoc on the clone 
 
    "[[Notes from the Front Line]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]] (reprinted in [[Star Wars Insider Special Edition 2014|Special Edition 2014]] and [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75013 Umbaran MHC (Mobile Heavy Cannon)](https://brickipedia.fandom.com/wiki/75013_Umbaran_MHC_(Mobile_Heavy_Cannon%29))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 

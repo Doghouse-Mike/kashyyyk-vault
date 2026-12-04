@@ -109,20 +109,17 @@ In [[2011]], the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* tele
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 135|*Star Wars Insider* 135]]
 - *[[The Essential Reader's Companion]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
 
 ## Notes and references
 
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tills, Meena](https://web.archive.org/web/20100427064835/http://starwars.com/databank/character/meenatills/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/meenatills/index.html) is defunct)
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
+[^SWE-2]:  [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
 [^Omega-Squad-Targets-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Omega Squad - Targets|Omega Squad: Targets]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
 [^Water-War-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 [^STAC-5]: *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]*

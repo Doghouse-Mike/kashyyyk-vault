@@ -87,7 +87,6 @@ During his scheduled execution in the Petranaki arena shortly before the [[First
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Galaxy at War]]*
 - *[[The Unknown Regions]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [acklay](https://web.archive.org/web/20131230150806/http://starwars.com/explore/encyclopedia/characters/acklay) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/acklay) is defunct)
 - [[Galactic Gladiators - Great Warriors of Star Wars|Galactic Gladiators: Great Warriors of *Star Wars*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191225081459/https://www.starwars.com/news/galactic-gladiators-great-warriors-of-star-wars)) ([original link](https://www.starwars.com/news/galactic-gladiators-great-warriors-of-star-wars) is obsolete)

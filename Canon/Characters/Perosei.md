@@ -46,7 +46,6 @@ Perosei was portrayed by Leroy James[^ShowMaster-4] in the [[1999]] film [[Star 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 - [[Star Wars Helmet Collection 54|*Star Wars Helmet Collection*: Naboo Royal Guard]] Helmets: Naboo Royal Guard (Picture only)

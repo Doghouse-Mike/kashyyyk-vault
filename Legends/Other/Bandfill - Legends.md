@@ -56,7 +56,6 @@ The **bandfill** was a [[Music - Legends|musical]] instrument, commonly used in 
 - [Friday Feature – Music Makers](https://web.archive.org/web/20110924011022/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) is defunct)
 - [Music Makers: Guide to Musical Instruments](https://web.archive.org/web/20111124000847/http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - *[[Far Horizons]]*

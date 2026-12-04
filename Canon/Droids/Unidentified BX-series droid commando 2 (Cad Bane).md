@@ -61,4 +61,4 @@ This **[[BX-series droid commando]]** was used by the [[Bounty hunter|bounty hun
 ## Notes and references
 
 [^Hostage-Crisis-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
-[^CommandoDroidSWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-2]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)

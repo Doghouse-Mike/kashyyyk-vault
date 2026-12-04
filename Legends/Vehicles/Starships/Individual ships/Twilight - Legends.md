@@ -286,7 +286,6 @@ The *Twilight*'s laser fire alternates colors multiple times. In the [[Star Wars
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
 - ["The Lawless" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130202050440/https://www.starwars.com/explore/the-clone-wars/ep516) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep516) is obsolete) (Slide 5)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 
@@ -301,7 +300,7 @@ The *Twilight*'s laser fire alternates colors multiple times. In the [[Star Wars
 [^TCW-novel-2]: [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]]
 [^TCWCG-3]: *[[The Clone Wars Campaign Guide]]*
 [^DB-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Twilight](https://web.archive.org/web/20110913180318/http://starwars.com/databank/starship/twilight/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/twilight/index.html) is defunct)
-[^SWE-Twilight-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
+[^SWE-Twilight-5]:  [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 [^Star-Wars-Annual-2011-6]: *[[Star Wars Annual 2011]]*
 [^TCW-film-7]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Star-Wars-The-Clone-Wars-Darth-Maul-Shadow-Conspiracy-8]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*

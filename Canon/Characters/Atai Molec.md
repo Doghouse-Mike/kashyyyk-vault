@@ -84,10 +84,8 @@ Atai Molec was skilled with an [[Electro-whip|electro-whip]].[^SotR-5]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

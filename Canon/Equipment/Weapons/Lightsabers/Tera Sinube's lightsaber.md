@@ -113,7 +113,6 @@ The 2010 [[Star Wars Legends|*Star Wars* Legends]] reference book [[Star Wars - 
 ## Sources
 
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 - *[[Ultimate Star Wars]]*

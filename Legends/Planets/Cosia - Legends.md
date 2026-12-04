@@ -44,7 +44,7 @@ Cosia was mentioned in the [[2010]] reference book *[[Star Wars - The Clone Wars
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Cosia system]]
 [^Encyclopedia-2]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
+[^SWE-3]:  [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 
 In other languages
 

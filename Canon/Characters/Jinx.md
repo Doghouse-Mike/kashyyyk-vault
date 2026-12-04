@@ -115,16 +115,12 @@ Jinx first appeared in "[[Padawan Lost]]," the twenty-first episode of the [[The
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Padawan Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide))
 - ["Wookiee Hunt" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jinx](https://web.archive.org/web/20140211232237/http://starwars.com/explore/encyclopedia/characters/jinx) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jinx) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)
@@ -139,19 +135,19 @@ Jinx first appeared in "[[Padawan Lost]]," the twenty-first episode of the [[The
 
 ## Notes and references
 
-[^swe-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jinx](https://web.archive.org/web/20140211232237/http://starwars.com/explore/encyclopedia/characters/jinx) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jinx) is defunct)
+[^swe-1]:  [Jinx](https://web.archive.org/web/20140211232237/http://starwars.com/explore/encyclopedia/characters/jinx) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jinx) is defunct)
 [^Join-the-Battle-2]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^WH-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Wookiee Hunt]]"
 [^pl-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Padawan Lost]]"
 [^The-Essential-Atlas-5]: *[[The Essential Atlas]]*
 [^card-6]: [Clone Card: Jinx](https://www.starwars.com/clonewars/tradingcards/cards/lg_jinx.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 [^SWArchive-Clone-Card-Kalifa-7]: [Clone Card: Kalifa](https://www.starwars.com/clonewars/tradingcards/cards/lg_kalifa.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
-[^omer-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
+[^omer-8]:  [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
 [^wheg-9]: [*The Clone Wars* Episode Guide: Wookiee Hunt](https://web.archive.org/web/20110630162442/https://www.starwars.com/theclonewars/guide/episode322.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode322.html) is defunct)
 [^pleg-10]: [*The Clone Wars* Episode Guide: Padawan Lost](https://web.archive.org/web/20110902013605/https://www.starwars.com/theclonewars/guide/episode321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode321.html) is defunct)
 [^Date-11]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Wookiee Hunt]]" to [[20 BBY]].
 [^DB-Kashyyyk-12]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Kashyyyk](https://web.archive.org/web/20110910202745/http://starwars.com/databank/location/kashyyyk/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/kashyyyk/index.html) is defunct)
-[^SWE-Tarfful-13]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tarfful](https://web.archive.org/web/20140311180547/http://starwars.com/explore/encyclopedia/characters/tarfful) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarfful) is defunct)
+[^SWE-Tarfful-13]:  [Tarfful](https://web.archive.org/web/20140311180547/http://starwars.com/explore/encyclopedia/characters/tarfful) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarfful) is defunct)
 
 In other languages
 

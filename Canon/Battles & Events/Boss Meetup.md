@@ -45,7 +45,6 @@ The **Boss Meetup** was the name given to the gathering of [[Gungan|Gungans]] at
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]* (First identified as Boss Meetup)

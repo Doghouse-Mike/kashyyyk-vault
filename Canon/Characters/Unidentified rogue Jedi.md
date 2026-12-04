@@ -66,7 +66,6 @@ In [[Star Wars Legends|*Star Wars* Legends]], the rogue [[Jedi - Legends|Jedi]] 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First mentioned)
 - *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
@@ -76,7 +75,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], the rogue [[Jedi - Legends|Jedi]] 
 
 ## Notes and references
 
-[^Sith-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-1]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Star-Wars-Book-2]: *[[The Star Wars Book]]*
 [^Showdown-on-the-Smuggler-s-Moon-Part-II-3]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^Eras-4]: [Star Wars Eras](https://www.starwars.com/eras) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230825173546/https://www.starwars.com/eras))

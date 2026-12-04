@@ -59,7 +59,6 @@ The [[Tund system - Legends|system]] was first mentioned in the [[Star Wars Lege
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
 - [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] (Appears as point(s) on [[The galaxy|galactic]] map(s))

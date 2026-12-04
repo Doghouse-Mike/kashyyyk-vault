@@ -57,7 +57,6 @@ The "Twi'lek" entry of the [[StarWars.com]] [[Encyclopedia (StarWars.com)|Encycl
 
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Bib Fortuna]] (Misidentified as "Bib Fortuna")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct) (Picture only)
 
@@ -70,4 +69,4 @@ The "Twi'lek" entry of the [[StarWars.com]] [[Encyclopedia (StarWars.com)|Encycl
 [^dbBib-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Fortuna, Bib](https://web.archive.org/web/20110524235153/http://starwars.com/databank/character/bibfortuna/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bibfortuna/index.html) is defunct)
 [^OS-V-6]: [[Star Wars - The Official Starships & Vehicles Collection 6|*Star Wars: The Official Starships & Vehicles Collection* 6]]
 [^Four-star-7]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]*—Bib Fortuna (Majordomo) (★★★★)
-[^SWE-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)
+[^SWE-8]:  [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)

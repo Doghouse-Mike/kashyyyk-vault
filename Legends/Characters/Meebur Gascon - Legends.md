@@ -169,34 +169,24 @@ His voice was provided by veteran [[Star Wars - The Clone Wars|*Clone Wars*]] ac
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]] (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [M5-BZ](https://web.archive.org/web/20131212102146/http://starwars.com/explore/encyclopedia/characters/m5-bz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/m5-bz) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [QT-KT](https://web.archive.org/web/20131212094752/http://starwars.com/explore/encyclopedia/characters/qt-kt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/qt-kt) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist encryption module](https://web.archive.org/web/20131212100244/http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [WAC-47](https://web.archive.org/web/20131217012757/http://starwars.com/explore/encyclopedia/characters/wac-47) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wac-47) is defunct)
 - [[The Official Star Wars Fact File Part 19|*The Official Star Wars Fact File Part* 19]] NEY 1-4: Commander Neyo
@@ -210,7 +200,7 @@ His voice was provided by veteran [[Star Wars - The Clone Wars|*Clone Wars*]] ac
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
+[^SWE-1]:  [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
 [^Secret-Weapons-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]"
 [^FacebookTCW-3]: Star Wars: The Clone Wars ([@StarWarsTheCloneWars](https://www.facebook.com/StarWarsTheCloneWars)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/photo.php?fbid=494382640601035) on [[January 15]], [[2013]]) ([backup link](https://web.archive.org/web/20151103191914/https://www.facebook.com/photo.php?fbid=494382640601035)) (screenshot)
 [^PNR-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"

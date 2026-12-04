@@ -150,7 +150,6 @@ The reference book *[[Star Wars - The Clone Wars - Character Encyclopedia - Join
 ## Sources
 
 - ["Hostage Crisis" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030530/https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie (Picture only)

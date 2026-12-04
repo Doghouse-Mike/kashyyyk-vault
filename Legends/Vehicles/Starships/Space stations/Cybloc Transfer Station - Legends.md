@@ -64,7 +64,6 @@ The **Cybloc Transfer Station**, also known as the **InterGalactic storehouse st
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 136|*Star Wars Insider* 136]] (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - The Clone Wars Annual 2014|Star Wars: The Clone Wars Annual 2014]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct) (First identified as InterGalactic storehouse station)
 - [[The Official Star Wars Fact File Part 25|*The Official Star Wars Fact File Part* 25]] GAL 1-4: Adi Gallia

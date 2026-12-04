@@ -43,7 +43,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Fode and Beed](https://web.archive.org/web/20140222214305/http://starwars.com/explore/encyclopedia/characters/fodeandbeed) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/fodeandbeed) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Sebulba - Tatooine Podracer](https://starwarscardtrader.fandom.com/wiki/Sebulba_-_Tatooine_Podracer_-_Base_Series_1)

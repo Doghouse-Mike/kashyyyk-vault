@@ -79,7 +79,6 @@ During the [[Imperial Era|rule]] of the [[Galactic Empire]], the [[Imperial Army
 ## Sources
 
 - ["A Necessary Bond" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121125204536/https://www.starwars.com/explore/the-clone-wars/ep509) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep509) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct) (First identified as combat speeder)
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75199 General Grievous' Combat Speeder](https://brickipedia.fandom.com/wiki/75199_General_Grievous%27_Combat_Speeder))
@@ -89,7 +88,7 @@ During the [[Imperial Era|rule]] of the [[Galactic Empire]], the [[Imperial Army
 ## Notes and references
 
 [^ANB-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]"
-[^SWE-entry-2]: '![[_attachments/Encyclopedia-Logo.jpg|81]] [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
+[^SWE-entry-2]: ' [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
 [^Crisis-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crystal Crisis]]"
 [^Dawn-4]: *[[Dawn of Rebellion]]*
 

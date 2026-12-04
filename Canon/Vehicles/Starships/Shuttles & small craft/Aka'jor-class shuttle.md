@@ -98,7 +98,6 @@ The *Aka'jor*-class shuttle debuted in the twelfth episode of the [[The Clone Wa
 ## Sources
 
 - ["The Mandalore Plot" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310222228/https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide)) (First identified as Mandalorian shuttle)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

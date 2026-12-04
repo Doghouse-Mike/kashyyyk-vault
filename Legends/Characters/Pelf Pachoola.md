@@ -162,7 +162,7 @@ Pelf Pachoola appeared in [[Jason Fry]]'s short story "[[Hondo Ohnaka's Not-So-B
 [^Heir-7]: *[[Heir to the Empire]]*
 [^First-Contact-8]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[First Contact]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
 [^EAOC-Florrum-9]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for the [[Florrum system - Legends|Florrum system]]
-[^SWE-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct)
+[^SWE-10]:  [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct)
 [^Insider144Date-11]: [[Star Wars Insider 143|*Star Wars Insider* 143]]
 
 In other languages

@@ -178,7 +178,7 @@ In the seventh episode of the animated television series *[[Star Wars Rebels]]*'
 [^The-Mandalore-Plot-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^Friend-in-Need-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^Return-6]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
-[^SWEPreVizsla-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
+[^SWEPreVizsla-7]:  [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 [^Sin-8]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 3 - The Sin|Chapter 3: The Sin]]"
 [^Eminence-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Note-10]: Since [[Tarre Vizsla]] was a member of Clan Vizsla and he died during the [[Time|time]] of the [[Galactic Republic|Old Republic]], then the clan must have been formed sometime prior to the creation of the modern Galactic Republic.

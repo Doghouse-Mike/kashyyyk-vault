@@ -37,10 +37,8 @@ There were also schools that trained [[Force-sensitive - Legends|Force-sensitive
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[Threats of the Galaxy]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
 

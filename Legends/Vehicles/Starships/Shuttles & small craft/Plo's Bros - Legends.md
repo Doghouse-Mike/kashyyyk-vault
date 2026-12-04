@@ -115,7 +115,6 @@ Some time later, a trio of *Plo's Bros* gunships assisted in the [[Mission to Va
 - [*The Clone Wars* Episode Guide: Citadel Rescue](https://web.archive.org/web/20110629021424/https://www.starwars.com/theclonewars/guide/episode320.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode320.html) is defunct)
 - ["Citadel Rescue" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110926011330/https://www.starwars.com/explore/the-clone-wars/ep320) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep320) is obsolete) (Slide 10)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
 

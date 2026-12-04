@@ -42,7 +42,6 @@ A hyperdrive pod carrying a probot
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Weapons & Uniforms: Imperial Droids
@@ -60,7 +59,7 @@ A hyperdrive pod carrying a probot
 ## Notes and references
 
 [^CE-1]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
-[^Imperial-probe-droid-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
+[^Imperial-probe-droid-2]:  [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
 [^Warhead-Episode-Guide-3]: ["Warhead" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/warhead-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310013354/https://www.starwars.com/series/star-wars-rebels/warhead-episode-guide))
 [^Starfighters-4]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Build-R2-15-5]: [[Star Wars - Build Your Own R2-D2 9|*Star Wars: Build Your Own R2-D2* 9]]

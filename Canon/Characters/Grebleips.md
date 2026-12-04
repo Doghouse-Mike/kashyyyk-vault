@@ -46,7 +46,6 @@ In the new *[[Star Wars]]* [[Canon|canon]], Grebleips' name was first used in a 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

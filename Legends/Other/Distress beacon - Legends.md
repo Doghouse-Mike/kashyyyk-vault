@@ -57,7 +57,6 @@ An **emergency beacon**, also known as a **distress beacon** or a **rescue beaco
 - *[[Alien Encounters]]* (as distress beacon)
 - *[[Hideouts & Strongholds]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct) (as "distress beacon")
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

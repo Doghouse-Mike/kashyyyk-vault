@@ -24,6 +24,5 @@ tags:
 ## Sources
 
 - *[[The Unknown Regions]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)

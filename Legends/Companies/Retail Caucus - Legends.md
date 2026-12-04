@@ -52,7 +52,6 @@ In [[22 BBY - Legends|22 BBY]], the first [[Standard year - Legends|year]] of th
 - *[[The Clone Wars Campaign Guide]]*
 - *[[Galaxy at War]]*
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
 

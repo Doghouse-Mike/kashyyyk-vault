@@ -80,7 +80,6 @@ Boarding craft made their first [[Canon|canon]] appearance in "[[Rising Malevole
 - ["Cloak of Darkness" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200227195432/https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide)) (First identified as boarding ship)
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
 - ["Voyage of Temptation" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033651/https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct) (First identified as boarding craft)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*

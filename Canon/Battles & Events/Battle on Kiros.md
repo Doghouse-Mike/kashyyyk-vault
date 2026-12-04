@@ -119,31 +119,22 @@ Following D'Nar's capture and the destruction of Droid Army occupation force, Ki
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerria](https://web.archive.org/web/20131112041146/http://starwars.com/explore/encyclopedia/locations/zygerria) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zygerria) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

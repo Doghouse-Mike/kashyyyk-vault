@@ -50,7 +50,6 @@ In [[230 BBY]],[^MH-date-4] the [[Nihil]] [[Pirate|pirate]] organization used a 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct) (First identified as circular saw)
 - *[[Star Wars Rebels - Head to Head|Star Wars Rebels: Head to Head]]*
@@ -66,7 +65,7 @@ In [[230 BBY]],[^MH-date-4] the [[Nihil]] [[Pirate|pirate]] organization used a 
 [^Kenobi-I-3]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part I]]"
 [^MH-date-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]* to [[230 BBY]]. *The High Republic: Midnight Horizon* takes place shortly before and concurrently to *The Fallen Star*. Therefore, its events must take place in approximately 230 BBY.
 [^Midnight-Horizon-5]: *[[The High Republic - Midnight Horizon|The High Republic: Midnight Horizon]]*
-[^Buzz-droid-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
+[^Buzz-droid-6]:  [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
 [^Episode-VI-7]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 
 In other languages

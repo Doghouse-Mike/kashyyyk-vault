@@ -230,13 +230,10 @@ Hardcase first appeared in "[[The Deserter]]," the tenth episode in the [[The Cl
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #10]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-10)) ([backup link](https://web.archive.org/web/20170718041742/https://www.starwars.com/news/chronicling-the-clone-wars-10))
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Hardcase](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
 - ["The Deserter" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-deserter-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033652/https://www.starwars.com/series/clone-wars/the-deserter-episode-guide)) (Picture only)
@@ -246,7 +243,7 @@ Hardcase first appeared in "[[The Deserter]]," the tenth episode in the [[The Cl
 
 ## Notes and references
 
-| [^hardcase-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
+| [^hardcase-1]:  [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
 [^Date-2]: [[The Official Star Wars Fact File Part 53|*The Official Star Wars Fact File Part* 53]] 20 BBY 25-28: Battle of Umbara dates the events of "[[Darkness on Umbara]]" to [[20 BBY - Legends|20 BBY]].
 [^plan-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^deserter-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
@@ -257,14 +254,14 @@ Hardcase first appeared in "[[The Deserter]]," the tenth episode in the [[The Cl
 [^Ep-guide-9]: [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 [^Error-10]: "[[The Deserter]]" gives this measurement as two inches. The article uses the metric equivalent of two inches, which is approximately five centimeters.
 [^umbara-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
-[^Encyclopedia-Umbara-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Encyclopedia-Umbara-12]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^darkness-ep-guide-13]: ["Darkness on Umbara" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191026094558/https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide))
 [^CWA-Shop-Umbaran-Soldier-14]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Shop" (Set: Umbaran Soldier)
-[^Encyclopedia-Pong-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
+[^Encyclopedia-Pong-15]:  [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
 [^General-episode-guide-16]: ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
-[^Encyclopedia-Umbaran-hover-tank-17]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-[^Encyclopedia-Umbaran-crawler-tank-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-[^Encyclopedia-Umbaran-MHC-19]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
+[^Encyclopedia-Umbaran-hover-tank-17]:  [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
+[^Encyclopedia-Umbaran-crawler-tank-18]:  [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
+[^Encyclopedia-Umbaran-MHC-19]:  [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
 [^krell-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]"
 [^Insider-129-Launch-Pad-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 129|*Star Wars Insider* 129]]
 [^SW-Events-11-04-22]: [Events: November 4](https://web.archive.org/web/20130621221231/https://www.starwars.com/events/2011/11/04) on [[StarWars.com]]  ([original site](https://www.starwars.com/events/2011/11/04) is defunct)

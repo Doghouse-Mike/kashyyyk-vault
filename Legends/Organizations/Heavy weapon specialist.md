@@ -30,10 +30,9 @@ A **heavy weapon specialist** was a position, that existed in the [[Infantry - L
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Gistang, Jes")
 - *[[Legacy Era Campaign Guide]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Nightsister's Revenge]]* Card: [Heavy Weapon Specialist](https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Weapon_Specialist_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Weapon_Specialist_(card%29.JPG))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 
 ## Notes and references
 
-[^SWE-Jet-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
+[^SWE-Jet-1]:  [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)

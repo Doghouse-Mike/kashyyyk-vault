@@ -124,12 +124,12 @@ Cordé was played by [[Natalie Portman]] inside the cruiser and walking down the
 
 ## Notes and references
 
-[^Naboo-royal-handmaidens-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
+[^Naboo-royal-handmaidens-1]:  [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Episode-II-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Queen-s-Peril-4]: *[[Queen's Peril]]*
 [^Queen-s-Shadow-5]: *[[Queen's Shadow]]*
-[^Height-6]: *[[Queen's Shadow]]* establishes that Cordé was chosen to pose as [[Padmé Amidala Naberrie|Padmé Amidala]]'s decoy as she was the closest physical match despite being slightly taller than the [[Senator|senator]]. As ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) establishes Amidala's height as being 1.65 [[Meter|meters]], it can be deduced that Cordé's height was slightly more than that.
+[^Height-6]: *[[Queen's Shadow]]* establishes that Cordé was chosen to pose as [[Padmé Amidala Naberrie|Padmé Amidala]]'s decoy as she was the closest physical match despite being slightly taller than the [[Senator|senator]]. As  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) establishes Amidala's height as being 1.65 [[Meter|meters]], it can be deduced that Cordé's height was slightly more than that.
 [^QP-date-7]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Queen's Peril]]* to [[32 BBY]].
 [^Queen-s-Hope-8]: *[[Queen's Hope]]*
 [^Thrawn-Alliances-9]: *[[Thrawn - Alliances|Thrawn: Alliances]]*

@@ -102,7 +102,6 @@ George Lucas originally planned a [[Sequel trilogy|sequel trilogy]] revealing th
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 1](https://web.archive.org/web/20170614210901/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
 

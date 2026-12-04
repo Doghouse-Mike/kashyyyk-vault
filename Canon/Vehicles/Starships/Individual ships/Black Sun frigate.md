@@ -57,7 +57,6 @@ The **Black Sun frigate**[^Concept-Art-Gallery-3] was a modified [[Gozanti-class
 ## Sources
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Black Sun frigate)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct) (as modified Gozanti cruiser)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* (Indirect mention only)
@@ -69,7 +68,7 @@ The **Black Sun frigate**[^Concept-Art-Gallery-3] was a modified [[Gozanti-class
 ## Notes and references
 
 [^TIE-Manual-1]: *[[TIE Fighter Owners' Workshop Manual]]*
-[^Ziton-Moj-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
+[^Ziton-Moj-2]:  [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
 [^Concept-Art-Gallery-3]: ["Eminence" Concept Art Gallery](https://www.starwars.com/series/clone-wars/eminence-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200218065116/https://www.starwars.com/series/clone-wars/eminence-concept-art-gallery)) (Slide 4)
 [^Eminence-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Scum-and-Villainy-5]: *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*

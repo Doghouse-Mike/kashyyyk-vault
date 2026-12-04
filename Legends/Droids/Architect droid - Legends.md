@@ -42,10 +42,8 @@ The **architect droid** was a model of construction [[Droid - Legends|droid]] cr
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct) (First identified as architect droid)
 

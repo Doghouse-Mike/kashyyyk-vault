@@ -96,10 +96,8 @@ Ghost Company was part of the 212th's forces deployed into the [[Second Battle o
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -116,9 +114,9 @@ Ghost Company was part of the 212th's forces deployed into the [[Second Battle o
 ## Notes and references
 
 [^Innocents-of-Ryloth-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
-[^SWE-Cody-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
+[^SWE-Cody-2]:  [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 [^Battle-Tales-3-3]: [[Star Wars Adventures - The Clone Wars – Battle Tales 3|*Star Wars Adventures: The Clone Wars – Battle Tales* 3]]
-[^SWE-Boil-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
+[^SWE-Boil-4]:  [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
 [^Scene-to-Stats-5]: [Scene to Stats: Clone Commander Cody](https://www.atomicmassgames.com/transmission/scene-to-stats-clone-commander-cody) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([[March 15]], [[2023]]) ([backup link](https://web.archive.org/web/20230907145441/https://www.atomicmassgames.com/transmission/scene-to-stats-clone-commander-cody))
 [^Complete-Locations-6]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] establishes that a [[Company|company]] in the [[Grand Army of the Republic]] contains 144 [[Clone trooper|clone troopers]] divided into four [[Platoon|platoons]]. Since Ghost Company was a company within the Grand Army, it must have the same standard composition.
 [^Star-Wars-X-Wing-Second-Edition-7]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[LAAT - i Gunship Expansion Pack|LAAT/i Gunship Expansion Pack]] Card: [Ghost Company](https://xwing-miniatures-second-edition.fandom.com/wiki/Ghost_Company)

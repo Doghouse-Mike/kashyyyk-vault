@@ -160,10 +160,8 @@ The Confederate Navy was also home to a number of experimental [[Superweapon - L
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[In Command|In Command: Commerce Guild Destroyer]]
 
 - *[[Ultimate Sticker Collection - Star Wars - Battles of the Clone Wars|Ultimate Sticker Collection: Star Wars: Battles of the Clone Wars]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct) (First identified as Confederacy military)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
 - *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (Lucasfilm 50th Anniversary Figure: [General Grievous (*Clone Wars*)](https://www.walmart.com/ip/star-wars-the-black-series-general-grievous-6-inch-star-wars-clone-wars-collectible-figure/932653544))  ([backup link](https://web.archive.org/web/20210722144352/https://www.walmart.com/ip/star-wars-the-black-series-general-grievous-6-inch-star-wars-clone-wars-collectible-figure/932653544))

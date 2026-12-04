@@ -76,7 +76,6 @@ Shaeeah was voiced by [[Nika Futterman]], who also voices [[Asajj Ventress - Leg
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]* (First identified as Shaeeah Lawquane)
 - *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cut Lawquane](https://web.archive.org/web/20130430205558/http://starwars.com/explore/encyclopedia/characters/cutlawquane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cutlawquane) is defunct)
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 9: Battlefields of the Clone Wars](https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170508022230/https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-9-battlfields-of-the-clone-wars))

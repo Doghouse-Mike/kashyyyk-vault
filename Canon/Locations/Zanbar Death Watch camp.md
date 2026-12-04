@@ -45,7 +45,6 @@ After discovering the renegade [[Sith Lord]] [[Maul]] and his Sith brother [[Sav
 - ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Zanbar Death Watch camp)
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)

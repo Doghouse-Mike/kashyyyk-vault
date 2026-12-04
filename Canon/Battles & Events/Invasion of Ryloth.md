@@ -35,7 +35,6 @@ The **invasion of Ryloth** was fought in [[22 BBY]] between [[Wat Tambor]]'s [[C
 ## Sources
 
 - ["Supply Lines" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/supply-lines-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221184322/https://www.starwars.com/series/clone-wars/supply-lines-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) (First identified as invasion of Ryloth)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

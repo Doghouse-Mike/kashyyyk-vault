@@ -89,7 +89,6 @@ According to [[Star Wars Insider 138|*Insider 138*]] the station's design was ba
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 138|*Star Wars Insider* 138]] (First mentioned) (as Carida system star base)
 - ["Point of No Return" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130113015344/https://www.starwars.com/explore/the-clone-wars/ep513) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep513) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
 

@@ -113,10 +113,8 @@ The Battle of Malastare Narrows was created for the [[2010]] [[Star Wars - The C
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[The Essential Guide to Warfare]]*
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars*]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars)) ([backup link](https://web.archive.org/web/20190909213922/https://www.starwars.com/news/chronicling-the-clone-wars))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Wulff Yularen](https://web.archive.org/web/20131212102156/http://starwars.com/explore/encyclopedia/characters/yularen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yularen) is defunct)
 - ["Cat and Mouse" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161205/https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide))
@@ -129,7 +127,7 @@ The Battle of Malastare Narrows was created for the [[2010]] [[Star Wars - The C
 [^OEG-S1-4]: *[[Star Wars - The Clone Wars – The Official Episode Guide - Season 1|Star Wars: The Clone Wars – The Official Episode Guide: Season 1]]*
 [^UK-Comic-6-8-5]: [[Star Wars - The Clone Wars Comic 6.8|*Star Wars: The Clone Wars* Comic 6.8]]
 [^Cat-and-Mouse-Dataclip-6]: [Dataclip: Cat and Mouse](https://web.archive.org/web/20220118035642/http://www.cartoonnetwork.com/tv_shows/starwars/?episodeID=8a250ab0274ee03e01279bad376804c0) on [[Cartoon Network|CartoonNetwork.com]]  ([original site](http://www.cartoonnetwork.com/tv_shows/starwars/?episodeID=8a250ab0274ee03e01279bad376804c0) is defunct)
-[^Encyclopedia-Trench-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
+[^Encyclopedia-Trench-7]:  [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
 [^TCW-Incredible-Vehicles-8]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 [^ERC-9]: *[[The Essential Reader's Companion]]*
 [^Infamous-Separatist-Strategist-10]: [Anakin Faces Off Against An Infamous Separatist Strategist](https://web.archive.org/web/20110901191131/https://www.starwars.com/theclonewars/cat_and_mouse_weekly/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/cat_and_mouse_weekly/index.html) is defunct)

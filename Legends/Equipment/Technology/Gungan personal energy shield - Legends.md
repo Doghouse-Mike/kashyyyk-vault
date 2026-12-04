@@ -55,7 +55,6 @@ Developed from [[Hydrostatic bubble - Legends|hydrostatic bubble]] technology, t
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Gungan Guard](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/gunganguard.gif) ([backup link](https://web.archive.org/web/20210826002210/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Light/large/gunganguard.gif))
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Jar Jar Binks](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★★)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct) (as "personal shield")
 - *[[Nexus of Power]]*

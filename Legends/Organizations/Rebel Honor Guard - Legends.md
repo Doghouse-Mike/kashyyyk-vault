@@ -77,7 +77,6 @@ The Honor Guards sentries did appear in the [[1987]] [[Star Wars comic books|com
 - *[[Rebellion Era Campaign Guide]]*
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: [Rebel Honor Guard](https://www.tcdb.com/ViewCard.cfm/sid/73989/cid/5329967/2012-Topps-Star-Wars-Galactic-Files-336-Rebel-Honor-Guard)  ([backup link](https://web.archive.org/web/20210908135607/https://www.tcdb.com/ViewCard.cfm/sid/73989/cid/5329967/2012-Topps-Star-Wars-Galactic-Files-336-Rebel-Honor-Guard))
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [Rebel Honor Guard](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/rebel-honor-guard-balance-of-the-force-l01)  ([backup link](https://web.archive.org/web/20251105182858/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/rebel-honor-guard-balance-of-the-force-l01))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 

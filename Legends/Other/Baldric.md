@@ -73,7 +73,6 @@ A **baldric** was a belt worn over one's shoulders. It was worn by members of va
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]] (Picture only)
 - *[[The Essential Atlas]]* (Picture only)
 - *[[Star Wars - Movie Heroes|Star Wars: Movie Heroes]]* (Battle Pack: [Rebel Heroes](https://www.rebelscum.com/Battle_Pack-Rebel_Heroes.asp))  ([backup link](https://web.archive.org/web/20190823035517/https://www.rebelscum.com/Battle_Pack-Rebel_Heroes.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 

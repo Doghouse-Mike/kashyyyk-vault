@@ -70,33 +70,26 @@ Initially [[Krismo Sodi - Legends|Krismo]] and [[Pluma Sodi - Legends|Pluma]] we
 - ["Bounty" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120227223300/https://www.starwars.com/explore/the-clone-wars/ep420) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep420) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 
 ## Notes and references
 
 [^Bounty-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
-[^SWE-Kage-Warriors-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-[^1-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
+[^SWE-Kage-Warriors-2]:  [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+[^1-3]:  [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 [^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Star-Wars-The-Clone-Wars-Episode-Guide-5]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^Bounty-Date-6]: [[The Official Star Wars Fact File Part 57|*The Official Star Wars Fact File Part* 57]] DEN 1-2: Dengar

@@ -50,7 +50,7 @@ The [[Galactic Republic]] undertook a **mission on Krystar**[^Encyclopedia-3] du
 [^Timelines-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Battle-Tales-3-2]: [[Star Wars Adventures - The Clone Wars – Battle Tales 3|*Star Wars Adventures: The Clone Wars – Battle Tales* 3]]
 [^Encyclopedia-3]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
-[^SWE-Boil-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
+[^SWE-Boil-4]:  [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
 
 \
 

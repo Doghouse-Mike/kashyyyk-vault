@@ -82,7 +82,6 @@ This was the case with [[Mas Amedda - Legends|Mas Amedda]], who was elected to t
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Taa, Orn Free](https://web.archive.org/web/20110524235227/http://starwars.com/databank/character/ornfreetaa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ornfreetaa/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
 

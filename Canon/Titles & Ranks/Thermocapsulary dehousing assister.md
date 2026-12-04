@@ -27,7 +27,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct) (First mentioned)
 

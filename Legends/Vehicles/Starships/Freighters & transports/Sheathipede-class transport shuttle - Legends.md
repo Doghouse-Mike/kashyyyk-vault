@@ -154,7 +154,6 @@ In [[Star Wars - Episode III Revenge of the Sith (video game)|*Star Wars Episode
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Neimoidian shuttle](https://web.archive.org/web/20100311082931/http://starwars.com/databank/starship/neimoidianshuttle/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/neimoidianshuttle/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Neimoidian escort shuttle](https://web.archive.org/web/20140108200757/http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) is defunct)
 

@@ -36,7 +36,6 @@ The **annexation of the Qiilura system** was an attempt by the [[Confederacy of 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct) (Indirect mention only)
 - ["Mercy Mission" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150519/https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide))

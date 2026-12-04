@@ -70,7 +70,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (First identified as hang-glider)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Weapons & Uniforms: Ewoks (Picture only)
@@ -87,5 +86,5 @@ tags:
 [^Ships-and-Vehicles-II-2]: "[[Miscellaneous Ships and Vehicles (2)]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^RotJ-3]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Star-Wars-Datapad-4]: [[Star Wars - Datapad|*Star Wars*: Datapad]]
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct)
+[^SWE-5]:  [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct)
 [^SWH-6]: *[[Star Wars - Hunters|Star Wars: Hunters]]*

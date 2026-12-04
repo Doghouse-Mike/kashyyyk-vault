@@ -74,7 +74,6 @@ Roohd's costume design is similar to another senator's design, [[Giddean Danu - 
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Hostage Crisis](https://web.archive.org/web/20110630093108/https://www.starwars.com/theclonewars/guide/episode022.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode022.html) is defunct) (First identified as Dantum Roohd)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - ["Hostage Crisis" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030530/https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide))

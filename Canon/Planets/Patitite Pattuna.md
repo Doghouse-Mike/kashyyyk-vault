@@ -78,13 +78,10 @@ Patitite Pattuna first appeared in "[[Nomad Droids]],"[^Nomad-Droids-2] the sixt
 ## Sources
 
 - ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

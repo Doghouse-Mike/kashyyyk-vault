@@ -107,7 +107,6 @@ In [[3 ABY]],[^Timelines-8] after Palpatine left him on Mustafar without his lef
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mustafar](https://web.archive.org/web/20131227185508/http://starwars.com/explore/encyclopedia/locations/mustafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mustafar) is defunct)
 - *[[Ultimate Star Wars]]*

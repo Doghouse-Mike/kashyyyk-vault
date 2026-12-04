@@ -34,7 +34,6 @@ Magical ichor could be manipulated by [[Shaman|shamans]] such as Nightsister [[M
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
 - *[[Unlimited Power]]*
@@ -46,7 +45,7 @@ Magical ichor could be manipulated by [[Shaman|shamans]] such as Nightsister [[M
 
 ## Notes and references
 
-[^Dathomir-Encyc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
+[^Dathomir-Encyc-1]:  [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
 [^Collapse-2]: *[[Collapse of the Republic]]*
 [^UP-3]: *[[Unlimited Power]]*
 [^tcwM-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Monster]]"

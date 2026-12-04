@@ -89,7 +89,7 @@ Like every [[Clone trooper - Legends|clone trooper]] in *[[Star Wars - The Clone
 [^wf-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
 [^Gender-note-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct) establishes that all [[Clone trooper - Legends|clone troopers]] in [[Star Wars Legends|*Star Wars* Legends]] were [[Gender - Legends|male]].
 [^Hasbro-6]: [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Pack: [BARC Speeder Bike with Clone Trooper Buzz](https://www.jeditemplearchives.com/content/modules.php?name=JReviews&rop=showcontent&id=681))  ([backup link](https://web.archive.org/web/20250425080533/https://www.jeditemplearchives.com/content/modules.php?name=JReviews&rop=showcontent&id=681))
-[^Jango-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-7]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 
 In other languages
 

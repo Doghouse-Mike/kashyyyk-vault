@@ -152,7 +152,7 @@ In addition to their production of droids, IA also specialized in the production
 [^BR2D2-16]: [[Star Wars - Build Your Own R2-D2 23|*Star Wars: Build Your Own R2-D2* 23]] [[Droid Directory|Droid Directory: LIN Demolitionmech & Lothal Logistics]]
 [^Victory-and-Death-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Victory and Death]]"
 [^DiD-book-18]: [[Droids in Distress (book)|*Droids in Distress* chapter book]]
-[^Encyclopedia-19]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
+[^Encyclopedia-19]:  [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
 [^Rogue-One-Visual-Guide-20]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
 [^Rise-of-the-Separatists-21]: *[[Rise of the Separatists]]*
 [^Updated-and-Expanded-22]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*

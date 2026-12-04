@@ -98,7 +98,7 @@ Crys first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone 
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^TD-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
 [^epguide-3]: [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 [^clone-troopers-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)

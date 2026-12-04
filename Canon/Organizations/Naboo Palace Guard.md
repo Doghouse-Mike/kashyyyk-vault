@@ -47,7 +47,6 @@ Palace Guards wore a [[Color|maroon-coloured]] [[Armor|armor]] along with a [[He
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 - *[[Ultimate Star Wars]]*

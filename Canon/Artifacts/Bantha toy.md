@@ -43,7 +43,7 @@ A **bantha toy** was a toy resembling a [[Bantha|bantha]],[^Dawn-1] an [[Diet|om
 ## Notes and references
 
 [^Dawn-1]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [bantha](https://web.archive.org/web/20131130044142/http://starwars.com/explore/encyclopedia/characters/bantha) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bantha) is defunct)
+[^Encyclopedia-2]:  [bantha](https://web.archive.org/web/20131130044142/http://starwars.com/explore/encyclopedia/characters/bantha) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bantha) is defunct)
 [^CharDB-3]: [Bantha](https://www.starwars.com/databank/bantha) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805133628/https://www.starwars.com/databank/bantha))
 
 In other languages

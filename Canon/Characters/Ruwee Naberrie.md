@@ -106,7 +106,6 @@ Ruwee's card from the digital card game *[[Star Wars - Force Collection|Star War
 
 - [*The Clone Wars* Episode Guide: Bombad Jedi](https://web.archive.org/web/20110707053231/https://www.starwars.com/theclonewars/guide/episode008.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode008.html) is defunct) (First identified as Ruwee Naberrie)
 - ["Bombad Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles (Indirect mention only)

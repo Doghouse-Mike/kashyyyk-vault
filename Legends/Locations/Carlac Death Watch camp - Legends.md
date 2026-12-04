@@ -40,7 +40,6 @@ The Death Watch's camp on Carlac first appeared in *[[Star Wars]]* [[Canon|canon
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bo-Katan](https://web.archive.org/web/20131218163223/http://starwars.com/explore/encyclopedia/characters/bokatan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bokatan) is defunct)
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need)) (First identified as Carlac Death Watch camp)

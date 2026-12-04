@@ -91,7 +91,6 @@ Until [[2004]] the name was only applied to the Ugnaught seen in Episode VI, and
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Weapons & Uniforms: Jabba's Courtiers (Picture only)

@@ -42,5 +42,5 @@ A **DRK-1 Dark Eye probe droid** was sent by the [[Sith Lord]] [[Darth Sidious]]
 ## Notes and references
 
 [^DM-BW-R-3-1]: [[Darth Maul – Black, White & Red 3|*Darth Maul – Black, White & Red* 3]]
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
+[^SWE-2]:  [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
 [^Date-3]: The events of [[Darth Maul – Black, White & Red 3|*Darth Maul – Black, White & Red* 3]] take place during [[Maul|Darth Maul's]] [[Time|time]] as the [[Sith apprentice]] of [[Darth Sidious]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to between around [[40 BBY]] and [[32 BBY]].

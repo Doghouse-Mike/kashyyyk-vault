@@ -122,7 +122,6 @@ Zombie [[Stormtrooper - Legends|Stormtrooper]] concept art for the *[[Star Wars 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Classic Moment|Classic Moment: Evil Empire!]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct)
 

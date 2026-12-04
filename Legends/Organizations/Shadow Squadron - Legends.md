@@ -93,10 +93,8 @@ A pilot in Shadow Squadron
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Y-wing starfighter](https://web.archive.org/web/20110910112256/http://starwars.com/databank/starship/ywingstarfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/ywingstarfighter/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 

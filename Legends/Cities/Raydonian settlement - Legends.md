@@ -41,7 +41,6 @@ Around [[20 BBY - Legends|20 BBY]], the [[Force-sensitive - Legends|Force-sensit
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Raydonia](https://web.archive.org/web/20131203072229/http://starwars.com/explore/encyclopedia/locations/raydonia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/raydonia) is defunct)
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide)) (First identified as Raydonian settlement)

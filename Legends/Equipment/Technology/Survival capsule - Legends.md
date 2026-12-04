@@ -53,7 +53,6 @@ During the Clone Wars, [[Anakin Skywalker - Legends|Anakin Skywalker]], [[Obi-Wa
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Bounty Hunters](https://web.archive.org/web/20110615140336/https://www.starwars.com/theclonewars/guide/episode217.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode217.html) is defunct) (First identified as Survival capsule)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
 

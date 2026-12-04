@@ -102,7 +102,6 @@ Nunas had spread across [[The galaxy|the galaxy]], prized for their meat and egg
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -130,7 +129,7 @@ Nunas had spread across [[The galaxy|the galaxy]], prized for their meat and egg
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
+[^Encyclopedia-1]:  [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
 [^bestiary-2]: *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 [^Star-Wars-Episode-I-The-Phantom-Menace-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Senate-Murders-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"

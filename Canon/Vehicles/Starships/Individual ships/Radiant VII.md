@@ -125,7 +125,6 @@ The *Radiant VII* first appeared in the [[1999]] film [[Star Wars - Episode I Th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Weapons & Uniforms: Droid Servants (Indirect mention only)

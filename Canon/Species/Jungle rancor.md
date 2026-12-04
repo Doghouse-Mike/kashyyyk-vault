@@ -120,7 +120,6 @@ Jungle rancor concept art by Kilian Plunkett, here dubbed a "jungle monster"
 
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - ["Bounty Hunters" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323042206/https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide)) (First identified as jungle rancor)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Two Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012613/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-two-bestiary-2)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-two-bestiary-2) is obsolete)

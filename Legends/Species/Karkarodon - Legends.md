@@ -87,17 +87,15 @@ The Karkarodons first appeared in *[[Star Wars - The Clone Wars|Star Wars: The C
    "[[Launchpad]]" — [[Star Wars Insider 128|*Star Wars Insider* 128]]
 - [[Star Wars - The Clone Wars Comic 6.26|*Star Wars: The Clone Wars* Comic 6.26]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
 
 ## Notes and references
 
 [^Water-War-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^SWE-Riff-Tamson-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
+[^SWE-Riff-Tamson-2]:  [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
 [^Prisoners-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
 [^Deception-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 [^NatGeo-5]: [White Shark - Carcharodon carcharias](https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharodon-carcharias) on [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu) ([backup link](https://web.archive.org/web/20220729040706/https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharodon-carcharias))

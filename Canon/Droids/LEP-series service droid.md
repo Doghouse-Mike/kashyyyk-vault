@@ -107,7 +107,6 @@ The design of of the droid can be dated back to early concept art by [[Doug Chia
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
 - ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide))
 - ["Senate Spy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-spy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/senate-spy-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

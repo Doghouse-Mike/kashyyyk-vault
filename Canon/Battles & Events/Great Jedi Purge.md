@@ -622,7 +622,7 @@ In the *[[Star Wars - Visions|Star Wars: Visions]]* short film "[[Tatooine Rhaps
 [^Kenobi-III-33]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part III]]"
 [^Dark-Lord-13-34]: [[Darth Vader (2017) 13|*Darth Vader* (2017) 13]]
 [^Episode-I-35]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^Sith-36]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-36]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^HC-2-37]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
 [^Bane-Databank-38]: [Darth Bane](https://www.starwars.com/databank/darth-bane) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191016050833/https://www.starwars.com/databank/darth-bane))
 [^Tarkin-39]: [[Tarkin (novel)|*Tarkin*]]

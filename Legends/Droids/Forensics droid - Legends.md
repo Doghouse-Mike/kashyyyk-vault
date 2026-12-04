@@ -49,10 +49,8 @@ Police [[Prefect - Legends|Prefect]] [[Pol Haus]] employed forensics droids at t
 - *[[The Complete Star Wars Encyclopedia]]*
 - ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete) (First identified as crime scene analyzer droid)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct) (First identified as crime scene analysis droid)
 
@@ -60,7 +58,7 @@ Police [[Prefect - Legends|Prefect]] [[Pol Haus]] employed forensics droids at t
 
 [^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 288 ("forensics droid")
 [^Nights-2]: *[[Coruscant Nights II - Street of Shadows|Coruscant Nights II: Street of Shadows]]*
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+[^SWE-3]:  [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 [^Sabotage-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"
 [^NEGD-5]: *[[The New Essential Guide to Droids]]*
 [^Revelation-6]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*

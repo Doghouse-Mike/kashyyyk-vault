@@ -161,13 +161,10 @@ In the Clone Wars episode "Bounty," [[Asajj Ventress's lightsabers]], easily cut
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -182,7 +179,7 @@ In the Clone Wars episode "Bounty," [[Asajj Ventress's lightsabers]], easily cut
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
+[^SWE-1]:  [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
 [^Databank-2]: [Krismo Sodi](https://www.starwars.com/databank/krismo-sodi) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910171127/https://www.starwars.com/databank/krismo-sodi))
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

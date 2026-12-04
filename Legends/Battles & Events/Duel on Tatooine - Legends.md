@@ -143,7 +143,6 @@ The duel.
 - *[[Star Wars Character Encyclopedia]]*
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (Indirect mention only)
 

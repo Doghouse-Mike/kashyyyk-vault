@@ -74,7 +74,7 @@ The [[Mandalorian]] [[Mandalorian warrior|warrior people]] were also a major fac
 [^USW-8]: *[[Ultimate Star Wars, New Edition]]*
 [^BMF-29-9]: [[Star Wars - Build the Millennium Falcon 29|*Star Wars: Build the Millennium Falcon* 29]] [[Guide to the Galaxy|Guide to the Galaxy: Major Trade Routes]]
 [^Formation-date-10]: *[[The Star Wars Book]]*
-[^Sith-11]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-11]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Showdown-on-the-Smuggler-s-Moon-Part-II-12]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^The-Mandalore-Plot-13]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^HC-68-14]: [[Star Wars Helmet Collection 68|*Star Wars Helmet Collection*: First Order Engineer]] Databank A-Z: Pre Vizsla–Quinlan Vos

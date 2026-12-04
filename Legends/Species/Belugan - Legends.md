@@ -79,34 +79,28 @@ The four-part mouth of the Belugans was based on the mouth structure and baleen 
 
 - ["Bounty" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120227223300/https://www.starwars.com/explore/the-clone-wars/ep420) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep420) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Krismo Sodi](https://web.archive.org/web/20131107231552/http://starwars.com/explore/encyclopedia/characters/krismosodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/krismosodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 
 ## Notes and references
 
 [^Bounty-episode-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
-[^SWE-Otua-Blank-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+[^SWE-Otua-Blank-2]:  [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 [^SW-Bounty---The-Clone-Wars-Episode-Guide-3]: ["Bounty" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120227223300/https://www.starwars.com/explore/the-clone-wars/ep420) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep420) is obsolete)
-[^SWE-Kage-Warriors-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+[^SWE-Kage-Warriors-4]:  [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
 [^EAOC-5]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-[^SWE-Major-Rigosso-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-[^SWE-Quarzite-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
+[^SWE-Major-Rigosso-6]:  [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+[^SWE-Quarzite-7]:  [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 [^Bounty-Date-8]: [[The Official Star Wars Fact File Part 57|*The Official Star Wars Fact File Part* 57]] DEN 1-2: Dengar
 
 - Related categories:

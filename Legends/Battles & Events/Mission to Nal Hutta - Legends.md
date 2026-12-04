@@ -104,7 +104,7 @@ Almost all the Nikto guards were killed. Though the mission ended as a failure, 
 [^CE-2]: *[[Star Wars Character Encyclopedia]]*
 [^Eminence-Date-3]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 47-50: Maul on Mandalore
 [^SC-4]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
-[^Zanbar-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Zanbar-5]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 
 In other languages
 

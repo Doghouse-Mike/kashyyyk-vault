@@ -61,10 +61,8 @@ After [[Onderon - Legends|Onderon]] seceded from the [[Galactic Republic - Legen
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Show That Changed Star Wars|The Show That Changed *Star Wars*]]" — [[Star Wars Insider 142|*Star Wars Insider* 142]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (First identified as Onderon rebels)
 - ["A War on Two Fronts" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-war-on-two-fronts-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320165128/https://www.starwars.com/series/clone-wars/a-war-on-two-fronts-episode-guide))
@@ -78,5 +76,5 @@ After [[Onderon - Legends|Onderon]] seceded from the [[Galactic Republic - Legen
 [^A-War-on-Two-Fronts-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
 [^The-Soft-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
 [^Tipping-Points-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
-[^OnderonRebelsSWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
+[^OnderonRebelsSWE-4]:  [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
 [^Death-Sentence-1-5]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]

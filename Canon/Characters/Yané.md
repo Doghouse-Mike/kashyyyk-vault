@@ -132,7 +132,6 @@ The character of Yané was played by [[Candice Orwell]] in [[Star Wars - Episode
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)

@@ -75,10 +75,8 @@ In the videogame *[[Star Wars - Yoda Stories|Star Wars: Yoda Stories]]*, [[Luke 
    [Watto's shop](https://web.archive.org/web/20100203092509/http://starwars.com/databank/location/wattosshop/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/wattosshop/index.html) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Shmi Skywalker)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [pit droid](https://web.archive.org/web/20131024222921/http://starwars.com/explore/encyclopedia/technology/pitdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pitdroid) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Watto](https://web.archive.org/web/20140110184830/http://starwars.com/explore/encyclopedia/characters/watto) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/watto) is defunct)
 

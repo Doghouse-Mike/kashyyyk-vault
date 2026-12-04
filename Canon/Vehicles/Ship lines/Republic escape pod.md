@@ -71,7 +71,6 @@ Escape pod interior concept art
 ## Sources
 
 - ["Rising Malevolence" Concept Art Gallery](https://www.starwars.com/series/clone-wars/rising-malevolence-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200229120808/https://www.starwars.com/series/clone-wars/rising-malevolence-concept-art-gallery)) (First identified as Republic escape pod)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [escape pod](https://web.archive.org/web/20140108205740/http://starwars.com/explore/encyclopedia/technology/escapepod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/escapepod) is defunct)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* (Picture only)

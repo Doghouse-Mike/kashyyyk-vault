@@ -123,7 +123,6 @@ For *Episode III*, the wheel bike started off as a variety of fearsome vehicular
    [wheel bike](https://web.archive.org/web/20110210101737/http://starwars.com/databank/vehicle/wheelbike/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/wheelbike/index.html) is defunct)
 - *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]*
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75040 General Grievous' Wheel Bike](https://brickipedia.fandom.com/wiki/75040_General_Grievous%27_Wheel_Bike))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 - *[[Keeping the Peace]]*

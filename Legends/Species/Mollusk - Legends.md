@@ -48,7 +48,6 @@ tags:
 - *[[Geonosis and the Outer Rim Worlds]]*
 - *[[The Essential Atlas]]*
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 - *[[Fly Casual]]*

@@ -105,7 +105,6 @@ In that adventure, while the *Executor* participated in the Battle of [[Hoth - L
 
    "[[The Executor of the Empire]]" — [[Star Wars Insider Special Edition 2013|*Star Wars Insider* Special Edition 2013]] (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Suba](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 

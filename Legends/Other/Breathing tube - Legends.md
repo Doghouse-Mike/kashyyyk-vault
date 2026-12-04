@@ -39,7 +39,6 @@ Cad Bane's [[Cybernetics - Legends|cybernetic]] breathing tubes
 ## Sources
 
 - [Beware of Bane](https://web.archive.org/web/20110910203423/https://www.starwars.com/theclonewars/news20090318.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news20090318.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct) (as "integrated breathing apparatus")
 

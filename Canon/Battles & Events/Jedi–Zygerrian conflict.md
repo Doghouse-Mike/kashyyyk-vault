@@ -36,7 +36,6 @@ A **conflict** was fought by the [[Jedi Order]] against the [[Zygerrian Slave Em
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - [[Star Wars - Build the Millennium Falcon 91|*Star Wars: Build the Millennium Falcon* 91]] [[Guide to the Galaxy|Guide to the Galaxy: Zygerria — World of Slavery]]

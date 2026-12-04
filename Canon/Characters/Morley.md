@@ -124,13 +124,10 @@ Morley first appeared in [[Brothers (episode)|Brothers]],[^Brothers-4] the twent
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

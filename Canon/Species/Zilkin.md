@@ -60,7 +60,6 @@ tags:
 ## Sources
 
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Zilkin)
 - [Introducing *Star Wars Rebels: The Visual Guide*](https://web.archive.org/web/20200425020528/https://www.starwars.com/news/introducing-star-wars-rebels-the-visual-guide) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/introducing-star-wars-rebels-the-visual-guide) is obsolete)

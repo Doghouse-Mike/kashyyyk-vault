@@ -33,7 +33,6 @@ A **quad laser cannon**,[^Cross-1] or **quad laser**, was a [[Laser|laser]] weap
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct) (First identified as quad laser cannon)
 - *[[Ultimate Star Wars]]*

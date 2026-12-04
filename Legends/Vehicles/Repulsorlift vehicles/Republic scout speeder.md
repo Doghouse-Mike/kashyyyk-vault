@@ -56,4 +56,4 @@ The Republic scout speeder was released by [[Hasbro]] in [[2011]] as part of the
 
 [^CW-Toy-1]: [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Pack: [Republic Scout Speeder with ARF trooper](https://www.rebelscum.com/Republic_Scout_Speeder.asp))  ([backup link](https://web.archive.org/web/20201127172703/https://www.rebelscum.com/Republic_Scout_Speeder.asp))
 [^TCW-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
-[^Felucia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
+[^Felucia-3]:  [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)

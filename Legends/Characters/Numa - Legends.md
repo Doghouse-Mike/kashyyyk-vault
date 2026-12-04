@@ -136,19 +136,14 @@ An older [[Numa]] has since appeared in the [[Canon]] series *[[Star Wars Rebels
 
    [Numa](https://web.archive.org/web/20110902135857/http://starwars.com/databank/character/numa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/numa/index.html) is defunct)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Waxer](https://web.archive.org/web/20131212094838/http://starwars.com/explore/encyclopedia/characters/waxer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/waxer) is defunct)
 
@@ -162,10 +157,10 @@ An older [[Numa]] has since appeared in the [[Canon]] series *[[Star Wars Rebels
 [^EG-6]: [*The Clone Wars* Episode Guide: Innocents of Ryloth](https://web.archive.org/web/20110809030659/https://www.starwars.com/theclonewars/guide/episode020.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode020.html) is defunct)
 [^7]: [[The Official Star Wars Fact File Part 82|*The Official Star Wars Fact File Part* 82]] 22 BBY 93-96: Deadly Dangers dates the events of "[[Innocents of Ryloth]]" to [[22 BBY - Legends|22 BBY]]. [[The Clone Wars - Curfew|*The Clone Wars: C*urfew]] takes places shortòy before the episode.
 [^DB-Numa-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Numa](https://web.archive.org/web/20110902135857/http://starwars.com/databank/character/numa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/numa/index.html) is defunct)
-[^SWE-Numa-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct)
+[^SWE-Numa-9]:  [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct)
 [^Landing-at-Point-Rain-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 [^Darkness-on-Umbara-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
-[^SWE-Boil-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
+[^SWE-Boil-12]:  [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
 [^Twitter-13]: [[Catherine Taber]] ([@cattaber](https://twitter.com/cattaber)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/cattaber/status/790741579224887296)): "I believe Vette, Mission & Numa from #CloneWars & #StarWarsRebels are all related (they DO have similar voices(; ) #StarWars #Twileks #SWTOR" (screenshot)
 [^Carnage-of-Krell-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]"
 [^Homecoming-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Homecoming]]"

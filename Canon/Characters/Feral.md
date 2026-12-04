@@ -108,7 +108,6 @@ Feral first appeared in "[[Monster]],"[^Monster-1] the thirteenth episode in the
 
 - [*The Clone Wars* Episode Guide: Monster](https://web.archive.org/web/20110827013922/https://www.starwars.com/theclonewars/guide/episode313.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode313.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Savage Opress - Sith Apprentice](https://starwarscardtrader.fandom.com/wiki/Savage_Opress_-_Sith_Apprentice_-_Base_Series_1)

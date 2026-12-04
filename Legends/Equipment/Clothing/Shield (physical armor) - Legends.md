@@ -66,7 +66,6 @@ Also see [[Riot shield - Legends|Riot shield/Legends]]
 - *[[The Essential Guide to Droids]]*
 - *[[Secrets of Naboo]]*
 - *[[Geonosis and the Outer Rim Worlds]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct)
 - *[[Keeping the Peace]]*

@@ -39,7 +39,6 @@ Bio-cube cities in the desert region of Mandalore
 ## Sources
 
 - [Dataclip: The Mandalore Plot](https://web.archive.org/web/20210420122929/http://www.cartoonnetwork.com/tv_shows/starwars/?episodeID=8a250596267a117c01267bec7d380004) on [[Cartoon Network|CartoonNetwork.com]]  ([original site](http://www.cartoonnetwork.com/tv_shows/starwars/?episodeID=8a250596267a117c01267bec7d380004) is defunct) (First identified as bio-cube)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
 

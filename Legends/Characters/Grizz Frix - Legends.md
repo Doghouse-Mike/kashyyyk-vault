@@ -134,7 +134,6 @@ Rebel flight helmet props created for [[Star Wars - Episode IV A New Hope|*Star 
    [Frix, Grizz](https://web.archive.org/web/20100420081438/http://starwars.com/databank/character/grizzfrix/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/grizzfrix/index.html) is defunct) (First identified as Grizz Frix)
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] – Honor the Fallen Card: [Battle of Endor](https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569919/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-10-Battle-of-Endor)  ([backup link](https://web.archive.org/web/20261018235223/https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569919/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-10-Battle-of-Endor))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 - *[[Star Wars in 100 Scenes]]*

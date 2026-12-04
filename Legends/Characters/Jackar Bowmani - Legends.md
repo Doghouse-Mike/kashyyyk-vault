@@ -55,7 +55,6 @@ While the upper limbs of an Abyssin normally end in two claws and an opposable t
 ## Sources
 
 - ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
 - [[Star Wars Magazine 2 (2014)|*Star Wars Magazine* 2]]

@@ -70,13 +70,10 @@ Some racers were given an added advantage over the competition in that they were
 - *[[Star Wars - Movie Heroes|Star Wars: Movie Heroes]]* (Pack: [Podracer Pilots](https://www.rebelscum.com/MH-Podracer_pilots.asp))  ([backup link](https://web.archive.org/web/20190823035612/https://www.rebelscum.com/MH-Podracer_pilots.asp))
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 1](https://web.archive.org/web/20180311051325/https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) is obsolete)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Sebulba](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sebulba's Podracer](https://web.archive.org/web/20131024203147/http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) is defunct)
 - [[Stay on Target (sourcebook)|*Stay on Target*]]

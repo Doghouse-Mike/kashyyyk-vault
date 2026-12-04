@@ -153,7 +153,6 @@ The dwarf spider droid first appeared in [[Star Wars - Episode II Attack of the 
 
    "[[Mini Magic!]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (Picture only)
 - *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dwarf spider droid](https://web.archive.org/web/20131022192925/http://starwars.com/explore/encyclopedia/technology/dwarfspiderdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/dwarfspiderdroid) is defunct)
 

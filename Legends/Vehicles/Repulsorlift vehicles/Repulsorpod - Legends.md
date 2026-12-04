@@ -102,7 +102,6 @@ The senatorial platforms were first seen in the [[1999]] movie [[Star Wars - Epi
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Lott Dod](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★)) (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Master Yoda](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★★)) (Picture only)
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (as "viewing platform")
 

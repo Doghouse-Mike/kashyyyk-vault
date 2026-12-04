@@ -43,4 +43,4 @@ Archixes were mentioned in the [[2012]] resource guide [[Star Wars - Book of Sit
 ## Notes and references
 
 [^BoS-1]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
-[^Son-Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Son](https://web.archive.org/web/20140222215337/http://starwars.com/explore/encyclopedia/characters/son) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/son) is defunct)
+[^Son-Encyclopedia-2]:  [Son](https://web.archive.org/web/20140222215337/http://starwars.com/explore/encyclopedia/characters/son) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/son) is defunct)

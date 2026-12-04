@@ -91,7 +91,6 @@ The blaster was recovered along with Grievous's body by [[Stormtrooper - Legends
 
    [Endnotes for The Story of General Grievous, Part 4: Lord of Worlds and War](https://web.archive.org/web/20090212215011/https://blogs.starwars.com/abelgpena/67) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/67) is defunct)
 - [Tech Specs: Carbines](https://web.archive.org/web/20110924012246/http://starwarsgalaxies.station.sony.com/players/content.vm?id=66930&resource=features) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/content.vm?id=66930&resource=features) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
 

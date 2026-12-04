@@ -89,7 +89,6 @@ Djas Puhr
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Djas Puhr](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE_Cards) (★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 

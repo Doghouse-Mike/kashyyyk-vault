@@ -110,7 +110,6 @@ Years later, when [[Leia Organa Solo - Legends|Leia Organa]] was kidnapped by [[
 - *[[The Clone Wars Campaign Guide]]*
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]* (Also known as Tai vordrax)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
 

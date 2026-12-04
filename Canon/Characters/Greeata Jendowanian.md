@@ -79,7 +79,6 @@ Greeata Jendowanian first appeared in the [[The Star Wars Trilogy Special Editio
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sy Snootles](https://web.archive.org/web/20140222212552/http://starwars.com/explore/encyclopedia/characters/sysnootles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sysnootles) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Weapons & Uniforms: Jabba's Courtiers (Picture only)

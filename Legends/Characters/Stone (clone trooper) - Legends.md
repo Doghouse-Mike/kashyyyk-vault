@@ -149,10 +149,8 @@ Stone also appears in *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III:
 - ["The Gungan General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104230030/https://www.starwars.com/explore/the-clone-wars/ep112) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep112) is obsolete)
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct) (Picture only)
 
@@ -167,7 +165,7 @@ Stone also appears in *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III:
 [^gg-guide-3]: [*The Clone Wars* Episode Guide: The Gungan General](https://web.archive.org/web/20110815204606/https://www.starwars.com/theclonewars/guide/episode012.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode012.html) is defunct)
 [^EGS1-4]: *[[Star Wars - The Clone Wars – The Official Episode Guide - Season 1|Star Wars: The Clone Wars – The Official Episode Guide: Season 1]]*
 [^VGUB-5]: *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]*
-[^Encyclopedia-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
+[^Encyclopedia-6]:  [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
 [^TCWdates-7]: [[The Official Star Wars Fact File Part 90|*The Official Star Wars Fact File Part* 90]] 22 BBY 91-92: To Catch a Count dates the events of "[[The Gungan General]]" to [[22 BBY - Legends|22 BBY]].
 [^Dooku-Captured-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
 [^CWA-9]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* (In-game location: Training Room)

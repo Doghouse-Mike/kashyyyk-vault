@@ -82,10 +82,8 @@ Orphne first appeared in "[[Mercy Mission (episode)|Mercy Mission]]," the fifth 
 ## Sources
 
 - ["Mercy Mission" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150519/https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Orphne](https://web.archive.org/web/20130617230739/http://starwars.com/explore/encyclopedia/characters/orphne) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/orphne) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

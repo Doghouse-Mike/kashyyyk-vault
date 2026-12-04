@@ -117,7 +117,6 @@ In [[The Clone Wars - Decide Your Destiny - The Lost Legion|*The Lost Legion*]],
 - *[[Star Wars - The Clone Wars - Secrets of the Force Ultimate Sticker Collection|Star Wars: The Clone Wars: Secrets of the Force Ultimate Sticker Collection]]*
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Pack: [Republic Scout Speeder with ARF trooper](https://www.rebelscum.com/Republic_Scout_Speeder.asp))  ([backup link](https://web.archive.org/web/20201127172703/https://www.rebelscum.com/Republic_Scout_Speeder.asp))
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2010 Basic Figure: [#56: ARF Trooper (Kamino)](https://www.rebelscum.com/TCW56-ARF.asp))  ([backup link](https://web.archive.org/web/20210305081108/https://www.rebelscum.com/TCW56-ARF.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct)
 

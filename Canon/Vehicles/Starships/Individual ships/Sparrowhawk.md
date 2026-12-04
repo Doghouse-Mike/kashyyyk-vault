@@ -60,7 +60,7 @@ The *Sparrowhawk* appears in [[Delilah S. Dawson]]'s [[2015]] [[Canon|canon]] sh
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^SWE-1]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^Perfect-Weapon-2]: "[[The Perfect Weapon]]"
 [^Databank-3]: [Gauntlet Fighter](https://www.starwars.com/databank/gauntlet-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161211060454/https://www.starwars.com/databank/gauntlet-fighter))
 

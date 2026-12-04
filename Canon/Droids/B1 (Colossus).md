@@ -139,7 +139,7 @@ B1 first appeared in the *[[Star Wars Resistance]]* [[Star Wars Resistance Seaso
 [^Cyphers-and-Masks-3]: *[[Cyphers and Masks]]*
 [^The-Mutiny-4]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Mutiny]]"
 [^Battle-Droid-5]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid))
-[^battle-droid-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-6]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^B1-7]: [B1](https://www.starwars.com/databank/b1) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210621074304/https://www.starwars.com/databank/b1))
 [^No-Place-Safe-8]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[No Place Safe]]"
 [^Ambush-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"

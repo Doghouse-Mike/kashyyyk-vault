@@ -114,7 +114,6 @@ The rescue of Adi Gallia was created for the *[[Star Wars - The Clone Wars|Star 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
 - [[The Official Star Wars Fact File Part 23|*The Official Star Wars Fact File Part* 23]] PLO 1-6: Plo Koon (Picture only)

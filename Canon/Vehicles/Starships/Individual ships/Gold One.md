@@ -124,7 +124,7 @@ Following the [[Destruction of Alderaan]] and the [[Rescue of Princess Leia]], t
 ## Notes and references
 
 [^Rogue-One-Visual-Guide-1]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
+[^SWE-2]:  [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 [^SotG-3]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*
 [^SWCT-4]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [Y-wing Starfighter](https://starwarscardtrader.fandom.com/wiki/Y-wing_Starfighter_-_Blueprints)
 [^ANH-5]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]

@@ -266,7 +266,7 @@ The title "Darth" first appeared in [[George Lucas]]' [[1977]] film, [[Star Wars
 [^Episode-III-11]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Sidious-DB-12]: [Emperor Palpatine/Darth Sidious](https://www.starwars.com/databank/emperor-palpatine-darth-sidious) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150427/https://www.starwars.com/databank/emperor-palpatine-darth-sidious))
 [^Sacrifice-13]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sacrifice (episode)|Sacrifice]]"
-[^Sith-SWE-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-SWE-14]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Gaze-of-Stone-15]: "[[Gaze of Stone]]" — *[[Myths & Fables]]*
 [^A-Life-Immortal-16]: "[[A Life Immortal]]" — *[[Dark Legends]]*
 [^Master-Apprentice-17]: *[[Master & Apprentice]]*
@@ -274,7 +274,7 @@ The title "Darth" first appeared in [[George Lucas]]' [[1977]] film, [[Star Wars
 [^TSWB-19]: *[[The Star Wars Book]]*
 [^Dooku-JL-20]: *[[Dooku - Jedi Lost|Dooku: Jedi Lost]]*
 [^Kindling-21]: "[[The Kindling]]" — *[[Life Day Treasury]]*
-[^Bane-SWE-22]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^Bane-SWE-22]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^HC-2-23]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
 [^BMF-44-24]: [[Star Wars - Build the Millennium Falcon 44|*Star Wars: Build the Millennium Falcon* 44]] [[Starship Fact File|Starship Fact File: Sith Infiltrator — *Scimitar*]]
 [^TROS-EE-25]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*

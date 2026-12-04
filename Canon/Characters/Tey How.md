@@ -113,7 +113,6 @@ In the current *[[Star Wars]]* [[Canon|canon]], Tey How first appeared in the [[
 ## Sources
 
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
 - [The Trade Federation and Neimoidians: A History](https://web.archive.org/web/20190909220616/https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) is obsolete)

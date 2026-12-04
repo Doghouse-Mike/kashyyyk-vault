@@ -102,7 +102,6 @@ The *Corona*-class armed frigate was derived from [[1950s]]-era film concepts of
 
 - ["Dooku Captured" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031451/https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide))
 - ["A Test of Strength" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232312/https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (First identified as *Corona*-class armed frigate)
@@ -116,7 +115,7 @@ The *Corona*-class armed frigate was derived from [[1950s]]-era film concepts of
 ## Notes and references
 
 [^Starfighters-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^SWE-Pirate-saucer-mothership-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
+[^SWE-Pirate-saucer-mothership-2]:  [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 [^Databank-Pirate-saucer-mothership-3]: [Pirate Saucer Mothership](https://www.starwars.com/databank/pirate-saucer-mothership) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200309204933/https://www.starwars.com/databank/pirate-saucer-mothership))
 [^A-Test-of-Strength-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^BH-12-5]: [[Bounty Hunters 12|*Bounty Hunters* 12]]

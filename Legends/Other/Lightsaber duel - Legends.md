@@ -67,7 +67,6 @@ Most such duels were fought by varying permutations of participants allied with 
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Qui-Gon Jinn](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

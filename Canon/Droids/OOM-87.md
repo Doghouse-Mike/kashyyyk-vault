@@ -69,7 +69,7 @@ A B1 [[Battle droid|battle droid]], OOM-87 had [[Color|tan]] plating and a pair 
 [^Date-note-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]" to [[20 BBY]].
 [^A-Necessary-Bond-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]"
 [^Battle-Droid-3]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid))
-[^battle-droid-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-4]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 
 In other languages
 

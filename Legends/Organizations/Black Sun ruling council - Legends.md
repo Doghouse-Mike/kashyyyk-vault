@@ -43,10 +43,8 @@ In [[20 BBY - Legends|20 BBY]], all the council members were [[Mission to Mustaf
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct) (First identified as Black Sun ruling council)
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))

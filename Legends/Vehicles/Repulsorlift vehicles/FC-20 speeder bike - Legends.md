@@ -135,13 +135,10 @@ The [[Dark Jedi - Legends|Dark Jedi]] [[Garth Ezzar]] owned a speeder bike that 
 
    [Sith speeder](https://web.archive.org/web/20100203100630/http://starwars.com/databank/vehicle/sithspeeder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/sithspeeder/index.html) is defunct)
 - *[[Totally - The Phantom Menace|Totally: The Phantom Menace]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct) (as "Sith Speeder")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct) (as "Sith speeder")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
 - [[Star Wars Magazine 2 (2014)|*Star Wars Magazine* 2]]

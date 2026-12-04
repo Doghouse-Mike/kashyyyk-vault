@@ -74,7 +74,6 @@ Otoh Gunga was left abandoned after the attack. After the [[Battle of Naboo|defe
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
@@ -87,7 +86,7 @@ Otoh Gunga was left abandoned after the attack. After the [[Battle of Naboo|defe
 [^Atlas-note-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the [[Invasion of Naboo]] to [[32 BBY]]. Since this event was part of that conflict, then it must also take place in 32 BBY.
 [^OOM9-4]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [OOM-9](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
 [^SWOTFL-5]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
+[^SWE-6]:  [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 [^Shadow-Warrior-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
 
 | Invasion of Naboo · Galactic timeline · Previous: · Skirmish on the moon of Drazkel · Concurrent: · Open-Closed War · Next: · Separatist Crisis · Conflicts of the Naboo Crisis · Saak'ak · · · Theed · · · Tatooine · · · Otoh Langua · · · Otoh Gunga · · · Naboo · Related topics and articles · Boss Meetup · · · Eriadu Conference · · · Galactic Republic · · · Jedi Order · · · Judicial Forces · · · Prop 31-814D · · · Sith · · · Supreme Chancellor election · · · Trade Federation | | |

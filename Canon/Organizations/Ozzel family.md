@@ -36,7 +36,6 @@ The **Ozzel family** was a wealthy [[Human|human]] [[Carida|Caridan]] family. [[
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Ozzel](https://web.archive.org/web/20140101043410/http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) is defunct) (Picture only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Admiral Ozzel - Imperial Officer](https://starwarscardtrader.fandom.com/wiki/Admiral_Ozzel_-_Imperial_Officer_-_Base_Series_1)
@@ -46,6 +45,6 @@ The **Ozzel family** was a wealthy [[Human|human]] [[Carida|Caridan]] family. [[
 ## Notes and references
 
 [^SWCT-1]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Admiral Ozzel - Imperial Officer](https://starwarscardtrader.fandom.com/wiki/Admiral_Ozzel_-_Imperial_Officer_-_Base_Series_1)
-[^SWEKendal-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Ozzel](https://web.archive.org/web/20140101043410/http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) is defunct)
+[^SWEKendal-2]:  [Admiral Ozzel](https://web.archive.org/web/20140101043410/http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-ozzel) is defunct)
 [^3]: [Michael Sheard Interview With T-bone](http://michaelsheard.com:80/interviews/tbone.htm) on [MichaelSheard.com](http://michaelsheard.com) ([backup link](https://web.archive.org/web/20060108004119/http://michaelsheard.com:80/interviews/tbone.htm))
 [^Star-Wars-Episode-III-Revenge-of-the-Sith-4]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]

@@ -57,6 +57,6 @@ Moogs were first mentioned in *[[Dark Nest I - The Joiner King|Dark Nest I: The 
 
 [^TCSWE-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. 2, p. 354 ("moog")
 [^BOS-2]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
-[^Son-Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Son](https://web.archive.org/web/20140222215337/http://starwars.com/explore/encyclopedia/characters/son) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/son) is defunct)
+[^Son-Encyclopedia-3]:  [Son](https://web.archive.org/web/20140222215337/http://starwars.com/explore/encyclopedia/characters/son) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/son) is defunct)
 [^Tempest-4]: *[[Legacy of the Force - Tempest|Legacy of the Force: Tempest]]*
 [^DNI-5]: *[[Dark Nest I - The Joiner King|Dark Nest I: The Joiner King]]*

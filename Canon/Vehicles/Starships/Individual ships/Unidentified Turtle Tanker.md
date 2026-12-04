@@ -67,7 +67,6 @@ A **Terrapin-class Bulk Tanker** was owned by a [[Unidentified Sakiyan cargo hau
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide))
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide))
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*

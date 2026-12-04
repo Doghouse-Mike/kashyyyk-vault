@@ -73,22 +73,16 @@ During the [[19 BBY|last]] year of the [[Clone Wars]], Katooni was present for a
 
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))
 - ["A Necessary Bond" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-necessary-bond-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232019/https://www.starwars.com/series/clone-wars/a-necessary-bond-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ganodi](https://web.archive.org/web/20140222092810/http://starwars.com/explore/encyclopedia/characters/ganodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ganodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungi](https://web.archive.org/web/20131020184442/http://starwars.com/explore/encyclopedia/characters/gungi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gungi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Petro](https://web.archive.org/web/20131020162056/http://starwars.com/explore/encyclopedia/characters/petro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/petro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zatt](https://web.archive.org/web/20140112073723/http://starwars.com/explore/encyclopedia/characters/zatt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zatt) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (Mentioned only)

@@ -88,7 +88,6 @@ Prior to the book's release, Neth's story and the name of the character were rev
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 

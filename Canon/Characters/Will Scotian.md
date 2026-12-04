@@ -65,13 +65,10 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, Scotian first appea
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Princess Leia Organa](https://web.archive.org/web/20140101043148/http://starwars.com/explore/encyclopedia/characters/princessleia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princessleia) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Weapons & Uniforms: Alliance Pilots (Picture only)

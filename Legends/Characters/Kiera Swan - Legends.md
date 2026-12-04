@@ -72,10 +72,8 @@ Ledges began to slide out of the walls with a [[Electrified laser blade - Legend
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 
@@ -83,7 +81,7 @@ Ledges began to slide out of the walls with a [[Electrified laser blade - Legend
 
 [^SWI132-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 [^TB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
+[^SWE-3]:  [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 [^Episode-I-4]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^SW-The-Box---The-Clone-Wars-Episode-Guide-5]: ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete) (slide 2 caption)
 [^Prop-Culture-6]: [Prop Culture](https://www.disneyplus.com/series/disney-prop-culture/3vXywewCCYr5) on [[Disney+]]: "And so, the Black Pearl, we needed it to feel very different than the others. It's haunted, it's a special place. Wherever you look, you feel like you're being watched. This idea that the sails actually had personality to it, the way they were ripped, they almost had faces coming out. And yet, it's Jack Sparrow's Millennium Falcon. You know? It's his ship that he loves so much. So you have to not hate it, you actually have to think it's kind of beautiful." ([backup link](https://web.archive.org/web/20200515070401/https://www.disneyplus.com/series/disney-prop-culture/3vXywewCCYr5))

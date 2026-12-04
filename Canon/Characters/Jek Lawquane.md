@@ -96,7 +96,6 @@ Jek's first appearance was in the TV series [[Star Wars - The Clone Wars|*Star W
 
 - [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 - ["The Deserter" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-deserter-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033652/https://www.starwars.com/series/clone-wars/the-deserter-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cut Lawquane](https://web.archive.org/web/20130430205558/http://starwars.com/explore/encyclopedia/characters/cutlawquane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cutlawquane) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

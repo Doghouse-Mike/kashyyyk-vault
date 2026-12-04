@@ -98,10 +98,8 @@ Onca and Bulduga are not to be confused with [[Del Moomo|Del]] and [[Dob Moomo]]
 - [[Star Wars - The Clone Wars Magazine 12|*Star Wars: The Clone Wars Magazine* 12]]
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onca](https://web.archive.org/web/20140222220528/http://starwars.com/explore/encyclopedia/characters/onca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onca) is defunct)
 
@@ -109,7 +107,7 @@ Onca and Bulduga are not to be confused with [[Del Moomo|Del]] and [[Dob Moomo]]
 
 [^SWI132-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 [^TB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onca](https://web.archive.org/web/20140222220528/http://starwars.com/explore/encyclopedia/characters/onca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onca) is defunct)
+[^SWE-3]:  [Onca](https://web.archive.org/web/20140222220528/http://starwars.com/explore/encyclopedia/characters/onca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onca) is defunct)
 
 In other languages
 

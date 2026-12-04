@@ -54,10 +54,8 @@ After all the colonists were rescued, [[Governor - Legends|Governor]] [[Roshti -
 ## Sources
 
 - ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 

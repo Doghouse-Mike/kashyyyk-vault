@@ -189,100 +189,68 @@ tags:
 - [Making Episode IV: The Birth of a Lightsaber](https://www.starwars.com/video/making-episode-iv-the-birth-of-a-lightsaber) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140703045247/https://www.starwars.com/video/making-episode-iv-the-birth-of-a-lightsaber))
 - [Padawan Lost Episode Trailer](https://www.starwars.com/video/padawan-lost-episode-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140703223722/https://www.starwars.com/video/padawan-lost-episode-trailer)) (Indirect mention only)
 - [Star Wars: Force Collection Teaser Trailer](https://www.starwars.com/video/star-wars-force-collection-teaser-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140703024842/https://www.starwars.com/video/star-wars-force-collection-teaser-trailer))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker](https://web.archive.org/web/20140104085330/http://starwars.com/explore/encyclopedia/characters/anakinskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/anakinskywalker) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [astromech droids](https://web.archive.org/web/20131110191940/http://starwars.com/explore/encyclopedia/technology/astromechdroids) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/astromechdroids) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BARC speeder](https://web.archive.org/web/20131213012456/http://starwars.com/explore/encyclopedia/technology/barcspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/barcspeeder) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Needa](https://web.archive.org/web/20140531062113/http://starwars.com/explore/encyclopedia/characters/captain-needa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captain-needa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial shuttle](https://web.archive.org/web/20140108200742/http://starwars.com/explore/encyclopedia/technology/imperialshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialshuttle) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi starfighter](https://web.archive.org/web/20140106030512/http://starwars.com/explore/encyclopedia/technology/jedistarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedistarfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [stealth ship](https://web.archive.org/web/20131027213952/http://starwars.com/explore/encyclopedia/technology/stealthship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/stealthship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 - [New *Star Wars* Content Hits the Xbox Live Avatar Marketplace](https://www.starwars.com/news/new-star-wars-content-hits-the-xbox-live-avatar-marketplace) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210419120922/https://www.starwars.com/news/new-star-wars-content-hits-the-xbox-live-avatar-marketplace))

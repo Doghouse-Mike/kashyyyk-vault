@@ -80,7 +80,6 @@ The "Coruscant Air Taxi" entry in the new [[StarWars.com]] [[Databank (2014-)|Da
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)
@@ -101,7 +100,7 @@ The "Coruscant Air Taxi" entry in the new [[StarWars.com]] [[Databank (2014-)|Da
 [^DB-6]: [Coruscant Air Taxi](https://www.starwars.com/databank/coruscant-air-taxi) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170701030553/https://www.starwars.com/databank/coruscant-air-taxi))
 [^SWCL-7]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^OldDB-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Coruscant air taxi](https://web.archive.org/web/20100203094011/http://starwars.com/databank/vehicle/coruscantairtaxi/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/coruscantairtaxi/index.html) is defunct)
-[^SWcomE-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
+[^SWcomE-9]:  [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
 
 In other languages
 

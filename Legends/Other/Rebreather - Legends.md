@@ -58,7 +58,6 @@ tags:
    [A99 aquata breather](https://web.archive.org/web/20100328111000/http://starwars.com/databank/technology/aquatabreather/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/aquatabreather/index.html) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

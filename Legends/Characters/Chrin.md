@@ -59,7 +59,6 @@ Chrin and Typho recovered the remains of the [[T-series tactical droid - Legends
 ## Sources
 
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (Picture only)
 
@@ -67,7 +66,7 @@ Chrin and Typho recovered the remains of the [[T-series tactical droid - Legends
 
 [^SWTCWCE-1]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^TCWTV-2]: *[[The Clone Wars - The Valley|The Clone Wars: The Valley]]*
-[^Enc-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
+[^Enc-3]:  [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 [^ERC-4]: *[[The Essential Reader's Companion]]*
 
 In other languages

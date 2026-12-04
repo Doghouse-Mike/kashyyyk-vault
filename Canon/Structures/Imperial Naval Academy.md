@@ -58,7 +58,6 @@ The **Imperial Naval Academy**,[^SWE-Comp-2] originally known as **Prefsbelt Fle
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct) (First mentioned) (Indirect mention only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Hobbie Klivian - Snowspeeder Gunner](https://starwarscardtrader.fandom.com/wiki/Hobbie_Klivian_-_Snowspeeder_Gunner_-_Base_Series_1) (First identified as Prefsbelt Fleet Camp)

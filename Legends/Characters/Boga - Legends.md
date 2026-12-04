@@ -131,7 +131,6 @@ In the *[[Star Wars - Head-to-Head|Star Wars: Head-to-Head]]* book, it is proven
 
    "[[The Art Side of the Force]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (reprinted in [[Star Wars Insider Special Edition 2016|Special Edition 2016]] and [[Star Wars - Aliens, Creatures, and Droids|Aliens, Creatures, and Droids]])
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 - [[The Official Star Wars Fact File Part 37|*The Official Star Wars Fact File Part* 37]] UTA 1-6: Utapau
@@ -139,7 +138,7 @@ In the *[[Star Wars - Head-to-Head|Star Wars: Head-to-Head]]* book, it is proven
 ## Notes and references
 
 [^CharEnc-1]: *[[Star Wars Character Encyclopedia]]*
-[^SWE-Boga-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
+[^SWE-Boga-2]:  [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 [^ROTS-novel-3]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^Star-Wars-Head-to-Head-4]: *[[Star Wars - Head-to-Head|Star Wars: Head-to-Head]]*
 [^Star-Wars-Episode-III-Revenge-of-the-Sith-5]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]

@@ -139,10 +139,8 @@ An officer of the Coruscant Underworld Police appears as a playable character in
 ## Sources
 
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide)) (First identified as Coruscant underground police and underworld cops)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct) (First identified as Coruscant underworld police)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -163,13 +161,13 @@ An officer of the Coruscant Underworld Police appears as a playable character in
 [^R2-D2-1]: [[Star Wars - Build Your Own R2-D2 65|*Star Wars: Build Your Own R2-D2* 65]] [[Droid Directory|Droid Directory: Coruscant Law-Enforcement Droids]]
 [^Databank-2]: [Coruscant Underworld Police](https://www.starwars.com/databank/coruscant-underworld-police) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910040253/https://www.starwars.com/databank/coruscant-underworld-police))
 [^TCWCatchJedi-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
-[^Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
+[^Encyclopedia-4]:  [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
 [^OTLD-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[One Thousand Levels Down]]" — [[Star Wars Insider 151|*Star Wars Insider* 151]]
 [^TCAJepigui-6]: ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
 [^GoH-7]: *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 [^Join-the-Battle-8]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^EpgTCAJ-9]: ["To Catch a Jedi" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130223200340/https://www.starwars.com/explore/the-clone-wars/ep519) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep519) is obsolete)
-[^Republicpolicegunship-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
+[^Republicpolicegunship-10]:  [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 [^Twilight-Company-11]: *[[Battlefront - Twilight Company|Battlefront: Twilight Company]]*
 [^TJWKTM-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"
 [^The-Wrong-Jedi-13]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"

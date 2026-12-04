@@ -95,18 +95,16 @@ Hay-Zu was created for the [[The Clone Wars - Season Four|fourth season]] of *[[
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 
 ## Notes and references
 
-[^SWE-Hay-Zu-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
+[^SWE-Hay-Zu-1]:  [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
 [^Nomad-Droids-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
-[^SWE-Patitites-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
+[^SWE-Patitites-3]:  [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 [^TCWdates-406-4]: [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)) places "[[Nomad Droids]]" between "[[Shadow Warrior]]" and "[[Darkness on Umbara]]", which are both dated to [[20 BBY - Legends|20 BBY]] by [[The Official Star Wars Fact File Part 75|*The Official Star Wars Fact File Part* 75]] 20 BBY 23-24: The Capture of Grievous and [[The Official Star Wars Fact File Part 53|*The Official Star Wars Fact File Part* 53]] 20 BBY 25-28: Battle of Umbara respectively.
 [^Star-Wars-The-Clone-Wars-Episode-Guide-5]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^SW-Nomad-Droids---The-Clone-Wars-Episode-Guide-6]: ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete)

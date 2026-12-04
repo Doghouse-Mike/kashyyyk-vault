@@ -170,7 +170,6 @@ Anakin Skywalker’s Delta-7B *Aethersprite*-class light interceptor first appea
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi starfighter](https://web.archive.org/web/20140106030512/http://starwars.com/explore/encyclopedia/technology/jedistarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedistarfighter) is defunct)
 - *[[Ultimate Star Wars]]*

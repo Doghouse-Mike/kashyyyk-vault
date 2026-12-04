@@ -35,7 +35,6 @@ A **longblaster** was a type of [[Blaster rifle|blaster rifle]] manufactured for
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [IG-88](https://web.archive.org/web/20140108163528/http://starwars.com/explore/encyclopedia/characters/ig88) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ig88) is defunct) (Picture only)
 - *[[Star Wars Rebels - The Visual Guide|Star Wars Rebels: The Visual Guide]]*

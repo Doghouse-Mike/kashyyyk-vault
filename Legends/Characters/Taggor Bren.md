@@ -124,7 +124,7 @@ Taggor Bren received his name and official backstory in "[[Taggor Bren - One Dan
 [^Height-3]: The cover of *[[Boba Fett ½]]* establishes that Taggor Bren was around the same height as [[Boba Fett - Legends|Boba Fett]]. [[The Official Star Wars Fact File 27|*The Official Star Wars Fact File* 27]] FET 9-14: Boba Fett states that Boba Fett was 1.83 [[Meter - Legends|meters]] tall, thus Bren must also be around that height.
 [^GalaxyMag-4]: ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800) "[[Taggor Bren - One Dangerous Bounty Hunter|Taggor Bren: One Dangerous Bounty Hunter]]" — [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]]
 [^TEA-5]: *[[The Essential Atlas]]*
-[^Encyclopedia-Tusken-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
+[^Encyclopedia-Tusken-6]:  [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
 [^GPBTG-7]: [[Galactic Phrase Book & Travel Guide (real-life book)|*Galactic Phrase Book & Travel Guide*]]
 [^Wildlife-8]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 [^EaWOOG-9]: [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]

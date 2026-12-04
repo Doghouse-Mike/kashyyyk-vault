@@ -154,7 +154,6 @@ Concept art of the character was done by [[Bosco Ng]].[^Tumblr-8] An early model
 - ["The Mandalore Plot" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310222228/https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide))
 - ["Voyage of Temptation" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033651/https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide))
 - ["Corruption" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/corruption-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/corruption-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
 - [[Star Wars Helmet Collection 39|*Star Wars Helmet Collection*: Zam Wesell]] Databank A-Z: Kwazel Maw–Sly Moore
@@ -169,7 +168,7 @@ Concept art of the character was done by [[Bosco Ng]].[^Tumblr-8] An early model
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
+[^SWE-1]:  [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Voyage of Temptation]]" including Tal Merrik's [[Death|death]] aboard the *[[Coronet]]* to [[21 BBY]].
 [^TMP-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^VoT-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"

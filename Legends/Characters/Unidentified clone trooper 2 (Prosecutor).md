@@ -54,6 +54,6 @@ The clone trooper's first appearance was in the [[LucasArts]] [[Star Wars video 
 
 ## Notes and references
 
-[^Enc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Enc-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^SWRC-2]: *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
 [^date-3]: *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]* places the mission on the *[[Prosecutor]]* 367 [[Standard day - Legends|days]] after the [[First Battle of Geonosis - Legends|First Battle of Geonosis]], which takes place after the start of [[22 BBY - Legends|22 BBY]] according to *[[The New Essential Chronology]]*. Because *[[The Essential Atlas]]* states that a galactic standard year consisted of 368 days, this would mean that the mission occurred in [[21 BBY - Legends|21 BBY]].

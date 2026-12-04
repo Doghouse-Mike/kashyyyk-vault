@@ -113,7 +113,6 @@ Jedi Padawan Bene
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Last Stand of the Jedi!]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 

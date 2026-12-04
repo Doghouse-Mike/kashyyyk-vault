@@ -93,7 +93,7 @@ They were trained by the [[Zygerrian|Zygerrians]] to be used as transportation[^
 
 [^Bestiary-1]: *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 [^Databank-Brezak-2]: [Brezak](https://www.starwars.com/databank/brezak) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210628002430/https://www.starwars.com/databank/brezak))
-[^SWE-Brezak-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
+[^SWE-Brezak-3]:  [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
 [^AA-4]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
 [^VE-5]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^BMF-91-6]: [[Star Wars - Build the Millennium Falcon 91|*Star Wars: Build the Millennium Falcon* 91]] [[Guide to the Galaxy|Guide to the Galaxy: Zygerria — World of Slavery]]

@@ -74,13 +74,10 @@ Pluma Sodi first appeared in the episode "[[Bounty (episode)|Bounty]]" of the [[
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -94,7 +91,7 @@ Pluma Sodi first appeared in the episode "[[Bounty (episode)|Bounty]]" of the [[
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
+[^SWE-1]:  [Pluma Sodi](https://web.archive.org/web/20140108131533/http://starwars.com/explore/encyclopedia/characters/plumasodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plumasodi) is defunct)
 [^Bounty-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^TCWE-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^DD-4]: *[[Dark Disciple]]*

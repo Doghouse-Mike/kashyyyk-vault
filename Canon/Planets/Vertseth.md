@@ -45,7 +45,6 @@ Vertseth was first mentioned in the *[[Star Wars Legends]]* reference book *[[St
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct) (First mentioned)
 - *[[Ultimate Star Wars]]*

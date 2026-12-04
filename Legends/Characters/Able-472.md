@@ -123,9 +123,9 @@ Able-472 was created by [[Genndy Tartakovsky]] for the [[2003]] animated televis
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^DB-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Able-472](https://web.archive.org/web/20100706041247/http://starwars.com/databank/character/able472/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/able472/index.html) is defunct)
-[^Jango-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-3]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 [^NEGD-4]: *[[The New Essential Guide to Droids]]* (*Colicoid Annihilator Droid*)
 [^CW8-5]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 8 (Star Wars - Clone Wars)|Chapter 8]]"
 [^CW3-6]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 3 (Star Wars - Clone Wars)|Chapter 3]]"

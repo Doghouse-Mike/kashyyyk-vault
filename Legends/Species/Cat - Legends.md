@@ -76,7 +76,6 @@ There were also several [[Sentience - Legends|sentient]] [[Feline - Legends|feli
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - [[Planet Hoppers]]: [[Planet Hoppers - Cathar|Cathar]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100111073408/http://www.wizards.com/default.asp?x=starwars/article/PHCathar)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/PHCathar) is defunct)
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

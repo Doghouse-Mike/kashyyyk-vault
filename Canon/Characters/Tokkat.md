@@ -110,7 +110,6 @@ At twenty-two years old, Apostolos filmed scenes in both the Ewok village set an
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Picture only)
 - [[Star Wars Force Attax|*Star Wars* Force Attax]] — [[Star Wars Force Attax - The Force Awakens|*The Force Awakens*]] Card: [Tokkat](https://www.tcdb.com/ViewCard.cfm/sid/122192/cid/8287758/2016-Topps-Force-Attax-Star-Wars-The-Force-Awakens-30-Tokkat) ([backup link](https://web.archive.org/web/20250415095110/https://www.tcdb.com/ViewCard.cfm/sid/122192/cid/8287758/2016-Topps-Force-Attax-Star-Wars-The-Force-Awakens-30-Tokkat))

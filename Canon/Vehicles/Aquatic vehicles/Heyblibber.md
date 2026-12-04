@@ -44,10 +44,8 @@ The **heyblibber** was a model of [[Submarine|submarine]] used by the [[Gungan|G
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster
@@ -60,7 +58,7 @@ The **heyblibber** was a model of [[Submarine|submarine]] used by the [[Gungan|G
 
 ## Notes and references
 
-[^Boss-Nass-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
+[^Boss-Nass-1]:  [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
 [^Episode-1-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 
 In other languages

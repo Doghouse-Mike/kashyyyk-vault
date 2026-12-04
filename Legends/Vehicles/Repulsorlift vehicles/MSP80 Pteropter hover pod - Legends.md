@@ -86,7 +86,6 @@ When the hunting games began, three Trandoshans got on each speeder, flew into t
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]* (First identified as MSP80 Pteropter hover pod)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Garnac](https://web.archive.org/web/20140209135129/http://starwars.com/explore/encyclopedia/characters/garnac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/garnac) is defunct)
 

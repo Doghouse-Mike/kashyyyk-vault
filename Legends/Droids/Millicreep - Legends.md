@@ -57,7 +57,6 @@ Although *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars
 
 - ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 

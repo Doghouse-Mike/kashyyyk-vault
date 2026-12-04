@@ -175,7 +175,6 @@ Bec Lawise first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Cl
 
 - ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide)) (First identified as Bec Lawise)
 - ["Crisis at the Heart" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222092840/https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - [[Star Wars - Build the Millennium Falcon 92|*Star Wars: Build the Millennium Falcon* 92]] [[Guide to the Galaxy|Guide to the Galaxy: Scipio — Banking Clan World]] (Picture only)

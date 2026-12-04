@@ -63,10 +63,8 @@ They were used as trade goods as well.
 - *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sebulba's Podracer](https://web.archive.org/web/20131024203147/http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) is defunct) (Picture only)
 

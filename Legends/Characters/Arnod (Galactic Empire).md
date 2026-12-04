@@ -85,7 +85,6 @@ Arnod's starfighter was created for [[1980]]'s [[Original trilogy|original trilo
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Hoth asteroid field](https://web.archive.org/web/20110828215536/http://starwars.com/databank/location/hothasteroidfield/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/hothasteroidfield/index.html) is defunct) (Starfighter only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Starfighter only)
 - [[2015 Topps Star Wars Illustrated - The Empire Strikes Back|2015 Topps *Star Wars* Illustrated: *The Empire Strikes Back*]] Card: [Entering the Asteroid Field](https://www.tcdb.com/ViewCard.cfm/sid/112358/cid/7720188/2015-Topps-Star-Wars-Illustrated-The-Empire-Strikes-Back-47-Entering-the-Asteroid-Field)  ([backup link](https://web.archive.org/web/20220706204855/https://www.tcdb.com/ViewCard.cfm/sid/112358/cid/7720188/2015-Topps-Star-Wars-Illustrated-The-Empire-Strikes-Back-47-Entering-the-Asteroid-Field)) (Starfighter only)

@@ -41,7 +41,6 @@ The ***Marauder***[^K0-5D-3] was a [[Starship|starship]] operated by [[Weequay]]
 ## Sources
 
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide)) (First identified as *Marauder*)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [K0-5D](https://web.archive.org/web/20131213081350/http://starwars.com/explore/encyclopedia/technology/ko5d) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ko5d) is defunct)
 - *[[Star Wars - How Not to Get Eaten by Ewoks and Other Galactic Survival Skills|Star Wars: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills]]*

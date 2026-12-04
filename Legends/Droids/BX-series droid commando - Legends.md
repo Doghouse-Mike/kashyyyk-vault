@@ -219,7 +219,6 @@ BX-series droid commandos (at least some with markings designating the rank of c
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[Action Stations|Action Stations: Grievous Damage]]
 - *[[The Essential Guide to Warfare]]*
 - *[[The Clone Wars - Masters of the Force|The Clone Wars: Masters of the Force]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
@@ -227,7 +226,7 @@ BX-series droid commandos (at least some with markings designating the rank of c
 ## Notes and references
 
 [^TCWCG-1]: *[[The Clone Wars Campaign Guide]]*
-[^SWECommando-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^SWECommando-2]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 [^TCW-H2H-3]: *[[Star Wars - The Clone Wars - Head-to-Head|Star Wars: The Clone Wars: Head-to-Head]]*
 [^Commando-droids-gender-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^TCWRookies-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"

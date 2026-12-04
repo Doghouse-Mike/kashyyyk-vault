@@ -74,7 +74,7 @@ Taggart appeared in "[[A Friend in Need]],"[^FiN-1] the fourteenth episode in th
 ## Notes and references
 
 [^FiN-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
-[^Senate-Guard-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^Senate-Guard-2]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^FiN-Date-3]: [[The Official Star Wars Fact File Part 81|*The Official Star Wars Fact File Part* 81]] 20 BBY 33-34: Death Watch on Carlac dates the events of "[[A Friend in Need]]" to [[20 BBY - Legends|20 BBY]].
 [^ShadowConspiracy-4]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
 [^Myth-Creatures-1-5]: [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)

@@ -44,7 +44,6 @@ tags:
 
 - [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]]
 - ["Friends and Enemies" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422174157/https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pablo](https://web.archive.org/web/20131031004019/http://starwars.com/explore/encyclopedia/characters/pablo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/pablo) is defunct)
 - [Pablo](https://www.starwars.com/databank/pablo) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20171211182716/https://www.starwars.com/databank/pablo))
@@ -52,7 +51,7 @@ tags:
 ## Notes and references
 
 [^FAE-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pablo](https://web.archive.org/web/20131031004019/http://starwars.com/explore/encyclopedia/characters/pablo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/pablo) is defunct)
+[^SWE-2]:  [Pablo](https://web.archive.org/web/20131031004019/http://starwars.com/explore/encyclopedia/characters/pablo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/pablo) is defunct)
 
 In other languages
 

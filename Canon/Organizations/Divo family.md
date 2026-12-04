@@ -59,7 +59,6 @@ The **Divo family** was a [[Human|human]] bloodline of [[Law enforcement agency|
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*

@@ -138,7 +138,6 @@ Harches first appeared in "[[Cat and Mouse]]," the sixteenth episode in the [[Th
 ## Sources
 
 - ["Cat and Mouse" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161205/https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct) (First identified as Harch)
 - *[[Ultimate Star Wars]]*
@@ -171,7 +170,7 @@ Harches first appeared in "[[Cat and Mouse]]," the sixteenth episode in the [[Th
 [^Tempest-Breaker-10]: *[[The High Republic - Tempest Breaker|The High Republic: Tempest Breaker]]*
 [^Rising-Storm-11]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*
 [^Trail-of-Shadows-5-12]: [[The High Republic - Trail of Shadows 5|*The High Republic: Trail of Shadows* 5]]
-[^Admiral-Trench-SWE-13]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
+[^Admiral-Trench-SWE-13]:  [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
 
 In other languages
 

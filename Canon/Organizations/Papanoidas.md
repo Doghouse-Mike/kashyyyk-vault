@@ -50,20 +50,16 @@ The **Papanoidas** were a [[Pantoran]] family. The patriarch of the family, [[No
 
 - [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct)
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (First identified as Papanoidas, simultaneous with
 
-  ![[_attachments/Encyclopedia-Logo.jpg|81]]
+  
 
    [Tatooine](https://web.archive.org/web/20131226024326/http://starwars.com/explore/encyclopedia/locations/tatooine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/tatooine) is defunct))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tatooine](https://web.archive.org/web/20131226024326/http://starwars.com/explore/encyclopedia/locations/tatooine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/tatooine) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* (Picture only)
@@ -80,7 +76,7 @@ The **Papanoidas** were a [[Pantoran]] family. The patriarch of the family, [[No
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
+[^Encyclopedia-1]:  [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]" to [[21 BBY]].
 [^Date-2-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^PABG-4]: [Padmé Amidala Biography Gallery](https://www.starwars.com/databank/padm-amidala-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210308192415/https://www.starwars.com/databank/padm-amidala-biography-gallery))

@@ -100,7 +100,6 @@ Djas Puhr first appeared in [[Star Wars - Episode IV A New Hope|*Star Wars*: Epi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Weapons & Uniforms: Mos Eisley Spaceport Cantina (Picture only)

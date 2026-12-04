@@ -75,7 +75,6 @@ On the bomb, several phrases like "CAUTION ION DETONATOR" and "THIS IS FOR YOU D
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] BOL 1-2: Sionver Boll
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 

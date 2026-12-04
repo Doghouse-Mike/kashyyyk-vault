@@ -147,7 +147,6 @@ There is a reference to Krail in the video game [*Warcraft III: Reign of Chaos*]
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - Movie Heroes|Star Wars: Movie Heroes]]* (Pack: [Yavin Pilot Pack](https://www.rebelscum.com/Yavin-Pilot-Pack-2012-Movie-Heroes-Multipack.asp))  ([backup link](https://web.archive.org/web/20170829120226/https://www.rebelscum.com/Yavin-Pilot-Pack-2012-Movie-Heroes-Multipack.asp))
 - [[The Official Star Wars Fact File Part 1 (2013)|*The Official Star Wars Fact File Part* 1 (2013)]] YAV 1-4: The Battle of Yavin
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 - *[[Star Wars in 100 Scenes]]* (as Pops)

@@ -96,10 +96,8 @@ Boelo first appeared as an uncredited extra in the [[1977]] film [[Star Wars - E
 - *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]* (Picture only)
 - *[[Star Wars Annual 2009]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Picture only)
 

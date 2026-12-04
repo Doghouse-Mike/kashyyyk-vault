@@ -72,7 +72,6 @@ While unnamed in *[[Labyrinth of Evil]]*, the Jedi defending the Supreme Chancel
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 112|*Star Wars Insider* 112]]
 - [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (Geonosis Arena Showdown Pack: [#5: Roth-Del Masona & Super Battle Droid](https://www.rebelscum.com/TLCArena5-Roth_SBD.asp))  ([backup link](https://web.archive.org/web/20190926185521/https://www.rebelscum.com/TLCArena5-Roth_SBD.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 

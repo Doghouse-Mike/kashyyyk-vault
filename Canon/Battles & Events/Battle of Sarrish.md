@@ -54,10 +54,8 @@ The Battle of Sarrish was first [[Canon|canonically]] mentioned in "[[Missing in
 ## Sources
 
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - *[[Ultimate Star Wars]]*

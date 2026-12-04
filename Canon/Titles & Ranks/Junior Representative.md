@@ -58,7 +58,6 @@ A **Junior Representative**, or more commonly called simply **Representative**, 
 
 - ["Bombad Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide))
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct)
 - [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order

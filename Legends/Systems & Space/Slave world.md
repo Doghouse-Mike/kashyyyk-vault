@@ -32,7 +32,6 @@ An Imperial **slave world** was a [[Planet - Legends|planet]] that the [[Galacti
 - [[Star Wars - The Clone Wars Comic 6.29|*Star Wars: The Clone Wars* Comic 6.29]] (as slave planet)
 - [[Star Wars - The Clone Wars Magazine 10|*Star Wars: The Clone Wars Magazine* 10]] (as slave planet)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
 

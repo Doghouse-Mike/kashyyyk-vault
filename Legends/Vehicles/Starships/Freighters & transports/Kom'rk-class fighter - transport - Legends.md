@@ -145,7 +145,6 @@ The *Kom'rk*-class fighter/transport first appeared in the *[[Star Wars - The Cl
 - ["The Mandalore Plot" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep212) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep212) is obsolete) (Picture only)
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [9525 Pre Vizsla's Mandalorian Fighter](https://brickipedia.fandom.com/wiki/9525_Pre_Vizsla%27s_Mandalorian_Fighter))
 - ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (First identified as Gauntlet starfighter)
 
@@ -153,7 +152,7 @@ The *Kom'rk*-class fighter/transport first appeared in the *[[Star Wars - The Cl
 
 [^TCWIV-1]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 [^Etrivia-2]: ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
-[^GauntletFighter-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^GauntletFighter-3]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^TMP-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^Eminence-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Date-6]: *[[Star Wars Annual 2011]]*

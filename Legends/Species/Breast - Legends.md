@@ -249,7 +249,7 @@ The [[2010]] art book *[[Star Wars Art - Visions|Star Wars Art: Visions]]* featu
 [^Crimson-Empire-34]: [[Crimson Empire II - Council of Blood 2|*Crimson Empire II: Council of Blood* 2]]
 [^Wretched-Hives-35]: *[[Wretched Hives of Scum & Villainy]]*
 [^Star-Wars-102-36]: [[Star Wars (1977) 102|*Star Wars* (1977) 102]]
-[^SWE-Mon-Calamari-37]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
+[^SWE-Mon-Calamari-37]:  [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
 [^CW-25-38]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 25 (Star Wars - Clone Wars)|Chapter 25]]"
 [^CW-5-39]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 5 (Star Wars - Clone Wars)|Chapter 5]]"
 [^Episode-VI-SE-40]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] ([[The Star Wars Trilogy Special Edition|*Special Edition*]] onward)

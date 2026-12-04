@@ -81,7 +81,6 @@ Jestefad first appeared in the [[Prequel trilogy|prequel trilogy]] film, [[Star 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mustafar](https://web.archive.org/web/20131227185508/http://starwars.com/explore/encyclopedia/locations/mustafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mustafar) is defunct) (Indirect mention only)
 - [[Star Wars - Build the Millennium Falcon 17|*Star Wars: Build the Millennium Falcon* 17]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Mustafar]] (First identified as Jestefad)

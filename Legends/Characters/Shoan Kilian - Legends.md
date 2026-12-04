@@ -99,10 +99,8 @@ Kilian first appeared in "[[Death Trap]]," the twentieth episode of the *[[Star 
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]* (First identified as Shoan)
 - *[[Star Wars - The Clone Wars Annual 2011|Star Wars: The Clone Wars Annual 2011]]*
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Kilian](https://web.archive.org/web/20140116172749/http://starwars.com/explore/encyclopedia/characters/admiralkilian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralkilian) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack cruiser](https://web.archive.org/web/20140108214711/http://starwars.com/explore/encyclopedia/technology/republiccruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republiccruiser) is defunct)
 

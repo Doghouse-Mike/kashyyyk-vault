@@ -57,7 +57,6 @@ Tedn Dahai was portrayed by [[Doug Beswick]].[^Archeology-3]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (First identified as Tedn Dahai)

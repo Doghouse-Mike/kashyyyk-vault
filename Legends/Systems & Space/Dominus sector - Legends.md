@@ -139,7 +139,7 @@ Assumption ends here.
 [^Star-Wars-2013-4-13]: [[Star Wars (2013) 4|*Star Wars* (2013) 4]]
 [^Poster-14]: "[[Cantina Communications]]" — [[Star Wars Official Poster Monthly 16|*Star Wars Official Poster Monthly* 16]]
 [^TFUCG-15]: *[[The Force Unleashed Campaign Guide]]*
-[^SWE-16]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
+[^SWE-16]:  [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
 [^TEGtW-17]: *[[The Essential Guide to Warfare]]*
 [^GatORW-18]: *[[Geonosis and the Outer Rim Worlds]]*
 

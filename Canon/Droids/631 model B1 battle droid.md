@@ -71,7 +71,7 @@ The 631 first appeared in "[[Duel of the Droids]]," the seventh episode of the [
 [^Battle-Droid-1]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid))
 [^Duel-of-the-Droids-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duel of the Droids]]"
 [^VE-3]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^battle-droid-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-4]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^BMF-5]: [[Star Wars - Build the Millennium Falcon 56|*Star Wars: Build the Millennium Falcon* 56]] [[Starship Fact File|Starship Fact File: Skytop Station Battlesphere]]
 [^Galactic-Atlas-6]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Episode-Guide-7]: ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))

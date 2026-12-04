@@ -55,7 +55,6 @@ It was run by [[Borkus - Legends|Borkus]], a [[Gender - Legends|male]] [[Sullust
 
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct) (Indirect mention only)
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide)) (First identified as Power Sliders)

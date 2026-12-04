@@ -84,14 +84,13 @@ The Episode Guide Trivia Gallery at [[StarWars.com]] detailed more on tookas, wi
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]* (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct) (First clarified that Adoris Feline and tooka are the same)
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
+[^SWE-1]:  [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 [^TCAJ-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
 [^Explore-To-Catch-a-Jedi-3]: ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
 

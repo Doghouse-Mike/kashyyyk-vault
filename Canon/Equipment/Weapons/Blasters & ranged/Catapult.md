@@ -41,13 +41,10 @@ An Ewok catapult
 ## Sources
 
 - *[[Star Wars - A Galaxy at War|Star Wars: A Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster
@@ -58,7 +55,7 @@ An Ewok catapult
 
 ## Notes and references
 
-[^Ency-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
+[^Ency-1]:  [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 [^Ep1-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Ep6-3]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 

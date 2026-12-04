@@ -126,7 +126,6 @@ Despite Colt's demise,[^ARC-Troopers-3] his animation model was erroneously used
 - ["Clone Cadets" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111018045119/https://www.starwars.com/explore/the-clone-wars/ep301) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep301) is obsolete)
 - ["ARC Troopers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110923095425/https://www.starwars.com/explore/the-clone-wars/ep302) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep302) is obsolete) (Indirect mention only)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)

@@ -134,7 +134,7 @@ Oga's Cantina bar at the theme park [[Star Wars - Galaxy's Edge|*Star Wars*: Gal
 [^Last-Shot-11]: *[[Last Shot]]*
 [^Traveler-s-Guide-12]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]*
 [^DB-Tatooine-13]: [Tatooine](https://www.starwars.com/databank/tatooine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805131929/https://www.starwars.com/databank/tatooine))
-[^SWE-Tuskens-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
+[^SWE-Tuskens-14]:  [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
 [^ACGS-15]: "[[All Creatures Great and Small]]"
 [^GEStaff-16]: [[Oga's Cantina]] has official backstory elements that, while not directly published for the public, are officially [[Canon|canon]] details that can be obtained verbally from cast members working in the [[Cantina (2)|cantina]].
 [^OldDB-17]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [worrt](https://web.archive.org/web/20110912013222/http://starwars.com/databank/creature/worrt/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/worrt/index.html) is defunct)

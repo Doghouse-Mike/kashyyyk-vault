@@ -27,7 +27,6 @@ tags:
 
 ## External links
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 - [Police Droid](https://www.starwars.com/databank/police-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910060840/https://www.starwars.com/databank/police-droid))

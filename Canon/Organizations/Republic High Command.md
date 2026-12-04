@@ -64,7 +64,6 @@ Republic High Command was first mentioned in *[[Star Wars]]* [[Canon|canon]] in 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Republic Strategic Command)
 - [[Star Wars - Build the Millennium Falcon 35|*Star Wars: Build the Millennium Falcon* 35]] [[Starship Fact File|Starship Fact File: *Venator*-class Star Destroyer]] (First identified as Republic High Command)
@@ -86,7 +85,7 @@ Republic High Command was first mentioned in *[[Star Wars]]* [[Canon|canon]] in 
 [^rebelsvisual-5]: *[[Star Wars Rebels - The Visual Guide|Star Wars Rebels: The Visual Guide]]*
 [^Thrawn-Alliances-6]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
 [^BMF-35-7]: [[Star Wars - Build the Millennium Falcon 35|*Star Wars: Build the Millennium Falcon* 35]] [[Starship Fact File|Starship Fact File: *Venator*-class Star Destroyer]]
-[^Colonel-Meebur-Gascon-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
+[^Colonel-Meebur-Gascon-8]:  [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
 [^Low-Red-Moon-9]: *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]*
 [^Slick-lines-10]: Although Slick's name is not used in *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*, the book and the information it introduces clearly references the events of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[The Hidden Enemy]]" and Slick's actions within its story.
 

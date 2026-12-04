@@ -41,10 +41,8 @@ At some point in his term, Valorum secretly sent [[Jedi Master]] [[Sifo-Dyas]] a
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Republic](https://web.archive.org/web/20140106231915/http://starwars.com/explore/encyclopedia/groups/galacticrepublic) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticrepublic) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan

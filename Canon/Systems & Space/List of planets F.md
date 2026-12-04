@@ -77,7 +77,7 @@ tags:
 [^Inquisitor-Rise-of-the-Red-Blade-28]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 [^Florrum-DB-29]: [Florrum](https://www.starwars.com/databank/florrum) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170806132403/https://www.starwars.com/databank/florrum))
 [^Revival-30]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
-[^Gwarm-31]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
+[^Gwarm-31]:  [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
 [^Dooku-Captured-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
 [^Florrum-Coordinates-33]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]* places Florrum in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square R-5 of the [[Standard Galactic Grid]].
 [^The-Lost-Jedi-Ship-34]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Lost Jedi Ship]]"

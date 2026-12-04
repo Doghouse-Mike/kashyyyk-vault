@@ -231,7 +231,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], this conflict was known as the [[N
 
 ## Notes and references
 
-| [^Mandalorian-note-1]: According to ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct), the [[Mandalorian|Mandalorians]] declared war on the Old Republic, which was replaced by the modern [[Galactic Republic]] in [[1032 BBY]]. This is as *[[The Star Wars Book]]* states that the modern Galactic Republic was founded 1,032 [[Standard year|years]] before [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to 1032 [['ABY-BBY' dating system|BBY]]. Hence, the Mandalorian-[[Jedi]] War must have taken place before the fall of the Old Republic in 1032 BBY, before the end of the Jedi-[[Sith]] War.
+| [^Mandalorian-note-1]: According to  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct), the [[Mandalorian|Mandalorians]] declared war on the Old Republic, which was replaced by the modern [[Galactic Republic]] in [[1032 BBY]]. This is as *[[The Star Wars Book]]* states that the modern Galactic Republic was founded 1,032 [[Standard year|years]] before [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to 1032 [['ABY-BBY' dating system|BBY]]. Hence, the Mandalorian-[[Jedi]] War must have taken place before the fall of the Old Republic in 1032 BBY, before the end of the Jedi-[[Sith]] War.
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the end of the Jedi-Sith War to [[1032 BBY|1,032 BBY]].
 [^Helmet-Collection-29-3]: [[Star Wars Helmet Collection 29|*Star Wars Helmet Collection*: Snowtrooper]] Databank A-Z: Jelucan–Lord Junn
 [^SWP-4]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
@@ -244,7 +244,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], this conflict was known as the [[N
 [^Timelines-11]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Endless-12]: *[[Endless Vigil]]*
 [^Secrets-of-the-Jedi-13]: *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]*
-[^Sith-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-14]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Star-Wars-9-15]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^Death-Star-Superlaser-16]: [Death Star Superlaser](https://www.starwars.com/databank/death-star-superlaser) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210310220007/https://www.starwars.com/databank/death-star-superlaser))
 [^Big-Bang-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Big Bang]]"
@@ -260,7 +260,7 @@ In [[Star Wars Legends|*Star Wars* Legends]], this conflict was known as the [[N
 [^Episode-III-27]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Kylo-2-28]: [[The Rise of Kylo Ren 2|*The Rise of Kylo Ren* 2]]
 [^Bane-DB-29]: [Darth Bane](https://www.starwars.com/databank/darth-bane) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191016050833/https://www.starwars.com/databank/darth-bane))
-[^Bane-SWE-30]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^Bane-SWE-30]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^Helmet2-31]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
 [^Moraband-DB-32]: [Moraband](https://www.starwars.com/databank/moraband) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191016051015/https://www.starwars.com/databank/moraband))
 [^Bust-Collection-33]: [[Star Wars Bust Collection 30|*Star Wars Bust Collection*: Imperial Royal Guard]] [[Star Wars Universe|Star Wars Universe: The Emperor's Inner Circle]]

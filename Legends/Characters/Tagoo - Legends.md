@@ -50,10 +50,8 @@ Tagoo was voiced by [[Matthew Wood]] in the episode "[[Nomad Droids]]."[^Nomad-D
 ## Sources
 
 - ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete) (First identified as Tagoo)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 

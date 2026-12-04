@@ -35,7 +35,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct) (First mentioned)
 - "[[Database]]" — [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]]
@@ -43,4 +42,4 @@ tags:
 ## Notes and references
 
 [^OSWM-123-1]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]]
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
+[^Encyclopedia-2]:  [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)

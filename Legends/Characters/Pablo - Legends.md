@@ -60,7 +60,6 @@ When [[Cad Bane - Legends|Cad Bane]], [[Moralo Eval - Legends|Moralo Eval]], and
 ## Sources
 
 - ["Friends and Enemies" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120229040704/https://www.starwars.com/explore/the-clone-wars/ep416) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep416) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pablo](https://web.archive.org/web/20131031004019/http://starwars.com/explore/encyclopedia/characters/pablo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/pablo) is defunct)
 

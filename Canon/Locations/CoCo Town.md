@@ -79,7 +79,6 @@ During the [[Galactic Civil War]], the [[Galactic Empire]] and the [[New Republi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
 - [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Databank A-Z: Barada–Depa Billaba (Picture only)

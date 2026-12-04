@@ -90,7 +90,7 @@ Dizzy's rancor keeper costume.
 [^Rancor-Keeper-3]: [Rancor Keeper](https://www.starwars.com/databank/rancor-keeper) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220807071800/https://www.starwars.com/databank/rancor-keeper))
 [^Beastmaster-4]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
 [^Ultimate-Star-Wars-5]: *[[Ultimate Star Wars]]*
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [rancor](https://web.archive.org/web/20131226175309/http://starwars.com/explore/encyclopedia/characters/rancor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rancor) is defunct)
+[^SWE-6]:  [rancor](https://web.archive.org/web/20131226175309/http://starwars.com/explore/encyclopedia/characters/rancor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rancor) is defunct)
 [^Character-Encyclopedia-7]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
 [^Complete-Visual-New-8]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^TDS-9]: *[[Star Wars - The Dark Side|Star Wars: The Dark Side]]*

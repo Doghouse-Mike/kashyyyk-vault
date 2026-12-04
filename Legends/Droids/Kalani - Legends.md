@@ -85,13 +85,10 @@ Kalani was created for the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wa
 - ["Tipping Points" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121027162457/https://www.starwars.com/explore/the-clone-wars/ep505) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep505) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [General Kalani](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (First pictured)
 - ["Tipping Points" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/tipping-points-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042815/https://www.starwars.com/series/clone-wars/tipping-points-episode-guide))

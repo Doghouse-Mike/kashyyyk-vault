@@ -144,7 +144,6 @@ Originally, the meridian trench was intended to get denser and more detailed tow
 - [[The Official Star Wars Fact File 76|*The Official Star Wars Fact File* 76]] DEA 17-18: Death Star – Exterior
 - *[[Death Star Owner's Technical Manual]]* (as latitudinal trench and latitudinal polar trench)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [Red Five](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/red-five-balance-of-the-force-l01)  ([backup link](https://web.archive.org/web/20251105183634/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/red-five-balance-of-the-force-l01)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct) (as "Death Star trench")
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (Picture only)

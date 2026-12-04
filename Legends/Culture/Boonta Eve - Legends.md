@@ -70,7 +70,6 @@ On Tatooine, the festival was observed mainly in parts of [[Mos Espa - Legends|M
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Neva Kee)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Sebulba](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct)
 - [[Star Wars Magazine 2 (2014)|*Star Wars Magazine* 2]]

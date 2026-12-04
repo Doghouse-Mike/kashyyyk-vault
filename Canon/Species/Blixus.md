@@ -77,7 +77,6 @@ During the [[Clone Wars]], [[Confederacy of Independent Systems|Separatist]] [[C
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct) (First identified as blixus)
 - *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*

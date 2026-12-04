@@ -88,7 +88,6 @@ Thi-Sen was featured in "[[Trespass]]," a [[The Clone Wars - Season One|first se
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Thi-Sen](https://web.archive.org/web/20110912032738/http://starwars.com/databank/characters/thisen/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/characters/thisen/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 

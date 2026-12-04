@@ -40,5 +40,5 @@ tags:
 ## Notes and references
 
 [^Insider-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 220|*Star Wars Insider* 220]]
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Alderaan](https://web.archive.org/web/20140107010405/http://starwars.com/explore/encyclopedia/locations/alderaan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/alderaan) is defunct)
+[^Encyclopedia-2]:  [Alderaan](https://web.archive.org/web/20140107010405/http://starwars.com/explore/encyclopedia/locations/alderaan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/alderaan) is defunct)
 [^Lucasfilm-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Lucasfilm - 50 Years of Innovation|Lucasfilm: 50 Years of Innovation]]" — [[Star Wars Insider 207|*Star Wars Insider* 207]]

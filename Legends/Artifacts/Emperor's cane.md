@@ -93,7 +93,6 @@ The Emperor's cane first appeared in [[Star Wars - Episode VI Return of the Jedi
 - [[Star Wars - The Official Starships & Vehicles Collection 22|*Star Wars: The Official Starships & Vehicles Collection* 22]]
 - *[[The Essential Atlas]]* (Picture only)
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct) (Picture only)
 

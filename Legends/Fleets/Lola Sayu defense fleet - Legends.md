@@ -58,6 +58,5 @@ After the team of Jedi and [[Clone trooper - Legends|Clone troopers]] freed the 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)

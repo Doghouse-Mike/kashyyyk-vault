@@ -46,14 +46,13 @@ An array of transmitters was installed onto the [[Lucrehulk-class battleship - L
 
    "[[Secrets of Mos Eisley]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
 - *[[Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
 
 ## Notes and references
 
 [^sw73-1]: [[Star Wars (1977) 3|*Star Wars* (1977) 3]]
-[^SWE-Trade-Federation-battleship-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
+[^SWE-Trade-Federation-battleship-2]:  [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
 
 In other languages
 

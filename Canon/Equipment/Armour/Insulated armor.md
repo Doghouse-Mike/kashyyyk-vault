@@ -51,7 +51,6 @@ tags:
 
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Weapons & Uniforms: Ready for Action (Picture only)

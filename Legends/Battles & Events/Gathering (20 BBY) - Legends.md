@@ -42,28 +42,20 @@ A **Gathering**, one of the [[Gathering - Legends|main rituals]] of the [[Jedi O
 ## Sources
 
 - ["The Gathering" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121104184758/https://www.starwars.com/explore/the-clone-wars/ep506) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep506) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ganodi](https://web.archive.org/web/20140222092810/http://starwars.com/explore/encyclopedia/characters/ganodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ganodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungi](https://web.archive.org/web/20131020184442/http://starwars.com/explore/encyclopedia/characters/gungi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gungi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ilum](https://web.archive.org/web/20131112024702/http://starwars.com/explore/encyclopedia/locations/ilum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ilum) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [lightsaber crystals](https://web.archive.org/web/20131030230622/http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Petro](https://web.archive.org/web/20131020162056/http://starwars.com/explore/encyclopedia/characters/petro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/petro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zatt](https://web.archive.org/web/20140112073723/http://starwars.com/explore/encyclopedia/characters/zatt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zatt) is defunct)
 

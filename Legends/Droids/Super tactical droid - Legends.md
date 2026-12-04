@@ -71,19 +71,14 @@ Super tactical droids first appeared in *[[Star Wars - The Clone Wars|Star Wars:
 ## Sources
 
 - ["The Soft War" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121021172926/https://www.starwars.com/explore/the-clone-wars/ep504) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep504) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (First pictured)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist encryption module](https://web.archive.org/web/20131212100244/http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) is defunct)
 - ["Front Runners" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/front-runners-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042242/https://www.starwars.com/series/clone-wars/front-runners-episode-guide)) (First identified as super tactical droid)
@@ -91,7 +86,7 @@ Super tactical droids first appeared in *[[Star Wars - The Clone Wars|Star Wars:
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
+[^SWE-1]:  [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
 [^TCW-TP-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 [^TCW-FR-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Front Runners]]"
 [^TCW-Unknown-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Unknown]]"

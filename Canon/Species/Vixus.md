@@ -63,7 +63,6 @@ Several vixus creatures were encountered by the [[501st Legion]] during the [[Ba
 
 - ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete)
 - ["Carnage of Krell" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111113224829/https://www.starwars.com/explore/the-clone-wars/ep410) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep410) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vixus](https://web.archive.org/web/20131212113341/http://starwars.com/explore/encyclopedia/characters/vixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/vixus) is defunct) (First identified as vixus)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Four Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220145613/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-four-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-four-bestiary) is obsolete)

@@ -43,7 +43,7 @@ An **architect** was an individual who designed buildings or structures. The con
 [^Ultimate-Star-Wars-2]: *[[Ultimate Star Wars]]*
 [^beware-3]: *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]*
 [^Catalyst-4]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
+[^SWE-5]:  [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
 [^Ezra-6]: *[[Ezra's Duel with Danger]]*
 
 In other languages

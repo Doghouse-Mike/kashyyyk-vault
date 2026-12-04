@@ -89,7 +89,6 @@ The *Renown* had first appeared in the episode *[[Missing in Action]]* as part o
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct) (Indirect mention only)
 

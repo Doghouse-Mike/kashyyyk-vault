@@ -89,20 +89,17 @@ Originally, the episode "[[The Box]]" would have included a storyline in which [
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct)
 - [[Star Wars Magazine 3 (2014)|*Star Wars Magazine* 3]]
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
+[^Encyclopedia-1]:  [Rako Hardeen](https://web.archive.org/web/20131114171524/http://starwars.com/explore/encyclopedia/characters/rakohardeen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rakohardeen) is defunct)
 [^TCWEG-2]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^Deception-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 [^Trivia-4]: ["The Box" Trivia Gallery](https://www.starwars.com/series/clone-wars/the-box-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200229102709/https://www.starwars.com/series/clone-wars/the-box-trivia-gallery)) (Slide 6)

@@ -119,7 +119,7 @@ That Boba Fett's armor originally had some connection to the stormtrooper pedigr
 
 ## Notes and references
 
-[^Height-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper - Legends|clone troopers]] are 1.83 [[Meter - Legends|meters]] tall, which means that their [[Armor - Legends|armor]] must be around that height.
+[^Height-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper - Legends|clone troopers]] are 1.83 [[Meter - Legends|meters]] tall, which means that their [[Armor - Legends|armor]] must be around that height.
 [^Republic-68-2]: [[Republic 68|*Republic* 68]]
 [^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Inaugural-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Republic HoloNet News Special Inaugural Edition 16:5:241]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]

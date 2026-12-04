@@ -62,7 +62,6 @@ Several of these [[Droid - Legends|droids]] were contacted in [[21 BBY - Legends
 
 - [[Sith Assault]] on [[Cartoon Network|CartoonNetwork.com]] ([backup link](https://web.archive.org/web/20120913040122/http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html)) ([original site](http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html) is defunct)
 - *[[Star Wars - The Clone Wars Annual 2014|Star Wars: The Clone Wars Annual 2014]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide)) (First identified as spaceport police droid)
@@ -70,7 +69,7 @@ Several of these [[Droid - Legends|droids]] were contacted in [[21 BBY - Legends
 
 ## Notes and references
 
-[^Police-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
+[^Police-1]:  [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 [^Annual-2]: *[[Star Wars - The Clone Wars Annual 2014|Star Wars: The Clone Wars Annual 2014]]*
 [^Brothers-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
 

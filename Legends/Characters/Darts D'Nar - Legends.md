@@ -74,25 +74,20 @@ D'Nar was voiced by [[Nick Jameson]], who also voiced [[Palpatine - Legends|Palp
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
+[^Encyclopedia-1]:  [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
 [^K-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 
 In other languages

@@ -109,7 +109,6 @@ The *Gauntlet* first appeared in "[[Eminence (episode)|Eminence]],"[^Eminence-5]
 ## Sources
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Highlights of the Saga: Attack on Jabba's Palace

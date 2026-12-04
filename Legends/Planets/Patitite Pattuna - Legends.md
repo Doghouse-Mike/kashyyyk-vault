@@ -97,13 +97,10 @@ At around [[21 BBY - Legends|21 BBY]], it was the site of a [[Battle of Patitite
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))

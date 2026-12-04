@@ -72,7 +72,6 @@ The ***Paladin*-class corvette**,[^Starfighters-1] also known simply as the **Je
 ## Sources
 
 - ["The Gathering" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gathering-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222190801/https://www.starwars.com/series/clone-wars/the-gathering-episode-guide)) (First identified as Jedi cruiser)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct) (First identified as Jedi training cruiser)
 - *[[Disciples of Harmony]]*
@@ -85,7 +84,7 @@ The ***Paladin*-class corvette**,[^Starfighters-1] also known simply as the **Je
 
 [^Starfighters-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^DoH-2]: *[[Disciples of Harmony]]*
-[^Huyang-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
+[^Huyang-3]:  [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
 [^TLC-4]: *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
 [^Gathering-EP-Gallery-5]: ["The Gathering" Episode Gallery](https://www.starwars.com/series/clone-wars/the-gathering-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418130000/https://www.starwars.com/series/clone-wars/the-gathering-episode-gallery))
 

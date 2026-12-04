@@ -40,7 +40,6 @@ Hats also served to disguise the cranial structure if it were to draw unwanted a
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
 - *[[Enter the Unknown]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

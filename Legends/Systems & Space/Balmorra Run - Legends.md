@@ -52,7 +52,6 @@ The hyperlane was named for its popularity with [[Balmorra - Legends|Balmorran]]
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #3]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-3)) ([backup link](https://web.archive.org/web/20170615012707/https://www.starwars.com/news/chronicling-the-clone-wars-3))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 - *[[Fly Casual]]*

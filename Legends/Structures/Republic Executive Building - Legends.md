@@ -145,7 +145,6 @@ The highest tier of the Executive Building's multi-level landing dock was reserv
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct) (as "Galactic Senate building")
 

@@ -75,7 +75,6 @@ In 2004, [[Hasbro]] released an unnamed figure based on Tokkat with a [[Hang-gli
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Ewoks: Warriors of Endor!]]" — [[Star Wars Insider 135|*Star Wars Insider* 135]]
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Picture only)
 - [[Yub Yub - Meet the Ewoks from Endor|Yub Yub: Meet the Ewoks from Endor]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200130215055/https://www.starwars.com/news/meet-the-ewoks-from-endor)) ([original link](https://www.starwars.com/news/meet-the-ewoks-from-endor) is obsolete)

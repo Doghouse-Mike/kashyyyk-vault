@@ -120,7 +120,6 @@ The character of Derrown was voiced by [[Matthew Wood]] in *[[Star Wars - The Cl
 - [[Star Wars - The Clone Wars Comic 6.39|*Star Wars: The Clone Wars* Comic 6.39]]
 - [[Star Wars - The Clone Wars Magazine 15|*Star Wars: The Clone Wars Magazine* 15]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)
@@ -129,7 +128,7 @@ The character of Derrown was voiced by [[Matthew Wood]] in *[[Star Wars - The Cl
 ## Notes and references
 
 [^Rogues-Gallery-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
+[^Encyclopedia-2]:  [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
 [^The-Box-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^Crisis-on-Naboo-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
 [^Eminence-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"

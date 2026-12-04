@@ -104,10 +104,8 @@ The Parwan species first appeared in "[[The Box]]," the seventeenth episode of t
 ## Sources
 
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)

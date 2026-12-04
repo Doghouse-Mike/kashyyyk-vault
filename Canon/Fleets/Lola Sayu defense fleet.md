@@ -57,7 +57,6 @@ The Lola Sayu defense fleet first appeared in "[[The Citadel (episode)|The Citad
 
 - ["The Citadel" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-citadel-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325181740/https://www.starwars.com/series/clone-wars/the-citadel-episode-guide)) (Picture only)
 - ["Citadel Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309155301/https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 - [[Star Wars - Build the Millennium Falcon 75|*Star Wars: Build the Millennium Falcon* 75]] [[Guide to the Galaxy|Guide to the Galaxy: Lola Sayu and the Citadel]]

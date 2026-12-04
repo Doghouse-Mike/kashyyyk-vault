@@ -43,7 +43,6 @@ Kix, a clone medic, aids a wounded fellow trooper.
 ## Sources
 
 - ["The Deserter" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-deserter-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033652/https://www.starwars.com/series/clone-wars/the-deserter-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
 - [[Star Wars Helmet Collection 40|*Star Wars Helmet Collection*: Clone Pilot]] Helmets: Clone Pilot
@@ -62,7 +61,7 @@ Kix, a clone medic, aids a wounded fellow trooper.
 ## Notes and references
 
 [^The-Deserter-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
-[^Kix-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
+[^Kix-2]:  [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
 
 ## External links
 

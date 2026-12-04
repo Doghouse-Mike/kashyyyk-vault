@@ -336,7 +336,6 @@ The New Mandalorians were introduced to *The Clone Wars* television series in a 
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]* (First identified as Faithless)
 - [[Mandalorian Mysteries - The Icons of Mandalore|Mandalorian Mysteries: The Icons of Mandalore]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170717130800/https://www.starwars.com/news/mandalorian-mysteries-the-icons-of-mandalore)) ([original link](https://www.starwars.com/news/mandalorian-mysteries-the-icons-of-mandalore) is obsolete)
 - [[The History of Mandalorian Armor]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706051917/https://www.starwars.com/news/the-history-of-mandalorian-armor)) ([original link](https://www.starwars.com/news/the-history-of-mandalorian-armor) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
 
@@ -350,8 +349,8 @@ The New Mandalorians were introduced to *The Clone Wars* television series in a 
 [^TEGW-6]: *[[The Essential Guide to Warfare]]*
 [^TCW-TMP-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^TCW-VoT-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
-[^Mandalore-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
-[^Gauntlet-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^Mandalore-9]:  [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
+[^Gauntlet-10]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^TCWIV-11]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 [^TCSWE-12]: *[[The Complete Star Wars Encyclopedia]]*
 [^HotM-13]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]]
@@ -373,11 +372,11 @@ The New Mandalorians were introduced to *The Clone Wars* television series in a 
 [^OpenSeasons-29]: ° *[[Star Wars - Jango Fett - Open Seasons|Star Wars: Jango Fett: Open Seasons]]*
 [^TMPEpGuide-30]: [*The Clone Wars* Episode Guide: The Mandalore Plot](https://web.archive.org/web/20110618103021/https://www.starwars.com/theclonewars/guide/episode212.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode212.html) is defunct)
 [^TCW-TA-EPGuide-31]: [*The Clone Wars* Episode Guide: The Academy](https://web.archive.org/web/20110828134359/https://www.starwars.com/theclonewars/guide/episode306.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode306.html) is defunct)
-[^Zanbar-32]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
-[^DeathWatch-33]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct)
+[^Zanbar-32]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^DeathWatch-33]:  [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct)
 [^SoREpGuide-34]: ["Shades of Reason" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130129153015/https://www.starwars.com/explore/the-clone-wars/ep515) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep515) is obsolete)
 [^Lawless-35]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
-[^SuperCommandos-36]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
+[^SuperCommandos-36]:  [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 [^SW-TLJ-37]: [[The Last Jedi (novel)|*The Last Jedi*]]
 [^GaW-38]: *[[Galaxy at War]]*
 [^SenateMurders-39]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"

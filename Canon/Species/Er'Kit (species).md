@@ -88,7 +88,6 @@ In the [[High Republic Era]], Er'Kit sisters [[Sabata Krill|Sabata]] and [[Baree
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -104,7 +103,7 @@ In the [[High Republic Era]], Er'Kit sisters [[Sabata Krill|Sabata]] and [[Baree
 
 [^DB-1]: [Ody Mandrell](https://www.starwars.com/databank/ody-mandrell) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910070615/https://www.starwars.com/databank/ody-mandrell))
 [^HRA-9-2]: [[The High Republic Adventures (2021) 9|*The High Republic Adventures* (2021) 9]]
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
+[^SWE-3]:  [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
 [^Commander-4]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^The-High-Republic-Tempest-Runner-5]: *[[The High Republic - Tempest Runner|The High Republic: Tempest Runner]]*
 [^Alien-Archive-6]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*

@@ -88,10 +88,8 @@ Hay-Zu was created for the [[The Clone Wars - Season Four|fourth season]] of *[[
 ## Sources
 
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

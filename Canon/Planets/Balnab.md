@@ -105,7 +105,6 @@ Balnab first appeared in "[[Nomad Droids]],"[^ND-4] the sixth episode of the ani
 ## Sources
 
 - ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha
@@ -124,7 +123,7 @@ Balnab first appeared in "[[Nomad Droids]],"[^ND-4] the sixth episode of the ani
 [^Encyclopedia-2]: "[[Kashyyyk and Other Planets in the Mid Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Appendix-3]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [[Balnab system]]
 [^ND-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
+[^SWE-5]:  [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 [^Age-of-Rebellion-6]: [[Age of Rebellion - Han Solo 1|*Age of Rebellion - Han Solo* 1]]
 [^TVE-7]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^10-BBY-8]: The events of *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* takes place in [[9 BBY]] per the reasoning here. As "[[Part IV]]" establishes that a transmission on **Balnab** was intercepted a [[Standard year|year]] before, it must have been intercepted in [[10 BBY]].

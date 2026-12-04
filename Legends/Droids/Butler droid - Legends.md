@@ -48,7 +48,6 @@ By the time of the Galactic Civil War, the only butler droids operational were c
 
 - *[[Dark Empire Sourcebook]]* (as Gentlebeings' Droid)
 - *[[The Essential Guide to Droids]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 

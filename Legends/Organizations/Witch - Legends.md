@@ -56,7 +56,6 @@ The term "witch" was also used as an insult towards [[Gender - Legends|female]] 
    [Yavid, General](https://web.archive.org/web/20100318124325/http://starwars.com/databank/character/generalyavid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/generalyavid/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Assault on Echo Base]]* Card: [Daughters of Allya](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/the-hoth-cycle/assault-on-echo-base/daughters-of-allya-assault-on-echo-base-53-2)  ([backup link](https://web.archive.org/web/20210516080924/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/the-hoth-cycle/assault-on-echo-base/daughters-of-allya-assault-on-echo-base-53-2))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

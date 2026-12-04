@@ -52,7 +52,7 @@ The **SW-4 ion cannon** was an [[Ion cannon|ion cannon]] produced by [[ArMek]]. 
 ## Notes and references
 
 [^SWCT-Y-wing-1]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [Y-wing Starfighter](https://starwarscardtrader.fandom.com/wiki/Y-wing_Starfighter_-_Blueprints)
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
+[^SWE-2]:  [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 [^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^Battlefront-4]: *[[Star Wars Battlefront]]*
 

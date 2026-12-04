@@ -37,4 +37,4 @@ tags:
 
 [^Hunters-1]: *[[Star Wars - Hunters|Star Wars: Hunters]]*
 [^Helmet-Collection-32-2]: [[Star Wars Helmet Collection 32|*Star Wars Helmet Collection*: Hoth Rebel Soldier]] Helmets: Hoth Rebel Soldier
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)
+[^SWE-3]:  [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)

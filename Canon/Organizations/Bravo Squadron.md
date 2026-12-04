@@ -53,19 +53,14 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo N-1 starfighter](https://web.archive.org/web/20131216023242/http://starwars.com/explore/encyclopedia/technology/naboostarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/naboostarfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (First identified as Bravo Flight)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ric Olié](https://web.archive.org/web/20131016183548/http://starwars.com/explore/encyclopedia/characters/ricolie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ricolie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct) (Picture only)
 - ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800)
@@ -101,7 +96,7 @@ tags:
 [^BMF-2]: [[Star Wars - Build the Millennium Falcon 31|*Star Wars: Build the Millennium Falcon* 31]] [[Starship Fact File|Starship Fact File: Naboo N-1 Starfighter]]
 [^Hunters-3]: *[[Star Wars - Hunters|Star Wars: Hunters]]*
 [^USW-4]: *[[Ultimate Star Wars]]*
-[^Naboo-royal-guards-SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
+[^Naboo-royal-guards-SWE-5]:  [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 [^X-Wing-6]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Naboo Royal N-1 Starfighter Expansion Pack]] Card: [Dineé Ellberger — Naboo Royal N-1 Starfighter](https://xwing-miniatures-second-edition.fandom.com/wiki/Dine%C3%A9_Ellberger)
 [^KOTOBUKIYA-7]: [[ARTFX+]] (set: [R2-C4](https://www.kotobukiya.co.jp/product/product-0000001554))
 

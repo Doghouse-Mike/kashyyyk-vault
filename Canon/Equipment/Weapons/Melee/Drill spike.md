@@ -44,7 +44,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trident drill assault craft](https://web.archive.org/web/20140428201820/http://starwars.com/explore/encyclopedia/technology/trident) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/trident) is defunct)
 - *[[Ultimate Star Wars]]*

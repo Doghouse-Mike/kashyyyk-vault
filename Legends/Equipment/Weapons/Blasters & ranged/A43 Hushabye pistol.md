@@ -55,7 +55,6 @@ The A43 Hushabye pistol first appeared in the *[[Star Wars - The Clone Wars|Star
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]* (First identified as A43 Hushabye pistol)
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 - ["Senate Murders" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111105002038/https://www.starwars.com/explore/the-clone-wars/ep215) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep215) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct) (Indirect mention only)
 

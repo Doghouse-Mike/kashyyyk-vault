@@ -50,10 +50,8 @@ Jimba was voiced by [[David Acord]] in the episode "[[Nomad Droids]]."[^ND-1]
 ## Sources
 
 - ["Nomad Droids" Trivia Gallery](https://www.starwars.com/series/clone-wars/nomad-droids-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220121729/https://www.starwars.com/series/clone-wars/nomad-droids-trivia)) (First identified as Jimba)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hay-Zu](https://web.archive.org/web/20131025173843/http://starwars.com/explore/encyclopedia/characters/hayzu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hayzu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
 - "[[C-3PO (reference book)|C-3PO]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (Picture only)

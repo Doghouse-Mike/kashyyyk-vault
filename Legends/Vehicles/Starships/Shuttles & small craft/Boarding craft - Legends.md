@@ -50,7 +50,6 @@ A **boarding craft** was a craft used for boarding enemy [[Starship - Legends|ve
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct)
 

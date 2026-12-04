@@ -46,7 +46,6 @@ Nuna drumsticks were served onboard the [[Coronet - Legends|*Coronet*]]. It was 
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Evil Plans](https://web.archive.org/web/20110902130517/https://www.starwars.com/theclonewars/guide/episode308.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode308.html) is defunct) (First identified as Nuna drumsticks)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
 

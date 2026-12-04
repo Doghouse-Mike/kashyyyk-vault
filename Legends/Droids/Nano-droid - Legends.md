@@ -52,7 +52,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide))

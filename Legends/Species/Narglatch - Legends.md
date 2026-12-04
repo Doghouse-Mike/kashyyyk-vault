@@ -132,7 +132,6 @@ The narglatch design was first illustrated by concept artist [[Terryl Whitlatch]
 
    [narglatch](https://web.archive.org/web/20110913131309/http://starwars.com/databank/creatures/narglatch/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creatures/narglatch/index.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
@@ -143,7 +142,7 @@ The narglatch design was first illustrated by concept artist [[Terryl Whitlatch]
 [^DB-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [narglatch](https://web.archive.org/web/20110913131309/http://starwars.com/databank/creatures/narglatch/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creatures/narglatch/index.html) is defunct)
 [^The-Wildlife-of-Star-Wars-A-Field-Guide-3]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 [^SWG-ac-4]: [[Star Wars Galaxies#An Empire Divided|*Star Wars Galaxies: An Empire Divided*]] — Herald NPC: "a commoner" on Naboo
-[^SWE-Talz-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
+[^SWE-Talz-5]:  [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 [^Trespass-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
 [^Ultimate-Adversaries-7]: *[[Ultimate Adversaries]]*
 [^Padawan-Lost-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Padawan Lost]]"

@@ -49,7 +49,6 @@ The ears of the [[Sullustan - Legends|Sullustan]] species were likened to those 
 
 - [[1996 Topps Star Wars - Shadows of the Empire|1996 Topps *Star Wars: Shadows of the Empire*]] Card: ["Help Me, Obi-Wan..."](https://www.rebelscum.com/photo.asp?image=/sote/soteTC016.jpg)  ([backup link](https://web.archive.org/web/20160702030324/https://www.rebelscum.com/photo.asp?image=/sote/soteTC016.jpg))
 - [[Xim Week - The Despotica|Xim Week: *The Despotica* (Part II: The Pirate Prince)]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20091212164549/http://www.starwars.com/fans/hyperspace/source/ximweek03/index.html)) ([original site](http://www.starwars.com/fans/hyperspace/source/ximweek03/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -58,7 +57,7 @@ The ears of the [[Sullustan - Legends|Sullustan]] species were likened to those 
 ## Notes and references
 
 [^SWG-1]: *[[Star Wars Galaxies - Jump to Lightspeed|Star Wars Galaxies: Jump to Lightspeed]]*
-[^NN-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
+[^NN-2]:  [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
 [^IHB-3]: *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
 
 In other languages

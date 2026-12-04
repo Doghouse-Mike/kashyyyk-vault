@@ -60,7 +60,7 @@ A **Point-defense laser cannon**, also called a **Point-Defense Battery**, was a
 ## Notes and references
 
 [^SWJB-1]: *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
+[^Encyclopedia-2]:  [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 [^ROUVG-3]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
 [^TLJ-ICS-4]: *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]*
 

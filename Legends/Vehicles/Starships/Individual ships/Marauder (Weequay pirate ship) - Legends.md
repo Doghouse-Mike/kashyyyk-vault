@@ -47,7 +47,6 @@ The *Marauder* from the underside.
 ## Sources
 
 - ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete) (slide 6)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [K0-5D](https://web.archive.org/web/20131213081350/http://starwars.com/explore/encyclopedia/technology/ko5d) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ko5d) is defunct)
 

@@ -79,13 +79,12 @@ Talia was voiced by [[Angelique Perrin]], who also voiced [[Adi Gallia - Legends
 - [*The Clone Wars* Episode Guide: Monster](https://web.archive.org/web/20110827013922/https://www.starwars.com/theclonewars/guide/episode313.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode313.html) is defunct)
 - [*The Clone Wars* Episode Guide: Witches of the Mist](https://web.archive.org/web/20110629021826/https://www.starwars.com/theclonewars/guide/episode314.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode314.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+[^SWE-1]:  [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 [^Nightsisters-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nightsisters (episode)|Nightsisters]]"
 [^Witches-of-the-Mist-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Witches of the Mist]]"
 [^SWArchive--The-Clone-Wars-Episode-Guide-Nightsisters-4]: [*The Clone Wars* Episode Guide: Nightsisters](https://web.archive.org/web/20110114232107/https://www.starwars.com/theclonewars/guide/episode312.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode312.html) is defunct)

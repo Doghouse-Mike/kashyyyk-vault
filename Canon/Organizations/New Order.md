@@ -129,7 +129,6 @@ In the speech constituting his namesake doctrine, Tarkin promised that Imperial 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct) (First mentioned)
 - [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Helmets: TIE Fighter Pilot

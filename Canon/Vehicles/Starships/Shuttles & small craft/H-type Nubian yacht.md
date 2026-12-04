@@ -122,7 +122,6 @@ While *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* states tha
 - ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide)) (Picture only)
 - ["Bombad Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide))
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (First identified as Naboo yacht)
 - [[Star Wars Helmet Collection 22|*Star Wars Helmet Collection*: Phase I Clone Trooper]] Databank A-Z: Gungans–Rako Hardeen
@@ -144,7 +143,7 @@ While *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* states tha
 [^TA-4]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
 [^Databank-5]: [H-type Nubian yacht](https://www.starwars.com/databank/h-type-nubian-yacht) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170902013726/https://www.starwars.com/databank/h-type-nubian-yacht))
 [^TROS-EE-6]: *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]*
-[^SWE-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
+[^SWE-7]:  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 [^USW-8]: *[[Ultimate Star Wars, New Edition]]*
 [^Bombad-Jedi-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bombad Jedi]]"
 [^Jar-Jar-1-10]: [[Jar Jar 1|*Jar Jar* 1]]

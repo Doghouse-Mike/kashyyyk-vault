@@ -29,7 +29,6 @@ A **target blaster** was a type of [[Blaster|blaster]]. [[Bail Prestor Organa|Ba
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct) (Picture only)
 - *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]* (as target pistol)

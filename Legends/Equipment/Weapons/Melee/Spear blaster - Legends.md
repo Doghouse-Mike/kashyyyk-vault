@@ -52,10 +52,8 @@ It functioned both as a long-range blaster and a close-quarters blade. Slender, 
 ## Sources
 
 - [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] SPE 1-2: Mon Calamari Spear Blaster
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct) (First identified as spear blaster)
 - *[[Strongholds of Resistance]]*

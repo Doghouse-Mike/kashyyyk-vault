@@ -83,7 +83,6 @@ Jungle rancors were also found on the jungle [[Planet - Legends|world]] of [[Fel
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - [[Star Wars - The Clone Wars Magazine 11|*Star Wars: The Clone Wars Magazine* 11]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
 

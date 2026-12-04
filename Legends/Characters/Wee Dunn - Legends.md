@@ -131,10 +131,8 @@ Wee Dunn was introduced in the third episode of the [[The Clone Wars - Season Tw
 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))

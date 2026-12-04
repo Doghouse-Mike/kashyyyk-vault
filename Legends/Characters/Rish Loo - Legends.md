@@ -87,7 +87,6 @@ Rish Loo's name has been noted for its similarity to that of [Cardinal Richelieu
 - ["Gungan Attack" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110917084122/https://www.starwars.com/explore/the-clone-wars/ep402) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep402) is obsolete) (Picture only)
 - ["Shadow Warrior" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110924044038/https://www.starwars.com/explore/the-clone-wars/ep404) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep404) is obsolete) (First identified as Rish Loo)
 - *[[Star Wars - The Clone Wars - What Is a Sith Warrior_|Star Wars: The Clone Wars: What Is a Sith Warrior?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 

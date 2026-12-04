@@ -57,10 +57,8 @@ In [[Roan Novachez]]'s second [[Standard year - Legends|year]] at the [[Jedi aca
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct) (First identified as dishwasher)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 

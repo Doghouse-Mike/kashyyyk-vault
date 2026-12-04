@@ -150,7 +150,6 @@ During the Battle of Endor, the Ewoks also attempted, unsuccessfully, to use the
 
    "[[Warriors of Endor]]" — [[Star Wars Insider 110|*Star Wars Insider* 110]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]])
 - [[Ewok Village]] on [[StarWars.com]] ([article](https://www.starwars.com/play/online-games/ewok-village)) ([backup link](https://web.archive.org/web/20130205015401/https://www.starwars.com/play/online-games/ewok-village))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (as "hang-glider")
 

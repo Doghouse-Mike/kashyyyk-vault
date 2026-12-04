@@ -84,7 +84,6 @@ A well-made ornate rug given as a gift from Sean Trenwell
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Galactic Hunters]]* Card: [Wampa-Skin Rug](https://swg.fandom.com/wiki/Special:Redirect/file/Wampa-Skin_Rug_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Wampa-Skin_Rug_(card%29.JPG))
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct)
 

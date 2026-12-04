@@ -65,7 +65,6 @@ tags:
    "[[Arc by Arc - Inside Star Wars - The Clone Wars - The Complete Season Four|Arc by Arc: Inside *Star Wars: The Clone Wars: The Complete Season Four*]]" — [[Star Wars Insider 136|*Star Wars Insider* 136]]
 - [[Star Wars - The Clone Wars Comic 6.39|*Star Wars: The Clone Wars* Comic 6.39]]
 - *[[Star Wars - The Clone Wars - Who Are the Jedi_|Star Wars: The Clone Wars: Who Are the Jedi?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
 - [[The Official Star Wars Fact File Part 36|*The Official Star Wars Fact File Part* 36]] SUG 1-6: Sugi and her bounty hunters

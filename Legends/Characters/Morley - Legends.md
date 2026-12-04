@@ -110,13 +110,10 @@ In *[[The Wrath of Darth Maul]]*, Morley's role and death are presented much dif
 - ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
 
@@ -124,7 +121,7 @@ In *[[The Wrath of Darth Maul]]*, Morley's role and death are presented much dif
 
 [^Brothers-episode-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
 [^ERC-2]: *[[The Essential Reader's Companion]]*
-[^ency-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
+[^ency-3]:  [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
 [^Star-Wars-Episode-III-Revenge-of-the-Sith-4]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^EAOC-5]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Star-Wars-Episode-I-The-Phantom-Menace-6]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]

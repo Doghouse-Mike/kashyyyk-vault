@@ -133,7 +133,6 @@ In *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*,
 - *[[Scavenger's Guide to Droids]]*
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - *[[The Essential Guide to Warfare]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
 - [[Back from the Drawing Board|Repurposed *Star Wars* Technology - Back from the Drawing Board, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190208212241/https://www.starwars.com/news/back-from-the-drawing-board-part-2-repurposed-star-wars-technology)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-part-2-repurposed-star-wars-technology) is obsolete)

@@ -89,13 +89,12 @@ To tie up loose ends regarding his role in the murder of Sifo-Dyas, [[Count - Le
 - [Star Wars: The Clone Wars Season 5 Commercial](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-commercial) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20160413210549/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-commercial)) (First pictured)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
+[^Encyclopedia-1]:  [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 [^TLO-Date-2]: [[The Official Star Wars Fact File Part 60|*The Official Star Wars Fact File Part* 60]] 20 BBY 67-70: Sifo-Dyas' Legacy dates the events of "[[The Lost One]]" to [[20 BBY - Legends|20 BBY]].
 [^Eminence-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Shadow-Conspiracy-4]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*

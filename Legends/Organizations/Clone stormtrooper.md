@@ -219,7 +219,6 @@ Retaining their Phase II clone trooper armor, clone stormtroopers initially reta
 
    [Oicunn, Lieutenant](https://web.archive.org/web/20100209181545/http://starwars.com/databank/character/ltoicunn/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ltoicunn/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 

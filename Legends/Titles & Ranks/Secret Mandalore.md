@@ -92,7 +92,7 @@ Death Watch and its leader were first introduced to the *[[Star Wars]]* universe
 [^TMP-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^TEA-5]: *[[The Essential Atlas]]*
 [^DoM-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
-[^Zanbar-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Zanbar-7]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 [^AFiN-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^ShadowConspiracy-9]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
 [^Plagueis-10]: [[Darth Plagueis (novel)|*Darth Plagueis*]]

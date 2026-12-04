@@ -43,7 +43,6 @@ tags:
 
 - *[[The Essential Guide to Warfare]]*
 - [[The Official Star Wars Fact File Part 4 (2013)|*The Official Star Wars Fact File Part* 4 (2013)]] TTD 1-2: T-series Tactical Droid
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
 
@@ -51,7 +50,7 @@ tags:
 
 [^Galaxy-at-War-1]: *[[Galaxy at War]]*
 [^TEGtW-2]: *[[The Essential Guide to Warfare]]*
-[^General-Kalani-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
+[^General-Kalani-3]:  [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
 
 - Related categories:
 - Tactical droid models

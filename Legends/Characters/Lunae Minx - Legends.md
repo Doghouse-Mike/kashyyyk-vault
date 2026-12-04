@@ -98,7 +98,7 @@ Minx was first revealed when Lucas, in costume, introduced the twenty-third epis
 ## Notes and references
 
 | [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Minx, Lunae](https://web.archive.org/web/20110904062225/http://starwars.com/databank/character/lunaeminx/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/lunaeminx/index.html) is defunct)
-[^Ryloth-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
+[^Ryloth-2]:  [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
 [^Chronicles-3]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 [^Delegation-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
 [^FF-5]: [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons

@@ -90,10 +90,8 @@ The character became [[Canon|canon]] when he was mentioned in the 2016 reference
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 26|*Star Wars Helmet Collection*: Y-wing Pilot]] Weapons & Uniforms: Yavin Base (Picture only)

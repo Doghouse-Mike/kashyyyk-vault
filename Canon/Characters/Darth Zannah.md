@@ -81,7 +81,6 @@ Darth Bane and Darth Zannah in the *Star Wars* Legends continuity.
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles (First identified as Darth Zannah)
@@ -96,7 +95,7 @@ Darth Bane and Darth Zannah in the *Star Wars* Legends continuity.
 [^Secrets-of-the-Sith-2]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^BaneDB-3]: [Darth Bane](https://www.starwars.com/databank/darth-bane) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191016050833/https://www.starwars.com/databank/darth-bane))
 [^HC-2-4]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
-[^SWEBane-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^SWEBane-5]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^SW-TDS-6]: *[[Star Wars - The Dark Side|Star Wars: The Dark Side]]*
 [^TPMNovelization-7]: [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization]]
 [^Endnotes-for-the-NEC-8]: [Endnotes for the New Essential Chronology](https://web.archive.org/web/20051013070509/https://www.starwars.com/eu/lit/ref/f20051025/indexp2.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/f20051025/indexp2.html) is defunct)

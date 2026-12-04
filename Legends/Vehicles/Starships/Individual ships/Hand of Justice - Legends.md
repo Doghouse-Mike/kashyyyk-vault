@@ -68,7 +68,6 @@ The ***Hand of Justice*** was an [[Arquitens-class light cruiser - Legends|*Arqu
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (First identified as *Hand of Justice*)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct) (Indirect mention only)
 

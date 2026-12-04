@@ -60,7 +60,6 @@ With the slaves rescued, Skywalker informed [[Governor]] [[Gupat Roshti]] of Tan
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]* (First identified as Battle of Kadavo)

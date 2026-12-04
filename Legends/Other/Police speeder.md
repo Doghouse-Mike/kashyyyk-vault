@@ -52,7 +52,6 @@ The [[Coruscant Security Force - Legends|Coruscant Security Force]] utilized a v
 - [*The Clone Wars* Episode Guide: Pursuit of Peace](https://web.archive.org/web/20110712013027/https://www.starwars.com/theclonewars/guide/episode311.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode311.html) is defunct)
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[Star Wars Art - Concept|Star Wars Art: Concept]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BARC speeder](https://web.archive.org/web/20131213012456/http://starwars.com/explore/encyclopedia/technology/barcspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/barcspeeder) is defunct)
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))

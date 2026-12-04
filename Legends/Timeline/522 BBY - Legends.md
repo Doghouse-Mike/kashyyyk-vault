@@ -32,7 +32,6 @@ The following events took place in **522 BBY**.
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
 

@@ -57,4 +57,4 @@ This **droid commando** was stationed inside the [[Citadel]]. During a [[Battle 
 
 [^Counterattack-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
 [^Ultimate-Star-Wars-2]: *[[Ultimate Star Wars]]*
-[^CommandoDroidSWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-3]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)

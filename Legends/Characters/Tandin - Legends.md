@@ -112,31 +112,27 @@ In the [[Canon]] continuity he was given the first name of [[Akenathen Tandin|Ak
 - ["Tipping Points" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121027162457/https://www.starwars.com/explore/the-clone-wars/ep505) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep505) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
 
 ## Notes and references
 
-[^ency-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
+[^ency-1]:  [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 [^The-Soft-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
 [^Tipping-Points-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 [^A-War-on-Two-Fronts-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
-[^5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
+[^5]:  [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
 [^The-Official-Star-Wars-Fact-File-Part-44-6]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 43-46: Liberation of Onderon
-[^0-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
+[^0-7]:  [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
 [^FRconcept-8]: ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete) (slide 1)
 [^SWconcept-9]: ["The Soft War" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121021172926/https://www.starwars.com/explore/the-clone-wars/ep504) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep504) is obsolete) (slide 3)
-[^SWE-General-Kalani-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
+[^SWE-General-Kalani-10]:  [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
 [^Star-Wars-The-Clone-Wars-Character-Encyclopedia---Join-the-Battle--11]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 
 In other languages

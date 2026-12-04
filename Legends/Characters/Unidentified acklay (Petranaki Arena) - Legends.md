@@ -55,7 +55,6 @@ During the fight, Kenobi was found matched up with the acklay for a second time.
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [acklay](https://web.archive.org/web/20131230150806/http://starwars.com/explore/encyclopedia/characters/acklay) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/acklay) is defunct)
 

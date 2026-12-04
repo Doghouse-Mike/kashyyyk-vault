@@ -33,7 +33,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct) (First identified as tanksmasher rockets)
 - *[[Ultimate Star Wars]]* (First identified as guided missile)

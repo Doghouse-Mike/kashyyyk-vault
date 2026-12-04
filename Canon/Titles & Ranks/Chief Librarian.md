@@ -50,7 +50,6 @@ tags:
 ## Sources
 
 - ["Holocron Heist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429014718/https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jocasta Nu](https://web.archive.org/web/20140222203526/http://starwars.com/explore/encyclopedia/characters/jocastanu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jocastanu) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Jocasta Nu - Jedi Archivist](https://starwarscardtrader.fandom.com/wiki/Jocasta_Nu_-_Jedi_Archivist_-_Base_Series_1)

@@ -153,7 +153,6 @@ It became [[Canon|canon]] after its inclusion in "[[A Friend in Need]]," the fou
 
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 - ["An Old Friend" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325213436/https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 - [[Back from the Drawing Board|Repurposed *Star Wars* Technology - Back from the Drawing Board, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190208212241/https://www.starwars.com/news/back-from-the-drawing-board-part-2-repurposed-star-wars-technology)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-part-2-repurposed-star-wars-technology) is obsolete)
@@ -178,7 +177,7 @@ It became [[Canon|canon]] after its inclusion in "[[A Friend in Need]]," the fou
 [^GX1-Short-Hauler-3]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
 [^Databank-Phoenix-4]: [*Phoenix*](https://www.starwars.com/databank/phoenix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055018/https://www.starwars.com/databank/phoenix))
 [^A-Friend-in-Need-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
-[^SWE-Phoenix-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
+[^SWE-Phoenix-6]:  [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 [^Part-II-7]: [[Shattered Empire 2|*Shattered Empire* 2]]
 [^Episode-IX-8]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 [^D-Squad-1-9]: [[Dark Droids - D-Squad 1|*Dark Droids: D-Squad* 1]]

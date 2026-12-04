@@ -174,7 +174,6 @@ Due to the discrepancies between the previous sources and the planet described i
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170711164705/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2) is obsolete)
 - [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
 - *[[Nexus of Power]]*
@@ -184,7 +183,7 @@ Due to the discrepancies between the previous sources and the planet described i
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^NoP-2]: *[[Nexus of Power]]*
 [^MM-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^Aleen-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
+[^Aleen-4]:  [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
 [^JCFCite-5]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/31933546) (post by [[Jason Fry|jasonfy]]) on the [[Jedi Council Forums]]' Literature board ([[October 8]], [[2011]]) ([backup link](https://web.archive.org/web/20260714065629/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-169))
 
 In other languages

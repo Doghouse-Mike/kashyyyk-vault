@@ -132,7 +132,6 @@ The character of Bec Lawise was created for the *[[Star Wars - The Clone Wars|St
 - [*The Clone Wars* Episode Guide: Heroes on Both Sides](https://web.archive.org/web/20110629044901/https://www.starwars.com/theclonewars/guide/episode310.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode310.html) is defunct) (First identified as Bec Lawise)
 - ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete) (Picture only)
 - ["Crisis at the Heart" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140328055237/https://www.starwars.com/explore/the-clone-wars/ep607) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep607) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 
@@ -148,10 +147,10 @@ The character of Bec Lawise was created for the *[[Star Wars - The Clone Wars|St
 [^Explore-Heroes-on-Both-Sides-8]: ["Heroes on Both Sides" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104230158/https://www.starwars.com/explore/the-clone-wars/ep310) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep310) is obsolete)
 [^TCWEG-9]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^Heroes-on-Both-Sides-Date-10]: [[The Official Star Wars Fact File Part 56|*The Official Star Wars Fact File Part* 56]] 20 BBY 5-8: Negotiation or Militarisation? dates the events of "[[Heroes on Both Sides]]" to the start of [[20 BBY - Legends|20 BBY]].
-[^Encyclopedia-Mina-11]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Encyclopedia-Mina-11]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 [^Explore-A-Friend-in-Need-12]: ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
 [^Pursuit-of-Peace-13]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^Encyclopedia-Mothma-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
+[^Encyclopedia-Mothma-14]:  [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
 [^The-Rise-of-Clovis-15]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Rise of Clovis]]"
 
 In other languages

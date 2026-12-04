@@ -116,7 +116,6 @@ Following the [[Battle of Hoth]], [[Captain]] [[Lorth Needa]] used a TIE/sh to t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 - *[[TIE Fighter Owners' Workshop Manual]]* (First identified as TIE Command Shuttle)

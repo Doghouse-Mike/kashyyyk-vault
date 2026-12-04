@@ -106,7 +106,6 @@ Castas was created for the [[2008]] [[Star Wars - The Clone Wars|*Star Wars*: Th
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
 

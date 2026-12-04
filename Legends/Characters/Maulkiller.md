@@ -66,7 +66,7 @@ Maulkiller appeared in [[2010]] as a [GameStop](https://en.wikipedia.org/wiki/Ga
 ## Notes and references
 
 [^gamestop-preorder-1]: [Star Wars: The Force Unleashed II Collector's Edition - with Bonus!](http://www.gamestop.com/Catalog/ProductDetails.aspx?product_id=78039) (Product preorder page) by Gamestop on [www.gamestop.com](http://www.gamestop.com): "Purchase Star Wars The Force Unleashed II and receive a GameStop exclusive in-game Maulkiller skin and silver saber crystal." ([backup link](https://web.archive.org/web/20100823230451/http://www.gamestop.com/Catalog/ProductDetails.aspx?product_id=78039))
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+[^Encyclopedia-2]:  [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
 [^Good-Bad-Gorog-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Good, the Bad, and the Gorog - The Art of Star Wars - The Force Unleashed II|The Good, the Bad, and the Gorog: The Art of *Star Wars*: The Force Unleashed II]]" — [[Star Wars Insider 121|*Star Wars Insider* 121]]
 
 In other languages

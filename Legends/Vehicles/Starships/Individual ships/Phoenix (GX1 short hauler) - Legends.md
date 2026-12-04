@@ -66,14 +66,13 @@ After Ahsoka and Lux attempted to stop the Mandalorians from burning a local [[M
 
 - ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete) (slide 3)
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 
 ## Notes and references
 
 [^Myth-Creatures-1-1]: [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
+[^Encyclopedia-2]:  [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 [^AFIN-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 
 In other languages

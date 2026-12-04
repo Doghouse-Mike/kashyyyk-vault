@@ -135,7 +135,6 @@ It is unknown what would have been done to stop the rogue droid entity if the Em
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Champions of the Force (SWGTCG)|Champions of the Force]]* Card: [Entering the Compound](https://swg.fandom.com/wiki/Special:Redirect/file/Entering_the_Compound_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Entering_the_Compound_(card%29.JPG))
 
 - *[[The Essential Reader's Companion]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [IG-88](https://web.archive.org/web/20140108163528/http://starwars.com/explore/encyclopedia/characters/ig88) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ig88) is defunct)
 

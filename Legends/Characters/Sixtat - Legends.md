@@ -84,10 +84,8 @@ Sixtat was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: Th
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
 - [[Star Wars - The Clone Wars Comic 6.38|*Star Wars: The Clone Wars* Comic 6.38]] (Pictured on pull-out poster)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sixtat](https://web.archive.org/web/20140222204734/http://starwars.com/explore/encyclopedia/characters/sixtat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sixtat) is defunct)
 - [[The Official Star Wars Fact File Part 55|*The Official Star Wars Fact File Part* 55]] 20 BBY 35-38: Kidnapping the Chancellor (Picture only)
@@ -96,7 +94,7 @@ Sixtat was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: Th
 
 [^SWI132-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 [^TB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sixtat](https://web.archive.org/web/20140222204734/http://starwars.com/explore/encyclopedia/characters/sixtat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sixtat) is defunct)
+[^SWE-3]:  [Sixtat](https://web.archive.org/web/20140222204734/http://starwars.com/explore/encyclopedia/characters/sixtat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sixtat) is defunct)
 [^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^SW-The-Box---The-Clone-Wars-Episode-Guide-5]: ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
 

@@ -45,7 +45,6 @@ Spice freighters were first mentioned in the [[1977]] film [[Star Wars - Episode
 - *[[Secrets of the Sisar Run]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]* (as spice hauler)
 - *[[Rules of Engagement - The Rebel SpecForce Handbook|Rules of Engagement: The Rebel SpecForce Handbook]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 

@@ -55,7 +55,6 @@ She had a [[Force-sensitive - Legends|Force-sensitive]] [[Youngling - Legends|ch
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Children of the Force](https://web.archive.org/web/20110623084355/https://www.starwars.com/theclonewars/guide/episode203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode203.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct) (Picture only)
 

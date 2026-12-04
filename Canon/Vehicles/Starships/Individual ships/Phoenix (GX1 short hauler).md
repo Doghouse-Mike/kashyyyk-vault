@@ -68,7 +68,6 @@ The *Phoenix* first appeared "[[A Friend in Need]]," the fourteenth episode of t
 ## Sources
 
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
@@ -78,7 +77,7 @@ The *Phoenix* first appeared "[[A Friend in Need]]," the fourteenth episode of t
 ## Notes and references
 
 [^DB-GX1-1]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
-[^SWE-Phoenix-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
+[^SWE-Phoenix-2]:  [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 [^Databank-Phoenix-3]: [*Phoenix*](https://www.starwars.com/databank/phoenix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055018/https://www.starwars.com/databank/phoenix))
 [^AFIN-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^Insider-130-Launch-Pad-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]

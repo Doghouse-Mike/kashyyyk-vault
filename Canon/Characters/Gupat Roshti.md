@@ -239,13 +239,10 @@ In an alternate ending to "[[Escape from Kadavo]]," Roshti and his people were r
 - ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 - [[Star Wars Helmet Collection 37|*Star Wars Helmet Collection*: AT-RT Driver]] Helmets: AT-RT Drivers (Indirect mention only)
@@ -263,7 +260,7 @@ In an alternate ending to "[[Escape from Kadavo]]," Roshti and his people were r
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
+[^SWE-1]:  [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
 [^Kidnapped-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 [^Databank-3]: [Governor Roshti](https://www.starwars.com/databank/governor-roshti) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170103195031/https://www.starwars.com/databank/governor-roshti))
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

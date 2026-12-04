@@ -125,7 +125,6 @@ Ahsoka and the younglings returned to the [[Jedi Order]] after the battle. Garna
 
 - ["Padawan Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide))
 - ["Wookiee Hunt" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Databank A-Z: Chewbacca–Cloud City

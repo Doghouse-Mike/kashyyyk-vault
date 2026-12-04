@@ -111,7 +111,6 @@ Binks and the clones, having taken shelter behind an outcropping of rocks, spott
 - *[[Star Wars - The Clone Wars – The Official Episode Guide - Season 1|Star Wars: The Clone Wars – The Official Episode Guide: Season 1]]*
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct) (First identified as mission to Florrum)
 - *[[Strongholds of Resistance]]*

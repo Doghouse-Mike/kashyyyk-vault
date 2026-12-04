@@ -79,10 +79,8 @@ Jedi investigator is a prestige class in the *[[Star Wars Roleplaying Game]]*.
 - [Vergere, Master of Mystery](https://web.archive.org/web/20090603072056/http://www.wizards.com/default.asp?x=starwars/article/sw20021219vergere) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021219vergere) is defunct)
 - [Heroes of *Revenge of the Sith*](https://web.archive.org/web/20091016033515/http://www.wizards.com/default.asp?x=starwars/article/sw20050728a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050728a) is defunct)
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 - *[[Endless Vigil]]*

@@ -70,21 +70,18 @@ The [[Umbaran militia (2)|Umbaran militia]] deployed these vehicles during the [
 
 - ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete)
 - ["The General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111030145311/https://www.starwars.com/explore/the-clone-wars/ep408) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep408) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct) (First identified as Umbaran hover tank)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (Mentioned only)
 
 ## Notes and references
 
-[^encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-[^encyclopedia-2-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-[^umbarans-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
+[^encyclopedia-1]:  [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
+[^encyclopedia-2-2]:  [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
+[^umbarans-3]:  [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 [^dou-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^CWA-Umbara-5]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Battle of Umbara"
 

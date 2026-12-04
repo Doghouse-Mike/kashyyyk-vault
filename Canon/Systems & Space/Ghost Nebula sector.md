@@ -58,13 +58,10 @@ The **Ghost Nebula sector** was a [[Sector|sector]] located in the [[Expansion R
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -86,12 +83,12 @@ The **Ghost Nebula sector** was a [[Sector|sector]] located in the [[Expansion R
 [^Appendix-1]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
 [^Slice-2]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) places the entirety of the Ghost Nebula sector in the area of [[Realspace|space]] *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]* identifies as [[The Slice|the Slice]].
 [^BTMF60-3]: [[Star Wars - Build the Millennium Falcon 60|*Star Wars: Build the Millennium Falcon* 60]] [[Guide to the Galaxy|Guide to the Galaxy: Umbara — Shadow World]]
-[^Umbarans-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
-[^Umbara-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Umbarans-4]:  [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
+[^Umbara-5]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^Darkness-Umbara-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^Thrawn-7]: [[Thrawn (novel)|*Thrawn*]]
 [^Ultimate-Star-Wars-8]: *[[Ultimate Star Wars]]*
-[^Umbaran-hover-tank-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
+[^Umbaran-hover-tank-9]:  [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
 
 In other languages
 

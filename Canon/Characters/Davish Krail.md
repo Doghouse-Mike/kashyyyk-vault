@@ -88,7 +88,6 @@ The character was first given the name of "Davish Krail" in the [[1995]] "[[Prem
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Weapons & Uniforms: Alliance Pilots (Starfighter only)

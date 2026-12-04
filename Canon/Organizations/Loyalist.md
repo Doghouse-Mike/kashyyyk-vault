@@ -57,13 +57,10 @@ During the Clone Wars, the term "Loyalist" came to simply refer to those who sup
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
 - *[[Princess Leia - Royal Rebel|Princess Leia: Royal Rebel]]*
@@ -92,7 +89,7 @@ During the Clone Wars, the term "Loyalist" came to simply refer to those who sup
 [^Join-the-Battle-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Thrawn-Alliances-5]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
 [^Thrawn-Ascendancy-Chaos-Rising-6]: *[[Thrawn Ascendancy - Chaos Rising|Thrawn Ascendancy: Chaos Rising]]*
-[^sweBO-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^sweBO-7]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^Rebel-Files-8]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 
 In other languages

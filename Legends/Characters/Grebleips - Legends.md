@@ -101,7 +101,6 @@ As [[George Lucas]] was making [[Star Wars - Episode I The Phantom Menace|*Star 
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Galactic Senate](https://web.archive.org/web/20100928035439/http://starwars.com/databank/organization/galacticsenate/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/galacticsenate/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 

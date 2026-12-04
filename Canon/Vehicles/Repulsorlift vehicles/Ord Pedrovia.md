@@ -63,10 +63,8 @@ The Ord Pedrovia first appeared in the [[1999]] film [[Star Wars - Episode I The
 ## Sources
 
 - ["Orders" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/orders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320170724/https://www.starwars.com/series/clone-wars/orders-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gasgano](https://web.archive.org/web/20131026193704/http://starwars.com/explore/encyclopedia/characters/gasgano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gasgano) is defunct)
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Weapons & Uniforms: Sebulba and Rival Pilots (Picture only)

@@ -93,7 +93,6 @@ The design of the ship was based on the [[Defender-class light corvette - Legend
 ## Sources
 
 - ["The Gathering" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gathering-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222190801/https://www.starwars.com/series/clone-wars/the-gathering-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
 - [[Star Wars - Build the Millennium Falcon 80|*Star Wars: Build the Millennium Falcon* 80]] [[Guide to the Galaxy|Guide to the Galaxy: Ilum — Sacred Jedi Planet]]

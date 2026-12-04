@@ -52,14 +52,13 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
 
 ## Notes and references
 
 [^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^SWE-Brezak-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
+[^SWE-Brezak-2]:  [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
 [^TMA-3]: *[[The Mandalorian Armor]]*
 
 - Related categories:

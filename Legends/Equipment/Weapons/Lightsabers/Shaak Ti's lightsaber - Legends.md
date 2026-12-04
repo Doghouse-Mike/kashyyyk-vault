@@ -95,10 +95,8 @@ Also in the [PlayStation 3](https://en.wikipedia.org/wiki/PlayStation_3) version
    [Ti, Shaak](https://web.archive.org/web/20110913140824/http://starwars.com/databank/character/shaakti/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/shaakti/index.html) is defunct)
 - *[[The Essential Reader's Companion]]* (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Shaak Ti) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Shaak Ti](https://web.archive.org/web/20131219074835/http://starwars.com/explore/encyclopedia/characters/shaakti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/shaakti) is defunct) (Picture only)
 - ["ARC Troopers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/arc-troopers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164454/https://www.starwars.com/series/clone-wars/arc-troopers-episode-guide))

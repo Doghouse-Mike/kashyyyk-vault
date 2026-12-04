@@ -77,13 +77,10 @@ Wald was played by [[Warwick Davis]],[^Episode-I-3] who also played various othe
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Red Five (department)|Red Five: Joe Schreiber]]" — [[Star Wars Insider 150|*Star Wars Insider* 150]] (reprinted in [[Star Wars Insider Special Edition 2020|Special Edition 2020]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Greedo](https://web.archive.org/web/20140222213817/http://starwars.com/explore/encyclopedia/characters/greedo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/greedo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kitster](https://web.archive.org/web/20140223005317/http://starwars.com/explore/encyclopedia/characters/kitster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kitster) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wald](https://web.archive.org/web/20140112073602/http://starwars.com/explore/encyclopedia/characters/wald) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wald) is defunct)
 
@@ -111,7 +108,7 @@ Wald was played by [[Warwick Davis]],[^Episode-I-3] who also played various othe
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Wald](https://web.archive.org/web/20140112073602/http://starwars.com/explore/encyclopedia/characters/wald) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wald) is defunct)
+[^SWE-1]:  [Wald](https://web.archive.org/web/20140112073602/http://starwars.com/explore/encyclopedia/characters/wald) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wald) is defunct)
 [^Age-2]: [Wald](https://www.starwars.com/databank/wald) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20141207150954/https://www.starwars.com/databank/wald)) states that Wald was six years old during the [[Boonta Eve Classic]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[32 BBY]]. As such Wald must habe been born in [[38 BBY]].
 [^Episode-I-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Databank-4]: [Wald](https://www.starwars.com/databank/wald) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20141207150954/https://www.starwars.com/databank/wald))

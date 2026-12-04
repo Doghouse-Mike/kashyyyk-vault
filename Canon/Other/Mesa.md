@@ -43,22 +43,16 @@ A **mesa**, also known as a **tableland** or a **plateau**,[^ROUVG-1] was a natu
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Teth](https://web.archive.org/web/20130607023012/http://starwars.com/explore/encyclopedia/locations/teth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/teth) is defunct) (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerria](https://web.archive.org/web/20131112041146/http://starwars.com/explore/encyclopedia/locations/zygerria) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zygerria) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*

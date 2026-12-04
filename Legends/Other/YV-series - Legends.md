@@ -57,10 +57,8 @@ Most ships in the YV series had tall, long, and narrow hulls with the cockpit on
    "[[Harbingers of Doom]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
 - *[[Starships of the Galaxy]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct) (First identified as YV-series)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

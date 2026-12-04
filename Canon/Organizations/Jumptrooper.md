@@ -134,7 +134,7 @@ A jumptrooper in *Star Wars: Commander*
 
 ## Notes and references
 
-[^sweSTO-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
+[^sweSTO-1]:  [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 [^Commander-2]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^Galactic-Defense-3]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
 [^GoG-4]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]"

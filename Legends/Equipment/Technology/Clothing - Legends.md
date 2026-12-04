@@ -230,7 +230,7 @@ During his service on [[Kalarba - Legends|Kalarba]], [[C-3PO - Legends|C-3PO]] o
 [^EP-51]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
 [^FOSE3-52]: [[Tales of the Jedi – The Fall of the Sith Empire 3|*Tales of the Jedi – The Fall of the Sith Empire* 3]]
 [^SWL41-53]: [[Legacy (2006) 41|*Legacy* (2006) 41]]
-[^Encyclopedia-54]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
+[^Encyclopedia-54]:  [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 [^Leg-0-55]: [[Star Wars - Legacy (2006) 0|*Star Wars: Legacy* (2006) 0]]
 [^Union-56]: ° *[[Star Wars - Union|Star Wars: Union]]*
 [^SW-R6-57]: [[Rebellion 6|*Rebellion* 6]] |

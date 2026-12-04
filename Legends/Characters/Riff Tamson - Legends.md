@@ -129,32 +129,25 @@ Concept design by P. Presley[^Presley-Concept-8]
 - [[Star Wars - The Clone Wars Comic 6.39|*Star Wars: The Clone Wars* Comic 6.39]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] LEE 1-2: LE-BO2D9
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nossor Ri](https://web.archive.org/web/20140602141605/http://starwars.com/explore/encyclopedia/characters/nossorri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nossorri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarren](https://web.archive.org/web/20140117002706/http://starwars.com/explore/encyclopedia/groups/quarren) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/quarren) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trident drill assault craft](https://web.archive.org/web/20140428201820/http://starwars.com/explore/encyclopedia/technology/trident) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/trident) is defunct)
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
+[^Encyclopedia-1]:  [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
 [^Prisoners-Date-2]: [[The Official Star Wars Fact File Part 75|*The Official Star Wars Fact File Part* 75]] 20 BBY 23-24: The Capture of Grievous dates the events of "[[Prisoners]]" to [[20 BBY - Legends|20 BBY]].
 [^WW-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 [^Water-War-Date-4]: [[The Official Star Wars Fact File Part 41|*The Official Star Wars Fact File Part* 41]] 20 BBY 19-22: The Battle of Mon Cala dates the events of "[[Water War]]" to [[20 BBY - Legends|20 BBY]].

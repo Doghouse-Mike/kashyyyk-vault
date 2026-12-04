@@ -162,7 +162,6 @@ An action figure called "Wookiee Warrior" that uses Lachichuk's likeness and tha
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Lachichuk](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Lachichuk](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 

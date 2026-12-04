@@ -68,13 +68,12 @@ Tryla was kidnapped by [[Pre Vizsla - Legends|Pre Vizsla]] and the [[Death Watch
 ## Sources
 
 - ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
+[^Encyclopedia-1]:  [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 [^AFIN-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 
 In other languages

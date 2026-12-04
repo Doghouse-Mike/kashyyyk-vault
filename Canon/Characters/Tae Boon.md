@@ -58,7 +58,6 @@ Tae Boon was voiced by [[James Arnold Taylor]].[^Liberty-1]
 ## Sources
 
 - ["Liberty on Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030249/https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide)) (First identified as Tae Boon)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct) (Picture only)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

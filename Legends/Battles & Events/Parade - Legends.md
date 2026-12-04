@@ -34,7 +34,6 @@ A **parade** was a celebration where people, ships, and animals marched or rode 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct) (First identified as parade)
 

@@ -125,13 +125,10 @@ The Second Battle of Felucia was featured in the *[[Star Wars - The Clone Wars|S
 - *[[Star Wars - The Clone Wars Annual 2012|Star Wars: The Clone Wars Annual 2012]]*
 - [[The Official Star Wars Fact File Part 1 (2013)|*The Official Star Wars Fact File Part* 1 (2013)]] FEL 1-4: Felucia (First identified as Second Battle of Felucia)
 - [[The Official Star Wars Fact File Part 1 (2014)|*The Official Star Wars Fact File Part* 1 (2014)]] FEL 1-4: Felucia
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
 - [[The Official Star Wars Fact File Part 23|*The Official Star Wars Fact File Part* 23]] PLO 1-6: Plo Koon
@@ -150,7 +147,7 @@ The Second Battle of Felucia was featured in the *[[Star Wars - The Clone Wars|S
 [^DB-Felucia-9]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Felucia](https://web.archive.org/web/20101129154524/http://starwars.com/databank/location/felucia/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/felucia/index.html) is defunct)
 [^Bounty-Hunters-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty Hunters (episode)|Bounty Hunters]]"
 [^CWA-Galactic-Forces-11]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Galactic Forces"
-[^Encyclopedia-Felucia-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
+[^Encyclopedia-Felucia-12]:  [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
 [^FF-2013-1-Felucia-13]: [[The Official Star Wars Fact File Part 1 (2013)|*The Official Star Wars Fact File Part* 1 (2013)]] FEL 1-4: Felucia
 [^Wookiee-Hunt-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Wookiee Hunt]]"
 [^CWA-Battle-Logs-Vol-2-15]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* (Collection: Jedi Battle Logs Vol 2)

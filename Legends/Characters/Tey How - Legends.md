@@ -123,7 +123,6 @@ In *[[Star Wars - Episode I — The Phantom Menace 1|Star Wars: Episode I — Th
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Devious Neimoidians Revealed]]" — [[Star Wars Insider 147|*Star Wars Insider* 147]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
 - [The Trade Federation and Neimoidians: A History](https://web.archive.org/web/20190909220616/https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) is obsolete)

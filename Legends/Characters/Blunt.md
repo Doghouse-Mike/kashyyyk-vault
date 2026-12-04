@@ -58,7 +58,7 @@ Blunt was created by [[Henry Gilroy]] and [[Steven Melching]] for the [[The Clon
 [^databank-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^Battle-of-Khorm-date-2]: [[The Official Star Wars Fact File Part 88|*The Official Star Wars Fact File Part* 88]] 22 BBY 97-98: Bane of the Jedi Order dates the events of "[[Holocron Heist]]" to [[22 BBY - Legends|22 BBY]]. Furthermore, since *[[Star Wars - The Clone Wars - In Service of the Republic|Star Wars: The Clone Wars: In Service of the Republic]]* takes place shortly prior to "Holocron Heist," *In Service of the Republic* can also be dated to 22 BBY.
 [^ISotR-2-3]: [[The Clone Wars 8|*The Clone Wars* 8]]
-[^Jango-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-4]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 
 In other languages
 

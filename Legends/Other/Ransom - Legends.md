@@ -36,7 +36,6 @@ When the [[Rneekii]] [[Pirate - Legends|Pirates]] kidnapped the [[Galactic Empir
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct)
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))

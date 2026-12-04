@@ -87,7 +87,6 @@ Pong Krell's lightsabers first appeared in "[[Darkness on Umbara]]," the seventh
 ## Sources
 
 - ["Carnage of Krell" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/carnage-of-krell-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422180228/https://www.starwars.com/series/clone-wars/carnage-of-krell-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
 - [[Star Wars Helmet Collection 34|*Star Wars Helmet Collection*: Death Star Trooper]] Databank A-Z: Davish Krail–Kuat Drive Yards (Picture only)

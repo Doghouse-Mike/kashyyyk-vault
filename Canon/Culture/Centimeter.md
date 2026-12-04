@@ -33,10 +33,8 @@ The **centimeter** was an established unit of measurement of length, equal to on
 
 - [*The Clone Wars* Episode Guide: Destroy *Malevolence*](https://web.archive.org/web/20110712015320/https://www.starwars.com/theclonewars/guide/episode004.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode004.html) is defunct)
 - ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct)
 - [[Star Wars Helmet Collection 19|*Star Wars Helmet Collection*: Lando Calrissian]] Databank A-Z: GA-97–Geonosis

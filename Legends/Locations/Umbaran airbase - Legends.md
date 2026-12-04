@@ -50,24 +50,17 @@ Krell was executed here after it was discovered he was sabotaging the Republic's
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)

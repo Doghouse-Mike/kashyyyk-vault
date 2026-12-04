@@ -80,7 +80,7 @@ The *Starlight Wanderer* was a [[CR90 corvette]] that was in service to the [[Ne
 [^CR90Facebook-1]: *[[Star Wars Rebels]]* ([@starwarsrebels](https://www.facebook.com/starwarsrebels)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/starwarsrebels/photos/pb.180356405454324.-2207520000.1417498499./384160298407266) on [[November 27]], [[2014]]) ([backup link](https://web.archive.org/web/20200307130953/https://www.facebook.com/starwarsrebels/photos/pb.180356405454324.-2207520000.1417498499./384160298407266)) (screenshot)
 [^TFABG-2]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^SotG-3]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*
-[^SWE-Alderaan-cruiser-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
+[^SWE-Alderaan-cruiser-4]:  [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
 [^Lost-Stars-5]: *[[Lost Stars]]*
 [^Everything-to-Know-6]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Supply-Lines-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"

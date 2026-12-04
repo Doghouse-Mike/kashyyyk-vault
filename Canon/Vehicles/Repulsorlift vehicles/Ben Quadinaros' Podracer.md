@@ -55,7 +55,7 @@ tags:
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
+[^SWE-1]:  [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
 [^VE-2]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^TPM-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 

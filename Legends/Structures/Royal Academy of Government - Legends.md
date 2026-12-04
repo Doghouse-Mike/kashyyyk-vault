@@ -47,19 +47,14 @@ This building consisted of several stories and was used to groom children to bec
 - [*The Clone Wars* Episode Guide: The Academy](https://web.archive.org/web/20110828134359/https://www.starwars.com/theclonewars/guide/episode306.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode306.html) is defunct)
 - ["The Academy" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111129023853/https://www.starwars.com/explore/the-clone-wars/ep306) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep306) is obsolete)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct) (First identified as Royal Academy of Government)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lagos](https://web.archive.org/web/20140120075126/http://starwars.com/explore/encyclopedia/characters/lagos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lagos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prime Minister Almec](https://web.archive.org/web/20140108161618/http://starwars.com/explore/encyclopedia/characters/almec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/almec) is defunct) (as "Mandalorian academy")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Soniee](https://web.archive.org/web/20140120074700/http://starwars.com/explore/encyclopedia/characters/soniee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/soniee) is defunct)
 

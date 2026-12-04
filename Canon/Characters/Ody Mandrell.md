@@ -87,7 +87,6 @@ In the [[2022]] video game *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
 - *[[Ultimate Star Wars]]*

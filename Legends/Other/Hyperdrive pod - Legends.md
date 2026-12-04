@@ -70,7 +70,6 @@ The model for the hyperdrive pod used on-screen in *[[Star Wars - Episode V The 
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [chameleon droid](https://web.archive.org/web/20100521172049/http://starwars.com/databank/droid/chameleondroid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/chameleondroid/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
 - [[Star Wars - Force and Destiny Beginner Game|*Star Wars: Force and Destiny* Beginner Game]]

@@ -58,7 +58,6 @@ The [[Pyke Syndicate - Legends|Pyke Syndicate]], a criminal organization of [[Sp
 - [Star Wars: The Clone Wars Season 5 Commercial](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-commercial) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20160413210549/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-commercial)) (First pictured)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
 

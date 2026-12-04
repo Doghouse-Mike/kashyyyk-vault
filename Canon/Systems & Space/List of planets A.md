@@ -181,7 +181,7 @@ tags:
 [^Collapse-44]: *[[Collapse of the Republic]]*
 [^Episode-IV-45]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^Episode-III-46]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^swe-Bail-47]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^swe-Bail-47]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^LPOA-48]: *[[Leia, Princess of Alderaan]]*
 [^The-Eye-49]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
 [^RiseFall-50]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*

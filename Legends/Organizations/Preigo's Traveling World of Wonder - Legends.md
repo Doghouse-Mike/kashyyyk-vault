@@ -46,7 +46,6 @@ In a later presentation to the pirate on [[Florrum - Legends|Florrum]] during th
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
 

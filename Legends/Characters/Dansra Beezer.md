@@ -153,7 +153,6 @@ In [[2008]], Beezer appeared in the [[StarWars.com]] [[Hyperspace - The Official
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Beezer, Dansra](https://web.archive.org/web/20100326070814/http://starwars.com/databank/character/beezer/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/beezer/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 29|*The Official Star Wars Fact File Part* 29]] 4 ABY 33-40: The Battle of Endor

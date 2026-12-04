@@ -100,16 +100,12 @@ The conflict between the Mandalorians and the Jedi was first mentioned, albeit i
 ## Sources
 
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 - [[Star Wars Helmet Collection 41|*Star Wars Helmet Collection*: Jango Fett]] Helmets: Jango Fett
@@ -128,7 +124,7 @@ The conflict between the Mandalorians and the Jedi was first mentioned, albeit i
 
 ## Notes and references
 
-[^Mandalorian-super-commando-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
+[^Mandalorian-super-commando-1]:  [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 [^Creating-Mandalore-2]: [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]] Featurette: "Creating Mandalore"
 [^Trials-of-the-Darksaber-3]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Trials of the Darksaber]]"
 [^Absolutely-Everything-You-Need-to-Know-Updated-and-Expanded-4]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
@@ -139,13 +135,13 @@ The conflict between the Mandalorians and the Jedi was first mentioned, albeit i
 [^The-Mandalore-Plot-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^Ultimate-Star-Wars-10]: *[[Ultimate Star Wars]]*
 [^Star-Wars-Rebels-Showrunner-Explains-Major-Knight-of-the-Old-Republic-Reference-11]: [Star Wars Rebels Showrunner Explains Major Knight of the Old Republic Reference](http://comicbook.com/starwars/2017/02/18/star-wars-rebels-knights-of-the-old-republic-reference-confirmed) by Lucas Siegel on [*ComicBook.com*](https://en.wikipedia.org/wiki/ComicBook.com) ([backup link](https://web.archive.org/web/20170220002112/http://comicbook.com/starwars/2017/02/18/star-wars-rebels-knights-of-the-old-republic-reference-confirmed))
-[^Gauntlet-fighter-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^Gauntlet-fighter-12]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^OSWM-13]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 104|*Star Wars - Das offizielle Magazin* 104]]
 [^A-Friend-in-Need-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^Galactic-Atlas-15]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Propaganda-16]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
 [^Death-Watch-17]: [Death Watch](https://www.starwars.com/databank/death-watch) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201220231500/https://www.starwars.com/databank/death-watch))
-[^Mandalore-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
+[^Mandalore-18]:  [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
 [^SoR-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
 [^The-Protector-of-Concord-Dawn-20]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Protector of Concord Dawn]]"
 [^Date-Circa-9-ABY-21]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 8 - Redemption|Chapter 8: Redemption]]" to [[9 ABY]].

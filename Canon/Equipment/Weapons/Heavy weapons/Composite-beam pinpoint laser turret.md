@@ -46,7 +46,6 @@ The **composite-beam pinpoint laser turret** was a model of composite-beam [[Las
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct) (First identified as composite-beam laser)
 - *[[Ultimate Star Wars]]* (First identified as composite-beam pinpoint laser turret)

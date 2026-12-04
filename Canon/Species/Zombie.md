@@ -95,7 +95,6 @@ The [[Great Mothers]] on [[Peridea]] were able to use their magick to revive vol
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct)
 - [Death Troopers Invade *Star Wars: Commander* - Exclusive!](https://www.starwars.com/news/death-troopers-invade-star-wars-commander-exclusive) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190318153016/https://www.starwars.com/news/death-troopers-invade-star-wars-commander-exclusive))

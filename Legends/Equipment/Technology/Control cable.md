@@ -43,7 +43,6 @@ Evolving from the reins used in beast-drawn chariot and cart races that preceded
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct)
 - *[[Endless Vigil]]*

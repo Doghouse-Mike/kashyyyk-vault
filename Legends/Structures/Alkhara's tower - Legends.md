@@ -84,7 +84,6 @@ In most depictions of Jabba's Palace, Alkhara's tower is the highest point of th
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[The Search for Skywalker]]* Card: Jabba's Palace (Picture only)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Edge of Darkness]]* Card: Jabba's Reach (Picture only)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Escape from Hoth (Star Wars - The Card Game)|Escape from Hoth]]* Card: *Kihraxz*-class Assault Fighter (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt's palace](https://web.archive.org/web/20140508052205/http://starwars.com/explore/encyclopedia/locations/jabbaspalace) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/jabbaspalace) is defunct) (Picture only)
 - [Lucasfilm Readies Massive Mural for *Star Wars* Celebration Chicago - Exclusive](https://www.starwars.com/news/lucasfilm-readies-massive-mural-for-star-wars-celebration-chicago-exclusive) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190909191533/https://www.starwars.com/news/lucasfilm-readies-massive-mural-for-star-wars-celebration-chicago-exclusive)) (Picture only)

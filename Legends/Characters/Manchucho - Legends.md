@@ -59,16 +59,14 @@ Manchucho was a fair and intelligent king, who wanted a peaceful coexistence wit
    "[[Launchpad]]" — [[Star Wars Insider 129|*Star Wars Insider* 129]] (Picture only)
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Manchucho](https://web.archive.org/web/20131219073228/http://starwars.com/explore/encyclopedia/characters/kingmanchucho) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kingmanchucho) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Manchucho](https://web.archive.org/web/20131219073228/http://starwars.com/explore/encyclopedia/characters/kingmanchucho) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kingmanchucho) is defunct)
+[^Encyclopedia-1]:  [King Manchucho](https://web.archive.org/web/20131219073228/http://starwars.com/explore/encyclopedia/characters/kingmanchucho) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kingmanchucho) is defunct)
 [^MM-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
 
 In other languages

@@ -39,7 +39,6 @@ The Cartusion whale was first mentioned in "[[A Test of Strength]]," the seventh
 ## Sources
 
 - ["A Test of Strength" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232312/https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
 - [[Star Wars - Millennium Falcon 69|*Star Wars: Millennium Falcon* 69]] [[Starship Fact File|Starship Fact File: Training Cruiser — The *Crucible*]]

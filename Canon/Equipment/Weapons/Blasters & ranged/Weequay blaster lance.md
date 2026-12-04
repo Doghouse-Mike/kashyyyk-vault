@@ -60,7 +60,6 @@ The **Weequay blaster lance**,[^GG-9] also known as an **long-barreled blaster r
 ## Sources
 
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide)) (as Weequay Rifle)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct) (First identified as long-barreled blaster rifle)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie (Picture only)
@@ -78,7 +77,7 @@ The **Weequay blaster lance**,[^GG-9] also known as an **long-barreled blaster r
 [^The-Box-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^Steal-8]: *[[Adventures in Wild Space - The Steal|Adventures in Wild Space: The Steal]]*
 [^GG-9]: *[[Gadgets and Gear]]*
-[^Twazzi-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
+[^Twazzi-10]:  [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
 [^Holocron-Heist-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Holocron Heist]]"
 [^Evil-Plans-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
 

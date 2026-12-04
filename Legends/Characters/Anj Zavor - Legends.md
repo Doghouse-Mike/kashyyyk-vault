@@ -71,10 +71,8 @@ Portrayed by an uncredited [[Henry Roberts]],[^ShowMaster-4] Anj Zavor first app
 
    "[[Rogues Gallery (department)|Rogues Gallery: Celebrating a Rebel Victory!]]" — [[Star Wars Insider 133|*Star Wars Insider* 133]] (First identified as Anj Zavor)
 - [[The Best Holidays and Celebrations in the Galaxy…and Empire Day, Too]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170614133836/https://www.starwars.com/news/the-best-holidays-and-celebrations-in-the-galaxy-everybodys-invited-of-course)) ([original link](https://www.starwars.com/news/the-best-holidays-and-celebrations-in-the-galaxy-everybodys-invited-of-course) is obsolete) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct) (Picture only)
 - *[[Star Wars in 100 Scenes]]* (Picture only)

@@ -167,7 +167,6 @@ The Sieges—and the war in general—were brought to an abrupt end when Palpati
 - *[[The Essential Guide to Warfare]]*
 - *[[The Essential Reader's Companion]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Bacara](https://web.archive.org/web/20140531213531/http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

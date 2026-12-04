@@ -77,7 +77,6 @@ Rish Loo first appeared in "[[Gungan Attack]]," the second episode of the [[The 
 
 - ["Gungan Attack" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110917084122/https://www.starwars.com/explore/the-clone-wars/ep402) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep402) is obsolete) (Picture only)
 - ["Shadow Warrior" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110924044038/https://www.starwars.com/explore/the-clone-wars/ep404) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep404) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 - [[Star Wars Helmet Collection 37|*Star Wars Helmet Collection*: AT-RT Driver]] Databank A-Z: Luggabeast–Malakili

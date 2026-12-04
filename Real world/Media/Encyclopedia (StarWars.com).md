@@ -11,7 +11,7 @@ kind: "Media"
 tags:
   - fandom/starwars
 ---
-![[_attachments/Encyclopedia-Logo.jpg|81]]
+
 
 Logo for the Encyclopedia
 

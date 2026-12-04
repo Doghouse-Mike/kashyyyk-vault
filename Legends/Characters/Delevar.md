@@ -161,7 +161,6 @@ According to [[Leland Chee]]'s blog on [[StarWars.com]], he speculated that [[De
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Rebel Alliance](https://web.archive.org/web/20110604045735/http://starwars.com/databank/organization/rebelalliance/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/rebelalliance/index.html) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 29|*The Official Star Wars Fact File Part* 29]] 4 ABY 33-40: The Battle of Endor

@@ -64,6 +64,6 @@ In [[22 BBY - Legends|22 BBY]],[^ERC-5] this [[Battle droid - Legends|battle dro
 
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [battle droid](https://web.archive.org/web/20110911212406/http://starwars.com/databank/droid/battledroid/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/battledroid/index.html) is defunct)
 [^Rising-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rising Malevolence|Rising *Malevolence*]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^SWE-3]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^Battle-droids-gender-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^ERC-5]: *[[The Essential Reader's Companion]]*

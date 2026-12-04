@@ -36,7 +36,6 @@ tags:
 ## Sources
 
 - ["A Sunny Day in the Void" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121209025921/https://www.starwars.com/explore/the-clone-wars/ep511) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep511) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct) (First identified as The Void)
 - *[[Ultimate Star Wars]]*

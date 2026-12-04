@@ -83,7 +83,6 @@ Knox's body re-used [[Bolla Ropal]]'s geometry, but updated with newly textured 
 - ["Monster" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/monster-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200428233757/https://www.starwars.com/series/clone-wars/monster-episode-guide))
 - ["Witches of the Mist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/witches-of-the-mist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20180324162703/https://www.starwars.com/series/clone-wars/witches-of-the-mist-episode-guide)) (Indirect mention only)
 - ["Destiny" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171334/https://www.starwars.com/series/clone-wars/destiny-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
 - *[[Ultimate Star Wars, New Edition]]*

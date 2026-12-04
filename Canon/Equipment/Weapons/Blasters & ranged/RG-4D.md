@@ -58,7 +58,6 @@ The **RG-4D** was a model of [[Blaster pistol|blaster pistol]]. Some [[OOM comma
 
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - ["Revival" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revival-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220160330/https://www.starwars.com/series/clone-wars/revival-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct) (Picture only)
 - [Officer Class - Star Wars™ Battlefront™ II](https://web.archive.org/web/20230728174355/https://www.ea.com/games/starwars/battlefront/star-wars-battlefront-2/classes/officer) on [[Electronic Arts]]' [official website](https://www.ea.com)  ([original link](https://www.ea.com/games/starwars/battlefront/star-wars-battlefront-2/classes/officer) is obsolete)

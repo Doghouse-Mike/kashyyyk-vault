@@ -38,10 +38,8 @@ During the [[Clone Wars]], [[Chairman]] [[Notluwiski Papanoida|Papanoida]] of th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct) (First identified as swagger stick)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
 - *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]* (First identified as swaggerstick)

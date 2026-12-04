@@ -75,7 +75,6 @@ The Rebel Alliance made use of X-wing and B-wing snub-fighters.
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 - [[Star Wars - Build Your Own X-Wing 1|*Star Wars: Build Your Own X-Wing* 1]] [[Rocket Science|Rocket Science: Fighter Design]]

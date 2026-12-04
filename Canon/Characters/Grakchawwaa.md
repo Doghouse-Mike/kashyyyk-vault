@@ -94,7 +94,6 @@ Grakchawwaa appears twice in a [tracking shot](https://en.wikipedia.org/wiki/Tra
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Helmets: Scout Trooper (Picture only)

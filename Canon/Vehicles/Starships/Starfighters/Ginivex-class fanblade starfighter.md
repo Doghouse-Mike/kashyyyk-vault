@@ -255,7 +255,6 @@ A deleted scene for "Nightsisters" has [[Ahsoka Tano]],[^Complete-Season-Three-2
 
 - [*The Clone Wars* Episode Guide: Nightsisters](https://web.archive.org/web/20110114232107/https://www.starwars.com/theclonewars/guide/episode312.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode312.html) is defunct) (First identified as Geonosian fanblade starfighter)
 - ["Nightsisters" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nightsisters-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210104000924/https://www.starwars.com/series/clone-wars/nightsisters-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Asajj Ventress](https://web.archive.org/web/20140605040256/http://starwars.com/explore/encyclopedia/characters/asajjventress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/asajjventress) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (First identified as *Ginivex*-class fanblade starfighter)

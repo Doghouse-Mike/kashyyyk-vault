@@ -57,7 +57,6 @@ The *Venator*-class Star Destroyer first appeared in the [[2005]] [[Prequel tril
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Death Star](https://web.archive.org/web/20140106041742/http://starwars.com/explore/encyclopedia/technology/deathstar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/deathstar) is defunct) (Picture only)
 

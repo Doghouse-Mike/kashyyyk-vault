@@ -101,7 +101,6 @@ During the [[Clone Wars - Legends|Clone Wars]], it was the site of a Trandoshan 
    "[[Behind and Beyond the Battle Lines]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]] (reprinted in [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct)
 

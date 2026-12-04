@@ -100,7 +100,7 @@ tags:
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^Passenger-3]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 10 - The Passenger|Chapter 10: The Passenger]]"
 [^MandoVG-4]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
 [^Ships-of-the-Galaxy-5]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*

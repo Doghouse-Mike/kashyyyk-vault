@@ -164,22 +164,16 @@ Lotho Minor later reappeared in [[Star Wars (2013) 19|*Star Wars* (2013) 19]], w
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct) (Indirect mention only)
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide))
@@ -195,11 +189,11 @@ Lotho Minor exterior environment design by Pat Presley
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Brothers-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
-[^Lotho-Minor-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
-[^Morley-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
-[^Junkers-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
+[^Lotho-Minor-3]:  [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
+[^Morley-4]:  [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
+[^Junkers-5]:  [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
 [^Star-Wars-19-6]: [[Star Wars (2013) 19|*Star Wars* (2013) 19]]
-[^fire-breather-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
+[^fire-breather-7]:  [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
 [^FF-2014-24-Maul-8]: [[The Official Star Wars Fact File Part 24|*The Official Star Wars Fact File Part* 24]] MAU 1-2: Darth Maul's Cybernetic Legs
 [^NEC-9]: *[[The New Essential Chronology]]* establishes that the [[Invasion of Naboo - Legends|Invasion of Naboo]] happens in [[32 BBY - Legends|32 BBY]].
 [^The-Sith-Hunters-10]: *[[The Clone Wars - The Sith Hunters|The Clone Wars: The Sith Hunters]]*

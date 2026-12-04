@@ -64,7 +64,6 @@ An [[Unidentified Anacondan - Legends|Anacondan]] served drinks in [[Trueping's 
 ## Sources
 
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Morley](https://web.archive.org/web/20140222214310/http://starwars.com/explore/encyclopedia/characters/morley) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/morley) is defunct)
 - ["Deception" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/deception-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200131224959/https://www.starwars.com/series/clone-wars/deception-episode-guide)) (First identified as Anacondan)

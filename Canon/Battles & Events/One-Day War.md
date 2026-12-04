@@ -65,22 +65,16 @@ The One-Day War was featured, albeit unnamed, in "[[Trespass]]," the fifteenth e
 ## Sources
 
 - ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Databank A-Z: Chewbacca–Cloud City

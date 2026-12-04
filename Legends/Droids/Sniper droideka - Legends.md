@@ -93,7 +93,6 @@ Sniper Droids also were used during the [[Battle of Umbara - Legends|Battle of U
 - *[[Galaxy at War]]* (First identified as sniper droideka)
 - [[Star Wars - The Clone Wars Comic 6.28|*Star Wars: The Clone Wars* Comic 6.28]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct) (First identified as sniper droid)
 
@@ -101,7 +100,7 @@ Sniper Droids also were used during the [[Battle of Umbara - Legends|Battle of U
 
 [^Databank-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [droideka (destroyer droid)](https://web.archive.org/web/20100329224927/http://starwars.com/databank/droid/droideka/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/droideka/index.html) is defunct)
 [^GAW-2]: *[[Galaxy at War]]*
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct)
+[^Encyclopedia-3]:  [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct)
 [^Kiros-4]: [[The Clone Wars 1|*The Clone Wars* 1]]
 [^Kidnapped-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 

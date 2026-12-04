@@ -32,7 +32,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct) (First mentioned)
 - *[[Ultimate Star Wars]]*
@@ -63,7 +62,7 @@ tags:
 [^Bomber-Command-4]: *[[The Last Jedi - Bomber Command|The Last Jedi: Bomber Command]]*
 [^Rebel-Starfighters-5]: *[[Rebel Starfighters Owners' Workshop Manual]]*
 [^Episode-IX-VD-6]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
-[^clone-Z-95-starfighter-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
+[^clone-Z-95-starfighter-7]:  [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 [^BMF-36-8]: [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] [[Starship Fact File|Starship Fact File: ARC-170 Starfighter]]
 
 In other languages

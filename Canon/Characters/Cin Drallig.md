@@ -136,10 +136,8 @@ For his brief appearance in the [[2005]] film [[Star Wars - Episode III Revenge 
 ## Sources
 
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -163,7 +161,7 @@ For his brief appearance in the [[2005]] film [[Star Wars - Episode III Revenge 
 
 [^Join-the-Battle-1]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^SWGA-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^SWE-3]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 [^CVDNE-4]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^Kanan-8-5]: [[Kanan 8|*Kanan* 8]]
 [^6]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Cin Drallig](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))

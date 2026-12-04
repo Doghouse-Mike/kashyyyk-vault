@@ -43,10 +43,8 @@ Because he disowned the blockade as a rogue action, Federation [[Senator]] Dod w
 ## Sources
 
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Databank A-Z: Chewbacca–Cloud City

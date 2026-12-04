@@ -129,7 +129,6 @@ While all those attending the exchange were upset at the release of Grievous and
 - ["Shadow Warrior" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110924044038/https://www.starwars.com/explore/the-clone-wars/ep404) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep404) is obsolete) (First mentioned)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Clone Wars - What Is a Sith Warrior_|Star Wars: The Clone Wars: What Is a Sith Warrior?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
 

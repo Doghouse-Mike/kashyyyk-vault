@@ -55,13 +55,10 @@ Fire-breathers were quadrupedal [[Droid|droids]] with three digits emerging from
 ## Sources
 
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct) (First identified as refuse incinerator droid)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 - [[Star Wars - Build the Millennium Falcon 62|*Star Wars: Build the Millennium Falcon* 62]] [[Guide to the Galaxy|Guide to the Galaxy: Lotho Minor — Junk Planet]] (First identified as Fire-Breather)
@@ -72,10 +69,10 @@ Fire-breathers were quadrupedal [[Droid|droids]] with three digits emerging from
 ## Notes and references
 
 [^Fire-breather-1]: [Fire-breather](https://www.starwars.com/databank/fire-breather) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191015235343/https://www.starwars.com/databank/fire-breather))
-[^Lotho-Minor-SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
+[^Lotho-Minor-SWE-2]:  [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 [^BMF-3]: [[Star Wars - Build the Millennium Falcon 62|*Star Wars: Build the Millennium Falcon* 62]] [[Guide to the Galaxy|Guide to the Galaxy: Lotho Minor — Junk Planet]]
 [^Brothers-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
-[^fire-breather-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
+[^fire-breather-5]:  [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
 
 In other languages
 

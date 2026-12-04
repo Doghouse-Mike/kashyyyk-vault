@@ -70,16 +70,12 @@ Despite Ahsoka's intervention, after her and Lux Bonteri's escape from the plane
 
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
@@ -87,9 +83,9 @@ Despite Ahsoka's intervention, after her and Lux Bonteri's escape from the plane
 
 ## Notes and references
 
-[^T-Enc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
-[^CP-Enc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-[^C-Enc-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
+[^T-Enc-1]:  [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
+[^CP-Enc-2]:  [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
+[^C-Enc-3]:  [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
 [^A-Friend-in-Need-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 
 In other languages

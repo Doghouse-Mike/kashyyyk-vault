@@ -123,10 +123,8 @@ Due to their small stature, Aleena were sometimes used as scouts for different m
 
    [Tyrell, Bogg](https://web.archive.org/web/20100202122957/http://starwars.com/databank/character/boggtyrell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/boggtyrell/index.html) is defunct)
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 - *[[Nexus of Power]]*

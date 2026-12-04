@@ -163,10 +163,8 @@ Following the fall of the Empire, Maridun was located in space controlled by [[Z
 
    [Maridun](https://web.archive.org/web/20110912161124/http://starwars.com/databank/location/maridun/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/maridun/index.html) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [DDT tank](https://web.archive.org/web/20131022170743/http://starwars.com/explore/encyclopedia/technology/defoliatortank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/defoliatortank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

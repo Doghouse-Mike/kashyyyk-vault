@@ -56,10 +56,8 @@ The death of Bonteri's husband left her a widow and Lux without his father.[^HoB
 ## Sources
 
 - ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars, New Edition]]* (Indirect mention only)
@@ -71,7 +69,7 @@ The death of Bonteri's husband left her a widow and Lux without his father.[^HoB
 [^HoBS-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Lux-Databank-3]: [Lux Bonteri](https://www.starwars.com/databank/lux-bonteri) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200220155937/https://www.starwars.com/databank/lux-bonteri))
-[^Mina-SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Mina-SWE-4]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 
 \
 

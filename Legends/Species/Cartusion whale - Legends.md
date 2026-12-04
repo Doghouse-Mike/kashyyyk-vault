@@ -31,7 +31,6 @@ The **Cartusion whale** was a [[Species - Legends|species]] of [[Whale (disambig
 ## Sources
 
 - ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
 

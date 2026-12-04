@@ -70,13 +70,10 @@ The **Impeding Assault Tank** (**IAT**), also known as the **Umbaran crawler tan
 ## Sources
 
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct) (First identified as Impeding Assault Tank)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (First mentioned, as "Umbaran crawler tank")
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah
@@ -89,8 +86,8 @@ The **Impeding Assault Tank** (**IAT**), also known as the **Umbaran crawler tan
 ## Notes and references
 
 [^Databank-Umbaran-Crawler-Tank-1]: [Umbaran Crawler Tank](https://www.starwars.com/databank/umbaran-crawler-tank) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051222/https://www.starwars.com/databank/umbaran-crawler-tank))
-[^SWE-Umbaran-crawler-tank-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-[^umbarans-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
+[^SWE-Umbaran-crawler-tank-2]:  [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
+[^umbarans-3]:  [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 [^The-General-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"
 [^Secrets-of-Power-5]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Secrets of Power]]* Card: [Shadow Crawler](https://starwarsunlimited.com/cards?cid=7628909412)  ([backup link](https://megalodon.jp/2026-0921-1045-27/https://starwarsunlimited.com:443/cards?cid=7628909412))
 

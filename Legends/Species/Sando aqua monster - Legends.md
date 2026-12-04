@@ -150,7 +150,6 @@ Sleeping sando.
 - [The StarWars.com 10: Best Monsters](https://www.starwars.com/news/the-starwars-com-10-best-monsters) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910032419/https://www.starwars.com/news/the-starwars-com-10-best-monsters))
 - *[[Enter the Unknown]]*
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [sando aqua monster](https://web.archive.org/web/20140222214315/http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) is defunct)
 - *[[Nexus of Power]]*
@@ -161,7 +160,7 @@ Sleeping sando.
 [^SWCE-2]: *[[Star Wars Character Encyclopedia]]*
 [^H2H-3]: *[[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]*
 [^Episode-1-4]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^SWE-sando-aqua-monster-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [sando aqua monster](https://web.archive.org/web/20140222214315/http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) is defunct)
+[^SWE-sando-aqua-monster-5]:  [sando aqua monster](https://web.archive.org/web/20140222214315/http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sandoaquamonster) is defunct)
 [^The-Wildlife-of-Star-Wars-A-Field-Guide-6]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 [^DB-sando-aqua-monster-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [sando aqua monster](https://web.archive.org/web/20100326072748/http://starwars.com/databank/creature/sandoaquamonster/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/sandoaquamonster/index.html) is defunct)
 [^GB-8]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*

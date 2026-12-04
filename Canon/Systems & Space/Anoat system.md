@@ -85,10 +85,8 @@ Toward the end of the [[Clone Wars]], the [[Jedi Master]] [[Obi-Wan Kenobi]] pro
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bespin](https://web.archive.org/web/20131110233057/http://starwars.com/explore/encyclopedia/locations/bespin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/bespin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cloud City](https://web.archive.org/web/20140220182132/http://starwars.com/explore/encyclopedia/locations/cloudcity) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cloudcity) is defunct)
 - [[Star Wars - Build the Millennium Falcon 39|*Star Wars: Build the Millennium Falcon* 39]] [[Guide to the Galaxy|Guide to the Galaxy: Hoth Asteroid Belt]]

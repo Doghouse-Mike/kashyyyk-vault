@@ -44,7 +44,6 @@ While traveling on the route, the group unexpectedly encountered the Neebray man
 ## Sources
 
 - ["Shadow of Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232311/https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 - [[Star Wars Helmet Collection 26|*Star Wars Helmet Collection*: Y-wing Pilot]] Highlights of the Saga: Fall of the *Malevolence*

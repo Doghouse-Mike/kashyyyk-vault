@@ -171,7 +171,6 @@ A [[Content cut from Star Wars|deleted scene]] just prior to this duel involves 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 14|*Star Wars Helmet Collection*: AT-ST Pilot]] Weapons & Uniforms: The Sith

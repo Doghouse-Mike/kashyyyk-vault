@@ -69,7 +69,6 @@ Mechno-chairs first appeared in the [[1999]] film [[Star Wars - Episode I The Ph
 ## Sources
 
 - ["Senate Spy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-spy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/senate-spy-episode-guide)) (First identified as mechno-chair)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]

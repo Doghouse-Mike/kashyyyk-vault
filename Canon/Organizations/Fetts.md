@@ -563,8 +563,8 @@ Aside from the clone troopers, the legacy of Jango Fett—reputedly the "best bo
 ## Notes and references
 
 | [^Jango-Fett-DB-1]: [Jango Fett](https://www.starwars.com/databank/jango-fett) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200220172406/https://www.starwars.com/databank/jango-fett))
-[^SWEJangoFett-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
-[^SWECloneTroopers-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWEJangoFett-2]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^SWECloneTroopers-3]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Episode-II-4]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^The-Deserter-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
 [^Helmet-Collection-17-6]: [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Databank A-Z: Ewoks–Finn

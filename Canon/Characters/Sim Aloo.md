@@ -153,7 +153,6 @@ The [[Databank (2014-)|Databank]] entry of Sim Aloo doesn't specify his death, s
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Weapons & Uniforms: Imperial Dignitaries

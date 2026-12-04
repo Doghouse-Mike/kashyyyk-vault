@@ -50,7 +50,6 @@ A spaceport police droid
 
    "[[Cynabar's Droid Datalog (article series)|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 13|*Star Wars Adventure Journal* 13]] (as law enforcement droid)
 - [[Sith Assault]] on [[Cartoon Network|CartoonNetwork.com]] ([backup link](https://web.archive.org/web/20120913040122/http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html)) ([original site](http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -58,7 +57,7 @@ A spaceport police droid
 
 ## Notes and references
 
-[^Police-droid-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
+[^Police-droid-1]:  [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 
 - Related categories:
 - Police droid models

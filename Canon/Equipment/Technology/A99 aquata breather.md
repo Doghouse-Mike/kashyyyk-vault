@@ -59,7 +59,6 @@ The **A99 aquata breather**, also called a **Jedi breathing device**, was a smal
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct) (First identified as A99 aquata breather)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -76,7 +75,7 @@ The **A99 aquata breather**, also called a **Jedi breathing device**, was a smal
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
+[^SWE-1]:  [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 [^100-Objects-2]: *[[Star Wars 100 Objects]]*
 [^Rise-3]: *[[Rise of the Separatists]]*
 [^Lightsabers-and-Jedi-Equipment-4]: "[[Lightsabers and Jedi Equipment]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

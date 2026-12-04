@@ -62,7 +62,6 @@ Huge [[Color - Legends|pink]] mushrooms with a meaty scent grew in dense [[Fungu
 - *[[The New Essential Guide to Weapons and Technology]]*
 - [[Dining at Dex's]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20100116182635/http://www.starwars.com/fans/hyperspace/source/dexdiner/index.html)) ([original site](http://www.starwars.com/fans/hyperspace/source/dexdiner/index.html) is defunct) (Mentioned only)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*

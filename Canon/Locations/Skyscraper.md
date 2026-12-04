@@ -46,7 +46,6 @@ Skyscrapers lined the surface of Coruscant
 ## Sources
 
 - *[[Ultimate Factivity Collection - Star Wars|Ultimate Factivity Collection: Star Wars]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant](https://web.archive.org/web/20140115053134/http://starwars.com/explore/encyclopedia/locations/coruscant) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/coruscant) is defunct)
 - *[[Ultimate Star Wars]]*

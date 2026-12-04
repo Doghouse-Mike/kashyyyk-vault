@@ -317,7 +317,6 @@ When Daniel Wallace wrote "Order 66: Destroy All Jedi," he created the character
 - [[Star Wars - The Clone Wars Comic 6.29|*Star Wars: The Clone Wars* Comic 6.29]]
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct) (Video clip only)
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
@@ -337,10 +336,10 @@ When Daniel Wallace wrote "Order 66: Destroy All Jedi," he created the character
 [^Umbara-date-9]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] HEA 1-2: Z-95 Headhunter dates the events of the [[Battle of Umbara - Legends|Battle of Umbara]]—which Appo fought in—to late [[21 BBY - Legends|21 BBY]].
 [^Darkness-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^Umbara-11]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the [[Umbara system - Legends|Umbara system]], and therefore the [[Planet - Legends|planet]] [[Umbara - Legends|Umbara]], in the [[Expansion Region - Legends|Expansion Region]].
-[^Encyclopedia-Umbara-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Encyclopedia-Umbara-12]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^CWA-Shop-Umbaran-Soldier-13]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Shop" (Set: Umbaran Soldier)
 [^Darkness-EG-14]: ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete)
-[^Umbaran-MHC-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
+[^Umbaran-MHC-15]:  [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
 [^Plan-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^ROTSIS-17]: [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 [^O66-18]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
@@ -363,7 +362,7 @@ When Daniel Wallace wrote "Order 66: Destroy All Jedi," he created the character
 [^HS-35]: [The Original Order of Order 66](http://www.starwars.com/hyperspace/member/insideronline/87/indexp2.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 [^Episode-III-novel-36]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^CC-37]: [Your Guide to Comic-Con *Star Wars* Exclusives](https://web.archive.org/web/20080608225444/https://www.starwars.com/collecting/news/misc/news20060621.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/collecting/news/misc/news20060621.html) is defunct)
-[^SWE-Rex-38]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
+[^SWE-Rex-38]:  [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
 [^TCWn-date-39]: *[[The Essential Reader's Companion]]* dates the events of the [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]] to [[22 BBY - Legends|22 BBY]].
 [^LECG-40]: *[[Legacy Era Campaign Guide]]*
 [^Jaeger-41]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 133 ("Jaeger, Oron") |

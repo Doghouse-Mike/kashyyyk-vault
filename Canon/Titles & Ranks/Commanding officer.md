@@ -39,7 +39,6 @@ A **commanding officer**,[^Tarpals-2] (shortened to **CO**),[^Final-Order-3] and
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
 - [[Star Wars Helmet Collection 43|*Star Wars Helmet Collection*: First Order Flametrooper]] Databank A-Z: Leia Organa

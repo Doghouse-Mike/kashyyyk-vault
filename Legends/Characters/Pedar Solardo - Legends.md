@@ -66,7 +66,6 @@ A photo of this unnamed character appeared on the package of [[Kenner Products|K
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Cloud City Wing Guards]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (First identified as Pedar Solardo)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct) (Picture only)
 

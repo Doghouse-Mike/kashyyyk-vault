@@ -27,10 +27,8 @@ A **club**,[^Episode-Guide-1] also known as a **cudgel**,[^Talz-2] was a type of
 ## Sources
 
 - ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct) (First identified as cudgel)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tusken Raiders](https://web.archive.org/web/20140115043955/http://starwars.com/explore/encyclopedia/groups/tuskenraiders) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tuskenraiders) is defunct) (First identified as club)
 - *[[Ultimate Star Wars]]*
@@ -49,7 +47,7 @@ A **club**,[^Episode-Guide-1] also known as a **cudgel**,[^Talz-2] was a type of
 ## Notes and references
 
 [^Episode-Guide-1]: ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-[^Talz-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
+[^Talz-2]:  [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 [^Trespass-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
 [^Tusken-Raiders-4]: [Tusken Raiders](https://www.starwars.com/databank/tusken-raiders) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210123001935/https://www.starwars.com/databank/tusken-raiders))
 [^ROTJ-5]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]

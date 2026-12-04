@@ -169,7 +169,6 @@ Size comparison between a tribubble bongo and an [[Opee sea killer - Legends|ope
    [Gungan bongo](https://web.archive.org/web/20100203100522/http://starwars.com/databank/vehicle/bongo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/bongo/index.html) is defunct)
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]*
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 

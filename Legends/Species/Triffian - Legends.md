@@ -132,7 +132,6 @@ The maquette, naked to allow [[Industrial Light & Magic]] animators to use it fo
 
    [Endocott, Ebe](https://web.archive.org/web/20101126072346/http://starwars.com/databank/character/ebeendocott/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ebeendocott/index.html) is defunct)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct) (Picture only)
 

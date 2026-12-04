@@ -48,7 +48,6 @@ Lachichuk first appeared in the film [[Star Wars - Episode III Revenge of the Si
 ## Sources
 
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - *[[Star Wars Trivia Game]]*

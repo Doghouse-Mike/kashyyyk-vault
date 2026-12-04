@@ -57,20 +57,17 @@ This massive droid dwarfed most other droids during the Clone Wars. It had four 
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Art of Star Wars - The Clone Wars (booklet)|*The Art of Star Wars: The Clone Wars*]] — [[Star Wars - The Clone Wars Seasons 1-5 Collector's Edition|*Star Wars: The Clone Wars* Seasons 1-5 Collector's Edition]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 
 ## Notes and references
 
-[^SWE-Fire-breather-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
-[^SWE-Lotho-Minor-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
+[^SWE-Fire-breather-1]:  [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
+[^SWE-Lotho-Minor-2]:  [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 [^Brothers-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
 
 In other languages

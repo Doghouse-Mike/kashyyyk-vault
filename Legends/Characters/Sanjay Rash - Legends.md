@@ -145,62 +145,50 @@ King Sanjay Rash's design heavly featured Roman influences, including a headband
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct) (First identified as Sanjay Rash)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Steela Gerrera](https://web.archive.org/web/20130621062125/http://starwars.com/explore/encyclopedia/characters/steelagerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/steelagerrera) is defunct) (Misspelled as "Sanjay Rush")
 - [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File* Part 44]]
 
 ## Notes and references
 
-[^ency-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
+[^ency-1]:  [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
 [^A-War-on-Two-Fronts-Date-2]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 43-46: Liberation of Onderon
 [^Tipping-Points-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 [^A-War-on-Two-Fronts-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
-[^SWE-King-Ramsis-Dendup-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
+[^SWE-King-Ramsis-Dendup-5]:  [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
 [^Knights-of-the-Old-Republic-Campaign-Guide-6]: *[[Knights of the Old Republic Campaign Guide]]*
 [^The-New-Essential-Chronology-7]: *[[The New Essential Chronology]]*
 [^Star-Wars-Episode-II-Attack-of-the-Clones-8]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Front-Runners-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Front Runners]]"
-[^SWE-Onderon-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
+[^SWE-Onderon-10]:  [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
 [^Twitter-Proclamation-11]: [[Star Wars - The Clone Wars|*The Clone Wars*]] ([@TheCloneWars](https://twitter.com/TheCloneWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TheCloneWars/status/258992510557360128)): "The King of Onderon has spoken. What is your take on the Onderon Rebels: Patriots or Traitors? #CloneWars" ([backup link](https://web.archive.org/web/20190722193302/https://twitter.com/TheCloneWars/status/258992510557360128)) (screenshot)
 [^Star-Wars-The-Clone-Wars-Comic-6-46-12]: [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
-[^SWE-General-Tandin-13]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
+[^SWE-General-Tandin-13]:  [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 [^SW-Front-Runners-The-Clone-Wars-Episode-Guide-14]: ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete)
 [^The-Soft-War-15]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
-[^16]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
+[^16]:  [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
 
 ## External links
 

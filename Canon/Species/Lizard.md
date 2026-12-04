@@ -93,7 +93,7 @@ While living in [[Exile (punishment)|exile]] on Dagobah, [[Jedi Master]] [[Yoda]
 [^DD-3]: *[[Dark Disciple]]*
 [^Mace-Windu-Part-1-4]: [[Jedi of the Republic – Mace Windu 1|*Jedi of the Republic – Mace Windu* 1]]
 [^TSWP-5]: "[[The Sand Will Provide]]" — [[Star Wars (2015) 37|*Star Wars* (2015) 37]]
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)
+[^SWE-6]:  [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)
 [^IRRB-7]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 [^BTS-Gallery-8]: ["Through Imperial Eyes" Behind-the-Scenes Gallery](https://www.starwars.com/series/star-wars-rebels/through-imperial-eyes-behind-the-scenes-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200119054043/https://www.starwars.com/series/star-wars-rebels/through-imperial-eyes-behind-the-scenes-gallery)) (slide 2)
 

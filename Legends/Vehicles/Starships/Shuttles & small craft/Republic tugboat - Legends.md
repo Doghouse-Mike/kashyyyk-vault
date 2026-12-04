@@ -84,7 +84,6 @@ Tugs were also used to move the [[Kaliida Shoals Medical Center - Legends|Kaliid
 - [*The Clone Wars* Episode Guide: Brain Invaders](https://web.archive.org/web/20110905151608/https://www.starwars.com/theclonewars/guide/episode208.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode208.html) is defunct)
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]* (First identified as interstellar tug)
 - ["Brain Invaders" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104172604/https://www.starwars.com/explore/the-clone-wars/ep208) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep208) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic tugboat](https://web.archive.org/web/20130914014643/http://starwars.com/explore/encyclopedia/technology/republic-tugboat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-tugboat) is defunct)
 
@@ -92,7 +91,7 @@ Tugs were also used to move the [[Kaliida Shoals Medical Center - Legends|Kaliid
 
 [^TCWOES1-2-1]: *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 [^BI-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brain Invaders]]"
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic tugboat](https://web.archive.org/web/20130914014643/http://starwars.com/explore/encyclopedia/technology/republic-tugboat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-tugboat) is defunct)
+[^Encyclopedia-3]:  [Republic tugboat](https://web.archive.org/web/20130914014643/http://starwars.com/explore/encyclopedia/technology/republic-tugboat) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-tugboat) is defunct)
 [^TCW-TVG-4]: *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]*
 
 In other languages

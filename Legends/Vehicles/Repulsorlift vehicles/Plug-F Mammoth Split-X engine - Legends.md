@@ -136,7 +136,6 @@ Though boasting some of the largest engines on the market, the *Mammoth* could e
 
    [Sebulba](https://web.archive.org/web/20110112141625/http://starwars.com/databank/character/sebulba/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/sebulba/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sebulba's Podracer](https://web.archive.org/web/20131024203147/http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) is defunct)
 - *[[Endless Vigil]]*

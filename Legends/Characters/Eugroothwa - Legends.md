@@ -57,7 +57,6 @@ The name "Eugroothwa" was first used by *[[Star Wars - Revenge of the Sith Incre
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Wookiee Warriors!]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 

@@ -65,7 +65,6 @@ Mahtee was voiced by [[Jameelah McMillan]].[^CotF-2]
 - [*The Clone Wars* Episode Guide: Children of the Force](https://web.archive.org/web/20110623084355/https://www.starwars.com/theclonewars/guide/episode203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode203.html) is defunct)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - ["Children of the Force" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111105002834/https://www.starwars.com/explore/the-clone-wars/ep203) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep203) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 

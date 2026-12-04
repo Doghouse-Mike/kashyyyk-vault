@@ -155,14 +155,13 @@ The character of Admiral Coburn was created for the *[[Star Wars - The Clone War
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Show That Changed Star Wars|The Show That Changed *Star Wars*]]" — [[Star Wars Insider 142|*Star Wars Insider* 142]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 - ["The Jedi Who Knew Too Much" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide))
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
+[^Encyclopedia-1]:  [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 [^Citadel-Rescue-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]"
 [^FF-2014-24-Malevolence-3]: [[The Official Star Wars Fact File Part 24|*The Official Star Wars Fact File Part* 24]] 22 BBY 87-88: The *Malevolence* Campaign
 [^Rising-Malevolence-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rising Malevolence|Rising *Malevolence*]]"

@@ -87,13 +87,10 @@ After freeing Ahsoka from the tower she offered to fix this shuttle but was unab
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker](https://web.archive.org/web/20140104085330/http://starwars.com/explore/encyclopedia/characters/anakinskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/anakinskywalker) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 

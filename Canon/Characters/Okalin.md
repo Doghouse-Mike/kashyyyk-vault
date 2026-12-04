@@ -57,7 +57,6 @@ After failing to prevent the rebel movement from gaining of the public's affilia
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 4](https://starwarscardtrader.fandom.com/wiki/Base_Series_4), Card: [Okalin](https://starwarscardtrader.fandom.com/wiki/Okalin_-_Base_Series_4)
@@ -66,7 +65,7 @@ After failing to prevent the rebel movement from gaining of the public's affilia
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
+[^SWE-1]:  [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
 [^Front-Runners-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Front Runners]]"
 [^Okalin-DB-3]: [Okalin](https://www.starwars.com/databank/okalin) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170609110925/https://www.starwars.com/databank/okalin))
 

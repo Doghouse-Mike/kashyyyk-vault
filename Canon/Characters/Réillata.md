@@ -80,7 +80,6 @@ The actress [Arden Cho](https://en.wikipedia.org/wiki/Arden_Cho) served as *Quee
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars, New Edition]]*
@@ -97,7 +96,7 @@ The actress [Arden Cho](https://en.wikipedia.org/wiki/Arden_Cho) served as *Quee
 [^Queen-s-Shadow-1]: *[[Queen's Shadow]]*
 [^DOB-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Queen's Shadow]]* to [[28 BBY]]. As *Queen's Shadow* establishes that Réillata is nearing twenty-three [[Standard year|years]] old, she must have been [[Reproduction|born]] around [[51 BBY]].
 [^Episode-II-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Height-4]: *[[Queen's Shadow]]* describes Réillata as taller than [[Padmé Amidala Naberrie|Padmé Amidala]]. As Amidala is measured at 1.65 [[Meter|meters]] according to ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct), it can be deduced that Réillata was taller than 1.65 meters.
+[^Height-4]: *[[Queen's Shadow]]* describes Réillata as taller than [[Padmé Amidala Naberrie|Padmé Amidala]]. As Amidala is measured at 1.65 [[Meter|meters]] according to  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct), it can be deduced that Réillata was taller than 1.65 meters.
 [^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Galactic-Explorer-s-Guide-6]: *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
 [^Episode-II-Novel-7]: [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]]

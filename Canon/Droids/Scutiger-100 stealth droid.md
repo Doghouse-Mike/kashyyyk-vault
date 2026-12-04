@@ -63,7 +63,6 @@ The [[Umbaran]] [[Scientist|scientists]] were renowned for creating advanced [[W
 ## Sources
 
 - ["Darkness on Umbara" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191026094558/https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (First identified as millicreep droid)
 - [[Star Wars - Build the Millennium Falcon 60|*Star Wars: Build the Millennium Falcon* 60]] [[Guide to the Galaxy|Guide to the Galaxy: Umbara — Shadow World]] (First identified as millicreep assassin droid)

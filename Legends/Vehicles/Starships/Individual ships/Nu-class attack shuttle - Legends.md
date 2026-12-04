@@ -178,7 +178,6 @@ At least one escort shuttle fell into the hands of the Imperial splinter faction
 - [[The Written Word]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/source/writtenword/index.html?page=1)) (content obsolete and backup link not available)
 - [[Star Wars - The Official Starships & Vehicles Collection 63|*Star Wars: The Official Starships & Vehicles Collection* 63]] [[Legendary Craft|Legendary Craft: *Theta*-class T-2c Shuttle]]
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Pack: [Republic Attack Shuttle](https://www.rebelscum.com/tcw-republic_attack_shuttle.asp))  ([backup link](https://web.archive.org/web/20210304002158/https://www.rebelscum.com/tcw-republic_attack_shuttle.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
 

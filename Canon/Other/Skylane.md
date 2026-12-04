@@ -35,7 +35,6 @@ A **skylane**,[^XJ-6-airspeeder-2] or **skyway**,[^Cornered-audio-description-3]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant](https://web.archive.org/web/20140115053134/http://starwars.com/explore/encyclopedia/locations/coruscant) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/coruscant) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

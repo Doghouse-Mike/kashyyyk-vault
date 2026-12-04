@@ -230,7 +230,6 @@ Ponds appeared in the comic *[[The Clone Wars - The Colossus of Destiny|The Clon
 - [[The Not-So Magnificent Seven]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706223459/https://www.starwars.com/news/the-not-so-magnificent-seven)) ([original link](https://www.starwars.com/news/the-not-so-magnificent-seven) is obsolete) (Indirect mention only)
 - *[[Star Wars - Saga Legends|Star Wars: Saga Legends]]* (Pack: [Battle of Geonosis (Jedi Knights)](https://www.rebelscum.com/Hasbro-Star-Wars/saga-legends-2013/multipacks/tru-exclusive-battle-of-geonosis-jedi-knights-deviss/photo-archive.asp))  ([backup link](https://web.archive.org/web/20180924061517/https://www.rebelscum.com/Hasbro-Star-Wars/saga-legends-2013/multipacks/tru-exclusive-battle-of-geonosis-jedi-knights-deviss/photo-archive.asp))
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Commander Ponds)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct)
 
@@ -240,7 +239,7 @@ Ponds appeared in the comic *[[The Clone Wars - The Colossus of Destiny|The Clon
 
 ## Notes and references
 
-[^Encyclopedia-Ponds-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct)
+[^Encyclopedia-Ponds-1]:  [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct)
 [^SW-Annual-2011-2]: [[The Official Star Wars Fact File Part 35|*The Official Star Wars Fact File Part* 35]] 21 BBY 9-12: Boba Fett's Revenge
 [^Lethal-Trackdown-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lethal Trackdown]]"
 [^Clone-Databank-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)

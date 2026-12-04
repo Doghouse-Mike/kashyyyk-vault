@@ -73,7 +73,6 @@ By the end of the war, the pilots of Shadow Squadron were flying[^SWZ80a-2] [[Un
 ## Sources
 
 - ["Shadow of Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232311/https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 - [[Star Wars - Build the Millennium Falcon 19|*Star Wars: Build the Millennium Falcon* 19]] [[Starship Fact File|Starship Fact File: Koensayr BTL-B Y-Wing Fighter-Bomber]]

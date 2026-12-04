@@ -49,10 +49,8 @@ An **Imperial officer** served aboard the *[[Avenger]]* during the [[Galactic Ci
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Needa](https://web.archive.org/web/20140531062113/http://starwars.com/explore/encyclopedia/characters/captain-needa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captain-needa) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 - [[2019 Topps Star Wars Black & White - The Empire Strikes Back|2019 Topps *Star Wars* Black & White: *The Empire Strikes Back*]] Card: [Losing the Millennium Falcon](https://www.tcdb.com/ViewCard.cfm/sid/186614/cid/12613599/2019-Topps-Star-Wars-Black-&-White:-The-Empire-Strikes-Back-70-Losing-the-Millennium-Falcon)  ([backup link](https://web.archive.org/web/20240130221741/https://www.tcdb.com/ViewCard.cfm/sid/186614/cid/12613599/2019-Topps-Star-Wars-Black-&-White:-The-Empire-Strikes-Back-70-Losing-the-Millennium-Falcon)) (Picture only)

@@ -58,14 +58,13 @@ A ***Nu*-class attack/transport shuttle** was used by a [[Galactic Republic]] de
 
 - [*The Clone Wars* Episode Guide: The Gungan General](https://web.archive.org/web/20110815204606/https://www.starwars.com/theclonewars/guide/episode012.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode012.html) is defunct)
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct) (Indirect mention only)
 
 ## Notes and references
 
 [^TGG-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
+[^SWE-2]:  [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
 
 In other languages
 

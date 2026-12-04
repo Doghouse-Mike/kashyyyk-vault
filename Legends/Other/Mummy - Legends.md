@@ -56,7 +56,6 @@ Around one thousand centuries before the [[Galactic Civil War - Legends|Galactic
    "[[Topside Infiltration]]" — [[Star Wars Gamer 8|*Star Wars Gamer* 8]]
 - [[Korriban - Planet of Lost Souls|Korriban: Planet of Lost Souls]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100221224446/http://www.wizards.com/default.asp?x=starwars/article/sw20031002korriban)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20031002korriban) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct)
 

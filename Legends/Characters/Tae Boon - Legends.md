@@ -64,7 +64,6 @@ Tae Boon was voiced by [[James Arnold Taylor]].
 
 - [*The Clone Wars* Episode Guide: Liberty on Ryloth](https://web.archive.org/web/20110717065909/https://www.starwars.com/theclonewars/guide/episode021.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode021.html) is defunct) (First identified as Tae Boon)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct) (Picture only)
 

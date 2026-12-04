@@ -84,7 +84,6 @@ As [[Senator]] of [[Naboo]], Amidala mainly carried the long-barrel version of t
 ## Sources
 
 - ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -114,7 +113,7 @@ As [[Senator]] of [[Naboo]], Amidala mainly carried the long-barrel version of t
 [^TPM-5]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^GaG-6]: *[[Gadgets and Gear]]*
 [^Thrawn-Alliances-7]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
-[^SWE-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
+[^SWE-8]:  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 [^Assassin-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Assassin (episode)|Assassin]]"
 [^Join-the-Battle-10]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^TCW-Film-11]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]

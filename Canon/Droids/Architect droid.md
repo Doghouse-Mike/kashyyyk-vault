@@ -47,10 +47,8 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct) (First identified as Architect droid)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
@@ -71,7 +69,7 @@ tags:
 ## Notes and references
 
 [^Droidography-1]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
+[^SWE-2]:  [Huyang](https://web.archive.org/web/20131015124226/http://starwars.com/explore/encyclopedia/characters/huyang) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/huyang) is defunct)
 [^A-Test-of-Strength-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^Encyclopedia-4]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Extraordinary-Droids-5]: *[[Star Wars - Extraordinary Droids|Star Wars: Extraordinary Droids]]*

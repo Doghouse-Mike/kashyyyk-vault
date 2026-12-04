@@ -63,7 +63,6 @@ The **Mon Calamari fleet officer uniform**[^Art-of-Jedi-Fallen-Order-2] was a un
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Highlights of the Saga: Sabotage Mission (Picture only)

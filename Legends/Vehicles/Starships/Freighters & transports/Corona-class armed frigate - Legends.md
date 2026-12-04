@@ -113,7 +113,6 @@ The craft was first named a "Surronian cruiser" by [[Star Wars - The Clone Wars 
 - *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]* (First identified as Surronian cruiser) ([[Retroactive continuity|Retcon]])
 - *[[Galaxy at War]]* (First identified as *Corona*-class armed frigate)
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 - [[The Official Star Wars Fact File Part 79|*The Official Star Wars Fact File Part* 79]] OHN 1-2: Hondo Ohnaka's Frigate
@@ -122,7 +121,7 @@ The craft was first named a "Surronian cruiser" by [[Star Wars - The Clone Wars 
 
 [^GAW-1]: *[[Galaxy at War]]*
 [^DC-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
+[^SWE-3]:  [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 [^ATOS-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^VGUB-5]: *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]*
 [^EG-DC-6]: [*The Clone Wars* Episode Guide: Dooku Captured](https://web.archive.org/web/20110615075647/https://www.starwars.com/theclonewars/guide/episode011.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode011.html) is defunct)

@@ -56,7 +56,6 @@ In early sketches of the podracer's design, the engines were reversed.[^DB-4] Th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Weapons & Uniforms: Sebulba and Rival Pilots (Picture only)

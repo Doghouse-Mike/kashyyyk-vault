@@ -106,10 +106,8 @@ Jakoli was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: Th
 ## Sources
 
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jakoli](https://web.archive.org/web/20131111194310/http://starwars.com/explore/encyclopedia/characters/jakoli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jakoli) is defunct)
 - [[Star Wars - Build the Millennium Falcon 63|*Star Wars: Build the Millennium Falcon* 63]] [[Guide to the Galaxy|Guide to the Galaxy: Life on Rodia]] (Picture only)

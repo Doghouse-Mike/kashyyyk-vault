@@ -88,10 +88,8 @@ The design for the Parwan species was created based upon a piece of concept art 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)
@@ -100,8 +98,8 @@ The design for the Parwan species was created based upon a piece of concept art 
 
 ## Notes and references
 
-[^Enc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
-[^Enc-2-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
+[^Enc-1]:  [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
+[^Enc-2-2]:  [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
 [^RedEye-3]: ['Star Wars: The Clone Wars' preview: Who will survive 'The Box?'](http://articles.redeyechicago.com/2012-01-31/entertainment/31009756_1_fame-bounty-hunters-cad-bane-s) on [articles.redeyechicago.com](http://articles.redeyechicago.com) ([backup link](https://web.archive.org/web/20120205051926/http://articles.redeyechicago.com/2012-01-31/entertainment/31009756_1_fame-bounty-hunters-cad-bane-s))
 [^SW-The-Box---The-Clone-Wars-Episode-Guide-4]: ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
 

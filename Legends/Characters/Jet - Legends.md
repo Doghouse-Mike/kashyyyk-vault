@@ -180,13 +180,10 @@ In the episode, Jet was referred to as a [[Captain - Legends|captain]] three tim
 - [[Star Wars - The Clone Wars Magazine 4|*Star Wars: The Clone Wars Magazine* 4]]
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2010 Basic Figure: [#38: Clone Commander Jet](https://www.rebelscum.com/TCW38-Jet.asp))  ([backup link](https://web.archive.org/web/20210515203219/https://www.rebelscum.com/TCW38-Jet.asp))
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Wulff Yularen](https://web.archive.org/web/20131212102156/http://starwars.com/explore/encyclopedia/characters/yularen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yularen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct)
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))

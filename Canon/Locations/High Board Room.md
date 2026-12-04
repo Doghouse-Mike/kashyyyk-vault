@@ -57,7 +57,6 @@ The High Tower Board Room first appeared in [[1999]] with the release of [[Star 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct) (First identified as High Board Room)
 - *[[Star Wars By the Numbers]]*: [Every Language in Star Wars Movies](https://web.archive.org/web/20220120200827/https://www.youtube.com/watch?v=CZp8Civk2co) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=CZp8Civk2co) is obsolete)
@@ -65,7 +64,7 @@ The High Tower Board Room first appeared in [[1999]] with the release of [[Star 
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
+[^SWE-1]:  [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
 [^TPM-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 
 In other languages

@@ -40,10 +40,8 @@ The **King of Mon Cala** was the title held by the ruler of [[Mon Cala]]. [[Yos 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct) (First identified as King of Mon Cala)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
@@ -53,7 +51,7 @@ The **King of Mon Cala** was the title held by the ruler of [[Mon Cala]]. [[Yos 
 
 [^Galactic-Atlas-1]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Water-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^Mon-Cala-SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
+[^Mon-Cala-SWE-3]:  [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
 [^Prisoners-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
 [^Allegiance-2-5]: [[Allegiance 2|*Allegiance* 2]]
 

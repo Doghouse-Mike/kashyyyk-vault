@@ -85,10 +85,8 @@ These defoliator weapons were also used extensively in the [[Swarm War]] by the 
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [DDT tank](https://web.archive.org/web/20131022170743/http://starwars.com/explore/encyclopedia/technology/defoliatortank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/defoliatortank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lok Durd](https://web.archive.org/web/20140531224643/http://starwars.com/explore/encyclopedia/characters/lokdurd) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lokdurd) is defunct)
 

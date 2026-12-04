@@ -49,7 +49,6 @@ An **encryption module**, also known as a **decryption module**, was a palm-size
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist encryption module](https://web.archive.org/web/20131212100244/http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatist-encryption-module) is defunct)
 - [[Star Wars Helmet Collection 19|*Star Wars Helmet Collection*: Lando Calrissian]] Databank A-Z: GA-97–Geonosis

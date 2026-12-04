@@ -74,7 +74,6 @@ An established exercise move was named after this species, known as the "Bivall 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct) (First identified as Bivall)
 - [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order

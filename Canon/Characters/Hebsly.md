@@ -90,7 +90,6 @@ In the current *[[Star Wars]]* [[Canon|canon]], Hebsly's name was first used in 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - [[Star Wars Bust Collection 38|*Star Wars Bust Collection*: Rebel Soldier]] [[Behind the Cameras|Behind the Cameras: Military Uniforms]] (Picture only)

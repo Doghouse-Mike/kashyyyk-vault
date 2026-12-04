@@ -89,7 +89,7 @@ The [[Hynestian Star Cruiser]] was in use by the [[Citizens' Fleet]] at [[Exegol
 [^Episode-4-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^Episode-VI-2]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Visual-Guide-3]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^SWE-Mon-Calamari-star-cruiser-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
+[^SWE-Mon-Calamari-star-cruiser-4]:  [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
 [^ICS-5]: *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]*
 [^Aftermath-6]: [[Aftermath (novel)|*Aftermath*]]
 [^BTA-7]: *[[Before the Awakening]]*

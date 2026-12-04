@@ -130,7 +130,6 @@ The digital effects data for the *Hardcell*-class transport stated it is 640 [[F
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wat Tambor](https://web.archive.org/web/20131211122859/http://starwars.com/explore/encyclopedia/characters/wattambor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wattambor) is defunct) (First identified as Techno Union starship)
 - [[Star Wars Helmet Collection 40|*Star Wars Helmet Collection*: Clone Pilot]] Highlights of the Saga: Battle on Geonosis
@@ -171,7 +170,7 @@ The digital effects data for the *Hardcell*-class transport stated it is 640 [[F
 [^Starfighters-3]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Separatist-Ships-4]: "[[Republic and Separatist Ships (1)]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Episode-II-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Wat-Tambor-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Wat Tambor](https://web.archive.org/web/20131211122859/http://starwars.com/explore/encyclopedia/characters/wattambor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wattambor) is defunct)
+[^Wat-Tambor-6]:  [Wat Tambor](https://web.archive.org/web/20131211122859/http://starwars.com/explore/encyclopedia/characters/wattambor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wattambor) is defunct)
 [^On-the-Front-Lines-7]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^OSWM-122-8]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 [^Combat-Transport-9]: [Combat Transport](https://web.archive.org/web/20201202024240/https://www.fantasyflightgames.com/en/news/2020/12/1/combat-transport) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2020/12/1/combat-transport) is obsolete)

@@ -41,10 +41,8 @@ In [[20 BBY]],[^SWGA-4] [[Asajj Ventress]] held the Selection to find a warrior 
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Monster](https://web.archive.org/web/20110827013922/https://www.starwars.com/theclonewars/guide/episode313.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode313.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Asajj Ventress](https://web.archive.org/web/20140605040256/http://starwars.com/explore/encyclopedia/characters/asajjventress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/asajjventress) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

@@ -60,16 +60,14 @@ Rigosso made his first appearance during the [[Bounty (episode)|20th episode]] o
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
 
 ## Notes and references
 
-[^RigossoSWE-1]: *![[_attachments/Encyclopedia-Logo.jpg|81]] [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)*
+[^RigossoSWE-1]: * [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)*
 [^ERC-2]: *[[The Essential Reader's Companion]]*
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"

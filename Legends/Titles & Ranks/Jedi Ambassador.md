@@ -65,7 +65,6 @@ Masters [[Jorus C'baoth]],[^Heir-to-the-Empire-7] [[Luminara Unduli - Legends|Lu
 - *[[Geonosis and the Outer Rim Worlds]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Threat of the Conqueror]]* Card: [Jedi Advisor](https://swg.fandom.com/wiki/Special:Redirect/file/Jedi_Advisor_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Jedi_Advisor_(card%29.JPG))
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct)
 - [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

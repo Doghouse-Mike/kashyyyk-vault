@@ -43,7 +43,6 @@ The **Stennes Shifters**[^AEYNTK-2] were a [[Sentience|sentient]] [[Species|spec
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 27|*Star Wars Helmet Collection*: Commander Gree]] Databank A-Z: InterGalactic Banking Clan–Jakku (Picture only)

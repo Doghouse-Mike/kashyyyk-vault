@@ -90,7 +90,6 @@ In the *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemake
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct) (First identified as BT310 quadra-Podracer)
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Weapons & Uniforms: Sebulba and Rival Pilots (Picture only)
@@ -114,7 +113,7 @@ In the *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemake
 
 ## Notes and references
 
-[^Ben-Quadinaros-SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
+[^Ben-Quadinaros-SWE-1]:  [Ben Quadinaros](https://web.archive.org/web/20140531060130/http://starwars.com/explore/encyclopedia/characters/benquadinaros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/benquadinaros) is defunct)
 [^Endless-Vigil-2]: *[[Endless Vigil]]*
 [^Ben-Quadinaros-Databank-3]: [Ben Quadinaros](https://www.starwars.com/databank/ben-quadinaros) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170504115729/https://www.starwars.com/databank/ben-quadinaros))
 [^CV-4]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*

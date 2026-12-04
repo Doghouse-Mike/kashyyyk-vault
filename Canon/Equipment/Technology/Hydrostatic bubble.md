@@ -39,7 +39,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
 - *[[Ultimate Star Wars]]*

@@ -163,7 +163,6 @@ In [[Star Wars Legends|*Star Wars* Legends]], Williams appeared prior to the fil
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Multiple Personality]]" — [[Star Wars Insider 83|*Star Wars Insider* 83]] (Behind the scenes information only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 29|*Star Wars Helmet Collection*: Snowtrooper]] Databank A-Z: Jelucan–Lord Junn (Picture only)

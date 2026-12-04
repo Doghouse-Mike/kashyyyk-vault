@@ -59,7 +59,6 @@ Originally, Bullock was not intended to play Sheckil, but ended up filling the p
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Red Five (department)|Red Five: Joe Schreiber]]" — [[Star Wars Insider 150|*Star Wars Insider* 150]] (reprinted in [[Star Wars Insider Special Edition 2020|Special Edition 2020]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
 - [[Star Wars Helmet Collection 43|*Star Wars Helmet Collection*: First Order Flametrooper]] Databank A-Z: Leia Organa (Picture only)

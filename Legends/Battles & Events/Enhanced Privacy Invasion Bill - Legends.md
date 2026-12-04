@@ -43,10 +43,10 @@ The **Enhanced Privacy Invasion Bill** was a bill in the [[Galactic Senate - Leg
 
 [^HC-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
 [^TERC-2]: *[[The Essential Reader's Companion]]*
-[^Bail-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^Bail-3]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^Farr-4]: [Clone Card: Onaconda Farr](https://www.starwars.com/clonewars/tradingcards/cards/lg_onacondafarr.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 [^SWTCWCE-5]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-[^Riyo-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
+[^Riyo-6]:  [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
 
 In other languages
 

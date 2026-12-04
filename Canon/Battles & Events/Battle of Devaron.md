@@ -73,7 +73,6 @@ Skywalker resolved to board Bane's frigate and retrieve Master Ropal, despite Yu
 ## Sources
 
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha (Indirect mention only)

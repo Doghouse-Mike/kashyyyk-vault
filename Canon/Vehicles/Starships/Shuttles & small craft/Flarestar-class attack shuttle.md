@@ -69,7 +69,6 @@ Several of these shuttles were used by the Ohnaka gang members who decided to wo
 ## Sources
 
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct) (First identified as rapier ship)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (First identified as *Flarestar*-class attack shuttle)
@@ -85,7 +84,7 @@ Several of these shuttles were used by the Ohnaka gang members who decided to wo
 [^ESOV-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^AEYNTK-2]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Darth-Maul-5-3]: [[Darth Maul (2017) 5|*Darth Maul* (2017) 5]]
-[^SWE-Pirate-saucer-mothership-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
+[^SWE-Pirate-saucer-mothership-4]:  [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 [^DC-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
 [^TGG-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
 [^Revival-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"

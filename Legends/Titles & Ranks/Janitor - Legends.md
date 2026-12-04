@@ -64,7 +64,6 @@ A **janitor**, also referred to as a **custodian**, or more formally as a **Cust
 - *[[The Essential Guide to Droids]]*
 - [[Kessel - Hell in Space|Kessel: Hell in Space]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090603070537/http://www.wizards.com/default.asp?x=starwars/article/sw20030501kessel)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030501kessel) is defunct)
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct)
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 12: Tales of the New Republic](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170730010528/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic)) (Indirect mention only)

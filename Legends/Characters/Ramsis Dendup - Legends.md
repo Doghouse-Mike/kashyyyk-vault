@@ -176,25 +176,18 @@ Despite being presented as the official king of [[Onderon - Legends|Onderon]],[^
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]] (First identified as His Royal Majesty King Ramsis Dendup)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 18|*Star Wars: The Clone Wars Magazine* 18]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (First pictured)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct) (First identified as Ramsis Dendup)
 - [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File* Part 44]]
@@ -203,7 +196,7 @@ Despite being presented as the official king of [[Onderon - Legends|Onderon]],[^
 
 [^A-War-on-Two-Fronts-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
 [^Front-Runners-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Front Runners]]"
-[^Ency-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
+[^Ency-3]:  [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
 [^SW-Front-Runners-4]: ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete)
 [^Knights-of-the-Old-Republic-Campaign-Guide-5]: *[[Knights of the Old Republic Campaign Guide]]*
 [^Star-Wars-The-Old-Republic-Onslaught-6]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
@@ -212,15 +205,15 @@ Despite being presented as the official king of [[Onderon - Legends|Onderon]],[^
 [^The-Soft-War-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
 [^The-New-Essential-Chronology-10]: *[[The New Essential Chronology]]*
 [^Star-Wars-Episode-II-Attack-of-the-Clones-11]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^SWE-Onderon-rebels-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
-[^SWE-King-Sanjay-Rash-13]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
+[^SWE-Onderon-rebels-12]:  [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
+[^SWE-King-Sanjay-Rash-13]:  [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
 [^A-War-on-Two-Fronts-Date-14]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 43-46: Liberation of Onderon
 [^Twitter-Proclamation-15]: [[Star Wars - The Clone Wars|*The Clone Wars*]] ([@TheCloneWars](https://twitter.com/TheCloneWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/TheCloneWars/status/258992510557360128)): "The King of Onderon has spoken. What is your take on the Onderon Rebels: Patriots or Traitors? #CloneWars" ([backup link](https://web.archive.org/web/20190722193302/https://twitter.com/TheCloneWars/status/258992510557360128)) (screenshot)
 [^Star-Wars-The-Clone-Wars-Episode-Guide-16]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^Tipping-Points-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 [^Empire-s-End-2-18]: [[Empire's End 2|*Empire's End* 2]]
 [^Star-Wars-The-Comics-Companion-19]: *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
-[^SWE-Saw-Gerrera-20]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct)
+[^SWE-Saw-Gerrera-20]:  [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct)
 [^SW-The-Soft-War-The-Clone-Wars-Episode-Guide-21]: ["The Soft War" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121021172926/https://www.starwars.com/explore/the-clone-wars/ep504) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep504) is obsolete)
 
 In other languages

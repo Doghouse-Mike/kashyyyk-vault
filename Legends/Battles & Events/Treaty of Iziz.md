@@ -41,31 +41,22 @@ The **Treaty of Iziz** was an accord by which [[Onderon - Legends|Onderon]], und
 
 - ["A War on Two Fronts" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121006111958/https://www.starwars.com/explore/the-clone-wars/ep502) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep502) is obsolete) (Indirect mention only)
 - ["Front Runners" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121011195514/https://www.starwars.com/explore/the-clone-wars/ep503) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep503) is obsolete) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Steela Gerrera](https://web.archive.org/web/20130621062125/http://starwars.com/explore/encyclopedia/characters/steelagerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/steelagerrera) is defunct) (Indirect mention only)
 

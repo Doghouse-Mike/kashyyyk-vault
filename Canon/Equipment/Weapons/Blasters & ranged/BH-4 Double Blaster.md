@@ -54,7 +54,6 @@ The Black Sun foot soldier blaster was inspired by similar weapons used by the r
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Black Sun foot soldier blaster)
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct) (as double blaster pistol)
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* (Picture only)
@@ -64,7 +63,7 @@ The Black Sun foot soldier blaster was inspired by similar weapons used by the r
 
 ## Notes and references
 
-[^Ziton-Moj-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
+[^Ziton-Moj-1]:  [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
 [^Eminence-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Shades-of-Reason-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
 [^Scene-to-Stats-4]: [Scene to Stats: Black Sun Enforcers](https://www.atomicmassgames.com/transmission/scene-to-stats-black-sun-enforcers) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20230907151058/https://www.atomicmassgames.com/transmission/scene-to-stats-black-sun-enforcers))

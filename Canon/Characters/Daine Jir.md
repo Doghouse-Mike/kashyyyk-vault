@@ -63,7 +63,6 @@ The [[2020]] [[Disney Die-Cut Classics]] [[Star Wars - A New Hope (Disney Die-Cu
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (Picture only)

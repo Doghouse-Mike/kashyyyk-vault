@@ -72,6 +72,6 @@ Garel Shuttle 63725 first appeared as a plot setting in the *[[Star Wars Rebels]
 
 [^DB-GX1-1]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
 [^Databank-Phoenix-2]: [*Phoenix*](https://www.starwars.com/databank/phoenix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055018/https://www.starwars.com/databank/phoenix))
-[^SWE-Phoenix-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
+[^SWE-Phoenix-3]:  [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 [^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Blood Sisters]]," including the destruction of Garel Shuttle 63725 above [[Garel]] to [[4 BBY]].
 [^Blood-Sisters-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Blood Sisters]]"

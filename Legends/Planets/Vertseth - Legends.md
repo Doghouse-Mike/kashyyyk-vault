@@ -41,7 +41,6 @@ Vertseth was introduced via mention of the company Vertseth Automata in the [[20
 ## Sources
 
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]* (First mentioned) (In [[Vertseth Automata - Legends|Vertseth Automata's]] name)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct) (First described)
 
@@ -49,5 +48,5 @@ Vertseth was introduced via mention of the company Vertseth Automata in the [[20
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Vertseth system - Legends|Vertseth system]]
 [^Slice-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the [[Vertseth system - Legends|Vertseth system]], and therefore Vertseth, in grid square N-10, which *[[The Essential Atlas]]* establishes as part of [[The Slice - Legends|the Slice]].
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct)
+[^Encyclopedia-3]:  [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct)
 [^TCWCharacterEncyclopedia-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*

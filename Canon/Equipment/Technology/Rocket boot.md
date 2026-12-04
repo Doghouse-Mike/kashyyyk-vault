@@ -70,7 +70,6 @@ The rocket boots first appeared in "[[Hostage Crisis]]," the twenty-second episo
 - ["Holocron Heist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429014718/https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide))
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide)) (First identified as hover boot)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha (First identified as jet boot)

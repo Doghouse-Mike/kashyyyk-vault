@@ -61,16 +61,14 @@ Under the command of [[High Jedi General - Legends|General]] [[Obi-Wan Kenobi - 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boil](https://web.archive.org/web/20131205204150/http://starwars.com/explore/encyclopedia/characters/boil) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boil) is defunct) (First identified as Ghost Company)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 
 ## Notes and references
 
-[^SWE-Cody-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
+[^SWE-Cody-1]:  [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 [^Innocents-of-Ryloth-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
 
 In other languages

@@ -35,22 +35,16 @@ The **Carlac Death Watch camp**[^Episode-Guide-2] was erected by the [[Mandalori
 ## Sources
 
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need)) (First identified as Carlac Death Watch camp)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bo-Katan](https://web.archive.org/web/20131218163223/http://starwars.com/explore/encyclopedia/characters/bokatan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bokatan) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 - [Battle droid 513](https://www.starwars.com/databank/battle-droid-513) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170707054426/https://www.starwars.com/databank/battle-droid-513)) (Picture only)

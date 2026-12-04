@@ -61,7 +61,6 @@ The Emperor's cane first appeared in the [[1983]] film [[Star Wars - Episode VI 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct) (Picture only)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]* (First identified as Emperor Palpatine's cane)

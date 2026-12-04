@@ -56,7 +56,6 @@ Ony Bobissia was created for the [[2002]] film [[Star Wars - Episode II Attack o
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Dex's Diner](https://web.archive.org/web/20100327211231/http://starwars.com/databank/location/dexsdiner/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/dexsdiner/index.html) is defunct) (First identified as Ony Bobissia)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct) (Picture only)
 

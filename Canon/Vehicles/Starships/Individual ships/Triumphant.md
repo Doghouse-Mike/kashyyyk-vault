@@ -113,7 +113,6 @@ The episode "[[Rising Malevolence|Rising *Malevolence*]]" depicts the *Triumphan
 
 - [*The Clone Wars* Episode Guide: Rising *Malevolence*](https://web.archive.org/web/20110629042530/https://www.starwars.com/theclonewars/guide/episode002.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode002.html) is defunct) (First identified as *Triumphant*)
 - ["Rising Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/rising-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/rising-malevolence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 - *[[Ultimate Star Wars]]*

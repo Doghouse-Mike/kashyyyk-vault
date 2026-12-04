@@ -66,7 +66,6 @@ The **Carlac system** was a [[Star system - Legends|star system]] located within
 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct) (Picture only)
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need)) (Picture only)

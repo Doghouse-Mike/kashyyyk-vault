@@ -96,7 +96,6 @@ Magnetic seals were designed to repel any particles that tried to penetrate them
 - ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest)
 
    [[Sideshow Collectibles|Militaries of Star Wars]] (Sixth Scale Figure: [Utapau Shadow Trooper](https://www.rebelscum.com/UtapauShadow.asp))  ([backup link](https://web.archive.org/web/20180726005941/https://www.rebelscum.com/UtapauShadow.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct)
 - *[[Strongholds of Resistance]]*

@@ -56,10 +56,8 @@ Lake Paonga first appeared in the [[1999]] film *[[Star Wars - Episode I The Pha
 ## Sources
 
 - ["Shadow Warrior" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shadow-warrior-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429050349/https://www.starwars.com/series/clone-wars/shadow-warrior-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct) (First identified as Lake Paonga)
 - *[[Ultimate Star Wars]]*
@@ -82,7 +80,7 @@ Lake Paonga first appeared in the [[1999]] film *[[Star Wars - Episode I The Pha
 
 ## Notes and references
 
-[^sweOG-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
+[^sweOG-1]:  [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
 [^TPM-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^AEYNTK-3]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Outlaws-4]: *[[Star Wars Outlaws]]*

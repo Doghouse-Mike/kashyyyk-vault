@@ -53,6 +53,6 @@ Senate Security Officers first appeared in *[[The Old Republic - Fatal Alliance|
 ## Notes and references
 
 [^TORFA-1]: *[[The Old Republic - Fatal Alliance|The Old Republic: Fatal Alliance]]*
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^SWE-2]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^SWTORcodex-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Senate Tower"
 [^Coruscant-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Coruscant

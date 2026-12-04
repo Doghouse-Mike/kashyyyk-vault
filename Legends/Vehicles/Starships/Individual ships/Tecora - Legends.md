@@ -78,10 +78,8 @@ After Count Dooku executed [[Queen of Zygerria - Legends|Zygerrian Queen]] [[Mir
 
 - ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
 - ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct) (First identified as *Tecora*)
 

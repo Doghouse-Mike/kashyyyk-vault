@@ -113,7 +113,6 @@ The *Hand of Justice* first appeared, albeit unidentified, in "[[Escape from Kad
 ## Sources
 
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct) (Indirect mention only)
 - [[Star Wars - Build the Millennium Falcon 60|*Star Wars: Build the Millennium Falcon* 60]] [[Starship Fact File|Starship Fact File: *Arquitens*-class Light Cruiser]] (First identified as *Hand of Justice*)

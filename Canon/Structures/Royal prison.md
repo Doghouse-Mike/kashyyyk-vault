@@ -48,7 +48,6 @@ Almec was detained in the prison after his defeat and capture by the [[Mandalore
 ## Sources
 
 - ["Shades of Reason" Episode Gallery](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418132248/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-gallery))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct) (First identified as royal prison)
 - ["The Phantom Apprentice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-phantom-apprentice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200428134645/https://www.starwars.com/series/clone-wars/the-phantom-apprentice-episode-guide))

@@ -50,7 +50,6 @@ Able to turn a leap into extended flight, rocket boots offered tremendous tactic
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 

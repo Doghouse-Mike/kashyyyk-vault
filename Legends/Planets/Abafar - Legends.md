@@ -173,10 +173,8 @@ The planet Abafar was first mentioned in the "[[Launchpad|*Launch Pad*]]" sectio
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
@@ -199,7 +197,7 @@ The planet Abafar was first mentioned in the "[[Launchpad|*Launch Pad*]]" sectio
 [^no-unit-3]: Although the technical information on this article about Abafar was drawn from  ["Point of No Return" Concept Art Gallery](https://www.starwars.com/series/clone-wars/point-of-no-return-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210507220434/https://www.starwars.com/series/clone-wars/point-of-no-return-concept-art-gallery)), the same information is presented during the episode, although it is not fully readable. Additionally, most of the numbers provided do not feature an accompanying unit of measurement.
 [^Sunny-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Sunny Day in the Void]]"
 [^holo-5]: During the episode "[[A Sunny Day in the Void]]," a holographic display of the Galactic Republic's database entry on Abafar provided some information in Aurebesh, including on climate and vegetation.
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct)
+[^SWE-6]:  [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct)
 [^MIA-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 [^EG-8]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^DS1-9]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]

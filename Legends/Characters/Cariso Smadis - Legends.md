@@ -72,7 +72,6 @@ Cariso Smadis first appeared as one of the Rebel troopers aboard *Tantive IV* in
 - *[[Star Wars Trading Card Game]]* — *[[A New Hope (TCG)|A New Hope]]* Card: [Rebel Marine](https://swtcg.com/Content/Images/Cards/ANH/Rebel_Marine.webp?v=2)  ([backup link](https://web.archive.org/web/20200917150157/https://swtcg.com/Content/Images/Cards/ANH/Rebel_Marine.webp?v=2))
 - [Episode IV Visual Guide — Chapter 3: Imperial Boarding Party](https://web.archive.org/web/20070703151154/https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) is defunct) (First identified as Cariso Smadis)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Cariso Smadis](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE_Cards) (★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
 

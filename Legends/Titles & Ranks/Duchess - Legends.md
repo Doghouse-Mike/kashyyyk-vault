@@ -60,10 +60,8 @@ Duchess Satine Kryze
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: Satine Kryze (Duchess of Mandalore)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 

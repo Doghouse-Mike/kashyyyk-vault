@@ -147,7 +147,6 @@ During the [[Battle of Mandalore - Legends|battle]], he would later wield it in 
 
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
 - [[Sith Assault]] on [[Cartoon Network|CartoonNetwork.com]] ([backup link](https://web.archive.org/web/20120913040122/http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html)) ([original site](http://www.cartoonnetwork.com/games/star-wars/sith-assault/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 

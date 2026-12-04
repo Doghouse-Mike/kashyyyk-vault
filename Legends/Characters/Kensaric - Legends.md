@@ -113,7 +113,6 @@ Kensaric appeared in promotional photos for [[1983]]'s [[Star Wars - Episode VI 
    [General Solo's Rebel strike team](https://web.archive.org/web/20100818082715/https://blogs.starwars.com/holocron/26) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/26) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Rebel Commandos]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 29|*The Official Star Wars Fact File Part* 29]] 4 ABY 33-40: The Battle of Endor

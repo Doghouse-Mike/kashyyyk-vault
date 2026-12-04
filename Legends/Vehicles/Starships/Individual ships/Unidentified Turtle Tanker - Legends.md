@@ -60,6 +60,5 @@ An **unidentified *Turtle Tanker*** was owned by a [[Sakiyan - Legends|Sakiyan]]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)

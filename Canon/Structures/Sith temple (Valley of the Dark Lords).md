@@ -43,7 +43,6 @@ The **Sith temple** was the largest monument in the [[Valley of the Dark Lords]]
 ## Sources
 
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (First identified as Sith temple)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - [[Star Wars Helmet Collection 40|*Star Wars Helmet Collection*: Clone Pilot]] Databank A-Z: Moraband–Muftak

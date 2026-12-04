@@ -110,10 +110,8 @@ In the [[December 1]], 1980[^Marvel-date-16] [[Star Wars comic books|comic]] [[S
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Sense & Recoil In Fear](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/sense&recoilinfear.gif) ([backup link](https://web.archive.org/web/20210826165104/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/sense&recoilinfear.gif)) (Picture only)
 - *[[Star Wars Trading Card Game]]* — *[[The Empire Strikes Back (TCG)|The Empire Strikes Back]]* Card: [Han's Attack](https://swtcg.com/Content/Images/Cards/ESB/Hans_Attack.webp?v=2)  ([backup link](https://web.archive.org/web/20201116174459/https://swtcg.com/Content/Images/Cards/ESB/Hans_Attack.webp?v=2)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Needa](https://web.archive.org/web/20140531062113/http://starwars.com/explore/encyclopedia/characters/captain-needa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captain-needa) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 
@@ -125,7 +123,7 @@ In the [[December 1]], 1980[^Marvel-date-16] [[Star Wars comic books|comic]] [[S
 [^ESB-junior-novel-4]: [[Star Wars - Episode V The Empire Strikes Back (junior novelization)|*Star Wars*: Episode V *The Empire Strikes Back* junior novelization]]
 [^Atlas-5]: *[[The Essential Atlas]]*
 [^Stalker-CCG-6]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Hoth Limited]]* Card: [*Stalker*](https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Dark/large/stalker.gif) ([backup link](https://web.archive.org/web/20210120060235/https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Dark/large/stalker.gif))
-[^Needa-Encyclopedia-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Captain Needa](https://web.archive.org/web/20140531062113/http://starwars.com/explore/encyclopedia/characters/captain-needa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captain-needa) is defunct)
+[^Needa-Encyclopedia-7]:  [Captain Needa](https://web.archive.org/web/20140531062113/http://starwars.com/explore/encyclopedia/characters/captain-needa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captain-needa) is defunct)
 [^GG3-8]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
 [^ESB-novel-9]: [[Star Wars - The Empire Strikes Back (novelization)|*Star Wars: The Empire Strikes Back* novelization]]
 [^ESB-storybook-10]: *[[The Empire Strikes Back Storybook]]*

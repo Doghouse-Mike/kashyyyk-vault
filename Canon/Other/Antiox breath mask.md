@@ -41,7 +41,6 @@ Jedi Master Plo Koon's antiox mask
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Plo Koon](https://web.archive.org/web/20140104071319/http://starwars.com/explore/encyclopedia/characters/plokoon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/plokoon) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]*

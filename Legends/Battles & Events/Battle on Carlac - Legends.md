@@ -103,16 +103,12 @@ At the end of "A Friend in Need" Lux Bonteri, Ahsoka Tano, and R2-D2 manage to e
 ## Sources
 
 - ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 
@@ -122,7 +118,7 @@ At the end of "A Friend in Need" Lux Bonteri, Ahsoka Tano, and R2-D2 manage to e
 [^CE-2]: *[[Star Wars Character Encyclopedia]]*
 [^TCWEG-3]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^A-Friend-in-Need-Date-4]: [[The Official Star Wars Fact File Part 81|*The Official Star Wars Fact File Part* 81]] 20 BBY 33-34: Death Watch on Carlac dates the events of "[[A Friend in Need]]" to [[20 BBY - Legends|20 BBY]].
-[^T-Ency-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
+[^T-Ency-5]:  [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 
 In other languages
 

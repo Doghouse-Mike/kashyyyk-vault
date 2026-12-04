@@ -54,7 +54,6 @@ The [[E-XD-series infiltrator droid|E-XD-series infiltrator droids]] were equipp
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial probe droid](https://web.archive.org/web/20140222213110/http://starwars.com/explore/encyclopedia/technology/probot) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/probot) is defunct)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Databank A-Z: Master Chief Bric–C-3PO

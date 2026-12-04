@@ -81,7 +81,6 @@ tags:
 ## Sources
 
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
 - ["The Lost One" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide))
@@ -95,7 +94,7 @@ tags:
 [^T-10-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the [[Kessel Run - Legends|Kessel Run]] grid square T-10. As *[[Fly Casual]]* establishes Oba Diah as a location on the [[Kessel - Legends|Kessel]] Run, it can be assumed that Oba Diah is located in gird square T-10.
 [^The-Lost-One-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lost One]]"
 [^Fly-Casual-6]: *[[Fly Casual]]*
-[^The-Pykes-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
+[^The-Pykes-7]:  [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
 
 In other languages
 

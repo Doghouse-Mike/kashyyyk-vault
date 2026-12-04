@@ -151,10 +151,8 @@ Suu was initially identified by only her first name—both the "The Deserter" an
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Art of Star Wars - The Clone Wars (booklet)|*The Art of Star Wars: The Clone Wars*]] — [[Star Wars - The Clone Wars Seasons 1-5 Collector's Edition|*Star Wars: The Clone Wars* Seasons 1-5 Collector's Edition]]
 - [I'd Just as Soon Kiss a Wookiee: *Star Wars* Romances](https://web.archive.org/web/20170301235226/https://www.starwars.com/news/id-just-as-soon-kiss-a-wookiee-star-wars-romances) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/id-just-as-soon-kiss-a-wookiee-star-wars-romances) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cut Lawquane](https://web.archive.org/web/20130430205558/http://starwars.com/explore/encyclopedia/characters/cutlawquane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cutlawquane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
 - [[The Official Star Wars Fact File Part 20|*The Official Star Wars Fact File Part* 20]] LAW 1-2: Cut Lawquane

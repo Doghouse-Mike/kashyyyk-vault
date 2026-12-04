@@ -43,10 +43,8 @@ Bonteri was sent to the planet [[Aargonar - Legends|Aargonar]] to set up a base 
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 

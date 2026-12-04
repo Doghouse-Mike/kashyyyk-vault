@@ -83,7 +83,6 @@ The platoon attack craft first appeared in [[1999]] in the episodic film, [[Star
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct) (as troop transport)
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75086 Battle Droid Troop Carrier](https://brickipedia.fandom.com/wiki/75086_Battle_Droid_Troop_Carrier))

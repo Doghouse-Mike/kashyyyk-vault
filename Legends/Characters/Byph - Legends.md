@@ -88,22 +88,16 @@ The various lightsabers possessed by the Young Jedi. Byph's lightsaber is third 
    "[[Rogues Gallery (department)|Rogues Gallery: Ahsoka's Younglings]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]]
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ganodi](https://web.archive.org/web/20140222092810/http://starwars.com/explore/encyclopedia/characters/ganodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ganodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungi](https://web.archive.org/web/20131020184442/http://starwars.com/explore/encyclopedia/characters/gungi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gungi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Petro](https://web.archive.org/web/20131020162056/http://starwars.com/explore/encyclopedia/characters/petro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/petro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zatt](https://web.archive.org/web/20140112073723/http://starwars.com/explore/encyclopedia/characters/zatt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zatt) is defunct)
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))
@@ -114,7 +108,7 @@ The various lightsabers possessed by the Young Jedi. Byph's lightsaber is third 
 ## Notes and references
 
 [^TCW-TG-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gathering (episode)|The Gathering]]"
-[^SWE-Byph-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
+[^SWE-Byph-2]:  [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
 [^ATOS-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^BFR-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bound for Rescue]]"
 [^A-Necessary-Bond-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]"

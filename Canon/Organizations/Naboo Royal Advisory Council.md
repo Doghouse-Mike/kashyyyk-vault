@@ -46,7 +46,6 @@ The **Naboo Royal Advisory Council**,[^SWE-Bibble-1] also known as the **Royal C
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct) (First identified as Naboo Royal Advisory Council)
 - [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Databank A-Z: Barada–Depa Billaba
@@ -71,7 +70,7 @@ The **Naboo Royal Advisory Council**,[^SWE-Bibble-1] also known as the **Royal C
 
 ## Notes and references
 
-[^SWE-Bibble-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
+[^SWE-Bibble-1]:  [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 [^SW-TPM-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Altaya-3]: "[[Naboo (reference book)|Naboo]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 

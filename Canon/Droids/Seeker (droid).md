@@ -51,7 +51,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Databank A-Z: Hydroid Medusas–Imperial Academies
@@ -76,7 +75,7 @@ tags:
 [^Rebels-Battle-Visual-Guide-1]: *[[Star Wars Rebels - Visual Guide - Epic Battles|Star Wars Rebels: Visual Guide: Epic Battles]]*
 [^Inferno-Squad-2]: *[[Battlefront II - Inferno Squad|Battlefront II: Inferno Squad]]*
 [^TPM-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
+[^SWE-4]:  [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
 [^DB-Seeker-5]: [ID9 Seeker Droid](https://www.starwars.com/databank/id9-seeker-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191010002653/https://www.starwars.com/databank/id9-seeker-droid))
 [^Brotherhood-6]: [[Brotherhood (novel)|*Brotherhood*]]
 [^VE-7]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

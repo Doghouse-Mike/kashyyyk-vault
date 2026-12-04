@@ -51,7 +51,6 @@ One **Zillo Beast** was believed to be the last member of its kind.[^Build-R2-54
 
 - ["The Zillo Beast Strikes Back" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110926174750/https://www.starwars.com/explore/the-clone-wars/ep219) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep219) is obsolete)
 - ["The Zillo Beast" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-zillo-beast-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/the-zillo-beast-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zillo Beast](https://web.archive.org/web/20140110221047/http://starwars.com/explore/encyclopedia/characters/zillobeast) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zillobeast) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Databank A-Z: Cut Lawquane–Lothal

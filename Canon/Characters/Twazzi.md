@@ -105,10 +105,8 @@ Twazzi was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: Th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
 - [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Databank A-Z: E-11 Blaster–Cornelius Evazan (Indirect mention only)

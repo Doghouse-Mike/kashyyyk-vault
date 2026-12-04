@@ -62,7 +62,6 @@ Along with their cousins, they were also found on the [[Desert|desert]] [[Moon|m
 
 - ["A War on Two Fronts" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121006111958/https://www.starwars.com/explore/the-clone-wars/ep502) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep502) is obsolete)
 - ["The Disappeared, Part II" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140328154832/https://www.starwars.com/explore/the-clone-wars/ep609) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep609) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Five Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete)
@@ -72,7 +71,7 @@ Along with their cousins, they were also found on the [[Desert|desert]] [[Moon|m
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
+[^Encyclopedia-1]:  [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
 [^AWOTF-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
 [^SWCW-S5-3]: [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Five Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete)
 [^The-Disappeared-Part-II-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Disappeared, Part II]]"

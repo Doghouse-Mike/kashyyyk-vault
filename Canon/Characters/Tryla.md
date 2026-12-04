@@ -68,7 +68,6 @@ Tryla first appeared in the Clone Wars episode, "A Friend in Need," voiced by Ca
 ## Sources
 
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

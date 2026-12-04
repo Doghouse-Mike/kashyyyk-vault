@@ -45,10 +45,8 @@ tags:
 - ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete) (Picture only)
 - ["Shades of Reason" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130129153015/https://www.starwars.com/explore/the-clone-wars/ep515) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep515) is obsolete)
 - ["The Lost One" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20140310211953/https://www.starwars.com/explore/the-clone-wars/ep610) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep610) is obsolete) (First identified as Pyke guard)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
 

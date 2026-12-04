@@ -105,7 +105,6 @@ On [[September 14]], 2010, a month after being named, Stewjon was listed as Keno
 - *[[The Essential Reader's Companion]]* (Indirect mention only)
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 - [[Star Wars Comic 7.6|*Star Wars* Comic 7.6]]

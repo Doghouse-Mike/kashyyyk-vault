@@ -34,7 +34,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Abafar](https://web.archive.org/web/20131025113414/http://starwars.com/explore/encyclopedia/locations/abafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/abafar) is defunct) (First mentioned) (Indirect mention only)
 - [[Star Wars - Build the Millennium Falcon 71|*Star Wars: Build the Millennium Falcon* 71]] [[Guide to the Galaxy|Guide to the Galaxy: Abafar — Remote Desert World]] (First identified as Abafed) (First pictured)

@@ -54,7 +54,6 @@ The [[Wellspring of Life]] contained luminescent geysers that released beams of 
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
 - ["Destiny" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171334/https://www.starwars.com/series/clone-wars/destiny-episode-guide))
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
 - *[[Nexus of Power]]*
@@ -68,7 +67,7 @@ The [[Wellspring of Life]] contained luminescent geysers that released beams of 
 [^FCBD2019-3]: [[Star Wars Adventures Free Comic Book Day 2019|*Star Wars Adventures* Free Comic Book Day 2019]]
 [^Aphra-32-4]: [[Doctor Aphra (2016) 32|*Doctor Aphra* (2016) 32]]
 [^Fallen-Order-5]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^Ency-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
+[^Ency-6]:  [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
 
 In other languages
 

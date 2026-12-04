@@ -193,7 +193,7 @@ CAM was first identified in an [[Galactic Society of Creature Enthusiasts Activi
 [^Mynocks-17]: *[[Star Wars Galaxy of Creatures]]* — "[[Mynocks (episode)|Mynocks]]"
 [^Kowakian-18]: *[[Star Wars Galaxy of Creatures]]* — "[[Kowakian Monkey-Lizards (episode)|Kowakian Monkey-Lizards]]"
 [^Bantha-DB-19]: [Bantha](https://www.starwars.com/databank/bantha) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805133628/https://www.starwars.com/databank/bantha))
-[^sweHO-20]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Hoth](https://web.archive.org/web/20140106201515/http://starwars.com/explore/encyclopedia/locations/hoth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/hoth) is defunct)
+[^sweHO-20]:  [Hoth](https://web.archive.org/web/20140106201515/http://starwars.com/explore/encyclopedia/locations/hoth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/hoth) is defunct)
 [^DBTa-21]: [Tatooine](https://www.starwars.com/databank/tatooine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805131929/https://www.starwars.com/databank/tatooine))
 [^Announcement-22]: [Meet Galactic Wildlife Big and Small in *Star Wars Galaxy of Creatures*](https://www.starwars.com/news/star-wars-galaxy-of-creatures) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20211014160743/https://www.starwars.com/news/star-wars-galaxy-of-creatures))
 

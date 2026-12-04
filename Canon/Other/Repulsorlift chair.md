@@ -33,10 +33,8 @@ A **repulsorlift chair**,[^SWE-Agruss-1] also called **repulsor-chair**,[^SWE-La
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cliegg Lars](https://web.archive.org/web/20140110230556/http://starwars.com/explore/encyclopedia/characters/cliegglars) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cliegglars) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -46,8 +44,8 @@ A **repulsorlift chair**,[^SWE-Agruss-1] also called **repulsor-chair**,[^SWE-La
 
 ## Notes and references
 
-[^SWE-Agruss-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
-[^SWE-Lars-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cliegg Lars](https://web.archive.org/web/20140110230556/http://starwars.com/explore/encyclopedia/characters/cliegglars) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cliegglars) is defunct)
+[^SWE-Agruss-1]:  [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
+[^SWE-Lars-2]:  [Cliegg Lars](https://web.archive.org/web/20140110230556/http://starwars.com/explore/encyclopedia/characters/cliegglars) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cliegglars) is defunct)
 [^TPW-3]: "[[The Perfect Weapon]]"
 [^A-Valiant-Vow-4]: *[[The High Republic - A Valiant Vow|The High Republic: A Valiant Vow]]*
 [^Life-Debt-5]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*

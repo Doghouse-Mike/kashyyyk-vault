@@ -48,10 +48,8 @@ Early production notes for *Attack of the Clones* suggest that Bagwa was origina
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dexter Jettster](https://web.archive.org/web/20140208221826/http://starwars.com/explore/encyclopedia/characters/dexterjettster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dexterjettster) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha
@@ -71,11 +69,11 @@ Early production notes for *Attack of the Clones* suggest that Bagwa was origina
 
 ## Notes and references
 
-[^sweDJ-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Dexter Jettster](https://web.archive.org/web/20140208221826/http://starwars.com/explore/encyclopedia/characters/dexterjettster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dexterjettster) is defunct)
+[^sweDJ-1]:  [Dexter Jettster](https://web.archive.org/web/20140208221826/http://starwars.com/explore/encyclopedia/characters/dexterjettster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dexterjettster) is defunct)
 [^Databank-2]: [Hermione Bagwa](https://www.starwars.com/databank/hermione-bagwa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161216130249/https://www.starwars.com/databank/hermione-bagwa))
 [^AOC-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^CVD-NE-4]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^sweDD-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
+[^sweDD-5]:  [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct)
 [^DB-6]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bagwa, Hermione](https://web.archive.org/web/20110517075520/http://starwars.com/databank/character/hermionebagwa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/hermionebagwa/index.html) is defunct)
 
 In other languages

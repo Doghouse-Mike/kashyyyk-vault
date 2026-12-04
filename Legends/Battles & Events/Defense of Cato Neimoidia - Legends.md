@@ -141,7 +141,6 @@ The defense of Cato Neimoidia[^FF-2014-7-Z-95-7] was created as the opening act 
    "[[Unexpected Journeys]]" — [[Star Wars Insider 140|*Star Wars Insider* 140]] (reprinted in [[Star Wars Insider Special Edition 2014|Special Edition 2014]] and [[Star Wars - Heroes of the Force|Heroes of the Force]]) (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (Picture only)
 - [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] HEA 1-2: Z-95 Headhunter (First identified as defense of Cato Neimoidia)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct) (First mentioned) (Indirect mention only)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide))
@@ -168,7 +167,7 @@ The defense of Cato Neimoidia[^FF-2014-7-Z-95-7] was created as the opening act 
 [^ROTS-15]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Insider-140-Unexpected-Journeys-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Unexpected Journeys]]" — [[Star Wars Insider 140|*Star Wars Insider* 140]]
 [^TCW-S5-Trailer-17]: [Star Wars: The Clone Wars Season 5 Trailer](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200527004211/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer))
-[^Encyclopedia-buzz-droid-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
+[^Encyclopedia-buzz-droid-18]:  [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
 
 In other languages
 

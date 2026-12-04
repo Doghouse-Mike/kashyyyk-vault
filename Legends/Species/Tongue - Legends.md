@@ -46,10 +46,8 @@ The [[Gungan - Legends|Gungan]] species had long muscular tongues which they use
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - [Saga Edition Web Enhancement: Devaronians](https://web.archive.org/web/20090601194726/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementdevaronians) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementdevaronians) is defunct)
 - ["Padawan Lost" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110926011609/https://www.starwars.com/explore/the-clone-wars/ep321) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep321) is obsolete) (Slide 8)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
 - *[[Far Horizons]]*
@@ -58,7 +56,7 @@ The [[Gungan - Legends|Gungan]] species had long muscular tongues which they use
 ## Notes and references
 
 [^Revival-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
-[^SWE-Gungans-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
+[^SWE-Gungans-2]:  [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 [^TPM-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^CPL-4]: *[[The Courtship of Princess Leia]]*
 [^AOTCVD-5]: *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*

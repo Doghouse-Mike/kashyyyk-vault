@@ -67,7 +67,6 @@ The Mandalorian's first and only appearance to date in *[[Star Wars]]* [[Canon|c
 ## Sources
 
 - [*The Clone Wars* Episode Guide: The Mandalore Plot](https://web.archive.org/web/20110618103021/https://www.starwars.com/theclonewars/guide/episode212.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode212.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 

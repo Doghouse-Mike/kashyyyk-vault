@@ -66,7 +66,6 @@ The [[Scholar|scholars]] of the [[Galactic Empire]] believed that Kindalo were p
 ## Sources
 
 - ["Mercy Mission" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111001144537/https://www.starwars.com/explore/the-clone-wars/ep405) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep405) is obsolete) (First identified as Kindalo)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie
@@ -84,7 +83,7 @@ The [[Scholar|scholars]] of the [[Galactic Empire]] believed that Kindalo were p
 ## Notes and references
 
 [^MercyMission-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
+[^SWE-2]:  [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 [^NoP-3]: *[[Nexus of Power]]*
 [^Join-the-Battle-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 

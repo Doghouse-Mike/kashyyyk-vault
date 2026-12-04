@@ -127,7 +127,7 @@ Miscellanea
 [^Altaya-1]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 [^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 [^Twenty-3]: *[[IncrediBuilds - Star Wars - Rogue One - AT-ACT|Star Wars: Rogue One: AT-ACT Deluxe Book and 3D Wood Model]]*
-[^Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+[^Encyclopedia-4]:  [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
 
 ## External links
 

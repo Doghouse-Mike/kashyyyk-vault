@@ -89,22 +89,18 @@ The [[Cyborg - Legends|cyborg]] [[Supreme Commander of the Droid Armies - Legend
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AAT battle tank](https://web.archive.org/web/20140603222753/http://starwars.com/explore/encyclopedia/technology/aattank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/aattank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [DDT tank](https://web.archive.org/web/20131022170743/http://starwars.com/explore/encyclopedia/technology/defoliatortank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/defoliatortank) is defunct) (First identified as Defoliator Deployment Tank)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lok Durd](https://web.archive.org/web/20140531224643/http://starwars.com/explore/encyclopedia/characters/lokdurd) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lokdurd) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [DDT tank](https://web.archive.org/web/20131022170743/http://starwars.com/explore/encyclopedia/technology/defoliatortank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/defoliatortank) is defunct)
+[^SWE-1]:  [DDT tank](https://web.archive.org/web/20131022170743/http://starwars.com/explore/encyclopedia/technology/defoliatortank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/defoliatortank) is defunct)
 [^DOP-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Defenders of Peace]]"
 [^Massacre-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
 [^SW-Annual-2011-4]: *[[Star Wars Annual 2011]]*

@@ -49,7 +49,6 @@ However, most heavy cruisers were not equipped with [[Starfighter - Legends|star
 
    "[[Shipbuilding Secrets]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

@@ -163,7 +163,6 @@ In [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection* 45]], predomin
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
 - [[Star Wars Helmet Collection 41|*Star Wars Helmet Collection*: Jango Fett]] Databank A-Z: 'Occupier' Tank–Oola
@@ -199,7 +198,7 @@ In [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection* 45]], predomin
 [^Episode-III-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Databank-3]: [Clone Pilot Odd Ball](https://www.starwars.com/databank/clone-pilot-odd-ball) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20180404193602/https://www.starwars.com/databank/clone-pilot-odd-ball))
 [^CT-Databank-4]: [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
+[^SWE-5]:  [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
 [^HC-45-6]: [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection*: Odd Ball]] Helmets: Odd Ball
 [^On-the-Front-Lines-7]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^Build-Falcon-36-8]: [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] [[Starship Fact File|Starship Fact File: ARC-170 Starfighter]]

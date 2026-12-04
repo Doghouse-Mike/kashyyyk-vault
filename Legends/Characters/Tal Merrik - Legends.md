@@ -135,7 +135,6 @@ Merrik is voiced by [[Greg Proops]] in [[Star Wars - The Clone Wars|*The Clone W
 - [*The Clone Wars* Episode Guide: Voyage of Temptation](https://web.archive.org/web/20110615074612/https://www.starwars.com/theclonewars/guide/episode213.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode213.html) is defunct)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - [[The Official Star Wars Fact File Part 2 (2013)|*The Official Star Wars Fact File Part* 2 (2013)]] COD 1-4: Commander Cody
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
 
@@ -143,7 +142,7 @@ Merrik is voiced by [[Greg Proops]] in [[Star Wars - The Clone Wars|*The Clone W
 
 [^CSWE-1]: *[[The Complete Star Wars Encyclopedia]]*
 [^VoT-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
+[^SWE-3]:  [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
 [^tcwce-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^The-Mandalore-Plot-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 

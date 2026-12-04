@@ -41,7 +41,6 @@ The **Mon Calamari Guard** was a military unit on the [[Planet - Legends|planet]
 ## Sources
 
 - ["Water War" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110916225829/https://www.starwars.com/explore/the-clone-wars/ep401) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep401) is obsolete) (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct) (First identified as Mon Calamari Guard)
 - *[[Strongholds of Resistance]]*

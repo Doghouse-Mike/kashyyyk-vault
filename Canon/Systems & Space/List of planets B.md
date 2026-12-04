@@ -113,7 +113,7 @@ tags:
 [^Balmorra-Coords-11]: "[[The Battle of Endor and the Fall of the Empire]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* places Balmorra in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square M-10 of the [[Standard Galactic Grid]].
 [^Galactic-Atlas-12]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Kashyyyk-and-Other-Planets-in-the-Mid-Rim-13]: "[[Kashyyyk and Other Planets in the Mid Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^SWE-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
+[^SWE-14]:  [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 [^Cyphers-15]: *[[Cyphers and Masks]]*
 [^Rogue-One-novel-16]: [[Rogue One - A Star Wars Story (novelization)|*Rogue One: A Star Wars Story* novelization]]
 [^Hyperspace-Stories-2-17]: [[Hyperspace Stories 2|*Hyperspace Stories* 2]]

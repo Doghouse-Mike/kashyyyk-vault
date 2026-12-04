@@ -131,10 +131,8 @@ Later, an individual used the name of CSF "[[Captain - Legends|Captain]] Koltsta
 - [*The Clone Wars* Episode Guide: Senate Murders](https://web.archive.org/web/20110621111732/https://www.starwars.com/theclonewars/guide/episode215.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode215.html) is defunct)
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 - ["Senate Murders" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111105002038/https://www.starwars.com/explore/the-clone-wars/ep215) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep215) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 

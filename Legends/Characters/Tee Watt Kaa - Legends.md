@@ -112,7 +112,6 @@ He also appeared in *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: T
 
    [Kaa, Tee Watt](https://web.archive.org/web/20110910224552/http://starwars.com/databank/character/teewattkaa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/teewattkaa/index.html) is defunct)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
@@ -128,7 +127,7 @@ He also appeared in *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: T
 [^Defenders-of-Peace-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Defenders of Peace]]"
 [^Star-Wars-The-Clone-Wars-Character-Encyclopedia-5]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^The-Clone-Wars-Neighbors-6]: *[[The Clone Wars - Neighbors|The Clone Wars: Neighbors]]*
-[^SWE-Lurmen-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
+[^SWE-Lurmen-7]:  [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 [^Star-Wars-Episode-III-Revenge-of-the-Sith-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^LEGO-Star-Wars-III-The-Clone-Wars-9]: *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*
 

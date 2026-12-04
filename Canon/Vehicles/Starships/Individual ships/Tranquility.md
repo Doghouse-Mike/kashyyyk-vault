@@ -170,10 +170,8 @@ The catwalks and clusters of cylinders seen in the [[Engine|engine]] room are an
 
 - [*The Clone Wars* Episode Guide: Cloak of Darkness](https://web.archive.org/web/20110712010041/https://www.starwars.com/theclonewars/guide/episode009.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode009.html) is defunct)
 - ["Cloak of Darkness" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200227195432/https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Argyus](https://web.archive.org/web/20140201172002/http://starwars.com/explore/encyclopedia/characters/argyus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/argyus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luminara Unduli](https://web.archive.org/web/20140106212505/http://starwars.com/explore/encyclopedia/characters/luminaraunduli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luminaraunduli) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan (Picture only)
@@ -205,7 +203,7 @@ The catwalks and clusters of cylinders seen in the [[Engine|engine]] room are an
 [^Cloak-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cloak of Darkness]]"
 [^Size-2]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* — Based on corresponding data for [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]].
 [^Weapons-3]: "[[Cloak of Darkness]]" depicts the *Tranquility* with what *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* identifies as [[DBY-827 heavy turbolaser turret|DBY-827 heavy turbolaser turrets]], of which [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]] possess eight (four port, four starboard), and medium dual [[Turbolaser|turbolaser]] [[Cannon|cannons]], of which *Venator*-class Star Destroyers possess two (one port, one starboard).
-[^Luminara-Unduli-DB-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Luminara Unduli](https://web.archive.org/web/20140106212505/http://starwars.com/explore/encyclopedia/characters/luminaraunduli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luminaraunduli) is defunct)
+[^Luminara-Unduli-DB-4]:  [Luminara Unduli](https://web.archive.org/web/20140106212505/http://starwars.com/explore/encyclopedia/characters/luminaraunduli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luminaraunduli) is defunct)
 [^HC-60-5]: [[Star Wars Helmet Collection 60|*Star Wars Helmet Collection*: Kashyyyk Clone Trooper]] Weapons & Uniforms: The 41st Elite Corps
 [^SWGA-6]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Bombad-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bombad Jedi]]"

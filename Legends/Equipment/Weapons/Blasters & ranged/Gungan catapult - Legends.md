@@ -68,13 +68,10 @@ tags:
    [Gungan energy catapult](https://web.archive.org/web/20100329221911/http://starwars.com/databank/technology/gunganenergycatapult/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/gunganenergycatapult/index.html) is defunct)
 - *[[Star Wars - Battle for Naboo|Star Wars: Battle for Naboo]]*
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct) (as "catapult")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct) (as "catapult")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct) (as "Gungan catapult")
 

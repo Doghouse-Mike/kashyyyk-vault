@@ -110,10 +110,8 @@ However, during the [[Outer Rim Sieges]], in the third and [[19 BBY|final year]]
 - [*The Clone Wars* Episode Guide: Clone Cadets](https://web.archive.org/web/20110630094215/https://www.starwars.com/theclonewars/guide/episode301.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode301.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Clone Cadets" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164258/https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide)) (First identified as Domino Squad)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Databank A-Z: E-11 Blaster–Cornelius Evazan

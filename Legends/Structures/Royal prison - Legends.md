@@ -53,7 +53,6 @@ After Maul took control, Satine was rescued twice from the prison. The first tim
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct) (First identified as royal prison)
 - ["Shades of Reason" Episode Gallery](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418132248/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-gallery))

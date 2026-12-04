@@ -50,7 +50,6 @@ The defeat of the Sith was first mentioned in [[Star Wars - Episode I The Phanto
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 

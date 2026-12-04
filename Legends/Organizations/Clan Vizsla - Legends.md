@@ -110,7 +110,7 @@ The Vizsla clan can find its creative roots in the [[2002]] [[Star Wars comic bo
 
 [^Friend-in-Need-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^TMP-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
-[^SWEPreVizsla-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
+[^SWEPreVizsla-3]:  [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 [^Eminence-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^New-Battlefronts-5]: *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 [^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-6]: *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*

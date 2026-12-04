@@ -62,7 +62,6 @@ A ***Nu*-class attack shuttle** was used by a [[Galactic Republic - Legends|Gala
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct) (Indirect mention only)
 

@@ -59,4 +59,4 @@ This **BX-series droid commando** was part of the reinforcements sent to the [[P
 [^Date-note-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Tipping Points]]," including this [[BX-series droid commando]]'s [[Death|destruction]] on [[Onderon]] to [[20 BBY]].
 [^Ultimate-Star-Wars-2]: *[[Ultimate Star Wars]]*
 [^Tipping-Points-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
-[^CommandoDroidSWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-4]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)

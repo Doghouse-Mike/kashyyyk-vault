@@ -29,7 +29,6 @@ The **energy-shell charge**[^X-Wing-1] or **energy torpedo**, was a type of weap
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct) (First mentioned)
 - [[Star Wars - Build the Millennium Falcon 45|*Star Wars: Build the Millennium Falcon* 45]] [[Starship Fact File|Starship Fact File: *Vulture*-class Starfighter]]
@@ -40,4 +39,4 @@ The **energy-shell charge**[^X-Wing-1] or **energy torpedo**, was a type of weap
 ## Notes and references
 
 [^X-Wing-1]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Servants of Strife Squadron Pack]] Card: [Energy-Shell Charges](https://xwing-miniatures-second-edition.fandom.com/wiki/Energy-Shell_Charges) Reissued in [[Vulture-class Droid Fighter Expansion Pack|*Vulture*-class Droid Fighter Expansion Pack]]
-[^SWE-vulture-droid-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
+[^SWE-vulture-droid-2]:  [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)

@@ -37,22 +37,16 @@ The **Argyus family** was a [[Human|human]] family. Members of the Argyus family
 ## Sources
 
 - ["Cloak of Darkness" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200227195432/https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Asajj Ventress](https://web.archive.org/web/20140605040256/http://starwars.com/explore/encyclopedia/characters/asajjventress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/asajjventress) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Argyus](https://web.archive.org/web/20140201172002/http://starwars.com/explore/encyclopedia/characters/argyus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/argyus) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Gree](https://web.archive.org/web/20131230130336/http://starwars.com/explore/encyclopedia/characters/gree) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gree) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luminara Unduli](https://web.archive.org/web/20140106212505/http://starwars.com/explore/encyclopedia/characters/luminaraunduli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luminaraunduli) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct) (Picture only)
 

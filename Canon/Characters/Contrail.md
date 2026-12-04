@@ -94,10 +94,8 @@ Shadow Eleven first appeared in [[Shadow of Malevolence|Shadow of *Malevolence*]
 - [*The Clone Wars* Episode Guide: Shadow of *Malevolence*](https://web.archive.org/web/20110713005905/https://www.starwars.com/theclonewars/guide/episode003.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode003.html) is defunct) (Indirect mention only)
 - ["Shadow of Malevolence" Episode Featurette](https://www.starwars.com/video/shadow-of-malevolence-episode-featurette) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323023616/https://www.starwars.com/video/shadow-of-malevolence-episode-featurette))
 - ["Shadow of Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232311/https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct) (Indirect mention only)
 - [*The Clone Wars* Rewatch: A Perilous Run in the "Shadow of Malevolence"](https://www.starwars.com/news/the-clone-wars-rewatch-shadow-of-malevolence) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200416165801/https://www.starwars.com/news/the-clone-wars-rewatch-shadow-of-malevolence)) (Indirect mention only)

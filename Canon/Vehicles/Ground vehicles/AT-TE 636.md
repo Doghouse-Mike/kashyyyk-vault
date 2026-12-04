@@ -67,7 +67,7 @@ tags:
 [^Complete-Vehicles-New-Edition-4]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^EOFSAOV-5]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Galactic-Defense-6]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
-[^SWE-AT-TE-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
+[^SWE-AT-TE-7]:  [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 [^Landing-at-Point-Rain-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 
 In other languages

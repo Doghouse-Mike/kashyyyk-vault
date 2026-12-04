@@ -115,13 +115,10 @@ The [*Kalevala*](https://en.wikipedia.org/wiki/Kalevala) is the national epic of
 - [[Star Wars - The Clone Wars Comic 6.7|*Star Wars: The Clone Wars* Comic 6.7]]
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tal Merrik](https://web.archive.org/web/20140116080646/http://starwars.com/explore/encyclopedia/characters/talmerrik) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/talmerrik) is defunct)
 - ["Voyage of Temptation" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033651/https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide))

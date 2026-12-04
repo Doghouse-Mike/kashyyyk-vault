@@ -38,7 +38,6 @@ Mandalorian gunships was first mentioned in Death Watch's entry in the [[Encyclo
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct) (First identified as Mandalorian gunship)
 - [Death Watch](https://www.starwars.com/databank/death-watch) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201220231500/https://www.starwars.com/databank/death-watch))
@@ -48,7 +47,7 @@ Mandalorian gunships was first mentioned in Death Watch's entry in the [[Encyclo
 ## Notes and references
 
 [^Mandalorian-Gunship-1]: [Mandalorian Gunship](https://www.starwars.com/databank/mandalorian-gunship) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160520094935/https://www.starwars.com/databank/mandalorian-gunship))
-[^Death-Watch-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct)
+[^Death-Watch-2]:  [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct)
 [^Clone-Wars-3]: As the Databank claims that Mandalorian gunships appeared in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, it can be determined that Death Watch utilized them during the Clone Wars.
 
 In other languages

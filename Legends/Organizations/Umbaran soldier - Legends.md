@@ -53,21 +53,19 @@ According to the trivia section for "[[The General (episode)|The General]]" on t
 
 - ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete) (First identified as Umbaran soldier)
 - ["The General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111030145311/https://www.starwars.com/explore/the-clone-wars/ep408) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep408) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 
 ## Notes and references
 
 [^COK-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
-[^SWE-Umbara-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^SWE-Umbara-2]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^Darkness-on-Umbara-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^The-General-episode-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"
 [^Plan-of-Dissent-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^the-general-trivia-1-6]: ["The General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111030145311/https://www.starwars.com/explore/the-clone-wars/ep408) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep408) is obsolete) (Slide 1 — "Breathing Uneasy")
 [^Star-Wars-Clone-Wars-Adventures-video-game-7]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Shop"
-[^SWE-Umbarans-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
-[^SWE-Umbaran-hover-tank-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
+[^SWE-Umbarans-8]:  [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
+[^SWE-Umbaran-hover-tank-9]:  [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)

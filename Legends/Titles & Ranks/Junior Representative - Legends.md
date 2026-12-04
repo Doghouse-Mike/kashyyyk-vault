@@ -44,7 +44,6 @@ Other notable representatives included [[Ainlee Teem - Legends|Ainlee Teem]], [[
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Jar Jar Binks](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct)
 

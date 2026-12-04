@@ -155,7 +155,6 @@ Manaan was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in Man
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct) (First mentioned)
 - [[Star Wars - Build the Millennium Falcon 23|*Star Wars: Build the Millennium Falcon* 23]] [[Secrets of Spaceflight|Secrets of Spaceflight: Life Support Systems]]
@@ -193,7 +192,7 @@ Manaan was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in Man
 [^Year-21]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*, which is presented as a restored [[In-universe|in-universe]] [[Unidentified artist's journal|journal]], mentions [[Poe Dameron]]'s [[Battle of Oetchi|mutiny]] against [[Amilyn Holdo]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]], meaning the document must have been published at some point no earlier than that [[Standard year|year]].
 [^Chata-Hyoki-22]: [Chata Hyoki](https://www.starwars.com/databank/chata-hyoki) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160514113649/https://www.starwars.com/databank/chata-hyoki))
 [^Mantu-23]: [Mantu](https://www.starwars.com/databank/mantu) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170130015419/https://www.starwars.com/databank/mantu))
-[^Mantu-SWE-24]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
+[^Mantu-SWE-24]:  [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
 [^Headspace-25]: [The Force Goes Electronic: Announcing *Star Wars Headspace* Compilation Album - Exclusive Cover Reveal](https://www.starwars.com/news/the-force-goes-electronic-announcing-star-wars-headspace-compilation-album) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170806135719/https://www.starwars.com/news/the-force-goes-electronic-announcing-star-wars-headspace-compilation-album))
 [^KOTOR-26]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 

@@ -34,7 +34,6 @@ The Galactic Constitution declared that all [[Sentience|sentients]] were equal. 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct) (First mentioned)
 - *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
@@ -49,7 +48,7 @@ The Galactic Constitution declared that all [[Sentience|sentients]] were equal. 
 ## Notes and references
 
 [^Rebel-Files-1]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^EncyclopediaBA-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^EncyclopediaBA-2]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^Collapse-3]: *[[Collapse of the Republic]]*
 [^Insider2022-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Cut to the Chase (Star Wars Insider 189)|Cut to the Chase]]" — [[Star Wars Insider 189|*Star Wars Insider* 189]]
 [^Propaganda-5]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*

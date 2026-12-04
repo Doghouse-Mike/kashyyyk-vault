@@ -46,5 +46,5 @@ tags:
 ## Notes and references
 
 [^USWNE-1]: *[[Ultimate Star Wars, New Edition]]*
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
+[^SWE-2]:  [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
 [^Sith-Infiltrator-3]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Sith Infiltrator Expansion Pack]] Card: [Count Dooku — Sith Infiltrator](https://xwing-miniatures-second-edition.fandom.com/wiki/Count_Dooku_(Sith_Infiltrator%29)

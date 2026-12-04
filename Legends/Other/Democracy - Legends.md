@@ -82,16 +82,12 @@ The concept of democracy, in particular their antithetical relation to dictators
 - [[Planet Hoppers]]: [[Planet Hoppers - Phindar|Phindar]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090827061341/http://www.wizards.com/default.asp?x=starwars/article/PHPhindar)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/PHPhindar) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Republic](https://web.archive.org/web/20140106231915/http://starwars.com/explore/encyclopedia/groups/galacticrepublic) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticrepublic) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

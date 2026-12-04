@@ -44,7 +44,6 @@ A **legion** within the [[Grand Army of the Republic]] led by [[Jedi General]] [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
 - [[Star Wars Helmet Collection 33|*Star Wars Helmet Collection*: Commander Neyo]] Helmets: Commander Neyo

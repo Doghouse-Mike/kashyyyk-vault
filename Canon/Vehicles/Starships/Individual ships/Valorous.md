@@ -69,7 +69,7 @@ The ***Valorous***[^An-Old-Friend-Episode-Gallery-7] was a [[Lantillian ShipWrig
 [^GX1-Short-Hauler-2]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
 [^Databank-Phoenix-3]: [*Phoenix*](https://www.starwars.com/databank/phoenix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055018/https://www.starwars.com/databank/phoenix))
 [^A-Friend-in-Need-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
-[^SWE-Phoenix-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
+[^SWE-Phoenix-5]:  [*Phoenix*](https://web.archive.org/web/20140108214706/http://starwars.com/explore/encyclopedia/technology/phoenix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/phoenix) is defunct)
 [^An-Old-Friend-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[An Old Friend]]"
 [^An-Old-Friend-Episode-Gallery-7]: ["An Old Friend" Episode Gallery](https://www.starwars.com/series/clone-wars/an-old-friend-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105053737/https://www.starwars.com/series/clone-wars/an-old-friend-episode-gallery)) (Slide 2)
 [^Outer-Rim-8]: [[Star Wars - Outer Rim|*Star Wars*: Outer Rim]]

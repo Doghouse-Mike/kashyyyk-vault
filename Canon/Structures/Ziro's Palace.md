@@ -45,7 +45,6 @@ tags:
 
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Deception" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/deception-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200131224959/https://www.starwars.com/series/clone-wars/deception-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
 - *[[Ultimate Star Wars]]*

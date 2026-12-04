@@ -276,7 +276,6 @@ The "last resort" option that the game suggests involves a frustrated Captain Br
 
    [TIE shuttle](https://web.archive.org/web/20100414090319/http://starwars.com/databank/starship/tieshuttle/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/tieshuttle/index.html) is defunct)
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 2](https://web.archive.org/web/20170614173909/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (First identified as TIE/sh VIP shuttle)

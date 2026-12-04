@@ -83,7 +83,6 @@ As Skywalker and Kenobi went in [[Mission to Iego - Legends|search]] of a cure f
 - *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]*
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Successors to Amidala]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Nuvo Vindi](https://web.archive.org/web/20140211221827/http://starwars.com/explore/encyclopedia/characters/nuvovindi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuvovindi) is defunct)
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))

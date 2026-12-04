@@ -84,13 +84,10 @@ Within the [[2016]] *[[Star Wars]]* [[Star Wars Anthology Series|anthology]] fil
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Dodonna](https://web.archive.org/web/20131206012332/http://starwars.com/explore/encyclopedia/characters/general-dodonna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-dodonna) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Highlights of the Saga: The Battle of Yavin (Picture only)

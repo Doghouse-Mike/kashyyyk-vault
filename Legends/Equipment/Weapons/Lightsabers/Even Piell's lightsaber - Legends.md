@@ -94,7 +94,6 @@ The color of Even Piell's lightsaber is inconsistent between issues of the [[Sta
 
    [Piell, Even](https://web.archive.org/web/20100414114558/http://starwars.com/databank/character/evenpiell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/evenpiell/index.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Even Piell](https://web.archive.org/web/20140107230448/http://starwars.com/explore/encyclopedia/characters/evenpiell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/evenpiell) is defunct)
 

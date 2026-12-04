@@ -72,10 +72,8 @@ Lom Pyke led the Pyke Syndicate for much of the Clone Wars.
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Comic 6.54|*Star Wars: The Clone Wars* Comic 6.54]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
 - *[[Lords of Nal Hutta]]*
@@ -89,7 +87,7 @@ Lom Pyke led the Pyke Syndicate for much of the Clone Wars.
 ## Notes and references
 
 [^Eminence-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
-[^Pykes-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
+[^Pykes-2]:  [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct)
 [^The-Clone-Wars-Darth-Maul-Shadow-Conspiracy-3]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
 [^Under-a-Black-Sun-4]: *[[Under a Black Sun]]*
 

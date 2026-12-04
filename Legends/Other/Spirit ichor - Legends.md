@@ -46,6 +46,5 @@ As Mother Talzin did for [[Asajj Ventress - Legends|Asajj Ventress]], [[Naa'leth
 ## Sources
 
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]* (First identified as Spirit ichor)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)

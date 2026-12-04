@@ -69,17 +69,15 @@ Brezaks had tan undersides with dark brown coloring on their backs. They had hor
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Who Are the Jedi_|Star Wars: The Clone Wars: Who Are the Jedi?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct) (First identified as Brezak)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 
 ## Notes and references
 
-[^SWE-Brezak-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
+[^SWE-Brezak-1]:  [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct)
 
 In other languages
 

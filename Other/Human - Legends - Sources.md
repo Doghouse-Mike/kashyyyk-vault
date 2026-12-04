@@ -1565,19 +1565,14 @@ tags:
 
 - [[Star Wars - Age of Rebellion Beginner Game|*Star Wars: Age of Rebellion* Beginner Game]]
 - [Jin-Rio Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413134106/https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

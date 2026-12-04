@@ -60,7 +60,6 @@ In the [[Imperial Era]], the repulsorpods had changed and added the [[Imperial c
 ## Sources
 
 - ["Senate Spy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-spy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/senate-spy-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (First identified as viewing platform)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Yoda - Jedi Master (ROTS)](https://starwarscardtrader.fandom.com/wiki/Yoda_-_Jedi_Master_(ROTS%29_-_Base_Series_1) (Indirect mention only)
@@ -89,7 +88,7 @@ In the [[Imperial Era]], the repulsorpods had changed and added the [[Imperial c
 [^Bloodline-3]: [[Bloodline (novel)|*Bloodline*]]
 [^Absolutely-4]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^SWVE-5]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct)
+[^SWE-6]:  [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct)
 [^DoRVG-7]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
 [^Heroes-on-Both-Sides-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
 [^Eye-9]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"

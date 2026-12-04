@@ -65,7 +65,6 @@ Plasma torches are notable in the game *[[Star Wars - Knights of the Old Republi
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Champions of the Force (SWGTCG)|Champions of the Force]]* Card: [Rebel Warrant Officer](https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Warrant_Officer_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Warrant_Officer_(card%29.JPG))
 - *[[Dangerous Covenants]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
 

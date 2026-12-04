@@ -38,10 +38,8 @@ Sometimes, positions of nobility could be usurped by foreign invaders. Viceroy [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (First identified as Noble)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -61,7 +59,7 @@ Sometimes, positions of nobility could be usurped by foreign invaders. Viceroy [
 [^Episode-I-6]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Storm-Over-Ryloth-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]"
 [^Tarkin-8]: [[Tarkin (novel)|*Tarkin*]]
-[^SWESioBibble-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
+[^SWESioBibble-9]:  [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 [^TPMDate-10]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] to [[32 BBY]].
 [^Bloodline-date-11]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Bloodline (novel)|*Bloodline*]] to [[28 ABY]].
 [^Bloodline-12]: [[Bloodline (novel)|*Bloodline*]]

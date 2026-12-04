@@ -74,7 +74,6 @@ Such law enforcement organizations as the [[Coruscant Security Force - Legends|C
 
    [[Timeline 2 - The Mandalorian Blockade is Broken|Timeline 2: The Mandalorian Blockade is Broken]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)) (Appears in hologram)
 - [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct) (as "crowd control")
 

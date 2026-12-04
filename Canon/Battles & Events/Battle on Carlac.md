@@ -97,16 +97,12 @@ Bonteri also took Tano's [[Lightsaber|lightsabers]] and hid them, but Tano woke 
 ## Sources
 
 - ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 - [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Databank A-Z: Bongo–Bowcaster (Indirect mention only)
@@ -130,7 +126,7 @@ Bonteri also took Tano's [[Lightsaber|lightsabers]] and hid them, but Tano woke 
 [^Carlac-Databank-11]: [Carlac](https://www.starwars.com/databank/carlac) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160902180953/https://www.starwars.com/databank/carlac))
 [^Heroes-on-Both-Sides-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
 [^Ultimate-Star-Wars-13]: *[[Ultimate Star Wars]]*
-[^Lux-Encyclopedia-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
+[^Lux-Encyclopedia-14]:  [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
 [^LuxBioGal4-15]: [Lux Bonteri Biography Gallery](https://www.starwars.com/lux-bonteri-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200416135426/https://www.starwars.com/lux-bonteri-biography-gallery)) (Image 4 caption)
 
 In other languages

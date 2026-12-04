@@ -125,7 +125,6 @@ The power featured prominently in both the [[2019]] novel *[[Force Collector]]*[
 ## Sources
 
 - ["Hunt for Ziro" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200115031118/https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide)) (First identified as psychometry)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
 - *[[Ultimate Star Wars]]* (as Pyschometric ability)

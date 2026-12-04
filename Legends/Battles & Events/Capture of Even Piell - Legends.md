@@ -115,7 +115,6 @@ The [[Realspace - Legends|space]] engagement featuring the capture of Even Piell
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2010 Basic Figure: [#58: Even Piell](https://www.rebelscum.com/TCW58-EvenPiell.asp))  ([backup link](https://web.archive.org/web/20180208140521/https://www.rebelscum.com/TCW58-EvenPiell.asp))
 - *[[Star Wars - The Clone Wars Annual 2012|Star Wars: The Clone Wars Annual 2012]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Even Piell](https://web.archive.org/web/20140107230448/http://starwars.com/explore/encyclopedia/characters/evenpiell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/evenpiell) is defunct)
 - ["The Citadel" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-citadel-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325181740/https://www.starwars.com/series/clone-wars/the-citadel-episode-guide))
@@ -130,7 +129,7 @@ The [[Realspace - Legends|space]] engagement featuring the capture of Even Piell
 [^The-Citadel-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
 [^The-Citadel-Date-4]: [[The Official Star Wars Fact File Part 45|*The Official Star Wars Fact File Part* 45]] 20 BBY 15-18: The Citadel dates the events of "[[The Citadel (episode)|The Citadel]]" to [[20 BBY - Legends|20 BBY]].
 [^TCW-Incredible-Vehicles-5]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-[^Encyclopedia-Piell-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Even Piell](https://web.archive.org/web/20140107230448/http://starwars.com/explore/encyclopedia/characters/evenpiell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/evenpiell) is defunct)
+[^Encyclopedia-Piell-6]:  [Even Piell](https://web.archive.org/web/20140107230448/http://starwars.com/explore/encyclopedia/characters/evenpiell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/evenpiell) is defunct)
 [^The-Citadel-Ep-Guide-7]: [*The Clone Wars* Episode Guide: The Citadel](https://web.archive.org/web/20110707055529/https://www.starwars.com/theclonewars/guide/episode318.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode318.html) is defunct)
 [^UK-Comic-6-18-8]: [[Star Wars - The Clone Wars Comic 6.18|*Star Wars: The Clone Wars* Comic 6.18]]
 [^Character-Encyclopedia-9]: *[[Star Wars Character Encyclopedia]]*

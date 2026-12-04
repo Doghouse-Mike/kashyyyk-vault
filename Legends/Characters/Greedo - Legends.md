@@ -209,7 +209,7 @@ Greedo's height has varied between various sources. His height is 1.65 meters in
 [^A-Hunter-s-Fate-webstrip-11]: [[A Hunter's Fate - Greedo's Tale (webstrip)|A Hunter's Fate: Greedo's Tale]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/webstrips/greedo/index.html?show=1)) (content obsolete and backup link not available)
 [^TERC-12]: *[[The Essential Reader's Companion]]*
 [^TPM-13]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] ([[Content cut from Star Wars#Episode I The Phantom Menace|deleted scene]])
-[^SWEGreedo-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Greedo](https://web.archive.org/web/20140222213817/http://starwars.com/explore/encyclopedia/characters/greedo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/greedo) is defunct)
+[^SWEGreedo-14]:  [Greedo](https://web.archive.org/web/20140222213817/http://starwars.com/explore/encyclopedia/characters/greedo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/greedo) is defunct)
 [^Underworld-The-Yavin-Vassilika-15]: ° *[[Star Wars - Underworld - The Yavin Vassilika|Star Wars: Underworld: The Yavin Vassilika]]*
 [^BSMH-TBT-16]: "[[Be Still My Heart - The Bartender's Tale|Be Still My Heart: The Bartender's Tale]]" — *[[Tales from the Mos Eisley Cantina]]*
 [^The-Bounty-Hunter-Code-From-the-Files-of-Boba-Fett-17]: *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*

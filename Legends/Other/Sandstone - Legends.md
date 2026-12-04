@@ -58,7 +58,6 @@ One of the many extraordinary features unique to [[Tatooine - Legends|Tatooine]]
 
    [Boga](https://web.archive.org/web/20100312072151/http://starwars.com/databank/creature/boga/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/boga/index.html) is defunct)
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 

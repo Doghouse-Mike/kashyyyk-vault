@@ -91,7 +91,6 @@ Freeco bikes were designed for "[[Trespass]]," the fifteenth episode in [[The Cl
 
 - [*The Clone Wars* Episode Guide: Trespass](https://web.archive.org/web/20110629042347/https://www.starwars.com/theclonewars/guide/episode015.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode015.html) is defunct)
 - ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -105,7 +104,7 @@ Freeco bikes were designed for "[[Trespass]]," the fifteenth episode in [[The Cl
 [^ESOV-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Databank-Freeco-2]: [Freeco Bike](https://www.starwars.com/databank/freeco-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165045/https://www.starwars.com/databank/freeco-bike))
 [^Rise-3]: *[[Rise of the Separatists]]*
-[^SWE-Freeco-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
+[^SWE-Freeco-4]:  [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
 [^Trespass-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
 
 In other languages

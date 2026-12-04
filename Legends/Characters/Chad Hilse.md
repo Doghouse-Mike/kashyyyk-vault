@@ -84,10 +84,8 @@ Chad Hilse appeared in the [[1977]] [[Original trilogy|original trilogy]] film, 
 - *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#052: Rebel Fleet Trooper](https://www.rebelscum.com/TVC52Fleet.asp))  ([backup link](https://web.archive.org/web/20220809185637/https://www.rebelscum.com/TVC52Fleet.asp))
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - [[Gentle Giant Studios|Gentle Giant Mini Busts]] (Pack: [Rebel Fleet Trooper (2012 Premium Guild Members' Gift)](https://www.rebelscum.com/Gentle-Giant-ltd/Rebel-Fleet-Trooper-Mini-Bust-Gentle-Giant-Ltd.asp))  ([backup link](https://web.archive.org/web/20221207203436/https://www.rebelscum.com/Gentle-Giant-ltd/Rebel-Fleet-Trooper-Mini-Bust-Gentle-Giant-Ltd.asp)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 - [*Star Wars* Blasters: So Uncivilized, But So Awesome](https://web.archive.org/web/20200309142451/https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) is obsolete) (Picture only)

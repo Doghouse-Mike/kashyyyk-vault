@@ -79,7 +79,6 @@ Despite being courted by both the Galactic Republic and the [[Confederacy of Ind
    "[[Rogues Gallery (department)|Rogues Gallery: Wookiee Warriors!]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]]
 - [[Star Wars - The Clone Wars Comic 6.49|*Star Wars: The Clone Wars* Comic 6.49]]
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 

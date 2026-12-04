@@ -92,7 +92,6 @@ Returning to the galactic [[Capital - Legends|capital]] of [[Coruscant - Legends
 
 - [*The Clone Wars* Episode Guide: Senate Spy](https://web.archive.org/web/20110819210357/https://www.starwars.com/theclonewars/guide/episode204.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode204.html) is defunct)
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] 21 BBY 1-2: The Second Battle of Geonosis (First identified as mission to Cato Neimoidia)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 - [[Star Wars - Build the Millennium Falcon 8|*Star Wars: Build the Millennium Falcon* 8]] [[Guide to the Galaxy|Guide to the Galaxy: Regions of the Galaxy]]

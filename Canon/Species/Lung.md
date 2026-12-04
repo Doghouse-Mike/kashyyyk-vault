@@ -30,7 +30,6 @@ The **lungs** were the essential organs of respiration[^Databank-Gungan-2] in [[
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Helmets: Darth Vader, Master of the Dark Side

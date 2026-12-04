@@ -116,10 +116,8 @@ Allowing the torpedoes to track the ship, the Jedi piloted his ship directly by 
 - [*The Clone Wars* Episode Guide: Cat and Mouse](https://web.archive.org/web/20110713001323/https://www.starwars.com/theclonewars/guide/episode216.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode216.html) is defunct)
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]* (First identified as *Providence*-class variant)
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 
@@ -128,7 +126,7 @@ Allowing the torpedoes to track the ship, the Jedi piloted his ship directly by 
 [^CAM-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cat and Mouse]]"
 [^TCWOEG1-2-2]: *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 [^TEGTW-3]: *[[The Essential Guide to Warfare]]*
-[^SW-comE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^SW-comE-4]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 [^CAMEG-5]: [*The Clone Wars* Episode Guide: Cat and Mouse](https://web.archive.org/web/20110713001323/https://www.starwars.com/theclonewars/guide/episode216.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode216.html) is defunct)
 
 In other languages

@@ -41,10 +41,8 @@ The **Retail Caucus** was a corporate entity that existed during the final [[Sta
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct) (First identified as Retail Caucus)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
@@ -64,7 +62,7 @@ The **Retail Caucus** was a corporate entity that existed during the final [[Sta
 [^OSWM-122-2]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 [^Rise-3]: *[[Rise of the Separatists]]*
 [^Retail-Caucus-Droid-4]: [Retail Caucus Droid](https://www.starwars.com/databank/retail-caucus-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055139/https://www.starwars.com/databank/retail-caucus-droid))
-[^Retail-Caucus-droid-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
+[^Retail-Caucus-droid-5]:  [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
 [^Seize-the-Galaxy-6]: [Seize the Galaxy](https://web.archive.org/web/20200228004416/https://www.fantasyflightgames.com/en/news/2019/1/8/seize-the-galaxy) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2019/1/8/seize-the-galaxy) is obsolete)
 [^Episode-II-7]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Zillo-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"

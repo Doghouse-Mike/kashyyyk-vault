@@ -41,10 +41,8 @@ In the [[2017]] reference book *[[Star Wars - The Visual Encyclopedia|Star Wars:
 ## Sources
 
 - ["Ambush" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/ambush-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/ambush-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarren](https://web.archive.org/web/20140117002706/http://starwars.com/explore/encyclopedia/groups/quarren) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/quarren) is defunct)
 
@@ -76,7 +74,7 @@ In the [[2017]] reference book *[[Star Wars - The Visual Encyclopedia|Star Wars:
 [^The-Legends-of-Luke-Skywalker-1]: *[[The Legends of Luke Skywalker]]*
 [^VE-2]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^Mon-Cala-3]: [Mon Cala](https://www.starwars.com/databank/mon-cala) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190117231134/https://www.starwars.com/databank/mon-cala))
-[^SWE-Mon-Calamari-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
+[^SWE-Mon-Calamari-4]:  [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
 [^Ambush-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 [^The-Mystery-of-Chopper-Base-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Mystery of Chopper Base]]"
 [^Databank-7]: [Pillio](https://www.starwars.com/databank/pillio) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190909202540/https://www.starwars.com/databank/pillio))

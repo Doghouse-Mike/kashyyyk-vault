@@ -180,13 +180,10 @@ Allston envisioned that Will Scotian helped rescue Pedna, a Chev [[Slavery - Leg
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Clearance for Immediate Launch]]" — [[Star Wars Insider 146|*Star Wars Insider* 146]] (reprinted in [[Star Wars Insider Special Edition 2016|Special Edition 2016]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Princess Leia Organa](https://web.archive.org/web/20140101043148/http://starwars.com/explore/encyclopedia/characters/princessleia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princessleia) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
 - [Inside the Fearless Rogue Group](https://web.archive.org/web/20190910052542/https://www.starwars.com/news/inside-the-fearless-rogue-group) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/inside-the-fearless-rogue-group) is obsolete)

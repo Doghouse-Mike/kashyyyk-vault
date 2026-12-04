@@ -104,7 +104,6 @@ At around [[21 BBY - Legends|21 BBY]], [[C-3PO - Legends|C-3PO]] and [[R2-D2 - L
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]]) (Indirect mention only)
 - [[Star Wars - The Clone Wars Magazine 16|*Star Wars: The Clone Wars Magazine* 16]] (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
@@ -115,7 +114,7 @@ At around [[21 BBY - Legends|21 BBY]], [[C-3PO - Legends|C-3PO]] and [[R2-D2 - L
 ## Notes and references
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-[^Balnab-entry-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
+[^Balnab-entry-2]:  [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 [^ND-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
 
 In other languages

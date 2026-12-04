@@ -92,7 +92,7 @@ Leyli first appeared in the [[X-Wing - Rogue Leader 3|third issue]] of the *[[St
 
 [^RS3-1]: [[X-Wing - Rogue Leader 3|*X-Wing: Rogue Leader* 3]]
 [^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 252 ("Leyli, Lady")
-[^LeyliTall-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) gives [[Luke Skywalker - Legends|Luke Skywalker's]] height as 1.72 [[Meter - Legends|meters]], and Leyli is shown to be taller than Skywalker in [[X-Wing - Rogue Leader 3|*X-Wing: Rogue Leader* 3]].
+[^LeyliTall-3]:  [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) gives [[Luke Skywalker - Legends|Luke Skywalker's]] height as 1.72 [[Meter - Legends|meters]], and Leyli is shown to be taller than Skywalker in [[X-Wing - Rogue Leader 3|*X-Wing: Rogue Leader* 3]].
 [^RS1-4]: [[X-Wing - Rogue Leader 1|*X-Wing: Rogue Leader* 1]]
 [^TEA-5]: *[[The Essential Atlas]]*
 [^Marvel-6]: [Star Wars: X-Wing: Rogue Leader (2005) #3](https://www.marvel.com/comics/issue/54644/star_wars_x-wing_rogue_leader_2005_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190921095604/https://www.marvel.com/comics/issue/54644/star_wars_x-wing_rogue_leader_2005_3))

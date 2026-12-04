@@ -106,10 +106,8 @@ In [[2012]], the article [[Rogues Gallery (department)|*Rogues Gallery*]] in [[S
 
    "[[Rogues Gallery (department)|Rogues Gallery: Celebrating a Rebel Victory!]]" — [[Star Wars Insider 133|*Star Wars Insider* 133]]
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 1](https://web.archive.org/web/20170614210901/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct) (Picture only) ([[Retroactive continuity|Retcon]])
 - *[[Star Wars in 100 Scenes]]* (Picture only)

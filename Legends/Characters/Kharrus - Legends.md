@@ -153,7 +153,6 @@ Kharrus appears as a playable character in the [[2011]] [[Canon|non-canon]] [[St
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 - ["The Gungan General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104230030/https://www.starwars.com/explore/the-clone-wars/ep112) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep112) is obsolete)
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #4]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-4)) ([backup link](https://web.archive.org/web/20190910010853/https://www.starwars.com/news/chronicling-the-clone-wars-4))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
 - [[The Official Star Wars Fact File Part 37|*The Official Star Wars Fact File Part* 37]] OHN 1-6: Hondo Ohnaka
@@ -175,7 +174,7 @@ Kharrus appears as a playable character in the [[2011]] [[Canon|non-canon]] [[St
 [^CSWE-Kharrus-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 214 ("Kharrus, Senator")
 [^OEG-S1-8]: *[[Star Wars - The Clone Wars – The Official Episode Guide - Season 1|Star Wars: The Clone Wars – The Official Episode Guide: Season 1]]*
 [^TCWf-9]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^Encyclopedia-Farr-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Onaconda Farr](https://web.archive.org/web/20140128165250/http://starwars.com/explore/encyclopedia/characters/onacondafarr) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onacondafarr) is defunct)
+[^Encyclopedia-Farr-10]:  [Onaconda Farr](https://web.archive.org/web/20140128165250/http://starwars.com/explore/encyclopedia/characters/onacondafarr) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onacondafarr) is defunct)
 [^Visual-Guide-Updated-11]: *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 [^Dooku-Captured-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
 [^TCW-Ultimate-Battles-13]: *[[Star Wars - The Clone Wars Visual Guide - Ultimate Battles|Star Wars: The Clone Wars Visual Guide: Ultimate Battles]]*

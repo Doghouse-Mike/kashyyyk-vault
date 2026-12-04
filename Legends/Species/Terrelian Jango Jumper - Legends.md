@@ -78,7 +78,6 @@ Another member of the species, named [[Lika - Legends|Lika]], was hunted down an
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #10]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-10)) ([backup link](https://web.archive.org/web/20170718041742/https://www.starwars.com/news/chronicling-the-clone-wars-10)) (as Terellian Jango Jumper)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (as Terellian)
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct) (as Terelian Jango Jumper)
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide)) (as Terellian jango jumper)

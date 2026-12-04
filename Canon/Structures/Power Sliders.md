@@ -44,7 +44,6 @@ At the time of the [[Galactic Civil War]], Gregor wore a muscle shirt with the s
 ## Sources
 
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide)) (First identified as Power Sliders)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct) (Indirect mention only)
 - ["The Lost Commanders" Episode Guide | Star Wars Rebels | StarWars.com](https://www.starwars.com/series/star-wars-rebels/the-lost-commanders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309203758/https://www.starwars.com/series/star-wars-rebels/the-lost-commanders-episode-guide))

@@ -36,7 +36,6 @@ Sheets made out of Ramordian silk were found in the [[Grand Moff - Legends|Grand
 
    [Durd, General Lok](https://web.archive.org/web/20110912224338/http://starwars.com/databank/character/lokdurd/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/lokdurd/index.html) is defunct) (Picture only)
 - *[[The Essential Reader's Companion]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lok Durd](https://web.archive.org/web/20140531224643/http://starwars.com/explore/encyclopedia/characters/lokdurd) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lokdurd) is defunct) (Picture only)
 

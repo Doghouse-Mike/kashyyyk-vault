@@ -24,6 +24,5 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)

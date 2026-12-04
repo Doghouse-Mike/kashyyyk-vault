@@ -141,10 +141,8 @@ Sebulba later replaced his ruined Podracer with the pod that won the Boonta: the
    [Sebulba](https://web.archive.org/web/20110112141625/http://starwars.com/databank/character/sebulba/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/sebulba/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Clegg Holdfast)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sebulba's Podracer](https://web.archive.org/web/20131024203147/http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sebulbapodracer) is defunct)
 

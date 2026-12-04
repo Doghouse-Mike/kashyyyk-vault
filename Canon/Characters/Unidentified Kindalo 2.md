@@ -46,4 +46,4 @@ A **[[Kindalo]]** resided in the Underworld on the [[Planet|planet]] [[Aleen]] d
 ## Notes and references
 
 [^MercyMission-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
+[^SWE-2]:  [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)

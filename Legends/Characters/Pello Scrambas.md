@@ -97,7 +97,6 @@ For chronicling the early stages of the Clone Wars, Hennessy drew inspiration fr
 
    [Scrambas, Pello](https://web.archive.org/web/20100918105632/http://starwars.com/databank/character/pelloscambras/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/pelloscambras/index.html) is defunct)
 - [[The Official Star Wars Fact File Part 13|*The Official Star Wars Fact File Part* 13]] 0 ABY 1-6: Crisis on *Tantive IV*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
 - [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 12: Tales of the New Republic](https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170730010528/https://www.starwars.com/news/star-wars-the-essential-guide-to-warfare-authors-cut-part-12-tales-of-the-new-republic))

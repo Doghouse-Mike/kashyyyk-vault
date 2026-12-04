@@ -76,7 +76,6 @@ The **Dathomir system** was a [[Star system|star system]] within the [[Quelii se
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
 - *[[Ultimate Star Wars]]* (First identified as Dathomir system)
@@ -99,7 +98,7 @@ The **Dathomir system** was a [[Star system|star system]] within the [[Quelii se
 [^USW-2]: *[[Ultimate Star Wars]]*
 [^TFABG-3]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^BMF-49-4]: [[Star Wars - Build the Millennium Falcon 49|*Star Wars: Build the Millennium Falcon* 49]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Dathomir]]
-[^SWEDathomir-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
+[^SWEDathomir-5]:  [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
 [^Last-Shot-6]: *[[Last Shot]]*
 [^DoR-7]: *[[Dawn of Rebellion]]*
 [^JFO-8]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*

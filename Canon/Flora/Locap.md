@@ -63,7 +63,6 @@ Locap first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]] film, [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct) (Picture only)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] (First identified as locap)

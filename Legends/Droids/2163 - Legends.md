@@ -132,7 +132,6 @@ The [[OOM-series battle droid - Legends|OOM]] command battle droid 2163 had a se
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[My Star Wars|My *Star Wars*: Peter Serafinowicz]]" — [[Star Wars Insider 117|*Star Wars Insider* 117]] (reprinted in [[Star Wars Insider Special Edition 2012|Special Edition 2012]] and [[Star Wars - Lords of the Sith|Lords of the Sith]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 

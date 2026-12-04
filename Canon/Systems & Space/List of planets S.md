@@ -253,7 +253,7 @@ tags:
 [^The-Princess-and-the-Scoundrel-119]: *[[The Princess and the Scoundrel]]*
 [^BWR1-120]: [[Boba Fett — Black, White & Red 1|*Boba Fett — Black, White & Red* 1]]
 [^Geektionary-121]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
-[^Obi-Wan-Kenobi-122]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
+[^Obi-Wan-Kenobi-122]:  [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 [^Species-From-A-to-Z-123]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 115|*Star Wars - Das offizielle Magazin* 115]]
 [^BMF-74-124]: [[Star Wars - Build the Millennium Falcon 74|*Star Wars: Build the Millennium Falcon* 74]] [[Starship Fact File|Starship Fact File: *Terrapin*-class Bulk Tanker]]
 [^Star-Wars-46-125]: [[Star Wars (2015) 46|*Star Wars* (2015) 46]]
@@ -265,7 +265,7 @@ tags:
 [^Princess-Leia-2-131]: [[Princess Leia 2|*Princess Leia* 2]]
 [^Tarkin-132]: [[Tarkin (novel)|*Tarkin*]]
 [^Nightsisters-133]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nightsisters (episode)|Nightsisters]]"
-[^sweNN-134]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
+[^sweNN-134]:  [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
 [^Scarif-and-others-135]: "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^TCVDNE-136]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^Alien-Archive-137]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*

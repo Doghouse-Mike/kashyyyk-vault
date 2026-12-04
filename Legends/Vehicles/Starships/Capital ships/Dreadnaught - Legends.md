@@ -69,7 +69,6 @@ The term could refer to the following:
 - *[[Alien Encounters]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

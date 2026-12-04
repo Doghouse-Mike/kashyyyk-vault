@@ -66,7 +66,6 @@ However, after *The Clone Wars* comics were relegated to the non-canon Legends c
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct) (First mentioned) (Indirect mention only)
 - *[[Ultimate Star Wars]]* (First identified as Battle of Khorm)
@@ -91,7 +90,7 @@ However, after *The Clone Wars* comics were relegated to the non-canon Legends c
 [^HC-64-7]: [[Star Wars Helmet Collection 64|*Star Wars Helmet Collection*: Captain Rex]] Weapons & Uniforms: Veterans of the Clone Wars
 [^Helmets-in-Pictures-8]: [[Star Wars Helmet Collection 70|*Star Wars Helmet Collection*: Commander Wolffe]] Helmets: Commander Wolffe
 [^Blaster-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 111|*Star Wars Insider* 111]]
-[^SWE-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
+[^SWE-10]:  [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
 [^Heist-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Holocron Heist]]"
 [^HH-guide-12]: ["Holocron Heist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429014718/https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide))
 [^USW-13]: *[[Ultimate Star Wars]]*

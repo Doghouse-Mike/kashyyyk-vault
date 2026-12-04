@@ -39,10 +39,8 @@ Malastare Narrows was first mentioned in "[[Cat and Mouse]],"[^Cat-and-Mouse-2] 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Wulff Yularen](https://web.archive.org/web/20131212102156/http://starwars.com/explore/encyclopedia/characters/yularen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yularen) is defunct)
 - [[Star Wars - Build the Millennium Falcon 64|*Star Wars: Build the Millennium Falcon* 64]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Malastare]]
@@ -58,7 +56,7 @@ Malastare Narrows was first mentioned in "[[Cat and Mouse]],"[^Cat-and-Mouse-2] 
 [^Cat-and-Mouse-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cat and Mouse]]"
 [^Malastare-3]: [Malastare](https://www.starwars.com/databank/malastare) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910045040/https://www.starwars.com/databank/malastare))
 [^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Trench-Enc-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
+[^Trench-Enc-5]:  [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
 [^HC-78-6]: [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Databank A-Z: Admiral Yularen–Zarro
 [^Ep-Guide-7]: [*The Clone Wars* Episode Guide: Cat and Mouse](https://web.archive.org/web/20110713001323/https://www.starwars.com/theclonewars/guide/episode216.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode216.html) is defunct)
 

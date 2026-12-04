@@ -120,7 +120,6 @@ The Monster droid originated in [[Kenner Products|Kenner's]] [[1979]] Droid Fact
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Proto One")
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 223 ("Tatakoz")
 - [[The Droids Re-Animated]]: [Part 1](https://web.archive.org/web/20190910031316/https://www.starwars.com/news/the-droids-re-animated-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-droids-re-animated-part-1) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
 

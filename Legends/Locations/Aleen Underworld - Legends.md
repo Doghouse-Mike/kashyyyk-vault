@@ -43,7 +43,6 @@ The government within the Underworld was unique to the Kindalo. Practicing a typ
 
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170711164705/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2) is obsolete)
 - [[Welcome to the Star Wars Jungle|Welcome to the *Star Wars* Jungle]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170521032227/https://www.starwars.com/news/welcome-to-the-star-wars-jungle)) ([original link](https://www.starwars.com/news/welcome-to-the-star-wars-jungle) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 - *[[Nexus of Power]]*

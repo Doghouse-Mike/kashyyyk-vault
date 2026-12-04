@@ -39,7 +39,6 @@ A **wrist blaster** was a [[Blaster|blaster]] weapon worn and fired from a wrist
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha

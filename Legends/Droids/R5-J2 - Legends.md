@@ -98,7 +98,6 @@ Because part of the filmed footage of Vader's arrival on the Death Star was reus
 
    "[[Making Star Wars - Return of the Jedi Unseen!|Making *Star Wars: Return of the Jedi* Unseen! Part II]]" — [[Star Wars Insider 141|*Star Wars Insider* 141]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]] and [[Star Wars - The Original Trilogy|The Original Trilogy]])
 - *[[Death Star Owner's Technical Manual]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - [[The Official Star Wars Fact File Part 63|*The Official Star Wars Fact File Part* 63]] R5 1-2: R5 units (Picture only)

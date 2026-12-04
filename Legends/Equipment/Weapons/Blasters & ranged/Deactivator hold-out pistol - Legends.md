@@ -72,13 +72,10 @@ The [[Selkath - Legends|Selkath]] [[Bounty hunter - Legends|bounty hunter]] [[Ma
 - [*The Clone Wars* Episode Guide: Voyage of Temptation](https://web.archive.org/web/20110615074612/https://www.starwars.com/theclonewars/guide/episode213.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode213.html) is defunct)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 

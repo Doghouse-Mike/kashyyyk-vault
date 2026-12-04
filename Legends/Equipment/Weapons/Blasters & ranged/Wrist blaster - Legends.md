@@ -80,10 +80,8 @@ B2 super battle droids with wrist blasters appeared in [[2002]] with the release
 - *[[Galaxy at War]]*
 - *[[Scavenger's Guide to Droids]]*
 - *[[Galaxy of Intrigue]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
 

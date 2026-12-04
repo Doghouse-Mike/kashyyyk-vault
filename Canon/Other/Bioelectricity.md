@@ -24,7 +24,6 @@ The [[Fyrnock|fyrnock]], a ferocious[^VE-2] silicon-based [[Species|species]][^U
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
 - *[[Dawn of Rebellion]]*

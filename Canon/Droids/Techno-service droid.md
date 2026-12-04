@@ -63,10 +63,8 @@ tags:
 ## Sources
 
 - ["Holocron Heist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429014718/https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -87,7 +85,7 @@ tags:
 ## Notes and references
 
 [^Vertseth-1]: [Vertseth](https://www.starwars.com/databank/vertseth) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190207060305/https://www.starwars.com/databank/vertseth))
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct)
+[^Encyclopedia-2]:  [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct)
 [^TVE-3]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^Holocron-Heist-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Holocron Heist]]"
 [^Techno-service-Droid-5]: [Techno-service Droid](https://www.starwars.com/databank/techno-service-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160423032323/https://www.starwars.com/databank/techno-service-droid))

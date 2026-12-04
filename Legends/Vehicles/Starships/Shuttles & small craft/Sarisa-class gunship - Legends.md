@@ -61,7 +61,6 @@ During the [[Clone Wars - Legends|Clone Wars]], the [[Spice - Legends|spice]] [[
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))

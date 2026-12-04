@@ -141,10 +141,8 @@ Rigosso first appeared in "[[Bounty (episode)|Bounty]],"[^Bounty-3] the twentiet
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -159,7 +157,7 @@ Rigosso first appeared in "[[Bounty (episode)|Bounty]],"[^Bounty-3] the twentiet
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+[^SWE-1]:  [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Bounty (episode)|Bounty]]," which include Rigosso's [[Death|death]] on [[Quarzite]], to [[20 BBY]].
 [^Bounty-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty (episode)|Bounty]]"
 [^USWNE-4]: *[[Ultimate Star Wars, New Edition]]*

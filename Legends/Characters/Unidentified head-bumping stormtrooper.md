@@ -56,7 +56,6 @@ One of the most visible gaffes from *Star Wars Episode IV: A New Hope*, the "hea
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Imperial Icons]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (reprinted in [[Star Wars - Icons of the Galaxy|Icons of the Galaxy]]) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
 

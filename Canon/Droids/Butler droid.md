@@ -42,7 +42,6 @@ A **butler droid** was a [[Droid|droid]] that served [[Sentience|sentient]] bein
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - *[[The Last Jedi - Rose Tico - Resistance Fighter|The Last Jedi: Rose Tico: Resistance Fighter]]*

@@ -76,7 +76,7 @@ Later she was sent to [[Rodia - Legends|Rodia]], where she was [[Battle of Rodia
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+[^SWE-1]:  [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 [^JA-2]: *[[Star Wars - The Clone Wars - Jedi Alliance|Star Wars: The Clone Wars: Jedi Alliance]]*
 [^Book-of-Sith-3]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 

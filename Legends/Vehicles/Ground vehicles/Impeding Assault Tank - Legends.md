@@ -81,20 +81,17 @@ The only action the IAT had experienced was during the [[Battle of Umbara - Lege
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct) (First identified as Impeding Assault Tank)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (First mentioned, as "Umbaran crawler tank")
 
 ## Notes and references
 
-[^encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-[^umbarans-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
+[^encyclopedia-1]:  [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
+[^umbarans-2]:  [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 [^general-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"
 
 In other languages

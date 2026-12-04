@@ -105,7 +105,6 @@ Clone medics were first mentioned in the [[2008]] animated film *[[Star Wars - T
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct) (First identified as clone medic)
 - [[Star Wars Helmet Collection 40|*Star Wars Helmet Collection*: Clone Pilot]] Helmets: Clone Pilot
@@ -127,7 +126,7 @@ Clone medics were first mentioned in the [[2008]] animated film *[[Star Wars - T
 [^Journeys-3]: *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*
 [^Databank-4]: [Clone Trooper Kix](https://www.starwars.com/databank/kix) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170815220009/https://www.starwars.com/databank/kix))
 [^Join-the-Battle-5]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
-[^Saleucami-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
+[^Saleucami-6]:  [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
 [^SWGOH-7]: *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*
 [^Darkness-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^Timelines-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]*

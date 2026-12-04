@@ -105,7 +105,7 @@ In the current [[Canon]], the species has been identified as a "[[Verkle|verkle]
 [^ROTJN-3]: [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]]
 [^GATORW-4]: *[[Geonosis and the Outer Rim Worlds]]*
 [^EAWGG-5]: [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
-[^ENC-W-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct)
+[^ENC-W-6]:  [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct)
 [^Radio-7]: [[Return of the Jedi (radio)|*Return of the Jedi* radio drama]] — "[[So Turns a Galaxy, So Turns a Wheel]]"
 [^The-New-Essential-Chronology-8]: *[[The New Essential Chronology]]*
 [^Return-of-the-Jedi-The-Storybook-Based-on-the-Movie-9]: *[[Return of the Jedi - The Storybook Based on the Movie|Return of the Jedi: The Storybook Based on the Movie]]*

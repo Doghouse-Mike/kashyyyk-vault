@@ -98,7 +98,6 @@ Later, on [[Florrum]], they [[Skirmish on Florrum|attacked]] the [[Ohnaka Gang]]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 - *[[Ultimate Star Wars]]*

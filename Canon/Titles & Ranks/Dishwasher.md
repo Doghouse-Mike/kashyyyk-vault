@@ -46,10 +46,8 @@ A dishwasher first appeared in *[[Star Wars]]* [[Canon|canon]] in *[[Star Wars -
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct) (First identified as dishwasher)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - *[[Star Wars - List It!|Star Wars: List It!]]*: [7 Clones You'd Want on Your Team](https://web.archive.org/web/20210821130603/https://www.youtube.com/watch?v=JXm8AbQhUoY) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=JXm8AbQhUoY) is obsolete)

@@ -162,7 +162,6 @@ Despite appearing on the poster, the BTL-B is not in [[Star Wars - The Clone War
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]] (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 

@@ -40,7 +40,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct) (First identified as Servomotor)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Helmets: C-3PO, Protocol Droid
@@ -62,7 +61,7 @@ tags:
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
+[^SWE-1]:  [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
 [^beware-2]: *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]*
 [^Complete-Visual-Dictionary-New-Edition-3]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^Build-Your-Own-R2-D2-11-4]: [[Star Wars - Build Your Own R2-D2 11|*Star Wars: Build Your Own R2-D2* 11]] [[Droid Directory|Droid Directory: RA-7 Protocol Droids]]

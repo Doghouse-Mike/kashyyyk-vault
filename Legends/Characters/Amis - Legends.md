@@ -80,16 +80,12 @@ Amis was portrayed by voice actor [[Omid Abtahi]].[^The-Academy-1]
 
 - [Clone Card: Cadet Amis](https://www.starwars.com/clonewars/tradingcards/cards/lg_cadetamis.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lagos](https://web.archive.org/web/20140120075126/http://starwars.com/explore/encyclopedia/characters/lagos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lagos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Soniee](https://web.archive.org/web/20140120074700/http://starwars.com/explore/encyclopedia/characters/soniee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/soniee) is defunct)
 - ["The Academy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-academy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/the-academy-episode-guide))
@@ -98,7 +94,7 @@ Amis was portrayed by voice actor [[Omid Abtahi]].[^The-Academy-1]
 ## Notes and references
 
 [^The-Academy-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Academy]]"
-[^SWE-Amis-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
+[^SWE-Amis-2]:  [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
 [^The-Lawless-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 
 In other languages

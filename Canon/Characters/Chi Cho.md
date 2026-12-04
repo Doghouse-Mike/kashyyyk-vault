@@ -207,22 +207,16 @@ In an interview with [[Pete Vilmur]] for [[StarWars.com]], George compared Chair
 - [*The Clone Wars* Episode Guide: Trespass](https://web.archive.org/web/20110629042347/https://www.starwars.com/theclonewars/guide/episode015.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode015.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Trespass" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/trespass-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310024951/https://www.starwars.com/series/clone-wars/trespass-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Databank A-Z: Chewbacca–Cloud City
@@ -245,7 +239,7 @@ In an interview with [[Pete Vilmur]] for [[StarWars.com]], George compared Chair
 [^VE-6]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^Statesmen-7]: "[[Chancellors, Senators and States Persons of the Republic]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Timelines-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Encyclopedia-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
+[^Encyclopedia-9]:  [Chairman Papanoida](https://web.archive.org/web/20140531225238/http://starwars.com/explore/encyclopedia/characters/papanoida) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/papanoida) is defunct)
 [^Databank-Riyo-Old-10]: [Riyo Chuchi](https://www.starwars.com/databank/riyo-chuchi) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150326/https://www.starwars.com/databank/riyo-chuchi)) (version archived on December 8, 2022; content now replaced)
 [^EV-11]: *[[Endless Vigil]]*
 [^AVBM-12]: [Chairman Cho: A Very Bad Man](https://web.archive.org/web/20110913132338/https://www.starwars.com/theclonewars/news/20090129.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news/20090129.html) is defunct)

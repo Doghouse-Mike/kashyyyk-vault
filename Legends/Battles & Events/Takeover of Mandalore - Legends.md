@@ -143,16 +143,12 @@ The Shadow Collective's takeover of Mandalore first appeared in *[[Star Wars]]* 
 
 - ["Shades of Reason" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130129153015/https://www.starwars.com/explore/the-clone-wars/ep515) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep515) is obsolete)
 - [[The History of Mandalorian Armor]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170706051917/https://www.starwars.com/news/the-history-of-mandalorian-armor)) ([original link](https://www.starwars.com/news/the-history-of-mandalorian-armor) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lagos](https://web.archive.org/web/20140120075126/http://starwars.com/explore/encyclopedia/characters/lagos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lagos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Soniee](https://web.archive.org/web/20140120074700/http://starwars.com/explore/encyclopedia/characters/soniee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/soniee) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (First identified as takeover of Mandalore)
 - *[[Lords of Nal Hutta]]*
@@ -165,9 +161,9 @@ The Shadow Collective's takeover of Mandalore first appeared in *[[Star Wars]]* 
 [^CE-4]: *[[Star Wars Character Encyclopedia]]*
 [^Lawless-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 [^Shades-of-Reason-Date-6]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 47-50: Maul on Mandalore
-[^Zanbar-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Zanbar-7]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 [^SoRGuide-8]: ["Shades of Reason" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130129153015/https://www.starwars.com/explore/the-clone-wars/ep515) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep515) is obsolete)
-[^Bo-Katan-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bo-Katan](https://web.archive.org/web/20131218163223/http://starwars.com/explore/encyclopedia/characters/bokatan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bokatan) is defunct)
+[^Bo-Katan-9]:  [Bo-Katan](https://web.archive.org/web/20131218163223/http://starwars.com/explore/encyclopedia/characters/bokatan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bokatan) is defunct)
 [^TBHC-10]: *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 
 In other languages

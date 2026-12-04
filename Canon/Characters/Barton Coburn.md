@@ -127,7 +127,6 @@ The character of Admiral Barton Coburn was created for the *[[Star Wars - The Cl
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete)
 - ["The Jedi Who Knew Too Much" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 - [[Star Wars - Build the Millennium Falcon 35|*Star Wars: Build the Millennium Falcon* 35]] [[Starship Fact File|Starship Fact File: *Venator*-class Star Destroyer]] (First identified as Barton)
@@ -140,7 +139,7 @@ The character of Admiral Barton Coburn was created for the *[[Star Wars - The Cl
 ## Notes and references
 
 [^Admiral-Coburn-DB-1]: [Admiral Coburn](https://www.starwars.com/databank/admiral-coburn) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714230013/https://www.starwars.com/databank/admiral-coburn))
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
+[^Encyclopedia-2]:  [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 [^Citadel-Rescue-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Citadel Rescue]]"
 [^The-Summit-4]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Summit]]"
 [^Escape-from-Kadavo-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"

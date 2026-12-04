@@ -111,7 +111,6 @@ The [[2020]] reference book by [[Pablo Hidalgo]] and [[Jason Fry]], [[Star Wars 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AT-RT walker](https://web.archive.org/web/20131022162051/http://starwars.com/explore/encyclopedia/technology/atrt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atrt) is defunct) (Picture only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [AT-RT Driver - Galactic Republic](https://starwarscardtrader.fandom.com/wiki/AT-RT_Driver_-_Galactic_Republic_-_Base_Series_1) (Picture only)

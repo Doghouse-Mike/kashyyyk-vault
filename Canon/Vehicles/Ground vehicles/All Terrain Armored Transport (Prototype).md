@@ -286,17 +286,17 @@ The design of the All Terrain Armored Transport in *[[Star Wars Rebels]]* is tak
 [^Timelines-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Jedi-Fallen-Order-9]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
 [^An-Inside-Man-10]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[An Inside Man]]"
-[^sweATTE-11]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
+[^sweATTE-11]:  [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 [^A-Princess-on-Lothal-12]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A Princess on Lothal]]"
 [^Jedi-Night-13]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Jedi Night]]"
 [^Zero-Hour-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Zero Hour]]"
 [^CL2016-15]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^incredibuilds-16]: *[[IncrediBuilds - Star Wars - Rogue One - AT-ACT|IncrediBuilds: Star Wars: Rogue One: AT-ACT]]*
-[^sweATAT-17]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+[^sweATAT-17]:  [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
 [^ESB-18]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 [^Commander-19]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^Adventures-of-Luke-Skywalker-20]: *[[The Adventures of Luke Skywalker, Jedi Knight]]*
-[^Snowspeeder-SWE-21]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [snowspeeder](https://web.archive.org/web/20131230202734/http://starwars.com/explore/encyclopedia/technology/snowspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/snowspeeder) is defunct)
+[^Snowspeeder-SWE-21]:  [snowspeeder](https://web.archive.org/web/20131230202734/http://starwars.com/explore/encyclopedia/technology/snowspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/snowspeeder) is defunct)
 [^AT-TE-Walker-DB-22]: [AT-TE Walker](https://www.starwars.com/databank/at-te-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124222759/https://www.starwars.com/databank/at-te-walker))
 [^Point-Rain-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 [^Darth-Vader-2017-14-24]: [[Darth Vader (2017) 14|*Darth Vader* (2017) 14]]

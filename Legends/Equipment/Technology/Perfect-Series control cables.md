@@ -41,7 +41,6 @@ tags:
 
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Anakin Skywalker's Podracer](https://web.archive.org/web/20140520051659/http://starwars.com/explore/encyclopedia/technology/anakinpodracer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/anakinpodracer) is defunct)
 - *[[Endless Vigil]]* (First identified as Perfect-Series control cables)

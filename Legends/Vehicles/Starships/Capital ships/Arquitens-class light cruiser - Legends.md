@@ -169,16 +169,12 @@ The *Arquitens*-class light cruiser first appeared in "[[Grievous Intrigue]]," t
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #9]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-9)) ([backup link](https://web.archive.org/web/20190910010836/https://www.starwars.com/news/chronicling-the-clone-wars-9))
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Art of Star Wars - The Clone Wars (booklet)|*The Art of Star Wars: The Clone Wars*]] — [[Star Wars - The Clone Wars Seasons 1-5 Collector's Edition|*Star Wars: The Clone Wars* Seasons 1-5 Collector's Edition]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct) (Picture only)
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))

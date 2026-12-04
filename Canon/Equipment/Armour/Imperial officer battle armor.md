@@ -58,7 +58,6 @@ Over his standard Imperial uniform, Veers wore the same [vacuum-formed](https://
 ## Sources
 
 - ["Friends and Enemies" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422174157/https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Veers](https://web.archive.org/web/20131230204902/http://starwars.com/explore/encyclopedia/characters/general-veers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-veers) is defunct) (Picture only)
 - *[[Star Wars Costumes - The Original Trilogy|Star Wars Costumes: The Original Trilogy]]*

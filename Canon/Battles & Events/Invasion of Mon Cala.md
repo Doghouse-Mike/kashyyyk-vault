@@ -240,7 +240,6 @@ The invasion of Mon Cala was first mentioned, albeit unidentified, in the new *[
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct) (First mentioned)
 - [[Star Wars - Build the Millennium Falcon 24|*Star Wars: Build the Millennium Falcon* 24]] [[Starship Fact File|Starship Fact File: Mon Calamari Star Cruiser]] (First identified as invasion of Mon Cala)
@@ -295,7 +294,7 @@ The invasion of Mon Cala was first mentioned, albeit unidentified, in the new *[
 [^MoM6-22]: [[Star Wars (2015) 49|*Star Wars* (2015) 49]]
 [^Episode-VI-23]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Empires-End-24]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
-[^Mon-Calamari-SWE-25]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
+[^Mon-Calamari-SWE-25]:  [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
 [^The-Star-Wars-Sourcebook-26]: *[[The Star Wars Sourcebook]]*
 [^Year-27]: *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
 

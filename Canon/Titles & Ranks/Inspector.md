@@ -49,7 +49,6 @@ tags:
 
 - ["Senate Murders" Episode Featurette](https://www.starwars.com/video/senate-murders-episode-featurette) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161131/https://www.starwars.com/video/senate-murders-episode-featurette))
 - ["Senate Murders" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111105002038/https://www.starwars.com/explore/the-clone-wars/ep215) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep215) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
 - [[Star Wars Helmet Collection 61|*Star Wars Helmet Collection*: 4-LOM]] Databank A-Z: Unknown Regions–Utai

@@ -43,7 +43,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 26|*Star Wars Helmet Collection*: Y-wing Pilot]] Weapons & Uniforms: Yavin Base (Picture only)

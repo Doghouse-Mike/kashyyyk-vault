@@ -104,7 +104,6 @@ Homeworld Security's fate after the formation of the Empire has not been officia
 
    "[[Star Wars Q&A|Ask the Master]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
 - ["The Jedi Who Knew Too Much" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide))
@@ -114,7 +113,7 @@ Homeworld Security's fate after the formation of the Empire has not been officia
 [^CSWEhsc-1]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 54 ("Homeworld Security Command")
 [^LabEvil-2]: *[[Labyrinth of Evil]]*
 [^TripleZero-3]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
-[^CCFox-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
+[^CCFox-4]:  [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
 [^CSWEcoreguard-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 147–148 ("Coruscant Guard")
 [^SW-DP-6]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
 [^CSWEthire-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 237 ("Thire, Clone Commander")

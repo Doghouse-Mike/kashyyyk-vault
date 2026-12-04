@@ -163,7 +163,6 @@ The name originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity,
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - [SWCA: Secrets of the Mos Eisley Cantina Panel Liveblog](https://web.archive.org/web/20170106024111/https://www.starwars.com/news/swca-secrets-of-the-mos-eisley-cantina-panel-liveblog) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/swca-secrets-of-the-mos-eisley-cantina-panel-liveblog) is obsolete)

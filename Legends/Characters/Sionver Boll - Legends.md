@@ -100,7 +100,7 @@ Sionver Boll was voiced by [[Cara Pifko]],[^ZBEG-10] who also voiced [[Suu Lawqu
 ## Notes and references
 
 [^FF-2014-7-Boll-1]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] BOL 1-2: Sionver Boll
-[^Encyclopedia-Okalin-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
+[^Encyclopedia-Okalin-2]:  [Okalin](https://web.archive.org/web/20130619201028/http://starwars.com/explore/encyclopedia/characters/okalin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/okalin) is defunct)
 [^ZB-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"
 [^tcwce-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^SkyeWalkers-5]: *[[SkyeWalkers - A Clone Wars Story|SkyeWalkers: A Clone Wars Story]]*

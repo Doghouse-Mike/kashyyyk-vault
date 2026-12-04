@@ -62,7 +62,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luxury 3000 space yacht](https://web.archive.org/web/20140108201632/http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) is defunct)
 - [Cad Bane](https://www.starwars.com/databank/cad-bane) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220209195219/https://www.starwars.com/databank/cad-bane))

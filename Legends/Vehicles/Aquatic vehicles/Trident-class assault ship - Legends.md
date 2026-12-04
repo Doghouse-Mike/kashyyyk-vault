@@ -134,7 +134,6 @@ There appear to be two different variants of the ship seen in the show. A small 
 - [[Star Wars - The Clone Wars Magazine 14|*Star Wars: The Clone Wars Magazine* 14]]
 - *[[Star Wars - Movie Heroes|Star Wars: Movie Heroes]]* (Battle Pack: [Republic Troopers](https://www.rebelscum.com/MH-Battle_Pack_Republic_Troopers.asp))  ([backup link](https://web.archive.org/web/20190825232600/https://www.rebelscum.com/MH-Battle_Pack_Republic_Troopers.asp)) (Picture only) (Packaging)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trident drill assault craft](https://web.archive.org/web/20140428201820/http://starwars.com/explore/encyclopedia/technology/trident) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/trident) is defunct)
 

@@ -104,7 +104,6 @@ The GALAAR-15 blaster carbine appears multiple times throughout the *[[Star Wars
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie (Picture only)

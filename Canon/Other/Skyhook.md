@@ -31,17 +31,15 @@ Quarzite space station, a skyhook tethered to the planet Quarzite
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct) (First identified as skyhook) (Concurrent with the Encyclopedia entry for Quarzite)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct) (First identified as skyhook) (Concurrent with the Encyclopedia entry for Major Rigosso)
 - *[[Dawn of Rebellion]]*
 
 ## Notes and references
 
-[^Major-Rigosso-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+[^Major-Rigosso-1]:  [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
 [^Concept-Art-Gallery-2]: ["Bounty" Concept Art Gallery](https://www.starwars.com/series/clone-wars/bounty-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418023044/https://www.starwars.com/series/clone-wars/bounty-concept-art-gallery)) (Slides 3 and 9)
 [^Trivia-Gallery-3]: ["Bounty" Trivia Gallery](https://www.starwars.com/series/clone-wars/bounty-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200225174440/https://www.starwars.com/series/clone-wars/bounty-trivia-gallery)) (Slide 8)
 [^Quarzite-4]: [Quarzite](https://www.starwars.com/databank/quarzite) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170907165828/https://www.starwars.com/databank/quarzite))

@@ -70,7 +70,6 @@ Thongla Jur character illustration by Andre Kirk and David LeMerrer[^SW-Concept-
 
 - [Star Wars: The Clone Wars Season 5 Trailer](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200527004211/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer)) (First pictured)
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide)) (First identified as Thongla Jur)
@@ -83,7 +82,7 @@ Thongla Jur character illustration by Andre Kirk and David LeMerrer[^SW-Concept-
 [^SW-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]"
 [^TNEC-4]: *[[The New Essential Chronology]]*
 [^Secret-Weapons-Date-5]: [[The Official Star Wars Fact File Part 58|*The Official Star Wars Fact File Part* 58]] DSQ 1-2: D-Squad dates the events of "[[Secret Weapons]]" to [[20 BBY - Legends|20 BBY]].
-[^U9-Encyc-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
+[^U9-Encyc-6]:  [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
 [^Episode-Guide-7]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^Trailer-8]: [Star Wars: The Clone Wars Season 5 Trailer](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200527004211/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer))
 

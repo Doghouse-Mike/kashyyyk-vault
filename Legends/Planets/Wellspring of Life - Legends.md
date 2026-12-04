@@ -70,7 +70,6 @@ The planet appears during the Yoda arc of the [[The Clone Wars - The Lost Missio
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

@@ -105,7 +105,6 @@ The HH-87 Starhopper was originally created for "[[Escape from Kadavo]]," the th
 ## Sources
 
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide)) (First identified as HH-87 Starhopper)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
 - [[Star Wars Helmet Collection 13|*Star Wars Helmet Collection*: Naboo Pilot]] Databank A-Z: Poe Dameron–Delta 7-B (Picture only)
@@ -119,7 +118,7 @@ The HH-87 Starhopper was originally created for "[[Escape from Kadavo]]," the th
 [^HH-87-Starhopper-Databank-2]: [HH-87 Starhopper](https://www.starwars.com/databank/hh-87-starhopper) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161219192206/https://www.starwars.com/databank/hh-87-starhopper))
 [^Aftermath-3]: [[Aftermath (novel)|*Aftermath*]]
 [^Massacre-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
-[^HH-87-Starhopper-Encyclopedia-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
+[^HH-87-Starhopper-Encyclopedia-5]:  [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
 [^A-Necessary-Bond-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Necessary Bond]]"
 [^Mandalorian-and-Grogu-7]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 [^HRA-6-8]: [[The High Republic Adventures (2021) 6|*The High Republic Adventures* (2021) 6]]

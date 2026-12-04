@@ -82,7 +82,6 @@ Frenks first appeared in "[[Bounty Hunters (episode)|Bounty Hunters]]," the seve
 - ["Bounty Hunters" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323042206/https://www.starwars.com/series/clone-wars/bounty-hunters-episode-guide)) (First identified as Frenk)
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
 - ["Crisis on Naboo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164926/https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twazzi](https://web.archive.org/web/20131212101356/http://starwars.com/explore/encyclopedia/characters/twazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/twazzi) is defunct)
 - *[[Collapse of the Republic]]*

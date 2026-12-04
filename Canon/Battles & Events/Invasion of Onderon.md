@@ -59,19 +59,14 @@ Rash was appointed to the position of king by [[Count]] [[Dooku]] to serve as a 
 ## Sources
 
 - ["A War on Two Fronts" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-war-on-two-fronts-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320165128/https://www.starwars.com/series/clone-wars/a-war-on-two-fronts-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
 - "[[The Clone Wars (reference book)|The Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

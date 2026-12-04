@@ -43,6 +43,5 @@ Around [[20 BBY - Legends|20 BBY]], this lab was used by [[Doctor - Legends|Doct
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)

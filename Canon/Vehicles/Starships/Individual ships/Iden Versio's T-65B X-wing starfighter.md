@@ -58,6 +58,6 @@ A **T-65B X-Wing starfighter** was owned by [[Iden Versio]] during her time in t
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^BFII-3]: *[[Star Wars Battlefront II]]*
 [^SWCT-4]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [X-wing Starfighter](https://starwarscardtrader.fandom.com/wiki/X-wing_Starfighter_-_Blueprints)

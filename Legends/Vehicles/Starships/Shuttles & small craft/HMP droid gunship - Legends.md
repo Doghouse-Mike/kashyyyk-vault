@@ -202,7 +202,6 @@ For the script of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75042 Droid Gunship](https://brickipedia.fandom.com/wiki/75042_Droid_Gunship))
 - [[The Official Star Wars Fact File Part 10|*The Official Star Wars Fact File Part* 10]] HMP 1-2: HMP Droid Gunship
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [droid gunship](https://web.archive.org/web/20131022171904/http://starwars.com/explore/encyclopedia/technology/droid-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/droid-gunship) is defunct)
 - ["An Old Friend" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325213436/https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide))
@@ -217,7 +216,7 @@ For the script of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*
 [^CSWE-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 47 ("HMP droid gunship")
 [^BF-RS-6]: *[[Star Wars Battlefront - Renegade Squadron|Star Wars Battlefront: Renegade Squadron]]*
 [^TCW-Crisis-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"
-[^SWE-entry-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [droid gunship](https://web.archive.org/web/20131022171904/http://starwars.com/explore/encyclopedia/technology/droid-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/droid-gunship) is defunct)
+[^SWE-entry-8]:  [droid gunship](https://web.archive.org/web/20131022171904/http://starwars.com/explore/encyclopedia/technology/droid-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/droid-gunship) is defunct)
 [^Darth-Maul-date-9]: *[[Star Wars - Darth Maul — Death Sentence|Star Wars: Darth Maul — Death Sentence]]* places the [[Darth Maul - Legends|Darth Maul]] revival arc in [[20 BBY - Legends|20 BBY]], which takes place around the episode "Tipping Points."
 [^BII-10]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
 [^THE-11]: [[Republic 82|*Republic* 82]]

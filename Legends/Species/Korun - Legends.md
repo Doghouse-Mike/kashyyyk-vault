@@ -89,7 +89,6 @@ Korun culture was based on what was known as the Four Pillars: Honor, Duty, Fami
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
 - *[[The Essential Reader's Companion]]*
 - *[[Star Wars - Obi-Wan Kenobi, Jedi Knight|Star Wars: Obi-Wan Kenobi, Jedi Knight]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 

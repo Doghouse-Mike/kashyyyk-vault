@@ -220,7 +220,6 @@ Colton appeared in a flashback in the [[Crimson Reign 3|third issue]] of *[[Star
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

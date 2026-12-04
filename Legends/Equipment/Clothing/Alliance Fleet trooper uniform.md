@@ -37,7 +37,6 @@ Other parts of the uniform was the helmet, which was made out of plasteroid mate
 
 - *[[Star Wars Trading Card Game]]* — *[[A New Hope (TCG)|A New Hope]]* Card: [Rebel Marine](https://swtcg.com/Content/Images/Cards/ANH/Rebel_Marine.webp?v=2)  ([backup link](https://web.archive.org/web/20200917150157/https://swtcg.com/Content/Images/Cards/ANH/Rebel_Marine.webp?v=2))
 - [Episode IV Visual Guide — Chapter 3: Imperial Boarding Party](https://web.archive.org/web/20070703151154/https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 

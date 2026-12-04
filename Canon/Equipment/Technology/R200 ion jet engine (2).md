@@ -64,7 +64,7 @@ The **R200 ion jet engine**, also known as **R200 ion fission engine**,[^RO-UVG-
 
 [^SWCT-Y-wing-1]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [Y-wing Starfighter](https://starwarscardtrader.fandom.com/wiki/Y-wing_Starfighter_-_Blueprints)
 [^RO-UVG-2]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
+[^SWE-3]:  [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 [^ANH-4]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^Battlefront-5]: *[[Star Wars Battlefront]]*
 

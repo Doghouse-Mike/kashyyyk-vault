@@ -174,10 +174,8 @@ The [online guide](http://www.starwars.com/explore/the-clone-wars/ep501/#!/media
 - [[Star Wars - The Clone Wars Comic 6.45|*Star Wars: The Clone Wars* Comic 6.45]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 18|*Star Wars: The Clone Wars Magazine* 18]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [B-wing fighter](https://web.archive.org/web/20140108201613/http://starwars.com/explore/encyclopedia/technology/bwingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bwingfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
 - ["Revival" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revival-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220160330/https://www.starwars.com/series/clone-wars/revival-episode-guide))
@@ -195,7 +193,7 @@ The [online guide](http://www.starwars.com/explore/the-clone-wars/ep501/#!/media
 [^Starcrusher-9]: *[[The Clone Wars - The Starcrusher Trap|The Clone Wars: The Starcrusher Trap]]*
 [^The-Lost-One-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lost One]]"
 [^SW16-11]: [[Star Wars (2013) 16|*Star Wars* (2013) 16]]
-[^SWE-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
+[^SWE-12]:  [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
 [^Art-of-TCW-13]: *[[The Art of Star Wars - The Clone Wars|The Art of Star Wars: The Clone Wars]]*
 [^ERC-14]: *[[The Essential Reader's Companion]]*
 [^Annual-15]: *[[Star Wars Annual 2011]]*

@@ -92,7 +92,6 @@ Concept art of a Cosian Jedi Padawan for the [[The Clone Wars - Season Three|Sea
 ## Sources
 
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide)) (First identified as Cosian)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 - [[Back from the Drawing Board|Back from the Drawing Board: Recycled *Star Wars* Aliens]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170821032847/https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens)) ([original link](https://www.starwars.com/news/back-from-the-drawing-board-recycled-star-wars-aliens) is obsolete)

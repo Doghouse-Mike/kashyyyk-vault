@@ -60,7 +60,6 @@ A TIE Striker [[Pilot|piloted]] by "[[Countdown]]," in pursuit of a [[Alliance t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [TIE fighter](https://web.archive.org/web/20140111013622/http://starwars.com/explore/encyclopedia/technology/tie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tie) is defunct)
 - *[[Star Wars Rebels - A New Hero|Star Wars Rebels: A New Hero]]*

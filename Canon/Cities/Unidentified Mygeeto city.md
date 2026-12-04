@@ -38,10 +38,8 @@ A **city**[^Character-Enc-1] was located on the [[Planet|planet]] [[Mygeeto]]. D
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Bacara](https://web.archive.org/web/20140531213531/http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (Picture only)

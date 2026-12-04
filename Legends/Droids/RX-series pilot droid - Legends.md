@@ -175,7 +175,7 @@ In [[2005]], Lucasfilm and Disney set out to update *Star Tours*, setting the [[
 [^TEW-5]: *[[The Clone Wars - The Enemy Within|The Clone Wars: The Enemy Within]]*
 [^ST-6]: [[Star Tours (real-world)|*Star Tours*]]
 [^SGD-7]: *[[Scavenger's Guide to Droids]]*
-[^AD-Enc-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [astromech droids](https://web.archive.org/web/20131110191940/http://starwars.com/explore/encyclopedia/technology/astromechdroids) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/astromechdroids) is defunct)
+[^AD-Enc-8]:  [astromech droids](https://web.archive.org/web/20131110191940/http://starwars.com/explore/encyclopedia/technology/astromechdroids) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/astromechdroids) is defunct)
 [^TLJ-9]: [[The Last Jedi (novel)|*The Last Jedi*]]
 [^SECR-10]: *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
 [^CDD-11]: [[Convenient Daily Departures - The History of Star Tours|Convenient Daily Departures: The History of *Star Tours*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190119223018/https://www.starwars.com/news/convenient-daily-departures-the-history-of-star-tours)) ([original link](https://www.starwars.com/news/convenient-daily-departures-the-history-of-star-tours) is obsolete)

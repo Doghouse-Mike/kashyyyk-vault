@@ -118,7 +118,6 @@ Due to a costuming error during *Return of the Jedi* production, all [[Imperial 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Executor of the Empire]]" — [[Star Wars Insider Special Edition 2013|*Star Wars Insider* Special Edition 2013]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 - *[[Star Wars in 100 Scenes]]*

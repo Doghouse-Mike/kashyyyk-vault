@@ -96,7 +96,6 @@ The Abyssin were also considered to fill the role of the [[Confederacy of Indepe
 
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]] (Picture only)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Weapons & Uniforms: Mos Eisley Spaceport Cantina (Picture only)

@@ -132,7 +132,6 @@ When the Clone Wars ended and the [[New Order - Legends|New Order]] was declared
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Paddie, Ister](https://web.archive.org/web/20110517074336/http://starwars.com/databank/character/isterpaddie/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/isterpaddie/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*

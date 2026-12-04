@@ -61,7 +61,7 @@ B1 Unit 275 appeared in "The Legacy" quest of the [[2024]] [[Star Wars video gam
 [^Outlaws-2]: *[[Star Wars Outlaws]]*
 [^Cyphers-and-Masks-3]: *[[Cyphers and Masks]]*
 [^Battle-Droid-4]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid))
-[^battle-droid-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-5]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 
 In other languages
 

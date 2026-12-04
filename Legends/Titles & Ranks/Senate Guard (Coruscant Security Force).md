@@ -48,6 +48,6 @@ The CSF Senate Guards first appeared in *[[Star Wars - The Old Republic|Star War
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^SWE-1]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^SenateTowerCodex-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Senate Tower"
 [^Coruscant-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Coruscant

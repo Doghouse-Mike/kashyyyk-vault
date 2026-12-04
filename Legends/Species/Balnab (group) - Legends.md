@@ -65,7 +65,6 @@ By the time of the [[Clone Wars - Legends|Clone Wars]], they had inhabited a reg
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
 - [[Star Wars - The Clone Wars Magazine 16|*Star Wars: The Clone Wars Magazine* 16]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
@@ -74,7 +73,7 @@ By the time of the [[Clone Wars - Legends|Clone Wars]], they had inhabited a reg
 ## Notes and references
 
 [^Nomad-Droids-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
-[^SWE-Balnab-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
+[^SWE-Balnab-2]:  [Balnab](https://web.archive.org/web/20140115114754/http://starwars.com/explore/encyclopedia/locations/balnab) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/balnab) is defunct)
 [^SW-Nomad-Droids---The-Clone-Wars-Episode-Guide-3]: ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete)
 [^TCWdates-406-4]: [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)) places "[[Nomad Droids]]" between "[[Shadow Warrior]]" and "[[Darkness on Umbara]]", which are both dated to [[20 BBY - Legends|20 BBY]] by [[The Official Star Wars Fact File Part 75|*The Official Star Wars Fact File Part* 75]] 20 BBY 23-24: The Capture of Grievous and [[The Official Star Wars Fact File Part 53|*The Official Star Wars Fact File Part* 53]] 20 BBY 25-28: Battle of Umbara respectively.
 

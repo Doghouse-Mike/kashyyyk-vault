@@ -128,7 +128,6 @@ Hawk was originally slated to die in a scene of the [[Star Wars - The Clone Wars
 - ["Darkness on Umbara" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191026094558/https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide))
 - ["Carnage of Krell" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/carnage-of-krell-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422180228/https://www.starwars.com/series/clone-wars/carnage-of-krell-episode-guide))
 - ["Crisis at the Heart" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222092840/https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)
 - *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[LAAT - i Gunship Expansion Pack|LAAT/i Gunship Expansion Pack]] Card: ["Hawk" — LAAT/i Gunship](https://xwing-miniatures-second-edition.fandom.com/wiki/%22Hawk%22_(LAAT/i_Gunship%29)

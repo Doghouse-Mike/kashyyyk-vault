@@ -103,10 +103,8 @@ Fode and Beed first made their appearance in [[Star Wars - Episode I The Phantom
    [Fode and Beed](https://web.archive.org/web/20100818190943/http://starwars.com/databank/character/fodeandbeed/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/fodeandbeed/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Fode and Beed)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Fode and Beed](https://web.archive.org/web/20140222214305/http://starwars.com/explore/encyclopedia/characters/fodeandbeed) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/fodeandbeed) is defunct)
 

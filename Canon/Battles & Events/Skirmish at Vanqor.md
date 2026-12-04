@@ -161,7 +161,6 @@ The skirmish at Vanqor first appeared in *[[Star Wars]]* [[Canon|canon]] in the 
 
 - [*The Clone Wars* Episode Guide: Dooku Captured](https://web.archive.org/web/20110615075647/https://www.starwars.com/theclonewars/guide/episode011.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode011.html) is defunct)
 - ["Dooku Captured" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031451/https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

@@ -160,16 +160,12 @@ In "Plan of Dissent," the supply ship aiding the Umbarans was originally a [[Tra
 - [[Star Wars - The Clone Wars Magazine 17|*Star Wars: The Clone Wars Magazine* 17]] (Picture only)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct) (First identified as Separatist supply ship and Separatist transport)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
 - ["Plan of Dissent" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022107/https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide)) (First identified as Separatist support ship)
@@ -181,16 +177,16 @@ In "Plan of Dissent," the supply ship aiding the Umbarans was originally a [[Tra
 ## Notes and references
 
 [^FF94-1]: [[The Official Star Wars Fact File Part 94|*The Official Star Wars Fact File Part* 94]] SEP 1-2: Separatist supply ship
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
+[^Encyclopedia-2]:  [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 [^Massacre-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
-[^Encyclopedia-C-9979-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
-[^Cargo-capacity-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct) states that the Separatist supply ship's capacity is greater than that of the [[Lucrehulk-class battleship - Legends|*Lucrehulk*-class battleship]], whose capacity is listed as 5 million tons in *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*.
+[^Encyclopedia-C-9979-4]:  [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
+[^Cargo-capacity-5]:  [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct) states that the Separatist supply ship's capacity is greater than that of the [[Lucrehulk-class battleship - Legends|*Lucrehulk*-class battleship]], whose capacity is listed as 5 million tons in *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*.
 [^FF-2014-7-Z-95-6]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] HEA 1-2: Z-95 Headhunter
 [^Plan-of-Dissent-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
-[^Encyclopedia-Federation-battleship-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
+[^Encyclopedia-Federation-battleship-8]:  [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
 [^Explore-Plan-of-Dissent-9]: ["Plan of Dissent" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022107/https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide))
 [^Carnage-of-Krell-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]"
-[^Encyclopedia-Serenno-11]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Serenno](https://web.archive.org/web/20131203073300/http://starwars.com/explore/encyclopedia/locations/serenno) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/serenno) is defunct)
+[^Encyclopedia-Serenno-11]:  [Serenno](https://web.archive.org/web/20131203073300/http://starwars.com/explore/encyclopedia/locations/serenno) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/serenno) is defunct)
 [^Death-Sentence-1-12]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]
 [^Crisis-at-the-Heart-13]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"
 [^Umbara-Commentary-14]: [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]], "Darkened World of Umbara" Commentary

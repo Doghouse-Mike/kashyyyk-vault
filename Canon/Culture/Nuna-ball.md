@@ -34,7 +34,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct) (First identified as nuna-ball)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -53,7 +52,7 @@ tags:
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
+[^Encyclopedia-1]:  [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)
 [^Alien-Archive-2]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
 [^CL-3]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^Coruscant-4]: "[[Coruscant (reference book)|Coruscant]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

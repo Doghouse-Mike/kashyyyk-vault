@@ -122,7 +122,7 @@ With subtitles turned on for the *[[Evil Plans]]* episode on DVD, the subtitles 
 
 [^Evil-Plans-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
 [^TEA-2]: *[[The Essential Atlas]]*
-[^OrubaSWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
+[^OrubaSWE-3]:  [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 [^Date-4]: *[[Star Wars Annual 2011]]*
 [^Eminence-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^TF-6]: *[[Tempest Feud]]*

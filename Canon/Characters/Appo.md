@@ -251,7 +251,6 @@ Although [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection* 16]] cla
 
 - ["Carnage of Krell" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111113224829/https://www.starwars.com/explore/the-clone-wars/ep410) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep410) is obsolete)
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct) (Video clip only)
 
@@ -289,7 +288,7 @@ Although [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection* 16]] cla
 [^Helmet-Collection-16-16]: [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Helmets: 501st Legion Stormtroopers
 [^Orders-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Orders (episode)|Orders]]"
 [^Shattered-18]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
-[^Clone-troopers-SWE-19]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Clone-troopers-SWE-19]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Episode-II-20]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Aftermath-21]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Aftermath (episode)|Aftermath]]"
 [^Inhibitor-chip-DB-22]: [Inhibitor chip](https://www.starwars.com/databank/inhibitor-chip) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210517183206/https://www.starwars.com/databank/inhibitor-chip))

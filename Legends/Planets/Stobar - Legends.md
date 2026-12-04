@@ -79,7 +79,6 @@ In [[20 BBY - Legends|20 BBY]], [[Savage Opress - Legends|Savage Opress]] was se
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Cloud City Wing Guards]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
 - [[Star Wars Magazine 2 (2014)|*Star Wars Magazine* 2]]

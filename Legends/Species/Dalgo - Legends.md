@@ -58,7 +58,6 @@ tags:
 
 - ["A War on Two Fronts" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121006111958/https://www.starwars.com/explore/the-clone-wars/ep502) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep502) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [dalgo](https://web.archive.org/web/20140531065120/http://starwars.com/explore/encyclopedia/characters/dalgo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dalgo) is defunct)
 - [[Stay on Target (sourcebook)|*Stay on Target*]]

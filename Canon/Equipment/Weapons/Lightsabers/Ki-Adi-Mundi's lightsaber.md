@@ -123,7 +123,6 @@ Mundi's lightsaber first appeared on his person in the [[1999]] film [[Star Wars
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct)
 - [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Helmets: Commander Bacara

@@ -125,7 +125,6 @@ Scipio was first referenced in "[[Senate Spy]]," an episode of the animated tele
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]] (First pictured)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 - *[[Endless Vigil]]*

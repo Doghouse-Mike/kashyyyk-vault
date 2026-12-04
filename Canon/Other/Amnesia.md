@@ -36,7 +36,6 @@ After the [[Galactic Republic]]'s forces were [[Battle of Sarrish|defeated]] by 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - [Much to Learn You Still Have: 7 Things You Might Not Know About Sullustans](https://www.starwars.com/news/much-to-learn-you-still-have-7-things-you-might-not-know-about-sullustans) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220221083648/https://www.starwars.com/news/much-to-learn-you-still-have-7-things-you-might-not-know-about-sullustans))

@@ -312,7 +312,7 @@ In the [[2025]] limited [[Disney+]] series *[[LEGO Star Wars - Rebuild the Galax
 [^Fry-15]: Email from [[Jason Fry]] on [[October 24]], [[2025]] — Used with permission
 [^229POV-16]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 229|*Star Wars Insider* 229]]
 [^Star-Wars-Book-17]: *[[The Star Wars Book]]*
-[^SWEsid-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
+[^SWEsid-18]:  [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
 [^USW-19]: *[[Ultimate Star Wars]]*
 [^Secrets-of-the-Sith-20]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^Palpatine-21]: "[[Emperor Palpatine (reference book)|Emperor Palpatine]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

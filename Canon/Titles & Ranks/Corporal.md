@@ -56,7 +56,6 @@ Corporal was a crewmember rank[^Pathogen-9] in the [[Republic Defense Coalition]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [WAC-47](https://web.archive.org/web/20131217012757/http://starwars.com/explore/encyclopedia/characters/wac-47) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wac-47) is defunct)
 - [[Star Wars Helmet Collection 33|*Star Wars Helmet Collection*: Commander Neyo]] Highlights of the Saga: The Unlikely Heroes

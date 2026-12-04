@@ -44,7 +44,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [Hidden Knowledge: 5 Fascinating Facts about the Jedi Temple](https://web.archive.org/web/20200509144442/https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) is obsolete) (First identified as Warrior Master)

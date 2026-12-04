@@ -132,7 +132,6 @@ After the destruction of her previous barge, Amidala was given another that she 
 ## Sources
 
 - ["Assassin" Concept Art Gallery](https://www.starwars.com/series/clone-wars/assassin-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200407183436/https://www.starwars.com/series/clone-wars/assassin-concept-art-gallery))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 - [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Databank A-Z: Dooku–Dwarf Spider Droids

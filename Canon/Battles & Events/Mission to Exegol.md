@@ -185,7 +185,7 @@ Though Rey died in the process, Solo [[Force healing|gave]] his [[Living Force|l
 [^GA-18]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Episode-VI-19]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^DV-50-20]: [[Darth Vader (2020) 50|*Darth Vader* (2020) 50]]
-[^Rebel-Alliance-DB-21]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
+[^Rebel-Alliance-DB-21]:  [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
 [^Vader-DB-22]: [Darth Vader](https://www.starwars.com/databank/darth-vader) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210429062917/https://www.starwars.com/databank/darth-vader))
 [^Luke-DB-23]: [Luke Skywalker](https://www.starwars.com/databank/luke-skywalker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805131309/https://www.starwars.com/databank/luke-skywalker))
 [^Luke-Bio-Gallery-31-24]: [Luke Skywalker Biography Gallery](https://www.starwars.com/databank/luke-skywalker-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200903154119/https://www.starwars.com/databank/luke-skywalker-biography-gallery)) (Caption of Image 31)

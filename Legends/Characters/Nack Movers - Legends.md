@@ -85,7 +85,6 @@ Nack Movers appeared in "[[Lightsaber Lost]]," the eleventh episode of [[The Clo
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
 - [[Star Wars - The Clone Wars Magazine 21|*Star Wars: The Clone Wars Magazine* 21]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))

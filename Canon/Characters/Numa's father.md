@@ -57,22 +57,20 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, Numa's father appea
 ## Sources
 
 - ["Innocents of Ryloth" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104225523/https://www.starwars.com/explore/the-clone-wars/ep120) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep120) is obsolete) (Relationships section) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) (Indirect mention only)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 
 ## Notes and references
 
-[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Supply Lines]]" and "[[Innocents of Ryloth]]" to [[22 BBY]] and [[21 BBY]] respectively. As ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) specifies that the [[Parent|father's]] [[Death|death]] took place during the [[Battle of Ryloth|invasion]] of [[Ryloth]] depicted in those episodes, they must have passed away between those [[Standard year|years]].
+[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Supply Lines]]" and "[[Innocents of Ryloth]]" to [[22 BBY]] and [[21 BBY]] respectively. As  [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) specifies that the [[Parent|father's]] [[Death|death]] took place during the [[Battle of Ryloth|invasion]] of [[Ryloth]] depicted in those episodes, they must have passed away between those [[Standard year|years]].
 [^On-the-Front-Lines-2]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^Birth-Date-3]: ["Innocents of Ryloth" Episode Gallery](https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030054/https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-gallery)) (Slide 5) establishes that [[Numa]] was five [[Standard year|years]] old by the [[Time|time]] of the [[Battle of Ryloth]], equating to [[26 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Innocents-of-Ryloth-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
 [^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
+[^SWE-6]:  [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
 [^InnocentsRelationship-7]: ["Innocents of Ryloth" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104225523/https://www.starwars.com/explore/the-clone-wars/ep120) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep120) is obsolete) (Relationships section)
 [^Episode-Guide-8]: [*The Clone Wars* Episode Guide: Innocents of Ryloth](https://web.archive.org/web/20110809030659/https://www.starwars.com/theclonewars/guide/episode020.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode020.html) is defunct)
 [^Curfew-9]: *[[The Clone Wars - Curfew|The Clone Wars: Curfew]]*

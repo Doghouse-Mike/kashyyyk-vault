@@ -118,7 +118,6 @@ Denal first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone W
 - ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

@@ -137,13 +137,10 @@ Warthog made his first appearance in "[[Holocron Heist]],"[^Holocron-Heist-5] th
 - ["Holocron Heist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429014718/https://www.starwars.com/series/clone-wars/holocron-heist-episode-guide))
 - ["Mercy Mission" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150519/https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide))
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*

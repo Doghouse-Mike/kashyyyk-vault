@@ -77,7 +77,7 @@ Upon the creation of the [[Confederacy of Independent Systems]], an alliance of 
 [^SHG-5]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Nantex-class Starfighter Expansion Pack|*Nantex*-class Starfighter Expansion Pack]] Card: [Stalgasin Hive Guard — *Nantex*-class Starfighter](https://xwing-miniatures-second-edition.fandom.com/wiki/Stalgasin_Hive_Guard)
 [^AOC-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Helmet-Collection-31-7]: [[Star Wars Helmet Collection 31|*Star Wars Helmet Collection*: Poe Dameron]] Databank A-Z: Kaminoans–King Katuunko
-[^Encyclopedia-Geonosis-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
+[^Encyclopedia-Geonosis-8]:  [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
 
 In other languages
 

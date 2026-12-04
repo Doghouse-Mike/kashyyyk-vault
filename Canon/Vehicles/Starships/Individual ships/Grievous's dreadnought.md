@@ -74,7 +74,7 @@ During the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederac
 ## Notes and references
 
 [^ND-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^Encyclopedia-2]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 [^NDAD-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]" (Audio description from [[Disney+]])
 
 In other languages

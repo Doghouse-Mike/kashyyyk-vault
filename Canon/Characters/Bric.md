@@ -99,7 +99,6 @@ Bric first appeared in "[[Clone Cadets]],"[^Cadets-3] the first episode of the [
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Clone Cadets" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164258/https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide))
 - ["Fugitive" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/fugitive-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320170523/https://www.starwars.com/series/clone-wars/fugitive-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Databank A-Z: Master Chief Bric–C-3PO

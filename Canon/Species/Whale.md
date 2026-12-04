@@ -37,7 +37,6 @@ Purrgil were a space-faring whale-like species.
 ## Sources
 
 - ["A Test of Strength" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232312/https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Crucible*](https://web.archive.org/web/20140108200357/http://starwars.com/explore/encyclopedia/technology/crucible) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/crucible) is defunct)
 - [The Creatures of Marvel's *Star Wars* Comics, Part 1](https://web.archive.org/web/20200220145630/https://www.starwars.com/news/creatures-of-marvel-star-wars-comics-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/creatures-of-marvel-star-wars-comics-part-1) is obsolete)

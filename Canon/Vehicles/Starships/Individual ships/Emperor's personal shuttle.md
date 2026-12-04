@@ -89,7 +89,6 @@ The **Emperor's personal shuttle**,[^S-V6-13] or simply the **Emperor's shuttle*
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Imperial shuttle](https://web.archive.org/web/20140108200742/http://starwars.com/explore/encyclopedia/technology/imperialshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialshuttle) is defunct)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Databank A-Z: Kyber Crystals–Laser Cannons (Picture only)

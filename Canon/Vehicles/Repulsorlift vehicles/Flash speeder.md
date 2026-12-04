@@ -113,10 +113,8 @@ In [[2 BBY]], [[Phoenix Cell]] used Flash speeders at their [[Chopper Base|base]
 
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [7124 Flash Speeder](https://brickipedia.fandom.com/wiki/7124_Flash_Speeder))
 - ["Crisis on Naboo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164926/https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75091 Flash Speeder](https://brickipedia.fandom.com/wiki/75091_Flash_Speeder))
@@ -136,7 +134,7 @@ In [[2 BBY]], [[Phoenix Cell]] used Flash speeders at their [[Chopper Base|base]
 ## Notes and references
 
 [^Land-Sea-and-Air-Speeders-1]: "[[Speeders on Land, Sea, and Air (1)]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^SWE-Flash-speeder-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
+[^SWE-Flash-speeder-2]:  [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct)
 [^Complete-New-3]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Databank-Flash-speeder-4]: [Flash Speeder](https://www.starwars.com/databank/flash-speeder) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170731211430/https://www.starwars.com/databank/flash-speeder))
 [^Crisis-on-Naboo-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"

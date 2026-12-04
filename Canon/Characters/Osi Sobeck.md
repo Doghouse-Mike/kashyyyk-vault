@@ -121,7 +121,6 @@ Taylor created Sobeck's voice as[^Citadel-EG-10] a combination of "[Christopher 
 - ["The Citadel" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-citadel-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325181740/https://www.starwars.com/series/clone-wars/the-citadel-episode-guide))
 - ["Counterattack" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175904/https://www.starwars.com/series/clone-wars/counterattack-episode-guide))
 - ["Citadel Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309155301/https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Osi Sobeck](https://web.archive.org/web/20140107230510/http://starwars.com/explore/encyclopedia/characters/osisobeck) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/osisobeck) is defunct)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles

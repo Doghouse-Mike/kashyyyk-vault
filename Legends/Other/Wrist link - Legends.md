@@ -54,6 +54,5 @@ Notable figures such as [[Senator - Legends|Senator]] [[Bail Prestor Organa - Le
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)

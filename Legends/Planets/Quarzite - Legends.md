@@ -107,19 +107,14 @@ During the [[Clone Wars - Legends|Clone Wars]] the planet maintained its neutral
 
    "[[A Certain Point of View (department)|A Certain Point of View: The Man in the Dented Mask]]" — [[Star Wars Insider 146|*Star Wars Insider* 146]] (reprinted in [[Star Wars Insider Special Edition 2015|Special Edition 2015]] and [[Star Wars - Icons of the Galaxy|Icons of the Galaxy]])
 - [[Star Wars Magazine 1 (2014)|*Star Wars Magazine* 1]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bossk](https://web.archive.org/web/20140102124537/http://starwars.com/explore/encyclopedia/characters/bossk) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossk) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 

@@ -70,10 +70,8 @@ Kiera Swan was skilled in armed and unarmed combat, starship piloting, agility a
 ## Sources
 
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -85,7 +83,7 @@ Kiera Swan was skilled in armed and unarmed combat, starship piloting, agility a
 [^Join-the-Battle-1]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Date-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events "[[Prisoners]]" and "[[Crisis on Naboo]]" to [[20 BBY]]. As the episode "[[The Box]]" takes place between the two episodes according to  [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)), Kiera Swan's [[Death|death]] must take place in that [[Standard year|year]].
 [^TB-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
+[^SWE-4]:  [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 [^Databank-5]: [Kiera Swan](https://www.starwars.com/databank/kiera-swan) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051346/https://www.starwars.com/databank/kiera-swan))
 [^Episode-I-6]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Trivia-7]: ["The Box" Trivia Gallery](https://www.starwars.com/series/clone-wars/the-box-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200229102709/https://www.starwars.com/series/clone-wars/the-box-trivia-gallery)) (Slide 2)

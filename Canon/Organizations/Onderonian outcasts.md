@@ -19,10 +19,8 @@ A historical group of [[Onderonian]] **outcasts** had been banished from the wal
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon](https://web.archive.org/web/20131027034251/http://starwars.com/explore/encyclopedia/locations/onderon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/onderon) is defunct) (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct)
 - [Ruping](https://www.starwars.com/databank/ruping) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200527021603/https://www.starwars.com/databank/ruping))

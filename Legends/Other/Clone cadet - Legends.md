@@ -48,7 +48,6 @@ Clone cadets who had reached maturity were organized into [[Squad - Legends|squa
 - [*The Clone Wars* Episode Guide: Death Trap](https://web.archive.org/web/20110905143551/https://www.starwars.com/theclonewars/guide/episode220.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode220.html) is defunct)
 - [*The Clone Wars* Episode Guide: Clone Cadets](https://web.archive.org/web/20110630094215/https://www.starwars.com/theclonewars/guide/episode301.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode301.html) is defunct)
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2010 Basic Figure: [#41: Clone Trooper Hevy (Training Gear)](https://www.rebelscum.com/TCW41-Hevy.asp))  ([backup link](https://web.archive.org/web/20200714013651/https://www.rebelscum.com/TCW41-Hevy.asp))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct)
 - ["Death Trap" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/death-trap-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200407182417/https://www.starwars.com/series/clone-wars/death-trap-episode-guide))

@@ -80,7 +80,6 @@ Brethupp first appeared in the [[1983]] film [[Star Wars - Episode VI Return of 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Ewoks: Warriors of Endor!]]" — [[Star Wars Insider 135|*Star Wars Insider* 135]] (First identified as Brethupp)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Picture only)
 - [[Yub Yub - Meet the Ewoks from Endor|Yub Yub: Meet the Ewoks from Endor]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200130215055/https://www.starwars.com/news/meet-the-ewoks-from-endor)) ([original link](https://www.starwars.com/news/meet-the-ewoks-from-endor) is obsolete)

@@ -67,10 +67,8 @@ A **point-defense laser cannon**, also called a **point-defense cannon** when no
 
    [Trade Federation cruiser](https://web.archive.org/web/20100420165339/http://starwars.com/databank/starship/tradefederationcruiser/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/tradefederationcruiser/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

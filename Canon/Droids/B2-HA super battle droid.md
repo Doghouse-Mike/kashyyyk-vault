@@ -95,7 +95,6 @@ The B2-HA super battle droid first appeared in "[[Ambush]],"[^Ambush-2] the firs
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
 - [[Star Wars Helmet Collection 51|*Star Wars Helmet Collection*: Inquisitor]] Databank A-Z: *Soulless One*–Super Battle Droids
@@ -111,7 +110,7 @@ The B2-HA super battle droid first appeared in "[[Ambush]],"[^Ambush-2] the firs
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
 [^Ambush-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 [^Join-the-Battle-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
-[^super-battle-droid-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
+[^super-battle-droid-4]:  [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
 [^Survivor-5]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
 [^Bombad-Jedi-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bombad Jedi]]"
 [^Who-s-Who-in-the-Galaxy-7]: *[[Star Wars - Who's Who in the Galaxy - Character Storybook|Star Wars: Who's Who in the Galaxy: Character Storybook]]*

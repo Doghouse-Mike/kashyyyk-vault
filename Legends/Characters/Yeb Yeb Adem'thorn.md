@@ -74,7 +74,6 @@ Yeb Yeb Adem'thorn first appeared, unnamed, in [[George Lucas]]'s [[1999]] film,
    [Adem'thorn, Senator Yeb Yeb](https://web.archive.org/web/20101225160826/http://starwars.com/databank/character/yebyeb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/yebyeb/index.html) is defunct)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
 - *[[Star Wars - The Secret Life of Droids|Star Wars: The Secret Life of Droids]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 

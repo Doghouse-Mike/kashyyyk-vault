@@ -62,7 +62,6 @@ The ruping is named after the *[[Star Wars - The Clone Wars|Star Wars: The Clone
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

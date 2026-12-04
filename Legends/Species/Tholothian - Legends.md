@@ -69,10 +69,8 @@ Tholothians were seemingly ageless[^TCW-H2H-1] [[Near-Human|Near-Humans]] from [
 - *[[Star Wars - Mysteries of the Jedi|Star Wars: Mysteries of the Jedi]]*
 - *[[The Essential Reader's Companion]]*
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
 

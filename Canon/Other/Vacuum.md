@@ -50,7 +50,6 @@ A **vacuum** was an area of [[Realspace|space]] which lacked any [[Atmosphere|at
 ## Sources
 
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 - *[[Star Wars Rebels - The Visual Guide|Star Wars Rebels: The Visual Guide]]*

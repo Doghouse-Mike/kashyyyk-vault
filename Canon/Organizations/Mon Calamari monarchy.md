@@ -108,16 +108,12 @@ During the [[First Order-Resistance War|war]] between the [[First Order]] and th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie
@@ -131,7 +127,7 @@ During the [[First Order-Resistance War|war]] between the [[First Order]] and th
 ## Notes and references
 
 [^Water-War-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
-[^SWE-Loc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
+[^SWE-Loc-2]:  [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
 [^SW-44-3]: [[Star Wars (2015) 44|*Star Wars* (2015) 44]]
 [^Mustafar-SWE-4]: "[[Mustafar and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Allegiance-3-5]: [[Allegiance 3|*Allegiance* 3]]
@@ -139,7 +135,7 @@ During the [[First Order-Resistance War|war]] between the [[First Order]] and th
 [^SW-49-7]: [[Star Wars (2015) 49|*Star Wars* (2015) 49]]
 [^Allegiance-4-8]: [[Allegiance 4|*Allegiance* 4]]
 [^Prisoners-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
-[^Lee-CharSWE-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
+[^Lee-CharSWE-10]:  [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
 [^Darth-Vader-2017-17-11]: [[Darth Vader (2017) 17|*Darth Vader* (2017) 17]]
 [^Burning-Seas-Part-I-12]: [[Darth Vader (2017) 13|*Darth Vader* (2017) 13]]
 [^RO-UVG-13]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*

@@ -146,7 +146,6 @@ In the first draft of the [[Star Wars - Episode I The Phantom Menace|*Star Wars*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - *[[Enter the Unknown]]*
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [opee sea killer](https://web.archive.org/web/20140115091750/http://starwars.com/explore/encyclopedia/characters/opeeseakiller) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/opeeseakiller) is defunct)
 

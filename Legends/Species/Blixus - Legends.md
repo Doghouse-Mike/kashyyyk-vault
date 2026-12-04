@@ -77,19 +77,16 @@ During the [[Clone Wars - Legends|Clone Wars]], one such creature was kept on th
 - ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.28|*Star Wars: The Clone Wars* Comic 6.28]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
 
 ## Notes and references
 
-[^SWEB-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
+[^SWEB-1]:  [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
 [^CW2-2]: [[The Clone Wars 2|*The Clone Wars* 2]]
 [^TCW11-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 [^title-4]: ![Dhlogo|55](https://static.wikia.nocookie.net/starwars/images/9/9a/Dhlogo.png/revision/latest/scale-to-width-down/800) [THE CLONE WARS #2 -- "Slave Traitors"](https://web.archive.org/web/20100109090701/http://www.darkhorse.com/Help/Boards/viewtopic.php?t=14579) by Randy Stradley on [[Dark Horse Comics|Dark Horse]] [Message Boards](http://boards.darkhorse.com/index.php) ([[October 16]], [[2008]])  ([original site](http://www.darkhorse.com/Help/Boards/viewtopic.php?t=14579) is defunct)

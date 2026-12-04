@@ -35,4 +35,4 @@ A **clone trooper sergeant** led [[Decoy Squad Five]], an eight-man [[Clone troo
 
 [^NEC-1]: *[[The New Essential Chronology]]* places the events of the [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]],—including the sergeant's posting and death at the [[Jedi Temple - Legends|Jedi Temple]]— in [[19 BBY - Legends|19 BBY]].
 [^Rots-2]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-3]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)

@@ -83,7 +83,6 @@ O-Mer was capable of engaging a [[Trandoshan - Legends|Trandoshan]] in unarmed c
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]* (Indirect mention only)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
 

@@ -61,7 +61,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jawas](https://web.archive.org/web/20140131120633/http://starwars.com/explore/encyclopedia/groups/jawas) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jawas) is defunct)
 - [[Star Wars Helmet Collection 11|*Star Wars Helmet Collection*: Tusken Raider]] Weapons & Uniforms: Inhabitants of Tatooine

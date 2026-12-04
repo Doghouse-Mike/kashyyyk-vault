@@ -113,19 +113,14 @@ Korkie Kryze was first introduced in "[[The Academy]],"[^Academy-3] the sixth ep
 
 - ["The Academy" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111129023853/https://www.starwars.com/explore/the-clone-wars/ep306) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep306) is obsolete)
 - ["The Lawless" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130202050440/https://www.starwars.com/explore/the-clone-wars/ep516) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep516) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lagos](https://web.archive.org/web/20140120075126/http://starwars.com/explore/encyclopedia/characters/lagos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lagos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prime Minister Almec](https://web.archive.org/web/20140108161618/http://starwars.com/explore/encyclopedia/characters/almec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/almec) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Soniee](https://web.archive.org/web/20140120074700/http://starwars.com/explore/encyclopedia/characters/soniee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/soniee) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -148,7 +143,7 @@ Korkie Kryze was first introduced in "[[The Academy]],"[^Academy-3] the sixth ep
 [^Protector-Recon-4]: ![Recon|45](https://static.wikia.nocookie.net/starwars/images/4/45/Recon.png/revision/latest/scale-to-width-down/800) [[Rebels Recon]] [#2.19: Inside "The Mystery of Chopper Base" | Star Wars Rebels](https://www.youtube.com/watch?v=Ob90p0SoMpY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20190905102702/https://www.youtube.com/watch?v=Ob90p0SoMpY)) ([Posted on StarWars.com](https://web.archive.org/web/20190904024520/https://www.starwars.com/video/rebels-recon-inside-the-mystery-of-chopper-base))
 [^Heroes-of-Mandalore-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Heroes of Mandalore]]"
 [^The-Lawless-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
-[^SWE-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
+[^SWE-7]:  [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
 [^Mando-date-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]," including the mention that [[Bo-Katan Kryze]] states that she is the last of her line, to [[9 ABY]].
 [^Lagos-DB-9]: [Lagos](https://www.starwars.com/databank/lagos) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190719005526/https://www.starwars.com/databank/lagos))
 [^Ep-Guide-10]: ["The Academy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-academy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/the-academy-episode-guide))

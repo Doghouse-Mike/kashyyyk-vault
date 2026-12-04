@@ -75,7 +75,6 @@ Knox's body re-uses [[Bolla Ropal - Legends|Bolla Ropal's]] geometry, but with n
 - *[[Star Wars - The Clone Wars - What Is a Sith Warrior_|Star Wars: The Clone Wars: What Is a Sith Warrior?]]*
 - *[[Star Wars - The Clone Wars - Who Are the Jedi_|Star Wars: The Clone Wars: Who Are the Jedi?]]*
 - ["Destiny" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140322153905/https://www.starwars.com/explore/the-clone-wars/ep612) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep612) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
 

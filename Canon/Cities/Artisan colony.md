@@ -67,10 +67,8 @@ Ten planetary rotations later, [[Jedi]] [[General|Generals]] [[Anakin Skywalker]
 ## Sources
 
 - ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 - [[Star Wars Helmet Collection 33|*Star Wars Helmet Collection*: Commander Neyo]] Databank A-Z: Admiral Kilian–Kowakian
@@ -84,7 +82,7 @@ Ten planetary rotations later, [[Jedi]] [[General|Generals]] [[Anakin Skywalker]
 ## Notes and references
 
 [^Kidnapped-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
-[^swe-Kiros-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
+[^swe-Kiros-2]:  [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 [^EfK-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^SotR-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
 [^Cody-Bio-Gallery-5]: [Clone Commander Cody Biography Gallery](https://www.starwars.com/databank/clone-commander-cody-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170614155931/https://www.starwars.com/databank/clone-commander-cody-biography-gallery)) (Slide 18)

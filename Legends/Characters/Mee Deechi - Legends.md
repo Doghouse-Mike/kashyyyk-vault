@@ -144,13 +144,10 @@ A deleted scene from "Pursuit of Peace" has Deechi threatening Amidala, attempti
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 - ["Senate Murders" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111105002038/https://www.starwars.com/explore/the-clone-wars/ep215) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep215) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
@@ -164,14 +161,14 @@ A deleted scene from "Pursuit of Peace" has Deechi threatening Amidala, attempti
 [^Pursuit-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
 [^top-ten-6]: *[[The New Essential Guide to Alien Species]]* states that only Umbarans in the top ten social castes were permitted to leave the planet. Deechi's presence on [[Coruscant - Legends|Coruscant]] during "[[Pursuit of Peace]]" and "[[Senate Murders]]" indicates that he was a member of one of these high castes.
 [^aliens-7]: *[[The New Essential Guide to Alien Species]]*
-[^Umbara-Enc-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Umbara-Enc-8]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^Char-Enc-9]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^Heroes-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
 [^TUR-11]: *[[The Unknown Regions]]*
-[^Halle-Burtoni-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
+[^Halle-Burtoni-12]:  [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
 [^PoP-guide-13]: [*The Clone Wars* Episode Guide: Pursuit of Peace](https://web.archive.org/web/20110712013027/https://www.starwars.com/theclonewars/guide/episode311.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode311.html) is defunct)
 [^Edcel-14]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bar Gane, Edcel](https://web.archive.org/web/20110607142134/http://starwars.com/databank/character/edcelbargane/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/edcelbargane/index.html) is defunct)
-[^OrnFreeTaa-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
+[^OrnFreeTaa-15]:  [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
 [^VD-16]: *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 [^UK-comic-17]: [[Star Wars - The Clone Wars Comic 6.20|*Star Wars: The Clone Wars* Comic 6.20]]
 [^Chee-Twitter-Spending-Bill-18]: [[Leland Chee]] ([@HolocronKeeper](https://twitter.com/HolocronKeeper)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20200328180651/https://twitter.com/HolocronKeeper/status/10941008766308352) on [[December 3]], [[2010]]): "For those left wondering, we learned in Season 2 Senate Murders that the military spending increase passed anyway."  ([original link](https://twitter.com/HolocronKeeper/status/10941008766308352) is obsolete) (screenshot)

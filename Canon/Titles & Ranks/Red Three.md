@@ -79,7 +79,6 @@ During the [[Battle of Endor]], the Red Three callsign was assigned to [[RZ-1 A-
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Biggs Darklighter - X-Wing Pilot](https://starwarscardtrader.fandom.com/wiki/Biggs_Darklighter_-_X-Wing_Pilot_-_Base_Series_1)

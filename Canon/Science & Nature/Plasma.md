@@ -66,10 +66,10 @@ According to the [[Right of Last Appeal]] of the [[Pirate's Code]], the defendan
 ## Notes and references
 
 [^Crisis-on-Naboo-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
-[^sweGunTech-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
+[^sweGunTech-2]:  [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
 [^sweSB-3]: [Sio Bibble](https://www.starwars.com/databank/sio-bibble) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191229192920/https://www.starwars.com/databank/sio-bibble))
 [^Naboo-4]: [Naboo](https://www.starwars.com/databank/naboo) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210702024418/https://www.starwars.com/databank/naboo))
-[^sweGGA-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
+[^sweGGA-5]:  [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
 [^TPM-6]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Insider-200-7]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 200|*Star Wars Insider* 200]]
 [^VG-8]: *[[Star Wars Rebels - The Visual Guide|Star Wars Rebels: The Visual Guide]]*

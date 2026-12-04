@@ -212,10 +212,8 @@ The character later appeared in "[[Cargo of Doom]]," the second episode of the [
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 2](https://web.archive.org/web/20170908085832/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-2) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bolla Ropal](https://web.archive.org/web/20140223205653/http://starwars.com/explore/encyclopedia/characters/bollaropal) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bollaropal) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - [[The Official Star Wars Fact File Part 25|*The Official Star Wars Fact File Part* 25]] DEV 1-2: Devaron
@@ -229,7 +227,7 @@ The character later appeared in "[[Cargo of Doom]]," the second episode of the [
 
 [^holo-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Holocron Heist]]"
 [^Cargo-of-Doom-Date-2]: [[The Official Star Wars Fact File Part 88|*The Official Star Wars Fact File* Part 88]] dates the events of the episode "[[Cargo of Doom]]," including Bolla Ropal's [[Death - Legends|death]] aboard [[Cad Bane's Munificent-class star frigate - Legends|Cad Bane's *Munificent*-class frigate]] above [[Devaron - Legends|Devaron]], to [[22 BBY - Legends|22 BBY]].
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bolla Ropal](https://web.archive.org/web/20140223205653/http://starwars.com/explore/encyclopedia/characters/bollaropal) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bollaropal) is defunct)
+[^SWE-3]:  [Bolla Ropal](https://web.archive.org/web/20140223205653/http://starwars.com/explore/encyclopedia/characters/bollaropal) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bollaropal) is defunct)
 [^TCWCE-4]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 [^CoD-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
 [^TCWn-6]: [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]]

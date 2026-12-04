@@ -125,10 +125,8 @@ Akenathen Tandin first appeared in "[[The Soft War]]," the fourth episode of the
 - ["Tipping Points" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121027162457/https://www.starwars.com/explore/the-clone-wars/ep505) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep505) is obsolete)
 - ["The Soft War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422180103/https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide))
 - ["Tipping Points" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/tipping-points-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042815/https://www.starwars.com/series/clone-wars/tipping-points-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Kalani](https://web.archive.org/web/20131027022832/http://starwars.com/explore/encyclopedia/characters/general-kalani) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-kalani) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -143,7 +141,7 @@ Akenathen Tandin first appeared in "[[The Soft War]]," the fourth episode of the
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
+[^SWE-1]:  [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 [^The-Soft-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Soft War]]"
 [^Join-the-Battle-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Tipping-Points-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"

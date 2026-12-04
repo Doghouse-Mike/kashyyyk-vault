@@ -54,7 +54,6 @@ A piece of concept art for the long-guns appearing that episode, drawn by [[Wayn
 ## Sources
 
 - ["Wookiee Hunt" Concept Art Gallery](https://www.starwars.com/series/clone-wars/wookiee-hunt-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200407185530/https://www.starwars.com/series/clone-wars/wookiee-hunt-concept-art-gallery)) (First identified as Wookiee rifle)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tarfful](https://web.archive.org/web/20140311180547/http://starwars.com/explore/encyclopedia/characters/tarfful) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tarfful) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (Picture only)

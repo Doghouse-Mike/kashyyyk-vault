@@ -73,10 +73,8 @@ After becoming battle-ready clone troopers, the clones of the former Domino Squa
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct) (Indirect mention only)
 

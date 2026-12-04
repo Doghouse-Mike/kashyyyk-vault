@@ -70,7 +70,6 @@ The Dead Moon of Antar first appeared, albeit unidentified, in "[[Destroy Malevo
 - [*The Clone Wars* Episode Guide: Destroy *Malevolence*](https://web.archive.org/web/20110712015320/https://www.starwars.com/theclonewars/guide/episode004.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode004.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct)
 - *[[Ultimate Star Wars]]* (First identified as Dead Moon of Antar)

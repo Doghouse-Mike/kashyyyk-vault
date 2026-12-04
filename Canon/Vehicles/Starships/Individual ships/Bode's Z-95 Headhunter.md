@@ -66,7 +66,7 @@ A **Z-95 Headhunter** was used by fallen [[Jedi]] [[Bode Akuna]] during the [[Im
 
 ## Notes and references
 
-[^clone-Z-95-starfighter-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
+[^clone-Z-95-starfighter-1]:  [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 [^Commander-2]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^flightlog-3]: *[[Poe Dameron - Flight Log|Poe Dameron: Flight Log]]*
 [^Before-the-Awakening-4]: *[[Before the Awakening]]*

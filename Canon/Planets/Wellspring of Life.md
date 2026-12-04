@@ -84,7 +84,6 @@ The interior of the planet was a hollow space containing drifting islands of sol
 ## Sources
 
 - ["Destiny" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171334/https://www.starwars.com/series/clone-wars/destiny-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
 - [Force Priestesses - The Lost Missions Q&A | Star Wars: The Clone Wars](https://www.youtube.com/watch?v=QdcWbbG8omw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20180921194222/https://www.youtube.com/watch?v=QdcWbbG8omw)) ([Posted on StarWars.com](https://web.archive.org/web/20191012050937/https://www.starwars.com/video/the-lost-missions-q-and-a-force-priestesses))
@@ -107,7 +106,7 @@ The interior of the planet was a hollow space containing drifting islands of sol
 [^Destiny-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Destiny (The Clone Wars)|Destiny]]"
 [^Force-Planet-3]: [Force Planet](https://www.starwars.com/databank/force-planet) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200325211943/https://www.starwars.com/databank/force-planet))
 [^TSWB-4]: *[[The Star Wars Book]]*
-[^Force-planet-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
+[^Force-planet-5]:  [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
 [^Voices-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voices]]"
 [^Force-Priestesses-7]: [Force Priestesses](https://www.starwars.com/databank/force-priestesses) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170118210102/https://www.starwars.com/databank/force-priestesses))
 

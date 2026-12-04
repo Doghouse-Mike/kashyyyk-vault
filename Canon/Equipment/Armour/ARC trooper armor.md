@@ -84,7 +84,7 @@ Several [[Advanced Recon Commando|Advanced Recon Commandos]] from [[Rancor Batta
 [^Clone-Cadets-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Clone Cadets]]"
 [^Rise-2]: *[[Rise of the Separatists]]*
 [^Collapse-3]: *[[Collapse of the Republic]]*
-[^Height-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
+[^Height-4]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
 [^French-Encyclopedia-5]: "[[Din Djarin and Other Characters of the Underworld]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^ARC-6]: ["Clone Cadets" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164258/https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide))
 [^Battlefront-II-7]: *[[Star Wars Battlefront II]]*

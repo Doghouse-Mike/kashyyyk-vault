@@ -61,7 +61,7 @@ Other examples of feline life forms included non-[[Sentience - Legends|sentient]
 
 [^NEGAS-1]: *[[The New Essential Guide to Alien Species]]*
 [^Voss-feline-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Achievement: "Voss Feline Handler"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
+[^SWE-3]:  [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 [^TOR-4]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 [^WoSW-5]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 [^TOR-News-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Galactic Season 5 "Confidence in Power"](https://www.swtor.com/info/news/article/20230901-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20230901205142/https://www.swtor.com/info/news/article/20230901-0))

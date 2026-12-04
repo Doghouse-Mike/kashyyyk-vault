@@ -66,14 +66,13 @@ The character also should not be confused with [[Green Leader - Legends|Green Le
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - *[[Star Wars - Shadows of the Dark Side|Star Wars: Shadows of the Dark Side]]* (Pack: [(Toys R Us Exclusive) Battle Over Endor (1 of 2)](https://www.rebelscum.com/TVCEXBattleOverEndor1.asp))  ([backup link](https://web.archive.org/web/20201204111715/https://www.rebelscum.com/TVCEXBattleOverEndor1.asp)) (First identified as Sila Kott)
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 
 ## Notes and references
 
 [^Return-of-the-Jedi-1]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
+[^Encyclopedia-2]:  [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 [^Hasbro-3]: *[[Star Wars - Shadows of the Dark Side|Star Wars: Shadows of the Dark Side]]* (Pack: [(Toys R Us Exclusive) Battle Over Endor (1 of 2)](https://www.rebelscum.com/TVCEXBattleOverEndor1.asp))  ([backup link](https://web.archive.org/web/20201204111715/https://www.rebelscum.com/TVCEXBattleOverEndor1.asp))
 [^JCF-4]: [Female pilots and the like](http://boards.theforce.net/posts/28138124) (post by [[Pablo Hidalgo|Pabawan]]) on the [[Jedi Council Forums]]' Literature board ([[February 28]], [[2008]]) ([backup link](https://web.archive.org/web/20171026102028/http://boards.theforce.net/threads/female-pilots-and-the-like.28135771))
 [^Blu-ray-5]: Battle of Endor: The Lost Rebels (*Star Wars Episode VI: Return of the Jedi* deleted scene)—*[[Star Wars - The Complete Saga|Star Wars: The Complete Saga]]*

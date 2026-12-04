@@ -76,16 +76,14 @@ Jakoli was voiced by [[Dave Filoni]], the supervising director of the *[[Star Wa
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
 - [[Star Wars - The Clone Wars Comic 6.38|*Star Wars: The Clone Wars* Comic 6.38]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jakoli](https://web.archive.org/web/20131111194310/http://starwars.com/explore/encyclopedia/characters/jakoli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jakoli) is defunct)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jakoli](https://web.archive.org/web/20131111194310/http://starwars.com/explore/encyclopedia/characters/jakoli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jakoli) is defunct)
+[^SWE-1]:  [Jakoli](https://web.archive.org/web/20131111194310/http://starwars.com/explore/encyclopedia/characters/jakoli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jakoli) is defunct)
 [^TB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^Trivia-3]: ["The Box" Trivia Gallery](https://www.starwars.com/series/clone-wars/the-box-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200229102709/https://www.starwars.com/series/clone-wars/the-box-trivia-gallery)) (Slide 4)
 

@@ -35,10 +35,8 @@ The ID9 seeker droid was used by the Galactic Empire's Inquisitorius.
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct) (First identified as spy droid)
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Weapons & Uniforms: Imperial Droids

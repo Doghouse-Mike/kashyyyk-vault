@@ -94,7 +94,7 @@ The Qiilura system made its first appearance in the *[[Star Wars]]* universe in 
 [^HC-4]: *[[Republic Commando - Hard Contact|Republic Commando: Hard Contact]]*
 [^TC-5]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
 [^MercyMission-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^104th-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct) (relationships section for Clone Commander Wolffe)
+[^104th-7]:  [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct) (relationships section for Clone Commander Wolffe)
 
 In other languages
 

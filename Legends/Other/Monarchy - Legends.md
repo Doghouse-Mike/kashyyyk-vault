@@ -40,40 +40,28 @@ Most monarchical systems were limited monarchies and had powers reserved, though
    "[[Special Ops - The Privateer|Special Ops: The Privateer]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
 - *[[Enter the Unknown]]*
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Manchucho](https://web.archive.org/web/20131219073228/http://starwars.com/explore/encyclopedia/characters/kingmanchucho) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kingmanchucho) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo Royal Starship](https://web.archive.org/web/20140108203609/http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Karina the Great](https://web.archive.org/web/20140129080721/http://starwars.com/explore/encyclopedia/characters/queenkarina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenkarina) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Neeyutnee](https://web.archive.org/web/20130618110658/http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) is defunct)
 - *[[Lords of Nal Hutta]]*

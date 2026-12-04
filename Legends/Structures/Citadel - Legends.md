@@ -85,16 +85,14 @@ At one point, [[Jedi General - Legends|Jedi General]] [[Even Piell - Legends|Eve
 - [[Star Wars - The Clone Wars Comic 6.51|*Star Wars: The Clone Wars* Comic 6.51]]
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
+[^Encyclopedia-1]:  [The Citadel](https://web.archive.org/web/20140107230427/http://starwars.com/explore/encyclopedia/locations/thecitadel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/thecitadel) is defunct)
 [^TC-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
 [^SW-UVG-U-E-3]: *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 [^EGCR-4]: [*The Clone Wars* Episode Guide: Citadel Rescue](https://web.archive.org/web/20110629021424/https://www.starwars.com/theclonewars/guide/episode320.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode320.html) is defunct)

@@ -73,10 +73,8 @@ The **CR70 corvette** was a model of [[Corvette|corvette]] used by the [[House o
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
 - [[Star Wars Helmet Collection 1|*Star Wars Helmet Collection*: Darth Vader]] Databank A-Z: Ask Aak–Stass Allie (Picture only)

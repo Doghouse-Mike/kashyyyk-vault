@@ -81,17 +81,15 @@ Letta was also a decent actor in that she faked distress and anger at the Jedi's
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: Letta Turmond (Conspirator)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[Star Wars Magazine 2 (2014)|*Star Wars Magazine* 2]]
 
 ## Notes and references
 
-[^SWE-Letta-Turmond-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
+[^SWE-Letta-Turmond-1]:  [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
 [^Zap2it-2]: [*Star Wars: The Clone Wars* Episode Guide](http://tvlistings.zap2it.com/tvlistings/ZCProgram.do?sId=EP01087361&t=Star+Wars%3A+The+Clone+Wars&method=getEpisodesForShow&desc=on) on [tvlistings.zap2it.com](http://tvlistings.zap2it.com) ([backup link](https://web.archive.org/web/20170120202320/http://tvlistings.zap2it.com/tvlistings/ZCProgram.do?sId=EP01087361&t=Star+Wars%3A+The+Clone+Wars&method=getEpisodesForShow&desc=on))
 [^Sabotage-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"
 [^TJWKTM-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"

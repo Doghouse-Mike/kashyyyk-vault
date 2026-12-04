@@ -93,5 +93,5 @@ The mines of Concordia first appeared in *[[Star Wars]]* [[Canon|canon]] in the 
 [^Legacy-of-the-Force-Sacrifice-3]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*
 [^Star-Wars-Annual-2011-4]: *[[Star Wars Annual 2011]]*
 [^DoM-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
-[^Zanbar-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Zanbar-6]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 [^AFiN-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"

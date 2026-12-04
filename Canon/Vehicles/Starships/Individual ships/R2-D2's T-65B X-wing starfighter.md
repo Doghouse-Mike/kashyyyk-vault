@@ -53,5 +53,5 @@ A **T-65B X-wing starfighter** was used by the [[Astromech droid|astromech droid
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^Star-Wars-26-3]: [[Star Wars (2015) 26|*Star Wars* (2015) 26]]

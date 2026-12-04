@@ -80,7 +80,6 @@ The Derdram character would be named on a card in the *[[Dagobah Limited]]* expa
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Dagobah Limited]]* Card: [Corporal Derdram](https://res.starwarsccg.org/cardlists/images/starwars/Dagobah-Dark/large/corporalderdram.gif) ([backup link](https://web.archive.org/web/20220801155532/https://res.starwarsccg.org/cardlists/images/starwars/Dagobah-Dark/large/corporalderdram.gif)) (First identified as Derdram)
 - *[[Star Wars Trading Card Game]]* — *[[The Empire Strikes Back (TCG)|The Empire Strikes Back]]* Card: [Han's Attack](https://swtcg.com/Content/Images/Cards/ESB/Hans_Attack.webp?v=2)  ([backup link](https://web.archive.org/web/20201116174459/https://swtcg.com/Content/Images/Cards/ESB/Hans_Attack.webp?v=2)) (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 

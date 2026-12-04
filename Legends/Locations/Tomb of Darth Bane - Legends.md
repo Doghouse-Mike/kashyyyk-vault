@@ -41,10 +41,8 @@ Bane's body had been obliterated when he failed to take over the body of his app
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (First identified as Tomb of Darth Bane)

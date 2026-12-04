@@ -92,7 +92,6 @@ The character of Voe Atell was created for the *[[Star Wars - The Clone Wars|Sta
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Heroes on Both Sides](https://web.archive.org/web/20110629044901/https://www.starwars.com/theclonewars/guide/episode310.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode310.html) is defunct) (First identified as Voe Atell)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct) (Picture only)
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
@@ -104,10 +103,10 @@ The character of Voe Atell was created for the *[[Star Wars - The Clone Wars|Sta
 [^A-Friend-in-Need-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^NEC-4]: *[[The New Essential Chronology]]*
 [^FF-2014-7-Katuunko-5]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] KAT 1-2: King Katuunko
-[^Encyclopedia-Bonteri-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Encyclopedia-Bonteri-6]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 [^Explore-A-Friend-in-Need-7]: ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 [^Pursuit-of-Peace-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^Encyclopedia-Mothma-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
+[^Encyclopedia-Mothma-9]:  [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
 
 In other languages
 

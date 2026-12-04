@@ -64,7 +64,6 @@ The **Swokes Swokes** were a [[Sentience|sentient]] [[Species|species]] that wer
 ## Sources
 
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Weapons & Uniforms: Droid Servants (Picture only)

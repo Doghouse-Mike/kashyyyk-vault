@@ -111,7 +111,6 @@ Gubacher first appeared in "[[Secret Weapons]],"[^Secret-Weapons-1] tenth episod
 
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
 - "[[BB-8 and Other Astromech Droids]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*

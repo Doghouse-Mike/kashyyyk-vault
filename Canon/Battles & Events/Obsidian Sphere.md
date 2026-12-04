@@ -39,7 +39,6 @@ The Obsidian Sphere was first mentioned in "[[The Box]],"[^Box-1] the seventeent
 ## Sources
 
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiera Swan](https://web.archive.org/web/20131114162826/http://starwars.com/explore/encyclopedia/characters/kieraswan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kieraswan) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

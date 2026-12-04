@@ -65,7 +65,6 @@ Not long after the [[Opera|opera]] recital, the Clone Wars ended with the defeat
 
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
 - [To Fans of *Star Wars: The Clone Wars*: Thank You](https://www.starwars.com/news/to-fans-of-star-wars-the-clone-wars-thank-you) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190909194618/https://www.starwars.com/news/to-fans-of-star-wars-the-clone-wars-thank-you)) (First identified as Tundra Dowmeia)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]*
@@ -93,7 +92,7 @@ Not long after the [[Opera|opera]] recital, the Clone Wars ended with the defeat
 [^AOTC-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Atlas-7]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Battles-8]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
-[^SWE-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
+[^SWE-9]:  [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
 [^Episode-III-10]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^DV13-11]: [[Darth Vader (2017) 13|*Darth Vader* (2017) 13]]
 [^18BBY-12]: [[Darth Vader (2017) 13|*Darth Vader* (2017) 13]] dates its events to one [[Standard year|year]] after the [[Proclamation of the New Order]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[19 BBY]]. The events of *Darth Vader* 13 must therefore take place in [[18 BBY]].

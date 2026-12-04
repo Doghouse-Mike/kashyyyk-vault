@@ -61,13 +61,10 @@ In the very first draft of the script for the episode "A Friend In Need," the [[
 ## Sources
 
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
@@ -76,7 +73,7 @@ In the very first draft of the script for the episode "A Friend In Need," the [[
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
+[^Encyclopedia-1]:  [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
 [^Ming-Po-Databank-2]: [Ming Po](https://www.starwars.com/databank/ming-po) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160412043657/https://www.starwars.com/databank/ming-po))
 [^AFIN-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

@@ -36,6 +36,5 @@ The **Stobar Spaceport** was a [[Spaceport - Legends|spaceport]] located on the 
 ## Sources
 
 - *[[Star Wars - The Clone Wars Annual 2013|Star Wars: The Clone Wars Annual 2013]]* (First identified as Stobar Spaceport)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)

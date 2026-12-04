@@ -171,7 +171,6 @@ The episode "The Lawless" depicts the events of the Sundari battle on screen, th
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Show That Changed Star Wars|The Show That Changed *Star Wars*]]" — [[Star Wars Insider 142|*Star Wars Insider* 142]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 
@@ -185,7 +184,7 @@ The episode "The Lawless" depicts the events of the Sundari battle on screen, th
 [^The-Lawless-Date-6]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 47-50: Maul on Mandalore
 [^NewBattlefronts-7]: *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 [^TCWIV-8]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
-[^SuperCommando-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
+[^SuperCommando-9]:  [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 [^RotS-10]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^BoS-11]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 [^Legacy0-12]: [[Star Wars - Legacy (2006) 0|*Star Wars: Legacy* (2006) 0]]

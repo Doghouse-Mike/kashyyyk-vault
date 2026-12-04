@@ -85,10 +85,10 @@ Bel was first featured in "[[Lair of Grievous]]," the tenth episode in the [[The
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ERC-2]: *[[The Essential Reader's Companion]]*
 [^log-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
-[^Jango-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-4]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 [^DB-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^log-guide-6]: [*The Clone Wars* Episode Guide: Lair of Grievous](https://web.archive.org/web/20110629042618/https://www.starwars.com/theclonewars/guide/episode010.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode010.html) is defunct)
 [^CSWE-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 67 ("Bel")

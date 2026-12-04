@@ -92,7 +92,6 @@ The RapidResponse police speeder was designed for the *[[Star Wars - The Clone W
 
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]* (First identified as RapidResponse police speeder)
 - *[[Star Wars Art - Concept|Star Wars Art: Concept]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BARC speeder](https://web.archive.org/web/20131213012456/http://starwars.com/explore/encyclopedia/technology/barcspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/barcspeeder) is defunct)
 

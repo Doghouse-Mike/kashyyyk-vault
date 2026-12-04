@@ -146,7 +146,7 @@ An image of Obrim in [[2012]]'s *[[The Essential Reader's Companion]]* shows him
 [^TrueColors-6]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
 [^KTB-08-09-7]: [Karen Traviss, New York Times best-selling author: End of one era, start of another...](http://karentraviss.typepad.com/blog/2009/08/end-of-one-era-start-of-another.html) on [karentraviss.typepad.com](http://karentraviss.typepad.com) ([backup link](https://web.archive.org/web/20090810234747/http://karentraviss.typepad.com/blog/2009/08/end-of-one-era-start-of-another.html))
 [^email-8]: Email from [[Karen Traviss]] on [[December 24]], [[2010]] — Used with permission
-[^Divo-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
+[^Divo-9]:  [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
 
 In other languages
 

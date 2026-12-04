@@ -99,7 +99,6 @@ The encyclopedia "[[Chancellors, Senators and States Persons of the Republic]]" 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
@@ -127,7 +126,7 @@ The encyclopedia "[[Chancellors, Senators and States Persons of the Republic]]" 
 [^MasAmedda-2]: [Mas Amedda](https://www.starwars.com/databank/mas-amedda) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150320/https://www.starwars.com/databank/mas-amedda))
 [^Episode-II-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Zillo-Beast-Strikes-Back-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast Strikes Back]]"
-[^Encyclopedia-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
+[^Encyclopedia-5]:  [Mas Amedda](https://web.archive.org/web/20140111004714/http://starwars.com/explore/encyclopedia/characters/masamedda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/masamedda) is defunct)
 [^Ultimate-6]: *[[Ultimate Star Wars]]*
 [^CVD-7]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 [^The-Rising-Storm-8]: *[[The High Republic - The Rising Storm|The High Republic: The Rising Storm]]*

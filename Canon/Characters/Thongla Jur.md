@@ -48,7 +48,6 @@ Thongla Jur first appeared, albeit unnamed, in "[[Secret Weapons]]," the tenth e
 
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide)) (First identified as Thongla Jur)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
 - [[Star Wars Helmet Collection 33|*Star Wars Helmet Collection*: Commander Neyo]] Highlights of the Saga: The Unlikely Heroes (Indirect mention only)

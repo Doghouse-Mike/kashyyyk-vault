@@ -52,7 +52,6 @@ The title **Son of Suns** was referred to in an old [[The Force - Legends|Force]
 
 - [Debunking the "Son of Suns" Myth](https://web.archive.org/web/20100116211738/https://www.starwars.com/movies/saga/20090204.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/movies/saga/20090204.html) is defunct)
 - *[[Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 

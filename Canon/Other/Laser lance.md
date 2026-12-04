@@ -32,14 +32,13 @@ A **laser lance**[^SWE-1] was a [[Weapon|weapon]] used by the forces of the [[Ro
 - ["Tipping Points" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121027162457/https://www.starwars.com/explore/the-clone-wars/ep505) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep505) is obsolete) (Picture only)
 - ["The Soft War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422180103/https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide)) (Picture only)
 - ["Tipping Points" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/tipping-points-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042815/https://www.starwars.com/series/clone-wars/tipping-points-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct) (First identified as laser lance)
 - [General Tandin](https://www.starwars.com/databank/general-tandin) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170626183734/https://www.starwars.com/databank/general-tandin)) (Picture only)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
+[^SWE-1]:  [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 [^TIP-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Tipping Points]]"
 
 In other languages

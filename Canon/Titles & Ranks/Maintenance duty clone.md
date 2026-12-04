@@ -36,10 +36,8 @@ tags:
 
 - [*The Clone Wars* Episode Guide: Clone Cadets](https://web.archive.org/web/20110630094215/https://www.starwars.com/theclonewars/guide/episode301.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode301.html) is defunct)
 - ["Clone Cadets" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164258/https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide)) (First identified as maintenace duty clone)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone 99](https://web.archive.org/web/20140322064823/http://starwars.com/explore/encyclopedia/characters/clone99) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone99) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - *[[Star Wars - Stormtroopers - Beyond the Armor|Star Wars: Stormtroopers: Beyond the Armor]]* (First identified as maintenance trooper)

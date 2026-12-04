@@ -80,7 +80,6 @@ As the [[Battle of Christophsis - Legends|Battle of Christophsis]] continued, [[
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Rotta the Hutt](https://web.archive.org/web/20100330055620/http://starwars.com/databank/character/rotta/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/rotta/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trident drill assault craft](https://web.archive.org/web/20140428201820/http://starwars.com/explore/encyclopedia/technology/trident) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/trident) is defunct)
 

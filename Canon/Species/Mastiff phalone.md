@@ -66,7 +66,6 @@ The mastiff phalones first appeared in the episode "[[Jedi Crash]]" of the first
 ## Sources
 
 - ["Jedi Crash" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031449/https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide)) (First identified as mastiff phalone)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct) (Misspelled as "mastif phalone")
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season One Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140810060036/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-one-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-one-bestiary) is obsolete)

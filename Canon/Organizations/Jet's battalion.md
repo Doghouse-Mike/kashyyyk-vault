@@ -54,7 +54,6 @@ A **battalion**[^Ki-Adi-Mundu-2] of the [[Grand Army of the Republic]] was activ
 
 - [*The Clone Wars* Episode Guide: Landing at Point Rain](https://web.archive.org/web/20110621114454/https://www.starwars.com/theclonewars/guide/episode205.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode205.html) is defunct)
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 - [[Star Wars Helmet Collection 35|*Star Wars Helmet Collection*: Utapau Clone Trooper]] Weapons & Uniforms: Ready for Action
@@ -68,7 +67,7 @@ A **battalion**[^Ki-Adi-Mundu-2] of the [[Grand Army of the Republic]] was activ
 
 [^Landing-at-Point-Rain-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 [^Ki-Adi-Mundu-2]: [Ki-Adi-Mundi Biography Gallery](https://www.starwars.com/databank/ki-adi-mundi-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190923105122/https://www.starwars.com/databank/ki-adi-mundi-biography-gallery)) (Slide 6)
-[^Clone-Commander-Jet-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
+[^Clone-Commander-Jet-3]:  [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 [^Legacy-of-Terror-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Legacy of Terror]]"
 [^CAM-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cat and Mouse]]"
 

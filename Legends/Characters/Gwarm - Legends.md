@@ -89,7 +89,6 @@ Gwarm holds Ahsoka Tano and a group of Jedi Initiates captive
 - [[Star Wars - The Clone Wars Comic 6.45|*Star Wars: The Clone Wars* Comic 6.45]]
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 18|*Star Wars: The Clone Wars Magazine* 18]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
 

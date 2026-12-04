@@ -123,7 +123,7 @@ Atuarre first appeared in the novel *[[Han Solo at Stars' End]]*, written by [[B
 [^starsend-2]: *[[Han Solo at Stars' End]]*
 [^CSWE-Atuarre-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 47 ("Atuarre")
 [^A-Guide-to-the-Star-Wars-Universe-1-Atuarre--4]: "Atuarre," [[A Guide to the Star Wars Universe|*A Guide to the Star Wars Universe, First Edition*]]
-[^hanheight-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
+[^hanheight-5]:  [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
 [^comic-6]: [[Han Solo at Stars' End (comic strip)|*Han Solo at Stars' End* comic]]
 [^cswe-7]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 47 ("Atuarre")
 [^db-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Atuarre](https://web.archive.org/web/20101126071814/http://starwars.com/databank/character/atuarre/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/atuarre/index.html) is defunct)

@@ -118,7 +118,6 @@ An EasyRide on Coruscant
 
    [Coruscant air taxi](https://web.archive.org/web/20100203094011/http://starwars.com/databank/vehicle/coruscantairtaxi/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/vehicle/coruscantairtaxi/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
 

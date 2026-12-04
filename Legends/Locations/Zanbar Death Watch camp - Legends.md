@@ -48,7 +48,6 @@ It was at this camp that [[Lom Pyke - Legends|Lom Pyke]] and his [[Pyke Syndicat
 ## Sources
 
 - ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Zanbar Death Watch camp)

@@ -58,10 +58,8 @@ The Five Priestesses first appeared in the *[[Star Wars - The Clone Wars|Star Wa
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (First mentioned) (As Five Priestesses)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct) (First identified as Force Priestesses)
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide))

@@ -25,7 +25,6 @@ An **archivist** was an individual in charge of collecting and cataloguing archi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jocasta Nu](https://web.archive.org/web/20140222203526/http://starwars.com/explore/encyclopedia/characters/jocastanu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jocastanu) is defunct)
 - *[[Ultimate Star Wars]]*

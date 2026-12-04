@@ -53,7 +53,6 @@ Sun'il Ei'de is the seventh Bith musician visible on stage in the Mos Eisley can
 
    "[[Rogues Gallery (department)|Rogues Gallery: You're Barred!]]" — [[Star Wars Insider 144|*Star Wars Insider* 144]]
 - [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 
@@ -63,7 +62,7 @@ Sun'il Ei'de is the seventh Bith musician visible on stage in the Mos Eisley can
 [^SWCE-2]: *[[Star Wars Character Encyclopedia]]*
 [^Star-Wars-Blog-3]: [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
 [^Holiday-Special-4]: *[[The Star Wars Holiday Special]]*
-[^SW-comEncyc-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
+[^SW-comEncyc-5]:  [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 
 In other languages
 

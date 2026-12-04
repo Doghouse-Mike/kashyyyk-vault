@@ -60,7 +60,6 @@ Gubacher seemed to enjoy his work and was very happy when he did operations. He 
 
 - ["Secret Weapons" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121129142034/https://www.starwars.com/explore/the-clone-wars/ep510) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep510) is obsolete) (First identified as Gubacher)
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
 - [[The Official Star Wars Fact File Part 58|*The Official Star Wars Fact File Part* 58]] DSQ 1-2: D-Squad

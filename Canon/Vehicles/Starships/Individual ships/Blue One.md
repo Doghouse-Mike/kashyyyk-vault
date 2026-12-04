@@ -98,7 +98,7 @@ tags:
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^UVG-3]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
 [^Rogue-One-4]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
 [^SYWtBaJ--5]: *[[The Empire Strikes Back - So You Want to Be a Jedi_|The Empire Strikes Back: So You Want to Be a Jedi?]]*

@@ -38,7 +38,6 @@ The **lower market districts** were a group of shopping districts located near t
 - [*The Clone Wars* Episode Guide: Evil Plans](https://web.archive.org/web/20110902130517/https://www.starwars.com/theclonewars/guide/episode308.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode308.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Evil Plans" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/evil-plans-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20110905152035/https://www.starwars.com/series/clone-wars/evil-plans-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Todo 360](https://web.archive.org/web/20131212104852/http://starwars.com/explore/encyclopedia/characters/todo360) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/todo360) is defunct) (First identified as lower market districts)
 

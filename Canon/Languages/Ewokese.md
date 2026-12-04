@@ -114,7 +114,6 @@ Ewokese babbling, chanting and singing, including the "[[Ewok Celebration]]," we
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wicket W. Warrick](https://web.archive.org/web/20140109164528/http://starwars.com/explore/encyclopedia/characters/wicket) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wicket) is defunct) (First identified as Ewokese)
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Databank A-Z: Ewoks–Finn

@@ -86,7 +86,6 @@ This stormtrooper made an appearance in the comic, in which he was given the [[M
 - *[[Star Wars - The Annotated Screenplays|Star Wars: The Annotated Screenplays]]* (Indirect mention only)
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]* (Indirect mention only)
 - [Episode IV Visual Guide — Chapter 3: Imperial Boarding Party](https://web.archive.org/web/20070703151154/https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct) (Video clip only)
 

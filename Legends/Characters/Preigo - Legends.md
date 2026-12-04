@@ -57,7 +57,6 @@ A fastidious [[Dug - Legends|Dug]] with a huge handlebar[^SWE-Preigo-2] waxed[^S
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))
@@ -65,7 +64,7 @@ A fastidious [[Dug - Legends|Dug]] with a huge handlebar[^SWE-Preigo-2] waxed[^S
 ## Notes and references
 
 [^Bound-for-Rescue-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bound for Rescue]]"
-[^SWE-Preigo-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
+[^SWE-Preigo-2]:  [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
 [^Star-Wars-The-Clone-Wars-Episode-Guide-3]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^FF-2014-10-HMP-4]: [[The Official Star Wars Fact File Part 10|*The Official Star Wars Fact File Part* 10]] HMP 1-2: HMP Droid Gunship
 [^SW-Bound-for-Rescue-Episode-Guide-The-Clone-Wars-5]: ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))

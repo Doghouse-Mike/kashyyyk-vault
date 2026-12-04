@@ -75,7 +75,7 @@ tags:
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^Rey-s-Survival-Guide-3]: *[[Rey's Survival Guide]]*
 [^SYWtBaJ--4]: *[[The Empire Strikes Back - So You Want to Be a Jedi_|The Empire Strikes Back: So You Want to Be a Jedi?]]*
 [^Graphics-5]: *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]*

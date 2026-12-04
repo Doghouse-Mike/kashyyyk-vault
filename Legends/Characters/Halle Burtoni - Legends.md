@@ -162,16 +162,14 @@ Halle Burtoni was voiced by [[Jameelah McMillan]] and was first identified in th
 - [Clone Card: Halle Burtoni](https://www.starwars.com/clonewars/tradingcards/cards/lg_halleburtoni.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - [[The Official Star Wars Fact File Part 15|*The Official Star Wars Fact File Part* 15]] BUR 1-2: Halle Burtoni
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Mothma](https://web.archive.org/web/20140107132910/http://starwars.com/explore/encyclopedia/characters/mon-mothma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mon-mothma) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
+[^Encyclopedia-1]:  [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
 [^Senate-Murders-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
 [^AOTC-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Pursuit-of-Peace-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"

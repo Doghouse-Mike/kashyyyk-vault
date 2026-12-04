@@ -105,7 +105,6 @@ Oruba is also seen in the [[Star Wars - The Clone Wars Magazine 9|9th edition]] 
 - [[Clone Wars Download]]: [Shadows of the Sith](https://www.starwars.com/video/shadows-of-the-sith) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220140037/https://www.starwars.com/video/shadows-of-the-sith))
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (Picture only)
 - *[[Star Wars - The Clone Wars Annual 2014|Star Wars: The Clone Wars Annual 2014]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
@@ -113,7 +112,7 @@ Oruba is also seen in the [[Star Wars - The Clone Wars Magazine 9|9th edition]] 
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
+[^Encyclopedia-1]:  [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 [^Death-Sentence-1-2]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]
 [^Shadow-Conspiracy-3]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
 [^Lords-of-Nal-Hutta-4]: *[[Lords of Nal Hutta]]*

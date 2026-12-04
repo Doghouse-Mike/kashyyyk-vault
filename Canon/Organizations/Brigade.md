@@ -47,7 +47,7 @@ During the [[Imperial Era]], the rebellious factions against the [[Galactic Empi
 ## Notes and references
 
 [^Battlefront-II-1]: *[[Star Wars Battlefront II]]*
-[^SWE-Tion-Medon-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^SWE-Tion-Medon-2]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^The-End-Battalions-3]: "[[The End of the Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (Original French text: "Par conséquent, la flotte de Destroyers stellaires et les bataillons de soldats clones qui accompagnèrent le Général Kenobi sur Utapau étaient trois fois plus importants que le contingent qui aurait été déployé en temps normal pour prendre un petit système stellaire.")
 [^HC-21-4]: [[Star Wars Helmet Collection 21|*Star Wars Helmet Collection*: Kylo Ren]] Databank A-Z: Greedo–Gundarks
 [^Death-Trap-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Death Trap]]"

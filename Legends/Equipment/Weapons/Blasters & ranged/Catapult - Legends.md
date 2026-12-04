@@ -88,16 +88,12 @@ tags:
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Ewok Catapult](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/ewokcatapult.gif) ([backup link](https://web.archive.org/web/20220731224718/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/ewokcatapult.gif))
 - *[[Secrets of Naboo]]*
 - *[[Star Wars - Rogue Squadron III - Rebel Strike - The Official Nintendo Player's Guide|Star Wars: Rogue Squadron III: Rebel Strike: The Official Nintendo Player's Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
 

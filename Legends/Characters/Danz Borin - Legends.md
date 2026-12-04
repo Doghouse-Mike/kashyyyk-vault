@@ -89,7 +89,7 @@ Danz Borin first appeared in the [[1977]] [[Original trilogy|original trilogy]] 
 [^CSWE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 86 ("Borin, Danz")
 [^CCG-4]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[A New Hope Limited]]* Card: [Danz Borin](https://res.starwarsccg.org/cardlists/images/starwars/ANewHope-Dark/large/danzborin.gif) ([backup link](https://web.archive.org/web/20220430230642/https://res.starwarsccg.org/cardlists/images/starwars/ANewHope-Dark/large/danzborin.gif))
 [^Jabba-5]: [[The Official Star Wars Fact File 38|*The Official Star Wars Fact File* 38]] JAB 1-4: Jabba the Hutt
-[^Han-Solo-SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
+[^Han-Solo-SWE-6]:  [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
 [^Workshop-Manual-7]: *[[Millennium Falcon Owner's Workshop Manual]]*
 [^NEC-8]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[0 BBY - Legends|0 BBY]].
 [^Complete-Locations-9]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]

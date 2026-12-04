@@ -48,7 +48,6 @@ As the Utapaun resistance to the [[Confederacy of Independent Systems]]'s ongoin
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct) (First identified as Utapaun resistance)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Weapons & Uniforms: The Utapauns (First identified as Utapaun Security Forces)
@@ -59,6 +58,6 @@ As the Utapaun resistance to the [[Confederacy of Independent Systems]]'s ongoin
 ## Notes and references
 
 [^Force-Collection-1]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Pau'an Warrior](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
-[^Tion-Medon-SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^Tion-Medon-SWE-2]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Helmet-Collection-25-4]: [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Weapons & Uniforms: The Utapauns

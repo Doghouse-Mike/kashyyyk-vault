@@ -40,6 +40,5 @@ Around [[20 BBY - Legends|20 BBY]], a [[Battle of Onderon - Legends|droid occupa
 ## Sources
 
 - ["Tipping Points" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20121027162457/https://www.starwars.com/explore/the-clone-wars/ep505) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep505) is obsolete) (First identified as Onderon highlands)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ruping](https://web.archive.org/web/20130616042329/http://starwars.com/explore/encyclopedia/characters/ruping) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ruping) is defunct)

@@ -112,10 +112,8 @@ Shoan Kilian first appeared in "[[Death Trap]]," the twentieth episode of *[[Sta
 - [*The Clone Wars* Episode Guide: Death Trap](https://web.archive.org/web/20110905143551/https://www.starwars.com/theclonewars/guide/episode220.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode220.html) is defunct)
 - [*The Clone Wars* Episode Guide: R2 Come Home](https://web.archive.org/web/20110905141217/https://www.starwars.com/theclonewars/guide/episode221.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode221.html) is defunct)
 - [*The Clone Wars* Episode Guide: Lethal Trackdown](https://web.archive.org/web/20110905151140/https://www.starwars.com/theclonewars/guide/episode222.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode222.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Kilian](https://web.archive.org/web/20140116172749/http://starwars.com/explore/encyclopedia/characters/admiralkilian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralkilian) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack cruiser](https://web.archive.org/web/20140108214711/http://starwars.com/explore/encyclopedia/technology/republiccruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republiccruiser) is defunct)
 - [[Star Wars - Build the Millennium Falcon 35|*Star Wars: Build the Millennium Falcon* 35]] [[Starship Fact File|Starship Fact File: *Venator*-class Star Destroyer]]

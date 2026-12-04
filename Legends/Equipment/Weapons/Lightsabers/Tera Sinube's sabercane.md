@@ -113,7 +113,6 @@ Tera Sinube's sabercane made a brief first appearance along with its owner in th
 - *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 - *[[Star Wars - The Clone Wars - Head-to-Head|Star Wars: The Clone Wars: Head-to-Head]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 

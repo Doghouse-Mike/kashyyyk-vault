@@ -41,7 +41,6 @@ A **saddle**, also known as a **riding saddle**, was used to provide a stable se
 - *[[The Unknown Regions]]* (as riding saddle)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Suns of Fortune]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boga](https://web.archive.org/web/20131130061407/http://starwars.com/explore/encyclopedia/characters/boga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/boga) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

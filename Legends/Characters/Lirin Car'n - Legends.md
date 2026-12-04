@@ -98,7 +98,6 @@ In 1995, [[Kenner Products|Kenner]] released a special Power of the Force series
    [Modal Nodes](https://web.archive.org/web/20110524180220/http://starwars.com/databank/organization/modalnodes/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/modalnodes/index.html) is defunct)
 - *[[The Essential Reader's Companion]]*
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 2](https://web.archive.org/web/20180414233101/https://www.starwars.com/news/slugthrowers-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-part-2) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 

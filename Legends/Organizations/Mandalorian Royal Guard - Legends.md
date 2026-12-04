@@ -80,7 +80,6 @@ The [[Encyclopedia (StarWars.com)|Encyclopedia]] hosted on [[StarWars.com]] prov
 ## Sources
 
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 - ["The Mandalore Plot" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310222228/https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide))

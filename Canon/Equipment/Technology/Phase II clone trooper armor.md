@@ -151,7 +151,7 @@ Clone stormtroopers wore Phase II armor[^Thrawn-1-35] as late as [[15 BBY]].[^Th
 [^USW-2]: *[[Ultimate Star Wars]]*
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^CotR-4]: *[[Collapse of the Republic]]*
-[^Height-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
+[^Height-5]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
 [^Episode-III-6]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Dark-Lord-1-7]: [[Darth Vader (2017) 1|*Darth Vader* (2017) 1]]
 [^Battle-Scars-8]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Battle Scars]]"

@@ -45,7 +45,6 @@ The A43 Hushabye pistol first appeared in the *[[Star Wars - The Clone Wars|Star
 
 - ["Senate Murders" Episode Featurette](https://www.starwars.com/video/senate-murders-episode-featurette) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161131/https://www.starwars.com/video/senate-murders-episode-featurette)) (Video clip only)
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct) (Indirect mention only)
 - [*Star Wars* Blasters: So Uncivilized, But So Awesome](https://web.archive.org/web/20200309142451/https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) is obsolete) (First identified as A43 Hushabye)

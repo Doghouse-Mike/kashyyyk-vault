@@ -62,10 +62,8 @@ During the [[Imperial Era]], [[Rex]]'s [[Clone Underground]] used the monastery 
 ## Sources
 
 - ["The Hidden Enemy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025127/https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Teth](https://web.archive.org/web/20130607023012/http://starwars.com/explore/encyclopedia/locations/teth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/teth) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]* (First identified as B'omarr Order Monastery)

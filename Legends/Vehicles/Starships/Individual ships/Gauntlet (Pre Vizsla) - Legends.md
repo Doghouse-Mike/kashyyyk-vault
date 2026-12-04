@@ -82,7 +82,6 @@ Like all *Kom'rk*-class fighter/transports, *Gauntlet* could be crewed by up to 
 ## Sources
 
 - ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (Indirect mention only)
 
@@ -91,7 +90,7 @@ Like all *Kom'rk*-class fighter/transports, *Gauntlet* could be crewed by up to 
 [^TCWIV-1]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 [^Eminence-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Etrivia-3]: ["Eminence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110925064231/https://www.starwars.com/explore/the-clone-wars/ep514) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep514) is obsolete)
-[^GauntletFighter-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^GauntletFighter-4]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^Date-5]: *[[Star Wars Annual 2011]]*
 [^TCSWE-6]: *[[The Complete Star Wars Encyclopedia]]*
 [^TEA-7]: *[[The Essential Atlas]]*

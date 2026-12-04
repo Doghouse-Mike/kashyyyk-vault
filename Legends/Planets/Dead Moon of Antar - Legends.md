@@ -123,7 +123,6 @@ The Dead Moon of Antar was first mentioned, albeit indirectly, in *[[Galaxy Guid
 - *[[Galaxy of Intrigue]]* (Indirect mention only)
 - *[[The Essential Reader's Companion]]* (as Antar)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (as Dead Moon Of Antar and Antar Moon)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Malevolence*](https://web.archive.org/web/20140630172541/http://starwars.com/explore/encyclopedia/technology/malevolence) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/malevolence) is defunct) (as dead moon)
 - ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide)) (as dead moon)

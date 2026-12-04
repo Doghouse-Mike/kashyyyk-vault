@@ -59,16 +59,14 @@ The vocal emulator was rare piece of technology designed for covert operations. 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct) (First identified as vocal emulator)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct)
+[^Encyclopedia-1]:  [vocal emulator](https://web.archive.org/web/20140101150147/http://starwars.com/explore/encyclopedia/technology/vocalemulator) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vocalemulator) is defunct)
 [^Deception-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 
 In other languages

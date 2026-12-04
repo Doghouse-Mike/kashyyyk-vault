@@ -38,6 +38,5 @@ Governor Sio Bibble of Naboo
 
 - *[[Secrets of Naboo]]*
 - [[The Official Star Wars Fact File 12|*The Official Star Wars Fact File* 12]] NAB 9-14: Naboo – Theed Royal Palace
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)

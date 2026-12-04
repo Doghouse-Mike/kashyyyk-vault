@@ -40,10 +40,8 @@ A **sandstorm**[^TPM-1] or **dust storm**[^The-Secret-Academy-2] was a wind-driv
 ## Sources
 
 - ["The Lost One" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jawas](https://web.archive.org/web/20140131120633/http://starwars.com/explore/encyclopedia/groups/jawas) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jawas) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tatooine](https://web.archive.org/web/20131226024326/http://starwars.com/explore/encyclopedia/locations/tatooine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/tatooine) is defunct)
 - [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Weapons & Uniforms: Sandtroopers

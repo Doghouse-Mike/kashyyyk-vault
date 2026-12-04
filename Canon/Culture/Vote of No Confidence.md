@@ -42,13 +42,10 @@ A **Vote of No Confidence** was a voting process in the [[Galactic Senate|Senate
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Palpatine](https://web.archive.org/web/20131230141038/http://starwars.com/explore/encyclopedia/characters/palpatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/palpatine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Supreme Chancellor Valorum](https://web.archive.org/web/20140112073558/http://starwars.com/explore/encyclopedia/characters/valorum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/valorum) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Chancellor Valorum - Galactic Republic](https://starwarscardtrader.fandom.com/wiki/Chancellor_Valorum_-_Galactic_Republic_-_Base_Series_1)

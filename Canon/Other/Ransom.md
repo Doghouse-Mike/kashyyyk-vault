@@ -38,7 +38,6 @@ A **ransom** was the act of holding someone hostage for the purposes of a trade 
 - [*The Clone Wars* Episode Guide: The Gungan General](https://web.archive.org/web/20110815204606/https://www.starwars.com/theclonewars/guide/episode012.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode012.html) is defunct)
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct)
 - [*The Clone Wars* Rewatch: Honor Among Jedi and "The Gungan General"](https://www.starwars.com/news/the-clone-wars-rewatch-the-gungan-general) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200416173415/https://www.starwars.com/news/the-clone-wars-rewatch-the-gungan-general))

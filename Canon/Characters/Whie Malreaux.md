@@ -68,7 +68,6 @@ Whie Malreaux was portrayed by [[Coinneach Alexander]] in the [[2005]] film [[St
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (First identified as Malreaux)
@@ -78,7 +77,7 @@ Whie Malreaux was portrayed by [[Coinneach Alexander]] in the [[2005]] film [[St
 [^SWGA-1]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Episode-III-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Force-Collection-3]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]*
-[^SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^SWE-4]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 [^Episode-II-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^SWArchive-Rendezvous-with-Yoda-Six-Questions-for-Sean-Stewart-6]: [Rendezvous with Yoda: Six Questions for Sean Stewart](https://web.archive.org/web/20050206205933/https://www.starwars.com/eu/lit/novel/f20041203/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/novel/f20041203/index.html) is defunct)
 

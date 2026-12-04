@@ -210,19 +210,16 @@ After the airing of "Darkness on Umbara," Jesse received an [[Encyclopedia (Star
    "[[Animated Discussion]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
 - [[Star Wars - The Clone Wars Comic 6.29|*Star Wars: The Clone Wars* Comic 6.29]]
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #10]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-10)) ([backup link](https://web.archive.org/web/20170718041742/https://www.starwars.com/news/chronicling-the-clone-wars-10))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
 
 ## Notes and references
 
-[^jesse-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
+[^jesse-1]:  [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
 [^deserter-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
 [^Clone-Databank-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^speaking-silently-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) ""Speaking Silently"" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)
@@ -230,14 +227,14 @@ After the airing of "Darkness on Umbara," Jesse received an [[Encyclopedia (Star
 [^SW-Annual-2011-6]: *[[Star Wars Annual 2011]]*
 [^Ep-guide-7]: [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 [^umbara-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
-[^Encyclopedia-Umbara-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Encyclopedia-Umbara-9]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
 [^darkness-ep-guide-10]: ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete)
 [^CWA-Shop-Umbaran-Soldier-11]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Shop" (Set: Umbaran Soldier)
-[^Encyclopedia-Pong-12]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
+[^Encyclopedia-Pong-12]:  [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
 [^General-episode-guide-13]: ["The General" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111030145311/https://www.starwars.com/explore/the-clone-wars/ep408) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep408) is obsolete)
-[^Encyclopedia-Umbaran-hover-tank-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
-[^Encyclopedia-Umbaran-crawler-tank-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
-[^Encyclopedia-Umbaran-MHC-16]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
+[^Encyclopedia-Umbaran-hover-tank-14]:  [Umbaran hover tank](https://web.archive.org/web/20130801210013/http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranhovertank) is defunct)
+[^Encyclopedia-Umbaran-crawler-tank-15]:  [Umbaran crawler tank](https://web.archive.org/web/20130803130622/http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbarancrawlertank) is defunct)
+[^Encyclopedia-Umbaran-MHC-16]:  [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
 [^plan-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^Carnage-of-Krell-18]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]"
 [^Orders-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Orders (episode)|Orders]]"

@@ -50,7 +50,6 @@ The [[Fleet - Legends|fleet]] was led by [[Admiral - Legends|Admiral]] [[Trench 
 - [*The Clone Wars* Episode Guide: Cat and Mouse](https://web.archive.org/web/20110713001323/https://www.starwars.com/theclonewars/guide/episode216.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode216.html) is defunct)
 - [[Star Wars - The Clone Wars Comic 6.8|*Star Wars: The Clone Wars* Comic 6.8]]
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
 

@@ -145,7 +145,6 @@ The [[Encyclopedia (StarWars.com)|Encyclopedia]], hosted on [[StarWars.com]] fro
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 - ["The Mandalore Plot" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310222228/https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide))
@@ -162,7 +161,7 @@ The [[Encyclopedia (StarWars.com)|Encyclopedia]], hosted on [[StarWars.com]] fro
 [^TMP-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^TEA-6]: *[[The Essential Atlas]]*
 [^GaW-7]: *[[Galaxy at War]]*
-[^GuardEncyclopedia-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
+[^GuardEncyclopedia-8]:  [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 [^I80-HotM-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]]
 [^TCW-DoM-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
 [^NewBattlefronts-11]: *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*

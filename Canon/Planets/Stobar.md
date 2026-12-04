@@ -50,7 +50,6 @@ tags:
 ## Sources
 
 - ["Brothers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brothers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200118231345/https://www.starwars.com/series/clone-wars/brothers-episode-guide)) (First identified as Stobar)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
 - [[Star Wars - Build the Millennium Falcon 74|*Star Wars: Build the Millennium Falcon* 74]] [[Starship Fact File|Starship Fact File: *Terrapin*-class Bulk Tanker]]

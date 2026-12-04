@@ -53,7 +53,6 @@ An **entertainer** was a person who performed in front of audiences for money. I
 - *[[Star Wars Galaxies - An Empire Divided Quick Reference Guide|Star Wars Galaxies: An Empire Divided Quick Reference Guide]]*
 - [Friday Feature – Music Makers](https://web.archive.org/web/20110924011022/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=67313&month=062007) is defunct)
 - [Music Makers: Guide to Musical Instruments](https://web.archive.org/web/20111124000847/http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/guides.vm?id=80153) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))

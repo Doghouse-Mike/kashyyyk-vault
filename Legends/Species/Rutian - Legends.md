@@ -84,13 +84,10 @@ Rutian Twi'leks included [[Jedi Master - Legends|Jedi Master]] [[Aayla Secura - 
 
    [Taa, Orn Free](https://web.archive.org/web/20110524235227/http://starwars.com/databank/character/ornfreetaa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ornfreetaa/index.html) is defunct)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aayla Secura](https://web.archive.org/web/20140107183337/http://starwars.com/explore/encyclopedia/characters/aaylasecura) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/aaylasecura) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Orn Free Taa](https://web.archive.org/web/20140222212422/http://starwars.com/explore/encyclopedia/characters/ornfreetaa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ornfreetaa) is defunct)
 

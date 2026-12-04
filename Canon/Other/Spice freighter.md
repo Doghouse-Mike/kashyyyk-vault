@@ -32,7 +32,6 @@ During the [[Imperial Era]], the [[Moisture farmer|moisture farmer]] [[Owen Lars
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 - [Owen Lars](https://www.starwars.com/databank/owen-lars) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805131130/https://www.starwars.com/databank/owen-lars))

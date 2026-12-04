@@ -236,7 +236,6 @@ Kenner's battle wagon playset had a second life in [[1992]] as part of the [*Rob
 
    [Ewok](https://web.archive.org/web/20010606022653/http://starwars.com/databank/species/ewok/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/ewok/index.html) is defunct)
 - [[Offscreen, but Not Forgotten - Mini-Rigs, Body-Rigs, and Other Kenner Vehicles|Offscreen, but Not Forgotten: Mini-Rigs, Body-Rigs, and Other Kenner Vehicles]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191022214431/https://www.starwars.com/news/offscreen-but-not-forgotten-mini-rigs-body-rigs-and-other-kenner-vehicles)) ([original link](https://www.starwars.com/news/offscreen-but-not-forgotten-mini-rigs-body-rigs-and-other-kenner-vehicles) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct)
 - [The Vintage Vault: Exploring Kenner's *Droids* and *Ewoks* Toys](https://web.archive.org/web/20191022214326/https://www.starwars.com/news/the-vintage-vault-exploring-kenners-droids-and-ewoks-toys) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-vintage-vault-exploring-kenners-droids-and-ewoks-toys) is obsolete)

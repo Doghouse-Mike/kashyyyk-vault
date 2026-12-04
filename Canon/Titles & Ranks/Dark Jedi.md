@@ -53,7 +53,6 @@ The term "[[Dark Jedi - Legends|Dark Jedi]]" was originally coined by author [[T
 ## Sources
 
 - [[Jedi Training Academy]] (Non-[[Canon|canonical]] appearance)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct) (First identified as dark Jedi)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

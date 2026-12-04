@@ -55,7 +55,6 @@ Dunn was known for her maternal instincts.[^TCWE-1]
 
 - [*The Clone Wars* Episode Guide: Children of the Force](https://web.archive.org/web/20110623084355/https://www.starwars.com/theclonewars/guide/episode203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode203.html) is defunct)
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* (Picture only)

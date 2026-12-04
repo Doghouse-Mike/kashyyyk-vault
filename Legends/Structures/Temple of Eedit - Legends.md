@@ -79,7 +79,6 @@ Consisting of two dissimilar gray towers connected at their base, the central to
 - [Clone Card: Halsey](https://web.archive.org/web/20110516180402/https://www.starwars.com/clonewars/tradingcards/cards/lg_halsey.jpg) on [[StarWars.com]]  ([original site](https://www.starwars.com/clonewars/tradingcards/cards/lg_halsey.jpg) is defunct) (First identified as Eedit Temple)
 - [Clone Card: Knox](https://web.archive.org/web/20110516180412/https://www.starwars.com/clonewars/tradingcards/cards/lg_knox.jpg) on [[StarWars.com]]  ([original site](https://www.starwars.com/clonewars/tradingcards/cards/lg_knox.jpg) is defunct)
 - ["Monster" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104233849/https://www.starwars.com/explore/the-clone-wars/ep313) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep313) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct)
 - *[[Nexus of Power]]*

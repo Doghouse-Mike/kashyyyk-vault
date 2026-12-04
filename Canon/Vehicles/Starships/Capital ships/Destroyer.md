@@ -65,7 +65,6 @@ Although the classification of destroyer was used in the Unknown Regions,[^Chaos
 - ["Bombad Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide))
 - ["Dooku Captured" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031451/https://www.starwars.com/series/clone-wars/dooku-captured-episode-guide))
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous](https://web.archive.org/web/20140108174208/http://starwars.com/explore/encyclopedia/characters/generalgrievous) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalgrievous) is defunct)
 - *[[Star Wars Rebels - A New Hero|Star Wars Rebels: A New Hero]]*

@@ -54,16 +54,12 @@ The reference book *[[Star Wars - The Secrets of the Clone Troopers|Star Wars: T
 ## Sources
 
 - ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R3-S6](https://web.archive.org/web/20131101063816/http://starwars.com/explore/encyclopedia/characters/r3s6) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r3s6) is defunct)
 - *[[Ultimate Star Wars]]*

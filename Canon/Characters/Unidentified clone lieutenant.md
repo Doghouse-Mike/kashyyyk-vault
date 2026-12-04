@@ -63,7 +63,6 @@ The lieutenant wore [[Phase II clone trooper armor]] that was identical to the [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Neyo](https://web.archive.org/web/20140110101247/http://starwars.com/explore/encyclopedia/characters/clone-commander-neyo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-neyo) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Stass Allie - Jedi Master](https://starwarscardtrader.fandom.com/wiki/Stass_Allie_-_Jedi_Master_-_Base_Series_1)

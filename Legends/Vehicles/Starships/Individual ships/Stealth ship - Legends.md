@@ -48,16 +48,12 @@ The Republic prototype stealth ship
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Art of Star Wars - The Clone Wars (booklet)|*The Art of Star Wars: The Clone Wars*]] — [[Star Wars - The Clone Wars Seasons 1-5 Collector's Edition|*Star Wars: The Clone Wars* Seasons 1-5 Collector's Edition]]
 - [[From World War to Star Wars|From World War to *Star Wars*: Spaceships, Submarines and Seismic Charges]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200713150637/https://www.starwars.com/news/from-world-war-to-star-wars-spaceships-submarines-and-seismic-charges)) ([original link](https://www.starwars.com/news/from-world-war-to-star-wars-spaceships-submarines-and-seismic-charges) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Christophsis](https://web.archive.org/web/20131025152743/http://starwars.com/explore/encyclopedia/locations/christophsis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/christophsis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [stealth ship](https://web.archive.org/web/20131027213952/http://starwars.com/explore/encyclopedia/technology/stealthship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/stealthship) is defunct)
 - ["Cat and Mouse" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161205/https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide))

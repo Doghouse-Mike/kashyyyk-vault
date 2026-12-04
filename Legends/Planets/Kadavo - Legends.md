@@ -99,20 +99,17 @@ A [[Togruta - Legends|Togruta]] colony that was abducted by [[Count - Legends|Co
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
 
 ## Notes and references
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-[^SWEK-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
+[^SWEK-2]:  [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
 [^Auction-of-a-Million-Souls-3]: [[The Clone Wars 4|*The Clone Wars* 4]]
 
 In other languages

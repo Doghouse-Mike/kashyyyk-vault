@@ -63,7 +63,6 @@ The decision on whether or not to formally join the Empire came down to Utapau's
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 - [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection*: Odd Ball]] Weapons & Uniforms: Republic Pilots
@@ -74,9 +73,9 @@ The decision on whether or not to formally join the Empire came down to Utapau's
 
 ## Notes and references
 
-[^SWE-Tion-Medon-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^SWE-Tion-Medon-1]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^Concurrent-note-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] establishes that the occupation of Utapau began under the [[Galactic Republic]], while *[[Disciples of Harmony]]* establishes it continued under the [[Galactic Empire]]. Therefore, the occupation must be concurrent to the Republic's [[Proclamation of the New Order|transformation]] into the Empire. Furthermore, *Revenge of the Sith* establishes that the [[Clone Wars]] and [[Great Jedi Purge]] occur concurrent to the foundation of the Empire, meaning those conflicts are also concurrent to the occupation of Utapau.
-[^Date-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct) establishes that the occupation of Utapau began directly after the [[Battle of Utapau]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* states was in [[19 BBY]].
+[^Date-3]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct) establishes that the occupation of Utapau began directly after the [[Battle of Utapau]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* states was in [[19 BBY]].
 [^Harmony-4]: *[[Disciples of Harmony]]*
 [^ROTS-5]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^HC-45-6]: [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection*: Odd Ball]] Weapons & Uniforms: Republic Pilots

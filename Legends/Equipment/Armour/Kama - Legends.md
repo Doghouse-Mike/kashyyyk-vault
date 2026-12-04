@@ -149,7 +149,7 @@ Nearly a [[Standard century - Legends|century]] later, in [[127 ABY]], numerous 
 [^TC-3]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
 [^RotSVD-4]: *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 [^Revelation-5]: *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]*
-[^Fives-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
+[^Fives-6]:  [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
 [^TZ-7]: *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 [^Omega-Squad-Targets-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Omega Squad - Targets|Omega Squad: Targets]]" — [[Star Wars Insider 81|*Star Wars Insider* 81]]
 [^Odds-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Odds]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]

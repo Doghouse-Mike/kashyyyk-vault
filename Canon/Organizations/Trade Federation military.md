@@ -70,7 +70,6 @@ During the ensuing [[Clone Wars]], [[Senator]] [[Lott Dod]] claimed the Federati
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [STAP](https://web.archive.org/web/20121117063810/http://starwars.com/explore/encyclopedia/technology/stap) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/stap) is defunct)
 - *[[Rise of the Separatists]]*
@@ -83,9 +82,9 @@ During the ensuing [[Clone Wars]], [[Senator]] [[Lott Dod]] claimed the Federati
 [^Episode-I-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^AOTC-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Ultimate-Star-Wars-4]: *[[Ultimate Star Wars]]*
-[^Trade-Federation-landing-craft-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
+[^Trade-Federation-landing-craft-5]:  [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
 [^CVD-6]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^SWENuteGunray-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct)
+[^SWENuteGunray-7]:  [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct)
 [^SL-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
 [^Sphere-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sphere of Influence]]"
 

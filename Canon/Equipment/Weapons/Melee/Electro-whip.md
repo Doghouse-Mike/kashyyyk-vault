@@ -109,16 +109,12 @@ Electro-whips first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct)
 - ["Trials of the Darksaber" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/trials-of-the-darksaber-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191213/https://www.starwars.com/series/star-wars-rebels/trials-of-the-darksaber-episode-guide)) (First identified as Zygerrian slaver whip)

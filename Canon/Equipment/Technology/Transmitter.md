@@ -37,7 +37,6 @@ Transmitters were often outfitted to larger vehicles like an [[Ore crawler|ore c
 
 The [[Ghost]] [[Spectres|crew]] using a [[Holotransmitter|holotransmitter]].
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
 - [[Star Wars Helmet Collection 14|*Star Wars Helmet Collection*: AT-ST Pilot]] Helmets: AT-ST Pilot

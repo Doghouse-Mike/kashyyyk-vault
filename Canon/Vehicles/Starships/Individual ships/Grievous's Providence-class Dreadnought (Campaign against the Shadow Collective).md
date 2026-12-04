@@ -71,7 +71,7 @@ In [[Darth Maul — Son of Dathomir 2|*Darth Maul—Son of Dathomir* 2]], the di
 
 [^SWJB-1]: *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*
 [^Son-of-Dathomir-1-2]: [[Darth Maul — Son of Dathomir 1|*Darth Maul — Son of Dathomir* 1]]
-[^Encyclopedia-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^Encyclopedia-3]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 [^Ships-of-the-Galaxy-4]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*
 [^Starfighters-5]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Son-of-Dathomir-2-6]: [[Darth Maul — Son of Dathomir 2|*Darth Maul — Son of Dathomir* 2]]

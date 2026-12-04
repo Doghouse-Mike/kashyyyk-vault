@@ -34,7 +34,6 @@ In [[2 BBY]],[^Timelines-9] the former [[Sith Lord]] [[Maul]] [[Skirmish on Dath
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct)
 - [[Star Wars - Journey Through Space (2015)|*Star Wars: Journey Through Space*]]

@@ -31,11 +31,10 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct) (First mentioned)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
+[^SWE-1]:  [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
 [^Tempest-Runner-2]: *[[The High Republic - Tempest Runner|The High Republic: Tempest Runner]]*

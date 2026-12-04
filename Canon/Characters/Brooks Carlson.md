@@ -44,14 +44,13 @@ The image used in the Encyclopedia entry was a promotional photo taken for the [
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct) (First pictured)
 - "[[The Battle of Endor and the Fall of the Empire]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (First identified as Brooks Carlson) ([English](https://en.wikipedia.org/wiki/English_language) version)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct)
+[^SWE-1]:  [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct)
 [^Encyclopedia-2]: "[[The Battle of Endor and the Fall of the Empire]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* ([English](https://en.wikipedia.org/wiki/English_language) version)
 [^Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the [[Battle of Endor]] to [[4 ABY]].
 [^De-Agostini-4]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))

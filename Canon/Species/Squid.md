@@ -47,7 +47,6 @@ The [[Trident-class assault ship|*Trident*-class assault ship]] was shaped like 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarren](https://web.archive.org/web/20140117002706/http://starwars.com/explore/encyclopedia/groups/quarren) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/quarren) is defunct) (First mentioned)
 - *[[Ultimate Star Wars]]*

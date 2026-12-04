@@ -150,7 +150,6 @@ A Snivvian appeared in the [[2019]] [[Sequel trilogy|sequel trilogy]] film [[Sta
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct) (First identified as Snivvian)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Weapons & Uniforms: Jabba's Courtiers (Picture only)
@@ -255,7 +254,7 @@ A Snivvian appeared in the [[2019]] [[Sequel trilogy|sequel trilogy]] film [[Sta
 [^Lunt-Davies-224-77]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Jake Lunt Davies' Star Wars Sketchbook|Jake Lunt Davies' *Star Wars* Sketchbook]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
 [^Archeology2025-78]: [Who lurks in the shadows of the Star Wars Cantina PT. 1 | Full Panel #indianacomicconvention](https://www.youtube.com/watch?v=IVmT3cWZkvE) on the [FanX Comic Conventions](https://www.youtube.com/@FanXComicConventions) [YouTube channel](https://www.youtube.com/@FanXComicConventions) ([backup link](https://web.archive.org/web/20250418202908/https://www.youtube.com/watch?v=IVmT3cWZkvE))
 [^SpinaEmailCredit-79]: Email from Tom Spina on [[November 7]], [[2025]] — Used with permission
-[^SWE-80]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
+[^SWE-80]:  [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 [^ArtofRebels-81]: *[[The Art of Star Wars Rebels]]*
 [^Zutton-EpIX-82]: [[Jake Lunt Davies]] ([@jakeluntdavies](https://instagram.com/jakeluntdavies)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/B66NHMXD7cf) on [[January 4]], [[2020]]): "Finally spotted my appearance in Rise of Skywalker. Very deep background! I'm a legacy Cantina alien from A New Hope visiting the Aki-Aki festival on Pasaana. First one to spot and name the OT space tourist gets a virtual Star Wars high five. 🤚#StarWars #theriseofskywalker #starwarsaliens #starwarscantina" ([backup link](https://megalodon.jp/2026-1017-1115-01/https://www.instagram.com:443/p/B66NHMXD7cf)) |
 | --- |

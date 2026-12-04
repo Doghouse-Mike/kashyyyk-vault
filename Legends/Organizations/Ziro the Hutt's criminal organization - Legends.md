@@ -47,12 +47,11 @@ tags:
 
 - *[[Star Wars - The Clone Wars - The Visual Guide|Star Wars: The Clone Wars: The Visual Guide]]* (Indirect mention only)
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct) (First identified as Ziro the Hutt's criminal organization)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
+[^Encyclopedia-1]:  [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 [^TCW-film-2]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Date-3]: *[[The Essential Reader's Companion]]* dates the events of [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] to [[22 BBY - Legends|22 BBY]].

@@ -60,10 +60,8 @@ Discord missiles first appeared in the [[2005]] [[Prequel trilogy|prequel trilog
 
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide))
 - ["The Unknown" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-unknown-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222040600/https://www.starwars.com/series/clone-wars/the-unknown-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [buzz droids](https://web.archive.org/web/20140219220634/http://starwars.com/explore/encyclopedia/technology/buzz-droid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/buzz-droid) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Databank A-Z: Master Chief Bric–C-3PO

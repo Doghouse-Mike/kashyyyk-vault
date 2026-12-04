@@ -29,7 +29,6 @@ A **rebreather** was an upgraded version of the standard [[Breath mask|breath ma
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct) (First identified as rebreather)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -44,7 +43,7 @@ A **rebreather** was an upgraded version of the standard [[Breath mask|breath ma
 ## Notes and references
 
 [^BtA-1]: *[[Before the Awakening]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
+[^Encyclopedia-2]:  [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 [^Date-3]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* establishes that [[Thirteenth Sister|Iskat Akaris]] was equipped at [[Outfitting]] concurrently with the events of [[Brotherhood (novel)|*Brotherhood*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[22 BBY]].
 [^IRRB-4]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 

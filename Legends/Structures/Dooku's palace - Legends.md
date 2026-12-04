@@ -97,7 +97,6 @@ In the current [[Canon|canon]], the palace is named [[Castle Serenno]].[^DJL-13]
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Nightsisters](https://web.archive.org/web/20110114232107/https://www.starwars.com/theclonewars/guide/episode312.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode312.html) is defunct) (First identified as Dooku's palace)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Serenno](https://web.archive.org/web/20131203073300/http://starwars.com/explore/encyclopedia/locations/serenno) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/serenno) is defunct)
 
@@ -109,7 +108,7 @@ In the current [[Canon|canon]], the palace is named [[Castle Serenno]].[^DJL-13]
 [^TCW314-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Witches of the Mist]]"
 [^Star-Wars-Episode-II-Attack-of-the-Clones-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^The-New-Essential-Chronology-6]: *[[The New Essential Chronology]]*
-[^SWE-Serenno-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Serenno](https://web.archive.org/web/20131203073300/http://starwars.com/explore/encyclopedia/locations/serenno) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/serenno) is defunct)
+[^SWE-Serenno-7]:  [Serenno](https://web.archive.org/web/20131203073300/http://starwars.com/explore/encyclopedia/locations/serenno) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/serenno) is defunct)
 [^Legends-Date-8]: [[The Official Star Wars Fact File Part 48|*The Official Star Wars Fact File Part* 48]] 20 BBY 9-12: Ventress and the Nightsisters dates the events of "[[Nightsisters (episode)|Nightsisters]]" to [[20 BBY - Legends|20 BBY]].
 [^Monster-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Monster]]"
 [^The-Box-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"

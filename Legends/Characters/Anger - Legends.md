@@ -50,10 +50,8 @@ Like the other four Force Priestesses, Anger's voice was provided by American ac
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Force planet](https://web.archive.org/web/20140519014532/http://starwars.com/explore/encyclopedia/locations/force-planet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/force-planet) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - ["Destiny" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destiny-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171334/https://www.starwars.com/series/clone-wars/destiny-episode-guide))

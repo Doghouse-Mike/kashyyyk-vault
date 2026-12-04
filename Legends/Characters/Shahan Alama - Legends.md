@@ -180,7 +180,6 @@ Shahan Alama made his first appearance in [[Star Wars - The Clone Wars (webcomic
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 - [[The Official Star Wars Fact File Part 11|*The Official Star Wars Fact File Part* 11]] SKY 23-26: Anakin Skywalker
 - [[The Official Star Wars Fact File Part 12|*The Official Star Wars Fact File Part* 12]] LUX 1-2: BD-3000 Luxury Droid
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - ["Hostage Crisis" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030530/https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide))

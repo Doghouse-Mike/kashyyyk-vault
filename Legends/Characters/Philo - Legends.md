@@ -167,7 +167,7 @@ In [[2011]], Philo was featured in the non-[[Canon|canonical]] video game *[[LEG
 [^Hostage-Crisis-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
 [^A-Galaxy-Divided-1-3]: [[HoloNet News — A Galaxy Divided (Part 1)|*HoloNet News — A Galaxy Divided* (Part 1)]]
 [^Hostage-Crisis-Ep-Guide-4]: [*The Clone Wars* Episode Guide: Hostage Crisis](https://web.archive.org/web/20110630093108/https://www.starwars.com/theclonewars/guide/episode022.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode022.html) is defunct)
-[^Encyclopedia-Bane-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
+[^Encyclopedia-Bane-5]:  [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 [^Hostage-Crisis-Decoded-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]" (*[[Star Wars - The Clone Wars - Decoded|Decoded]]*)
 [^Jedi-Mace-Windu-7]: *[[Jedi - Mace Windu|Jedi: Mace Windu]]*
 [^NEC-8]: *[[The New Essential Chronology]]*

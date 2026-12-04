@@ -61,7 +61,6 @@ tags:
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
 - *[[The Clone Wars - Jedi Heroes|The Clone Wars: Jedi Heroes]]*
 - *[[The Clone Wars - Masters of the Force|The Clone Wars: Masters of the Force]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 

@@ -43,7 +43,6 @@ An air taxi on [[Coruscant]]
 
 - ["Lethal Trackdown" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lethal-trackdown-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221175854/https://www.starwars.com/series/clone-wars/lethal-trackdown-episode-guide))
 - ["Orders" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/orders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320170724/https://www.starwars.com/series/clone-wars/orders-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant air taxi](https://web.archive.org/web/20130720035736/http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/coruscantairtaxi) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

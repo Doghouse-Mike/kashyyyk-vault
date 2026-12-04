@@ -141,7 +141,6 @@ The falumpaset, along with [[Pikobi - Legends|pikobis]] and fambaas, are identif
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
 

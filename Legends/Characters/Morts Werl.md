@@ -58,10 +58,8 @@ Morts Werl first appeared in [[1977]]'s [[Star Wars - Episode IV A New Hope|*Sta
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Celebrating a Rebel Victory!]]" — [[Star Wars Insider 133|*Star Wars Insider* 133]] (First identified as Morts Werl)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luke Skywalker](https://web.archive.org/web/20140203225747/http://starwars.com/explore/encyclopedia/characters/lukeskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lukeskywalker) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct) (Picture only)
 - [Yavin 4 Rebels: Guardians of the Hidden Fortress](https://web.archive.org/web/20170707050631/https://www.starwars.com/news/yavin-4-rebels-guardians-of-the-hidden-fortress) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/yavin-4-rebels-guardians-of-the-hidden-fortress) is obsolete)

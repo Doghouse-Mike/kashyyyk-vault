@@ -222,7 +222,6 @@ Initially, the novel *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* ([
 - [[Star Wars - The Clone Wars Magazine 11|*Star Wars: The Clone Wars Magazine* 11]] (Picture only)
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #5]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-5)) ([backup link](https://web.archive.org/web/20170725195109/https://www.starwars.com/news/chronicling-the-clone-wars-5)) (Misspelled as "Neyutnee")
 - [[Star Wars - The Clone Wars Magazine 16|*Star Wars: The Clone Wars Magazine* 16]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Queen Neeyutnee](https://web.archive.org/web/20130618110658/http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) is defunct)
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide)) (Picture only)
@@ -234,7 +233,7 @@ Initially, the novel *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* ([
 
 ## Notes and references
 
-| [^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Queen Neeyutnee](https://web.archive.org/web/20130618110658/http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) is defunct)
+| [^Encyclopedia-1]:  [Queen Neeyutnee](https://web.archive.org/web/20130618110658/http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenneeyutnee) is defunct)
 [^Blue-Shadow-Virus-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Blue Shadow Virus (episode)|Blue Shadow Virus]]"
 [^Official-Starships-Collection-62-3]: [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: Successors to Amidala]]
 [^Blue-Shadow-Virus-Ep-Guide-4]: [*The Clone Wars* Episode Guide: Blue Shadow Virus](https://web.archive.org/web/20110809030906/https://www.starwars.com/theclonewars/guide/episode017.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode017.html) is defunct)

@@ -41,7 +41,6 @@ tags:
 
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
 - ["Plan of Dissent" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022107/https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct) (First identified as plasma cannon)
 - [[Star Wars Helmet Collection 39|*Star Wars Helmet Collection*: Zam Wesell]] Databank A-Z: Kwazel Maw–Sly Moore

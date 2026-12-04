@@ -149,13 +149,10 @@ The raid appeared in the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clo
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (2012 Basic Figure: [#18: Clone Commander Fox (Phase II Armor)](https://www.rebelscum.com/Commander_Fox_TCW_Clone_Wars.asp))  ([backup link](https://web.archive.org/web/20190926205015/https://www.rebelscum.com/Commander_Fox_TCW_Clone_Wars.asp))
 - [[Star Wars - The Clone Wars Comic 6.41|*Star Wars: The Clone Wars* Comic 6.41]]
 - [[Star Wars - The Clone Wars Magazine 16|*Star Wars: The Clone Wars Magazine* 16]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Fox](https://web.archive.org/web/20130913142228/http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-fox) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziro the Hutt](https://web.archive.org/web/20140427082915/http://starwars.com/explore/encyclopedia/characters/zirothehutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zirothehutt) is defunct)
 - [[The Official Star Wars Fact File Part 46|*The Official Star Wars Fact File Part* 46]] BAR 1-4: Robo-bartenders

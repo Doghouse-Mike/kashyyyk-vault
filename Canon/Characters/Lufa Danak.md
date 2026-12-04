@@ -67,7 +67,6 @@ Lufa Danak first appeared in the [[1999]] [[Prequel trilogy|prequel trilogy]] fi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] (Picture only)

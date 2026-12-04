@@ -59,7 +59,6 @@ Contestants first entered through a sleek platform elevator, which brought the b
 ## Sources
 
 - ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 - ["Breaking Ranks" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309193735/https://www.starwars.com/series/star-wars-rebels/breaking-ranks-episode-guide))

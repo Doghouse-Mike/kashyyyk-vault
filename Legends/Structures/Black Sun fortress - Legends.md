@@ -42,7 +42,6 @@ In [[20 BBY - Legends|20 BBY]], the facility would be [[Mission to Mustafar (Dea
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
 

@@ -42,15 +42,11 @@ Around [[21 BBY - Legends|21 BBY]], a battle broke out known as the [[Battle of 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cham Syndulla](https://web.archive.org/web/20140222202909/http://starwars.com/explore/encyclopedia/characters/chamsyndulla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chamsyndulla) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mace Windu](https://web.archive.org/web/20140103213313/http://starwars.com/explore/encyclopedia/characters/macewindu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/macewindu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Twi'leks](https://web.archive.org/web/20131206042733/http://starwars.com/explore/encyclopedia/groups/twileks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/twileks) is defunct)

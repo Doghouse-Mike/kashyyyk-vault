@@ -80,10 +80,8 @@ Onca appeared first and only physical appearance was in the episode "[[The Box]]
 ## Sources
 
 - ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onca](https://web.archive.org/web/20140222220528/http://starwars.com/explore/encyclopedia/characters/onca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/onca) is defunct)
 - [[Star Wars Helmet Collection 27|*Star Wars Helmet Collection*: Commander Gree]] Databank A-Z: InterGalactic Banking Clan–Jakku

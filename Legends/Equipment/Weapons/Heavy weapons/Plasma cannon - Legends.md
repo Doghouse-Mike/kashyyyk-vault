@@ -56,7 +56,6 @@ A **plasma cannon** was a type of weapon that fired plasma balls at enemy vehicl
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
 

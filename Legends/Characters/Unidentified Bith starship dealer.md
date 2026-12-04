@@ -36,7 +36,6 @@ A **Bith starship dealer** was present on the [[Planet - Legends|planet]] of [[N
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luxury 3000 space yacht](https://web.archive.org/web/20140108201632/http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sorosuub3000luxuryyacht) is defunct)
 

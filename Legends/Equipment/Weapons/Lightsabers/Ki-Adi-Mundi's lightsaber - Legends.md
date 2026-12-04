@@ -99,7 +99,6 @@ While other issues of *[[Star Wars - Prelude to Rebellion|Star Wars: Prelude to 
 
    [Mygeeto](https://web.archive.org/web/20100329233345/http://starwars.com/databank/location/mygeeto/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/mygeeto/index.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ki-Adi-Mundi](https://web.archive.org/web/20140222212912/http://starwars.com/explore/encyclopedia/characters/kiadimundi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kiadimundi) is defunct)
 

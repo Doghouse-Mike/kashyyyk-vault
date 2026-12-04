@@ -48,7 +48,6 @@ The **Well-Being level**,[^Encyclopedia-3] also referred to as **Level 10**[^SWC
 ## Sources
 
 - [*Star Wars: Revenge of the Sith* Story Gallery](https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191225031914/https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery)) (First identified as Tenth Level)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 - [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Highlights of the Saga: Intrigue on Utapau

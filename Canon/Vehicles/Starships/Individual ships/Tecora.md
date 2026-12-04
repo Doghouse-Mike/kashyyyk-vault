@@ -110,13 +110,10 @@ The *Tecora* has its name written on its hull in [[Aurebesh]] type, as well as t
 - ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blixus](https://web.archive.org/web/20131130061401/http://starwars.com/explore/encyclopedia/characters/blixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/blixus) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct) (First identified as *Tecora*)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 30|*Star Wars Helmet Collection*: Senate Guard]] Databank A-Z: Tee Watt Kaa–Kamino (Picture only)
@@ -129,7 +126,7 @@ The *Tecora* has its name written on its hull in [[Aurebesh]] type, as well as t
 ## Notes and references
 
 [^Encyclopedia-of-Starfighter-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^swe-ZSS-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
+[^swe-ZSS-2]:  [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
 [^Kidnapped-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 [^DB-ZSS-4]: [Zygerrian Slave Ship](https://www.starwars.com/databank/zygerrian-slave-ship) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200303231656/https://www.starwars.com/databank/zygerrian-slave-ship))
 [^EfK-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"

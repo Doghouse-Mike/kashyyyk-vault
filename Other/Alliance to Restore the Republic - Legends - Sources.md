@@ -1459,61 +1459,42 @@ tags:
 - [[Star Wars - Age of Rebellion Beginner Game|*Star Wars: Age of Rebellion* Beginner Game]]
 - [Arkhan Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/6d/75/6d753239-1009-4650-b813-9daaa81a721a/swa01_arkhan_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413140928/https://images-cdn.fantasyflightgames.com/filer_public/6d/75/6d753239-1009-4650-b813-9daaa81a721a/swa01_arkhan_character_folio_wq.pdf))
 - [Jin-Rio Character Folio](https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) ([backup link](https://web.archive.org/web/20200413134106/https://images-cdn.fantasyflightgames.com/filer_public/68/c7/68c7af9f-2b82-4ef7-9888-417333e4f4a2/swa01_jin-rio_character_folio_wq.pdf))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [A-wing fighter](https://web.archive.org/web/20140112073106/http://starwars.com/explore/encyclopedia/technology/awingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/awingfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Alderaan cruiser](https://web.archive.org/web/20131230141043/http://starwars.com/explore/encyclopedia/technology/alderaancruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/alderaancruiser) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [B-wing fighter](https://web.archive.org/web/20140108201613/http://starwars.com/explore/encyclopedia/technology/bwingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bwingfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Antilles](https://web.archive.org/web/20140107173825/http://starwars.com/explore/encyclopedia/characters/captainantilles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainantilles) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Death Star](https://web.archive.org/web/20140106041742/http://starwars.com/explore/encyclopedia/technology/deathstar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/deathstar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Millennium Falcon*](https://web.archive.org/web/20131231134741/http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/millenniumfalcon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [snowspeeder](https://web.archive.org/web/20131230202734/http://starwars.com/explore/encyclopedia/technology/snowspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/snowspeeder) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Y-wing starfighter](https://web.archive.org/web/20140115045242/http://starwars.com/explore/encyclopedia/technology/ywing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ywing) is defunct)
 - *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[Rebel Transport Expansion Pack]] Card: [GR-75 Medium Transport](https://xwing-miniatures.fandom.com/wiki/GR-75_Medium_Transport_(Pilot_Card%29)

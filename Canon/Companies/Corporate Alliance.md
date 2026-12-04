@@ -56,7 +56,6 @@ The Alliance sponsored the Separatist cause[^MoF-7] and had representation in th
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
 - [[Star Wars Helmet Collection 78|*Star Wars Helmet Collection*: Zuckuss]] Databank A-Z: Admiral Yularen–Zarro

@@ -110,7 +110,6 @@ Following that war, the [[Reconstruction Authority]] aided in the area's restora
 - *[[The Essential Atlas]]*
 - [[The Forgotten War - The Nagai and the Tofs|The Forgotten War: The Nagai and the Tofs]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/fans/hyperspace/source/nagai11202009/index.html)) (content obsolete and backup link not available)
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 

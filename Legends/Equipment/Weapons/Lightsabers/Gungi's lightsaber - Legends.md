@@ -61,22 +61,16 @@ The weapon produced a green blade and was constructed of a metallic casing aroun
 - ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete)
 - ["Bound for Rescue" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121118034015/https://www.starwars.com/explore/the-clone-wars/ep508) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep508) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ganodi](https://web.archive.org/web/20140222092810/http://starwars.com/explore/encyclopedia/characters/ganodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ganodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungi](https://web.archive.org/web/20131020184442/http://starwars.com/explore/encyclopedia/characters/gungi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gungi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Petro](https://web.archive.org/web/20131020162056/http://starwars.com/explore/encyclopedia/characters/petro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/petro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zatt](https://web.archive.org/web/20140112073723/http://starwars.com/explore/encyclopedia/characters/zatt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zatt) is defunct)
 - ["A Necessary Bond" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-necessary-bond-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232019/https://www.starwars.com/series/clone-wars/a-necessary-bond-episode-guide))

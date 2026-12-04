@@ -193,16 +193,12 @@ Kix first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone W
 - [[Star Wars - The Clone Wars Comic 6.27|*Star Wars: The Clone Wars* Comic 6.27]]
 - [[Star Wars - The Clone Wars Magazine 9|*Star Wars: The Clone Wars Magazine* 9]]
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #10]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-10)) ([backup link](https://web.archive.org/web/20170718041742/https://www.starwars.com/news/chronicling-the-clone-wars-10))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
 
@@ -210,7 +206,7 @@ Kix first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone W
 
 [^databank-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^deserter-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
-[^kix-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
+[^kix-3]:  [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
 [^SW-Annual-2011-4]: *[[Star Wars Annual 2011]]*
 [^Ep-guide-5]: [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 [^speaking-silently-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) ""Speaking Silently"" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in *[[Star Wars Insider - The Fiction Collection Volume 2|Star Wars Insider: The Fiction Collection Volume 2]]*)

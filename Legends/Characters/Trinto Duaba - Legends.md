@@ -86,7 +86,6 @@ The character was made into a [[Hasbro]] action figure in 2009, as a two-pack wi
 - *[[Star Wars - The Legacy Collection|Star Wars: The Legacy Collection]]* (Pack: [#37: Trinto Duaba & Dice Ibegon](https://www.rebelscum.com/TLC37trintodice.asp))  ([backup link](https://web.archive.org/web/20190906171731/https://www.rebelscum.com/TLC37trintodice.asp))
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - [[The Star Wars Holiday Special Cantina - Who's Who|*The Star Wars Holiday Special* Cantina: Who's Who]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170707044749/https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend)) ([original link](https://www.starwars.com/news/the-star-wars-holiday-special-cantina-we-may-not-thrive-friend-but-we-survive-friend) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Eisley Cantina](https://web.archive.org/web/20140102142359/http://starwars.com/explore/encyclopedia/locations/cantina) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/cantina) is defunct) (Picture only)
 

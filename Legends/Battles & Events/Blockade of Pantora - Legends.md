@@ -55,7 +55,6 @@ While on board the ship, Chuchi and Tano secretly searched the vessel for Papano
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riyo Chuchi](https://web.archive.org/web/20140531065236/http://starwars.com/explore/encyclopedia/characters/riyochuchi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/riyochuchi) is defunct)
 

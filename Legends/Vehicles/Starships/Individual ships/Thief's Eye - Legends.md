@@ -86,7 +86,6 @@ However, the ship was repaired and stationed at the [[Toydarian palace - Legends
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #2]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-2)) ([backup link](https://web.archive.org/web/20170703072959/https://www.starwars.com/news/chronicling-the-clone-wars-2))
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] KAT 1-2: King Katuunko
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
 

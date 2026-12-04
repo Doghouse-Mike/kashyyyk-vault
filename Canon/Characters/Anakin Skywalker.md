@@ -5284,7 +5284,7 @@ Next, the two Inquisitors in the novel are described as throwing a final speeder
 
 ## Notes and references
 
-| [^swe-Anakin-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Anakin Skywalker](https://web.archive.org/web/20140104085330/http://starwars.com/explore/encyclopedia/characters/anakinskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/anakinskywalker) is defunct)
+| [^swe-Anakin-1]:  [Anakin Skywalker](https://web.archive.org/web/20140104085330/http://starwars.com/explore/encyclopedia/characters/anakinskywalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/anakinskywalker) is defunct)
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^TSWB-3]: *[[The Star Wars Book]]*
 [^backstories-4]: *[[Darth Vader - Sith Lord|Darth Vader: Sith Lord]]*
@@ -5510,7 +5510,7 @@ Next, the two Inquisitors in the novel are described as throwing a final speeder
 [^Shattered-224]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
 [^DV6-225]: [[Darth Vader (2015) 6|*Darth Vader* (2015) 6]]
 [^100-Objects-226]: *[[Star Wars 100 Objects]]*
-[^swe-Cin-Drallig-227]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^swe-Cin-Drallig-227]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 [^Hidden-Knowledge-228]: [Hidden Knowledge: 5 Fascinating Facts about the Jedi Temple](https://web.archive.org/web/20200509144442/https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) is obsolete)
 [^Shadow-of-Vader-s-Castle-229]: *[[Star Wars Adventures - Shadow of Vader's Castle|Star Wars Adventures: Shadow of Vader's Castle]]*
 [^DV-2020-31-230]: [[Darth Vader (2020) 31|*Darth Vader* (2020) 31]]

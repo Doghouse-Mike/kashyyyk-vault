@@ -60,7 +60,6 @@ Jira was a [[Color|green]]-[[Eye|eyed]][^Episode-I-3] [[Human|human]] [[Gender|f
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jira](https://web.archive.org/web/20131027055604/http://starwars.com/explore/encyclopedia/characters/jira) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jira) is defunct)
 - [[Star Wars Helmet Collection 29|*Star Wars Helmet Collection*: Snowtrooper]] Databank A-Z: Jelucan–Lord Junn
@@ -71,7 +70,7 @@ Jira was a [[Color|green]]-[[Eye|eyed]][^Episode-I-3] [[Human|human]] [[Gender|f
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jira](https://web.archive.org/web/20131027055604/http://starwars.com/explore/encyclopedia/characters/jira) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jira) is defunct)
+[^SWE-1]:  [Jira](https://web.archive.org/web/20131027055604/http://starwars.com/explore/encyclopedia/characters/jira) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jira) is defunct)
 [^DB-2]: [Jira](https://www.starwars.com/databank/jira) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161216125418/https://www.starwars.com/databank/jira))
 [^Episode-I-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^TPM-25th-4]: [[The Phantom Menace 25th Anniversary Special 1|*The Phantom Menace* 25th Anniversary Special 1]]

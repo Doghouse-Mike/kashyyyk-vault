@@ -45,10 +45,8 @@ tags:
 
    [Gallia, Adi](https://web.archive.org/web/20110908005536/http://starwars.com/databank/character/adigallia/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/adigallia/index.html) is defunct)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Adi Gallia) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct) (Picture only)
 

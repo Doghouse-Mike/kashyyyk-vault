@@ -54,7 +54,6 @@ A droid laser turret first appeared in the [[1999]] [[Prequel trilogy|prequel tr
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct)
 - [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]] (First identified as droid laser turret)
@@ -67,7 +66,7 @@ A droid laser turret first appeared in the [[1999]] [[Prequel trilogy|prequel tr
 
 [^Complete-Vehicles-1]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
 [^TPM-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^Databank-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct)
+[^Databank-3]:  [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct)
 [^AEYTK-4]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Date-5]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], including the appearance of the [[Droid|droid]] [[Laser turret|laser turret]], to [[32 BBY]].
 [^Legends-6]: [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]

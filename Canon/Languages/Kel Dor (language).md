@@ -42,7 +42,6 @@ Initially, director [[Dave Filoni]] considered having [[Jedi Master]] [[Plo Koon
 ## Sources
 
 - ["Rising Malevolence" Episode Featurette](https://www.starwars.com/video/rising-malevolence-episode-featurette) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323035152/https://www.starwars.com/video/rising-malevolence-episode-featurette))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

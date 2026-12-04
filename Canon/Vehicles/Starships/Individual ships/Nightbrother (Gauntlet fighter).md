@@ -157,7 +157,7 @@ The *Nightbrother* first appeared in the comic [[Darth Maul — Son of Dathomir 
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^SWE-1]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 [^Absolutely-Everything-You-Need-to-Know-2]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Databank-3]: [The Nightbrother](https://www.starwars.com/databank/the-nightbrother) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200124165401/https://www.starwars.com/databank/the-nightbrother))
 [^SW-Kids-4]: *[[Star Wars By the Numbers]]*: [Every Type of Ship in Rebels](https://web.archive.org/web/20200116171129/https://www.youtube.com/watch?v=iasSt3JSV4Q) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=iasSt3JSV4Q) is obsolete)

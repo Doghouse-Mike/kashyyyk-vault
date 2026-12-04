@@ -111,16 +111,12 @@ Theelin is misspelled "Threelin" in *[[The Essential Guide to Characters]]*.
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Shaliqua, Diva](https://web.archive.org/web/20100209202058/http://starwars.com/databank/character/divashaliqua/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/divashaliqua/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-21 Highsinger](https://web.archive.org/web/20140102163511/http://starwars.com/explore/encyclopedia/characters/c21highsinger) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c21highsinger) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dengar](https://web.archive.org/web/20131203085729/http://starwars.com/explore/encyclopedia/characters/dengar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dengar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Latts Razzi](https://web.archive.org/web/20131203085150/http://starwars.com/explore/encyclopedia/characters/lattsrazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lattsrazzi) is defunct)
 - ["Hunt for Ziro" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200115031118/https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide)) (Picture only)

@@ -100,7 +100,7 @@ That nomination was later found to be instrumental to Palpatine's rise to unlimi
 [^Star-Wars-Episode-II-Attack-of-the-Clones-novelization--7]: [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]]
 [^NEC-8]: *[[The New Essential Chronology]]*
 [^SWDP-9]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
-[^SWEsid-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
+[^SWEsid-10]:  [Darth Sidious](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darthsidious) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthsidious) is defunct)
 [^Chancellor-Safe-11]: [[Star Wars Comic 7.4|*Star Wars* Comic 7.4]]
 [^FF54-12]: [[The Official Star Wars Fact File 54|*The Official Star Wars Fact File* 54]] JAR 9-10: Jar Jar Binks
 [^AOC-13]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]

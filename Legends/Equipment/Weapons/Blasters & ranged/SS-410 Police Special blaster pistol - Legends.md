@@ -64,7 +64,6 @@ The droid blaster first briefly appeared in the *[[Star Wars - The Clone Wars|St
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 - *[[Endless Vigil]]* (First identified as SS-410 Police Special blaster pistol)
@@ -72,5 +71,5 @@ The droid blaster first briefly appeared in the *[[Star Wars - The Clone Wars|St
 ## Notes and references
 
 [^EV-1]: *[[Endless Vigil]]*
-[^SWEpolicedroid-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
+[^SWEpolicedroid-2]:  [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 [^POP-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"

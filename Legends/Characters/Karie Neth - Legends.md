@@ -117,7 +117,6 @@ A glimpse of the character in *Return of the Jedi*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Neth, Karie](https://web.archive.org/web/20100318123340/http://starwars.com/databank/character/karieneth/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/karieneth/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 - [[The Official Star Wars Fact File Part 32|*The Official Star Wars Fact File Part* 32]] 4 ABY 23-28: The Battle of Endor (Picture only)

@@ -89,7 +89,6 @@ The character was first identified by name on the ["Rennek" card](http://www.sta
 - *[[Inside the Worlds of Star Wars Trilogy]]* (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (Picture only)
 - [[Back from the Drawing Board|Drawing from the Present: Familiar Creatures in a Galaxy Far, Far Away]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170708200533/https://www.starwars.com/news/drawing-from-the-present-familiar-creatures-in-a-galaxy-far-far-away)) ([original link](https://www.starwars.com/news/drawing-from-the-present-familiar-creatures-in-a-galaxy-far-far-away) is obsolete) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Video clip only)
 

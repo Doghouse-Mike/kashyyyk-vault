@@ -159,7 +159,7 @@ Kenobi arrived just in time to catch up with Dooku and his droid [[Bodyguard|bod
 [^Crisis-on-Naboo-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^The-Box-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^Bulduga-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
+[^Bulduga-4]:  [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
 [^Scum-and-Villainy-5]: *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
 [^Deception-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 [^F-E-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]"

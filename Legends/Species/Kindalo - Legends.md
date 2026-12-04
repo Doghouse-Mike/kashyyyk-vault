@@ -129,7 +129,6 @@ The Kindalo were created for [[Mercy Mission (episode)|*Mercy Mission*]], the fi
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
 - [[Welcome to the Star Wars Jungle|Welcome to the *Star Wars* Jungle]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170521032227/https://www.starwars.com/news/welcome-to-the-star-wars-jungle)) ([original link](https://www.starwars.com/news/welcome-to-the-star-wars-jungle) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 - *[[Nexus of Power]]*
@@ -137,7 +136,7 @@ The Kindalo were created for [[Mercy Mission (episode)|*Mercy Mission*]], the fi
 ## Notes and references
 
 [^MercyMission-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
+[^SWE-2]:  [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 [^RPGRCR-3]: *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 [^AE-4]: *[[Alien Encounters]]*
 [^W-DW-5]: *[[Wicket and the Dandelion Warriors - An Ewok Adventure|Wicket and the Dandelion Warriors: An Ewok Adventure]]*

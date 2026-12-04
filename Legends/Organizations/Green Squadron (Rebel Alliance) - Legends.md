@@ -149,7 +149,6 @@ The [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: Clearance for Immediate Launch]]" — [[Star Wars Insider 146|*Star Wars Insider* 146]] (reprinted in [[Star Wars Insider Special Edition 2016|Special Edition 2016]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [A-wing fighter](https://web.archive.org/web/20140112073106/http://starwars.com/explore/encyclopedia/technology/awingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/awingfighter) is defunct)
 

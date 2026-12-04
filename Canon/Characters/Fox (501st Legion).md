@@ -113,7 +113,6 @@ Fox's card from *[[Star Wars - Force Collection|Star Wars: Force Collection]]* e
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct) (Video clip only)
 - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete) (Indirect mention only)

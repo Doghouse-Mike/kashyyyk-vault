@@ -94,7 +94,6 @@ A Trandoshan character with a similar model to Garnac appeared in "[[Faster]],"[
 - [*The Clone Wars* Episode Guide: Wookiee Hunt](https://web.archive.org/web/20110630162442/https://www.starwars.com/theclonewars/guide/episode322.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode322.html) is defunct)
 - ["Padawan Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide))
 - ["Wookiee Hunt" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309154304/https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Garnac](https://web.archive.org/web/20140209135129/http://starwars.com/explore/encyclopedia/characters/garnac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/garnac) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)

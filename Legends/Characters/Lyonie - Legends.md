@@ -124,20 +124,17 @@ In the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television ser
 
    "[[Ask Lobot]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 - [Meet the Gungans: A History of Naboo's Bombad Aliens](https://web.archive.org/web/20190524013608/https://www.starwars.com/news/meet-the-gungans-a-history-of-naboo-bombad-aliens) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/meet-the-gungans-a-history-of-naboo-bombad-aliens) is obsolete)
 
 ## Notes and references
 
-[^SWE-Boss-Lyonie-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
+[^SWE-Boss-Lyonie-1]:  [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
 [^Gungan-Attack-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]"
 [^Shadow-Warrior-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
 [^The-Essential-Reader-s-Companion-4]: *[[The Essential Reader's Companion]]*

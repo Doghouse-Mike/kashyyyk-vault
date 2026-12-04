@@ -73,10 +73,8 @@ Later, [[Anakin Skywalker - Legends|Anakin Skywalker]] led a large group of [[Ga
 ## Sources
 
 - ["Slaves of the Republic" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111127070552/https://www.starwars.com/explore/the-clone-wars/ep412) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep412) is obsolete) (First identified as Kadavo slave processing facility)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct) (Indirect mention only)
 

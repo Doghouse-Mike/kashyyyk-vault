@@ -65,10 +65,8 @@ The **CC-420 pistol**,[^Join-the-Battle-3] also known as the **P13 Long Blaster*
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Pyke blaster pistol)
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide)) (Picture only)
 - ["The Lost One" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 46|*Star Wars Helmet Collection*: Resistance Trooper]] Databank A-Z: *Providence*-class–Raxus (Picture only)

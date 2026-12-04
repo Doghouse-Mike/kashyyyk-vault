@@ -146,10 +146,8 @@ Deep within the heart of the Temple were other paths into the caves, caverns mad
    [Ilum](https://web.archive.org/web/20101101044612/http://starwars.com/databank/location/ilum/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/ilum/index.html) is defunct)
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]* (First identified as Ilum Temple)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ilum](https://web.archive.org/web/20131112024702/http://starwars.com/explore/encyclopedia/locations/ilum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ilum) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [lightsaber crystals](https://web.archive.org/web/20131030230622/http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) is defunct)
 - ["The Gathering" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gathering-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222190801/https://www.starwars.com/series/clone-wars/the-gathering-episode-guide))

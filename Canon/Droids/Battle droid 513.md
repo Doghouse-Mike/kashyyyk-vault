@@ -115,7 +115,6 @@ Originally a standard [[LR-57 combat - retail droid|LR-57 combat/retail droid]],
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct) (First identified as battle droid 513)
 - [[Star Wars - Build Your Own R2-D2 21|*Star Wars: Build Your Own R2-D2* 21]] [[Droid Directory|Droid Directory: 8D8-series Smelter Droids]] (Picture only)
@@ -132,7 +131,7 @@ Originally a standard [[LR-57 combat - retail droid|LR-57 combat/retail droid]],
 [^Battle-droid-513-2]: [Battle droid 513](https://www.starwars.com/databank/battle-droid-513) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170707054426/https://www.starwars.com/databank/battle-droid-513))
 [^A-Friend-in-Need-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^TCWE-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
-[^battle-droid-513-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
+[^battle-droid-513-5]:  [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
 [^Missing-in-Action-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 
 In other languages

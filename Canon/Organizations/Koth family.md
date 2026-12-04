@@ -100,7 +100,6 @@ The Koth family first appeared through Eeth Koth in the [[1999]] film [[Star War
 - ["The Wrong Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-wrong-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320165546/https://www.starwars.com/series/clone-wars/the-wrong-jedi-episode-guide)) (Picture only)
 - ["Conspiracy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/conspiracy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320165714/https://www.starwars.com/series/clone-wars/conspiracy-episode-guide)) (Picture only)
 - ["The Disappeared, Part I" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320171012/https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (First identified as Koth family)

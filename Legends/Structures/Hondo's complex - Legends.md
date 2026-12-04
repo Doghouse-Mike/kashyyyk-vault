@@ -74,7 +74,6 @@ The base was [[Invasion of Florrum - Legends|later]] seized, demolished and disc
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Dooku Captured](https://web.archive.org/web/20110615075647/https://www.starwars.com/theclonewars/guide/episode011.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode011.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct) (Indirect mention only)
 

@@ -113,7 +113,7 @@ A *Balutar*-class swoop was included in the 2011 LEGO Mandalorian Battle Pack.[^
 [^TCSWE-7]: *[[The Complete Star Wars Encyclopedia]]*
 [^TEA-8]: *[[The Essential Atlas]]*
 [^NewBattlefronts-9]: *[[Star Wars - The Clone Wars - New Battlefronts - The Visual Guide|Star Wars: The Clone Wars: New Battlefronts: The Visual Guide]]*
-[^Zanbar-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Zanbar-10]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 [^Mando-a-11]: [Mando'a](http://www.karentraviss.com/page20/page26/index.html) by Karen Traviss on [Karen Traviss](http://www.karentraviss.com) ([backup link](https://web.archive.org/web/20110925083955/http://www.karentraviss.com/page20/page26/index.html))
 [^LEGO-12]: [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [7914 Mandalorian Battle Pack](https://brickipedia.fandom.com/wiki/7914_Mandalorian_Battle_Pack))
 

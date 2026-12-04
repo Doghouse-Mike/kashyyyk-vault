@@ -76,7 +76,7 @@ The [[ELG-3A blaster pistol]] wielded by [[Padmé Amidala Naberrie|Padmé Amidal
 [^USW-1]: *[[Ultimate Star Wars]]*
 [^BMF-2]: [[Star Wars - Build the Millennium Falcon 62|*Star Wars: Build the Millennium Falcon* 62]] [[Secrets of Spaceflight|Secrets of Spaceflight: Blaster Pistols]]
 [^Out-of-Darkness-3]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Out of Darkness]]"
-[^Rush-Clovis-Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
+[^Rush-Clovis-Encyclopedia-4]:  [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 [^Voyage-of-Temptation-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
 [^Handbook-6]: *[[Star Wars - The Mandalorian Handbook|Star Wars: The Mandalorian Handbook]]*
 

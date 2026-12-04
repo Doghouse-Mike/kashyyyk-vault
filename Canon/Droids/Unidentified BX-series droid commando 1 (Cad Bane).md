@@ -67,5 +67,5 @@ After dispatching the guards, this commando droid was directed by Bane to impers
 
 [^Join-the-Battle-1]: — Based on corresponding data for [[BX-series droid commando]] [[Droid|droids]]
 [^Hostage-Crisis-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Hostage Crisis]]"
-[^CommandoDroidSWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-3]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 [^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*

@@ -267,7 +267,7 @@ The name Malachor was later used as an expletive by Meebur Gascon in "[[Missing 
 [^DoR-5]: *[[Dawn of Rebellion]]*
 [^Twilight-of-the-Apprentice-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
 [^Alien-Archive-7]: *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
-[^swe-Maul-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+[^swe-Maul-8]:  [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
 [^Star-Wars-TSotS-9]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^IAmNoJedi-10]: [SWP42 I Am No Jedi Duel Pack](https://www.atomicmassgames.com/character/i-am-no-jedi-duel-pack) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20250731010722/https://www.atomicmassgames.com/character/i-am-no-jedi-duel-pack))
 [^TFA-VD-11]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*

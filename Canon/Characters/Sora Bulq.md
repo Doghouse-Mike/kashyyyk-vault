@@ -116,7 +116,6 @@ Sora Bulq first appeared as a background character in the [[2002]] film [[Star W
 - [*The Clone Wars* Episode Guide: Grievous Intrigue](https://web.archive.org/web/20110618103518/https://www.starwars.com/theclonewars/guide/episode209.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode209.html) is defunct)
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide)) (First identified as Sora Bulq)
 - ["The Jedi Who Knew Too Much" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]* (Picture only)

@@ -116,7 +116,6 @@ A single-bladed lightsaber pike dubbed the "Sith lightsaber pike" was designed[^
 
 - ["The Wrong Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-wrong-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320165546/https://www.starwars.com/series/clone-wars/the-wrong-jedi-episode-guide)) (First identified as lightsaber pike)
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Databank A-Z: Cut Lawquane–Lothal

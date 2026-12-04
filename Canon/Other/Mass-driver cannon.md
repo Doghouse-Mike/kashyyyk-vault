@@ -36,7 +36,6 @@ A **mass-driver cannon**[^Galactic-Defense-2] was a heavy projectile [[Cannon|ca
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Databank A-Z: Wedge Antilles–Azmorigan

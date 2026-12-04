@@ -121,7 +121,6 @@ Though much of the environment was computer-generated, certain machines and the 
    [Geonosis droid factory](https://web.archive.org/web/20100326071743/http://starwars.com/databank/location/geonosisfoundry/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/geonosisfoundry/index.html) is defunct)
 - *[[Star Wars - The Adventures of C-3PO|Star Wars: The Adventures of C-3PO]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Poggle the Lesser](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct) (as "droid factories")
 

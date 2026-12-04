@@ -100,7 +100,6 @@ Joclad Danva was portrayed by [[Kyle Rowling]], the partial dueling and stunt do
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (Geonosis Arena Showdown Pack: [#4: Joclad Danva & Battle Droid](https://www.rebelscum.com/TLCArena4-Joclad_BD.asp))  ([backup link](https://web.archive.org/web/20190831190536/https://www.rebelscum.com/TLCArena4-Joclad_BD.asp))
 - *[[Star Wars - Mysteries of the Jedi|Star Wars: Mysteries of the Jedi]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 - [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 2: Take Me Out to the Ball Game](https://web.archive.org/web/20170625005330/https://www.starwars.com/news/take-me-out-to-the-ballgame-sports-in-the-star-wars-galaxy-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/take-me-out-to-the-ballgame-sports-in-the-star-wars-galaxy-part-2) is obsolete)

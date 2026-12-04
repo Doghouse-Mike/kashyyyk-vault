@@ -52,7 +52,6 @@ Souvenir holographs could be bought on [[Cloud City - Legends|Cloud City]] for 1
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
 

@@ -40,7 +40,6 @@ During the [[Clone Wars]], [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]
 ## Sources
 
 - ["Senate Spy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-spy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/senate-spy-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct) (First identified as Mission to Cato Neimoidia)
 - [[Star Wars Helmet Collection 11|*Star Wars Helmet Collection*: Tusken Raider]] Databank A-Z: Rush Clovis–Coruscant
@@ -53,7 +52,7 @@ During the [[Clone Wars]], [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]
 ## Notes and references
 
 [^Timelines-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^SWE-Clovis-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
+[^SWE-Clovis-2]:  [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 [^The-Clone-Wars-Begin-3]: "[[The Clone Wars Begin]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Senate-Spy-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Spy]]"
 [^L-PR-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"

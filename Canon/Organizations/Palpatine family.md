@@ -587,7 +587,7 @@ However, Abrams said he felt *The Last Jedi*'s script "didn't get in the way of 
 [^Episode-VIII-55]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 [^Episode-VII-56]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
 [^Star-Wars-The-Lightsaber-Collection-57]: *[[Star Wars - The Lightsaber Collection|Star Wars: The Lightsaber Collection]]*
-[^YodaSWE-58]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
+[^YodaSWE-58]:  [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
 [^Weapons-Uniforms-59]: [[Star Wars Helmet Collection 14|*Star Wars Helmet Collection*: AT-ST Pilot]] Weapons & Uniforms: The Sith
 [^HelmetCollection51-60]: [[Star Wars Helmet Collection 51|*Star Wars Helmet Collection*: Inquisitor]] Weapons & Uniforms: Dark Side Servants
 [^Secrets-of-the-Jedi-61]: *[[Star Wars - The Secrets of the Jedi|Star Wars: The Secrets of the Jedi]]*

@@ -44,7 +44,6 @@ The **Chrelythiumn system** was a [[Star system - Legends|star system]] in [[Wil
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (Misspelled as "Crelythiumn system")
 - *[[The Clone Wars - Secrets Revealed in 3-D|The Clone Wars: Secrets Revealed in 3-D]]*
 - [*The Clone Wars* Episode Guide: Overlords](https://web.archive.org/web/20110701055324/https://www.starwars.com/theclonewars/guide/episode315.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode315.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mortis](https://web.archive.org/web/20131025145150/http://starwars.com/explore/encyclopedia/locations/mortis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mortis) is defunct)
 

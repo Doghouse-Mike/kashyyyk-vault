@@ -93,10 +93,8 @@ A Phindian was the [[Unidentified Phindian administrator|administrator]] of the 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Osi Sobeck](https://web.archive.org/web/20140107230510/http://starwars.com/explore/encyclopedia/characters/osisobeck) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/osisobeck) is defunct)
 - [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Databank A-Z: E-11 Blaster–Cornelius Evazan

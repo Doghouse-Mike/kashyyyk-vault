@@ -81,7 +81,6 @@ The **falumpaset** was a [[Diet|herbivorous]] [[Species|species]] of [[Mammal|ma
 ## Sources
 
 - ["Front Runners" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/front-runners-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042242/https://www.starwars.com/series/clone-wars/front-runners-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Five Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete)

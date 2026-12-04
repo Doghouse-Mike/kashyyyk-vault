@@ -85,14 +85,12 @@ Decades later, around the time of the [[Battle of Starkiller Base]], the [[Resis
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Flash speeder](https://web.archive.org/web/20131109232944/http://starwars.com/explore/encyclopedia/technology/flashspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/flashspeeder) is defunct) (First identified as Gian speeder, simultaneous with
 
-  ![[_attachments/Encyclopedia-Logo.jpg|81]]
+  
 
    [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
@@ -107,7 +105,7 @@ Decades later, around the time of the [[Battle of Starkiller Base]], the [[Resis
 ## Notes and references
 
 [^ESOV-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^SWE-Gian-speeder-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
+[^SWE-Gian-speeder-2]:  [Gian speeder](https://web.archive.org/web/20140222201553/http://starwars.com/explore/encyclopedia/technology/gianspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gianspeeder) is defunct)
 [^Complete-New-3]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Databank-Gian-speeder-4]: [Gian Speeder](https://www.starwars.com/databank/gian-speeder) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170701033014/https://www.starwars.com/databank/gian-speeder))
 [^TFA-VD-5]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*

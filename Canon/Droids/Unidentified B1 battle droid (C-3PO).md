@@ -78,5 +78,5 @@ The unidentified battle droid was voiced by [[Matthew Wood]][^20-Years-Attack-of
 
 [^Episode-II-1]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Cyphers-and-Masks-2]: *[[Cyphers and Masks]]*
-[^battle-droid-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-3]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^20-Years-Attack-of-the-Clones-4]: [Star Wars: Attack of the Clones 20th Anniversary Celebration | Star Wars Celebration Anaheim 2022](https://www.youtube.com/watch?v=cN3xxVrOxbM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220528224831/https://www.youtube.com/watch?v=cN3xxVrOxbM))

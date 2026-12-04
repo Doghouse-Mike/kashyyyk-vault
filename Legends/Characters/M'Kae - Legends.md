@@ -153,7 +153,6 @@ The player also had the option of performing the mission as an Imperial characte
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Price of Victory]]* Card: [Avenger](https://swg.fandom.com/wiki/Special:Redirect/file/Avenger_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Avenger_(card%29.JPG)) (Identified as M'kae) (Misidentification of [[Venka]])
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: [M'Kae (Warrant Officer)](https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569518/2013-Topps-Star-Wars-Galactic-Files-Series-2-492-M'Kae)  ([backup link](https://web.archive.org/web/20220705185148/https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569518/2013-Topps-Star-Wars-Galactic-Files-Series-2-492-M'Kae))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 

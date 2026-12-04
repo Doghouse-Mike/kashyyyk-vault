@@ -72,7 +72,6 @@ Early *[[Star Wars]]* media mistakenly portrayed Ten Numb as having a white suit
 
 Ten Numb in a rebel flight suit
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Ten Numb - B-Wing Pilot](https://starwarscardtrader.fandom.com/wiki/Ten_Numb_-_B-Wing_Pilot_-_Base_Series_1)

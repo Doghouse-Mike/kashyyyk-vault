@@ -96,7 +96,6 @@ In [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return o
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - [[Star Wars PocketModel TCG|*Star Wars* PocketModel TCG]] — *[[Scum & Villainy]]* Card: Biggs Darklighter's X-wing
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Biggs Darklighter](https://web.archive.org/web/20131207211341/http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/biggs-darklighter) is defunct)
 

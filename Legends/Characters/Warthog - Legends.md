@@ -173,13 +173,10 @@ The character of Warthog first appeared in [[September]] [[2008]] in the [[Star 
    "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (Picture only)
 - [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]] (Picture only)
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #7]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-7)) ([backup link](https://web.archive.org/web/20190910010842/https://www.starwars.com/news/chronicling-the-clone-wars-7))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
@@ -187,11 +184,11 @@ The character of Warthog first appeared in [[September]] [[2008]] in the [[Star 
 
 ## Notes and references
 
-| [^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
+| [^Encyclopedia-1]:  [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct)
 [^Clone-Databank-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^Shipyards-of-Doom-3]: *[[The Clone Wars - Shipyards of Doom|The Clone Wars: Shipyards of Doom]]*
 [^Mercy-Mission-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
-[^Encyclopedia-Clones-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-Clones-5]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ERC-6]: *[[The Essential Reader's Companion]]*
 [^FF-2014-8-Geonosis-7]: [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] 21 BBY 1-2: The Second Battle of Geonosis
 [^CWA-Starfighter-8]: *[[Star Wars - Clone Wars Adventures (video game)|Star Wars: Clone Wars Adventures]]* — "Starfighter"
@@ -208,7 +205,7 @@ The character of Warthog first appeared in [[September]] [[2008]] in the [[Star 
 [^Nomad-Droids-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nomad Droids]]"
 [^Escape-from-Kadavo-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^Kidnapped-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
-[^Encyclopedia-Coburn-22]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
+[^Encyclopedia-Coburn-22]:  [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
 [^Explore-Escape-from-Kadavo-23]: ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
 [^TCWEG-24]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 [^FF-2014-18-Y-wing-25]: [[The Official Star Wars Fact File Part 18|*The Official Star Wars Fact File Part* 18]] YWI 3-4: BTL-B Y-wing Starfighter

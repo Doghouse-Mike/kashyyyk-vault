@@ -136,7 +136,6 @@ Following the [[Declaration of a New Order]], few of the starships survived, wit
 
    "[[Star Wars - The Clone Wars Season One Episode Guide, Part One|*Star Wars: The Clone Wars* Season One Episode Guide, Part One]]" — [[Star Wars Insider 106|*Star Wars Insider* 106]]
 - *[[The Clone Wars Campaign Guide]]* (First identified as *Consular*-class cruiser (Charger c70 retrofit))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -146,7 +145,7 @@ Following the [[Declaration of a New Order]], few of the starships survived, wit
 
 [^TCWEGA-1]: [*The Clone Wars* Episode Guide: Ambush](https://web.archive.org/web/20110712020231/https://www.starwars.com/theclonewars/guide/episode001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode001.html) is defunct)
 [^TCWCG-2]: *[[The Clone Wars Campaign Guide]]*
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
+[^SWE-3]:  [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
 [^A-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 [^AOR-CRB-5]: [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 [^JC-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]"

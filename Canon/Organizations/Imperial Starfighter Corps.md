@@ -182,7 +182,7 @@ The Imperial Starfighter Corps first appeared in [[Star Wars - Episode IV A New 
 
 ## Notes and references
 
-| [^sweGE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
+| [^sweGE-1]:  [Galactic Empire](https://web.archive.org/web/20140115062918/http://starwars.com/explore/encyclopedia/groups/empire) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/empire) is defunct)
 [^Dawn-2]: *[[Dawn of Rebellion]]*
 [^SWP-3]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
 [^Tarkin-4]: [[Tarkin (novel)|*Tarkin*]]

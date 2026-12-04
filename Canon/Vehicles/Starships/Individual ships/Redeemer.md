@@ -126,7 +126,6 @@ The *Redeemer* made its first appearance, although only in the episode's opening
 
 - [*The Clone Wars* Episode Guide: Storm Over Ryloth](https://web.archive.org/web/20110629040524/https://www.starwars.com/theclonewars/guide/episode019.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode019.html) is defunct)
 - ["Storm Over Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030022/https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) (Indirect mention only)
 - [Ryloth](https://www.starwars.com/databank/ryloth) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210711232240/https://www.starwars.com/databank/ryloth)) (Indirect mention only)

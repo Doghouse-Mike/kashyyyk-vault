@@ -39,7 +39,6 @@ Point Rain was a short distance away from the [[Deflector shield generator|defle
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*

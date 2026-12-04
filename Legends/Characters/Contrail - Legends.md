@@ -163,7 +163,7 @@ Contrail first appeared in "[[Shadow of Malevolence|Shadow of *Malevolence*]]," 
 
 ## Notes and references
 
-[^Encyclopedia-Clones-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-Clones-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ERC-2]: *[[The Essential Reader's Companion]]*
 [^Vader-Adrift-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Vader Adrift]]" — [[Star Wars Insider Special Edition 2012|*Star Wars Insider* Special Edition 2012]]
 [^Shadow-of-Malevolence-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow of Malevolence|Shadow of *Malevolence*]]"

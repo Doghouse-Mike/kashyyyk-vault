@@ -41,7 +41,6 @@ Tauntaun horns first appeared in the [[1980]] film [[Star Wars - Episode V The E
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct) (Picture only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -51,7 +50,7 @@ Tauntaun horns first appeared in the [[1980]] film [[Star Wars - Episode V The E
 
 [^Outlaws-1]: *[[Star Wars Outlaws]]*
 [^Helmet-Collection-32-2]: [[Star Wars Helmet Collection 32|*Star Wars Helmet Collection*: Hoth Rebel Soldier]] Helmets: Hoth Rebel Soldier
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)
+[^SWE-3]:  [tauntaun](https://web.archive.org/web/20131224073603/http://starwars.com/explore/encyclopedia/characters/tauntaun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tauntaun) is defunct)
 [^AbEverything-4]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^OutlawsDate-5]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
 [^Film-V-6]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]

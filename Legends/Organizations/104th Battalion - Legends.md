@@ -68,7 +68,6 @@ The 104th Battalion utilized [[All Terrain Recon Transport - Legends|AT-RT]], [[
 - [[Star Wars PocketModel TCG|*Star Wars* PocketModel TCG]] — *[[Clone Wars (PocketModels)|Clone Wars]]* Card: 104th Battalion Republic Gunship
 
 - [[Chronicling The Clone Wars|Chronicling *The Clone Wars* #2]] on [[StarWars.com]] ([article](https://www.starwars.com/news/chronicling-the-clone-wars-2)) ([backup link](https://web.archive.org/web/20170703072959/https://www.starwars.com/news/chronicling-the-clone-wars-2))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Warthog](https://web.archive.org/web/20131213210008/http://starwars.com/explore/encyclopedia/characters/warthog) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/warthog) is defunct) (relationships section for Clone Commander Wolffe)
 - ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest)

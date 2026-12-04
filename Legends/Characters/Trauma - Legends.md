@@ -73,7 +73,7 @@ Trauma wielded a [[DC-15S - Legends|DC-15S]] and two [[DC-17 hand blaster - Lege
 
 ## Notes and references
 
-[^CloneTroopersSWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^CloneTroopersSWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Date-2]: [[The Official Star Wars Fact File Part 48|*The Official Star Wars Fact File Part* 48]] 20 BBY 9-12: Ventress and the Nightsisters dates the events of "[[Monster]]" to [[20 BBY - Legends|20 BBY]].
 [^Monster-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Monster]]"
 [^CWA-4]: [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]]

@@ -88,13 +88,10 @@ Sinrich was created for the animated television series series *[[Star Wars - The
 
 - ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
 - ["The Box" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-box-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325211917/https://www.starwars.com/series/clone-wars/the-box-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 - [[Star Wars - Build the Millennium Falcon 82|*Star Wars: Build the Millennium Falcon* 82]] [[Secrets of Spaceflight|Secrets of Spaceflight: Hologram Technology Part 1]]
@@ -110,7 +107,7 @@ Sinrich was created for the animated television series series *[[Star Wars - The
 
 [^Scum-and-Villainy-1]: *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]" to [[20 BBY]].
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
+[^SWE-3]:  [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 [^Join-the-Battle-4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^TB-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^Crisis-on-Naboo-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"

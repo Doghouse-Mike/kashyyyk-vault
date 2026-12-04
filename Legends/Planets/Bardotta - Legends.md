@@ -96,7 +96,6 @@ The planet Bardotta is named after French actress [Brigitte Bardot](https://en.w
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bardotta](http://starwars.com/explore/encyclopedia/locations/bardotta) in the [[Encyclopedia (StarWars.com)|Encyclopedia]] (content obsolete and backup link not available)
 - [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

@@ -106,10 +106,8 @@ In the *Star Wars: The Clone Wars* television series, Moralo Eval was voiced by 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]])
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
 - [[The Official Star Wars Fact File Part 55|*The Official Star Wars Fact File Part* 55]] 20 BBY 35-38: Kidnapping the Chancellor
@@ -118,7 +116,7 @@ In the *Star Wars: The Clone Wars* television series, Moralo Eval was voiced by 
 ## Notes and references
 
 [^RedEye-1]: ['Star Wars: The Clone Wars' preview: Who will survive 'The Box?'](http://articles.redeyechicago.com/2012-01-31/entertainment/31009756_1_fame-bounty-hunters-cad-bane-s) on [articles.redeyechicago.com](http://articles.redeyechicago.com) ([backup link](https://web.archive.org/web/20120205051926/http://articles.redeyechicago.com/2012-01-31/entertainment/31009756_1_fame-bounty-hunters-cad-bane-s))
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
+[^Encyclopedia-2]:  [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
 [^The-Box-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
 [^Deception-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Deception]]"
 [^Crisis-on-Naboo-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis on Naboo]]"

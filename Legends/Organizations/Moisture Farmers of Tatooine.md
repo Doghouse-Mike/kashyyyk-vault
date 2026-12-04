@@ -76,10 +76,8 @@ The Moisture Farmers of Tatooine organization first appeared in the [[1983]] [[O
 - [[Scum and Villainy (sourcebook)|*Scum and Villainy*]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Crell, Ardon "Vapor"")
 - *[[The Essential Atlas]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boba Fett](https://web.archive.org/web/20140115053134/http://starwars.com/explore/encyclopedia/characters/bobafett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bobafett) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Video clip only)
 

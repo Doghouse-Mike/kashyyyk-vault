@@ -83,7 +83,6 @@ Preigo's Traveling World of Wonder first appeared in the *[[Star Wars - The Clon
 ## Sources
 
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide)) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct) (Indirect mention only)
 - [[Monsters of The Clone Wars|Monsters of *The Clone Wars*: A Season Five Bestiary]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete)

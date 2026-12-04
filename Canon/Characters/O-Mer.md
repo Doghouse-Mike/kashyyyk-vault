@@ -77,7 +77,6 @@ O-Mer was a youngling with his force powers still growing. He was capable of eng
 - [*The Clone Wars* Episode Guide: Padawan Lost](https://web.archive.org/web/20110902013605/https://www.starwars.com/theclonewars/guide/episode321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode321.html) is defunct)
 - [*The Clone Wars* Episode Guide: Wookiee Hunt](https://web.archive.org/web/20110630162442/https://www.starwars.com/theclonewars/guide/episode322.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode322.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
 - [Die Wanna Wanga: Encounters of The Twi'lek Kind](https://web.archive.org/web/20191006050107/https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/die-wanna-wanga-encounters-of-the-twilek-kind) is obsolete)
@@ -90,7 +89,7 @@ O-Mer was a youngling with his force powers still growing. He was capable of eng
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
+[^SWE-1]:  [O-Mer](https://web.archive.org/web/20131212225425/http://starwars.com/explore/encyclopedia/characters/omer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/omer) is defunct)
 [^Join-the-Battle-2]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Padawan-Lost-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Padawan Lost]]"
 [^eg-4]: [*The Clone Wars* Episode Guide: Padawan Lost](https://web.archive.org/web/20110902013605/https://www.starwars.com/theclonewars/guide/episode321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode321.html) is defunct)

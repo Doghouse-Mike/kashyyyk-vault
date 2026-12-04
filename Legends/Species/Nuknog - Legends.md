@@ -104,7 +104,6 @@ In the game *[[Star Wars - Episode I Racer|Star Wars Episode I: Racer]]*, Nuknog
 
    [Roose, Ark "Bumpy"](https://web.archive.org/web/20100912013123/http://starwars.com/databank/character/arkbumpyroose/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/arkbumpyroose/index.html) is defunct)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Ark Roose)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct) (Picture only)
 

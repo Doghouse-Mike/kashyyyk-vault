@@ -64,7 +64,6 @@ In the immediate aftermath of the [[Battle of Endor]], [[Donta Gesset]] occupied
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 - *[[Ultimate Star Wars]]*
@@ -80,7 +79,7 @@ In the immediate aftermath of the [[Battle of Endor]], [[Donta Gesset]] occupied
 [^Queen-s-Shadow-1]: *[[Queen's Shadow]]*
 [^SE-2-2]: [[Shattered Empire 2|*Shattered Empire* 2]]
 [^USW-3]: *[[Ultimate Star Wars]]*
-[^SWESioBibble-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
+[^SWESioBibble-4]:  [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 [^Episode-I-5]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^SWE-6]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^SWEUE-7]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*

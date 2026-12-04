@@ -87,7 +87,6 @@ A converted **core ship** served as the command center for the [[Confederacy of 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
 

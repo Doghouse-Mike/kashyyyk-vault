@@ -134,7 +134,6 @@ Some time after Theed was captured, the *Saak'ak* and the rest of the Federation
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Weapons & Uniforms: Droid Servants (Picture only)
@@ -157,7 +156,7 @@ Some time after Theed was captured, the *Saak'ak* and the rest of the Federation
 [^Episode-I-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Ships-of-the-Galaxy-4]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*
 [^AbEverything-5]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^SWE-Dofine-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
+[^SWE-Dofine-6]:  [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
 
 In other languages
 

@@ -50,6 +50,5 @@ An energy torpedo was a kind of missile with an unlimited supply of ammunition. 
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [manta droid subfighter](https://web.archive.org/web/20100203064922/http://starwars.com/databank/droid/mantasubfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/mantasubfighter/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vulture droid](https://web.archive.org/web/20140223021940/http://starwars.com/explore/encyclopedia/technology/vulturedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/vulturedroid) is defunct)

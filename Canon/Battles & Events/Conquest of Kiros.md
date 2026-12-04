@@ -49,10 +49,8 @@ The conquest of Kiros first appeared within "[[Kidnapped]]"[^Kidnapped-2] and wa
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct) (First appearance)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
 - [[Star Wars Bust Collection 60|*Star Wars Bust Collection*: Shaak Ti]] [[Character|Character: Shaak Ti]]
@@ -70,7 +68,7 @@ The conquest of Kiros first appeared within "[[Kidnapped]]"[^Kidnapped-2] and wa
 [^Cody-Bio-Gallery-5]: [Clone Commander Cody Biography Gallery](https://www.starwars.com/databank/clone-commander-cody-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170614155931/https://www.starwars.com/databank/clone-commander-cody-biography-gallery)) (Slide 18)
 [^Slaves-of-the-Republic-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
 [^Escape-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
-[^Darts-SWE-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
+[^Darts-SWE-8]:  [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
 
 In other languages
 

@@ -50,7 +50,6 @@ During the filming for *Revenge of the Sith*, Stiff wore a Wookiee suit, and his
 ## Sources
 
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct) (Picture only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Topps Choice 2](https://starwarscardtrader.fandom.com/wiki/Topps_Choice_2), Card: [Salporin](https://starwarscardtrader.fandom.com/wiki/Salporin_-_Topps_Choice_2) (First identified as Salporin)

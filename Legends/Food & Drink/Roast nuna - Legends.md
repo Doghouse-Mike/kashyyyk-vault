@@ -44,6 +44,5 @@ A Roast nuna was eaten in by [[Rex - Legends|Rex]] and [[Cut Lawquane - Legends|
 
 - [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 - [*The Clone Wars* Episode Guide: Evil Plans](https://web.archive.org/web/20110902130517/https://www.starwars.com/theclonewars/guide/episode308.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode308.html) is defunct) (First identified as Roast nuna)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [nuna](https://web.archive.org/web/20140222212415/http://starwars.com/explore/encyclopedia/characters/nuna) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nuna) is defunct)

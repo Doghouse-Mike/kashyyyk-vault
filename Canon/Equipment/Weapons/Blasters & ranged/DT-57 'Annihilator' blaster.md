@@ -61,10 +61,8 @@ The **DT-57 "Annihilator" blaster**[^SWVE-1] was a model[^Beginnings-2] of [[Bla
 - ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest)
 
    [[Sideshow Collectibles|Sixth Scale Figures]] (Pack: [General Grievous](https://www.sideshow.com/collectibles/star-wars-general-grievous-sideshow-collectibles-1000272))  ([backup link](https://web.archive.org/web/20220125205733/https://www.sideshow.com/collectibles/star-wars-general-grievous-sideshow-collectibles-1000272))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [blasters](https://web.archive.org/web/20131207001410/http://starwars.com/explore/encyclopedia/technology/blasters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/blasters) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous](https://web.archive.org/web/20140108174208/http://starwars.com/explore/encyclopedia/characters/generalgrievous) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalgrievous) is defunct) (Indirect mention only)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Helmets: General Grievous (First identified as DT-57 blaster and DT-57 "Annihilator")

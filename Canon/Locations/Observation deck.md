@@ -49,7 +49,6 @@ Aboard a [[Starship|starship]], an **observation deck** or **observation platfor
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 - *[[Star Wars - Millennium Falcon - A 3D Owner's Guide|Star Wars: Millennium Falcon: A 3D Owner's Guide]]*
@@ -58,5 +57,5 @@ Aboard a [[Starship|starship]], an **observation deck** or **observation platfor
 ## Notes and references
 
 [^RotS-1]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^Encyclopedia-2]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 [^MF-3D-3]: *[[Star Wars - Millennium Falcon - A 3D Owner's Guide|Star Wars: Millennium Falcon: A 3D Owner's Guide]]*

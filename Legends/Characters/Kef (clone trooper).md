@@ -49,7 +49,7 @@ Kef was mentioned in *[[Republic Commando - Order 66|Republic Commando: Order 66
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) — Based on corresponding biographical and physical details for all [[Clone trooper|clone troopers]]
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) — Based on corresponding biographical and physical details for all [[Clone trooper|clone troopers]]
 [^Date-2]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]* states that Kef [[Death - Legends|died]] during the [[Clone Wars - Legends|Clone Wars]], which *[[The New Essential Chronology]]* dates to between [[22 BBY - Legends|22 BBY]] and [[19 BBY - Legends|19 BBY]].
 [^Order-66-3]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 [^Clone-Databank-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)

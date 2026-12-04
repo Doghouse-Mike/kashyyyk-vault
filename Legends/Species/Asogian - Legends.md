@@ -128,7 +128,6 @@ E.T. also made a cameo appearance in "[[Hate Leads to Lollipops]]," a light-hear
 
    "[[Classic Moment|Classic Moment: Vote of No Confidence]]" — [[Star Wars Insider 128|*Star Wars Insider* 128]]
 - [[The Official Star Wars Fact File Part 9|*The Official Star Wars Fact File Part* 9]] PKS 1-2: PK-series Worker Droid
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Senate](https://web.archive.org/web/20140129020410/http://starwars.com/explore/encyclopedia/groups/galacticsenate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticsenate) is defunct) (Picture only)
 - [The Cinema Behind *Star Wars*: *E.T. the Extra-Terrestrial*](https://web.archive.org/web/20171217043256/https://www.starwars.com/news/the-cinema-behind-star-wars-e-t-the-extra-terrestrial) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-cinema-behind-star-wars-e-t-the-extra-terrestrial) is obsolete)

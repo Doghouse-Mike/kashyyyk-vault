@@ -57,7 +57,7 @@ This **[[BX-series droid commando]]** served on [[Anaxes]] during the [[Battle o
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
 [^Bad-Batch-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Bad Batch (episode)|The Bad Batch]]"
-[^CommandoDroidSWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-3]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 
 In other languages
 

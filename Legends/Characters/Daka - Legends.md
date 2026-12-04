@@ -88,22 +88,18 @@ In the [[2012]] *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*, it was r
    "[[10 Amazing Moments from Star Wars - The Clone Wars - Season Four|10 Amazing Moments from *Star Wars: The Clone Wars*: Season Four]]" — [[Star Wars Insider 134|*Star Wars Insider* 134]]
 - *[[Star Wars - The Clone Wars Annual 2013|Star Wars: The Clone Wars Annual 2013]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mother Talzin](https://web.archive.org/web/20131226051849/http://starwars.com/explore/encyclopedia/characters/mothertalzin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mothertalzin) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Old Daka](https://web.archive.org/web/20140222115812/http://starwars.com/explore/encyclopedia/characters/olddaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/olddaka) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Old Daka](https://web.archive.org/web/20140222115812/http://starwars.com/explore/encyclopedia/characters/olddaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/olddaka) is defunct)
+[^Encyclopedia-1]:  [Old Daka](https://web.archive.org/web/20140222115812/http://starwars.com/explore/encyclopedia/characters/olddaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/olddaka) is defunct)
 [^ERC-2]: *[[The Essential Reader's Companion]]*
 [^Massacre-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
 [^BookOfSith-4]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*

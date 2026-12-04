@@ -101,7 +101,6 @@ The design of this starship was inspired by the cervical vertebra of the dinosau
 
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
 - ["Plan of Dissent" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022107/https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
 - [[Star Wars - Build the Millennium Falcon 61|*Star Wars: Build the Millennium Falcon* 61]] [[Starship Fact File|Starship Fact File: Umbaran Starfighter]]
@@ -121,7 +120,7 @@ The design of this starship was inspired by the cervical vertebra of the dinosau
 
 [^SW-EOSAOV-SE--1]: [[Star Wars Encyclopedia of Starfighters and Other Vehicles (second edition)|*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition]]
 [^Databank-Umbaran-Starfighter-2]: [Umbaran Starfighter](https://www.starwars.com/databank/umbaran-starfighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191107022126/https://www.starwars.com/databank/umbaran-starfighter))
-[^SWE-Umbaran-starfighter-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
+[^SWE-Umbaran-starfighter-3]:  [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
 [^Plan-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^Falcon61-5]: [[Star Wars - Build the Millennium Falcon 61|*Star Wars: Build the Millennium Falcon* 61]] [[Guide to the Galaxy|Guide to the Galaxy: Galactic Time and Dates]]
 [^Darkness-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"

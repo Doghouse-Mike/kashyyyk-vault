@@ -44,7 +44,6 @@ In [[20 BBY - Legends|20 BBY]][^Slaves-of-the-Republic-Date-2] during the [[Clon
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct) (First identified as mission to Zygerria)
 

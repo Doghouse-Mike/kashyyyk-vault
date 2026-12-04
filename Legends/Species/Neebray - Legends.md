@@ -114,7 +114,6 @@ Similar creatures included the [[Thranta - Legends|thranta]] and [[Oswaft]].
 
    [Rugosa](https://web.archive.org/web/20100326065155/http://starwars.com/databank/location/rugosa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/rugosa/index.html) is defunct) (First identified as Neebray)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
 - *[[Fly Casual]]* (as Neebray manta)

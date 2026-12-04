@@ -34,10 +34,8 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sugi](https://web.archive.org/web/20140530012327/http://starwars.com/explore/encyclopedia/characters/sugi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sugi) is defunct) (First identified as Sugi's bounty hunters)
 - *[[Collapse of the Republic]]* (First identified as Sugi's crew)
@@ -51,8 +49,8 @@ tags:
 
 ## Notes and references
 
-[^Embo-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
-[^Sugi-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sugi](https://web.archive.org/web/20140530012327/http://starwars.com/explore/encyclopedia/characters/sugi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sugi) is defunct)
+[^Embo-1]:  [Embo](https://web.archive.org/web/20140531225212/http://starwars.com/explore/encyclopedia/characters/embo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/embo) is defunct)
+[^Sugi-2]:  [Sugi](https://web.archive.org/web/20140530012327/http://starwars.com/explore/encyclopedia/characters/sugi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sugi) is defunct)
 [^Collapse-3]: *[[Collapse of the Republic]]*
 [^Bounty-Hunters-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Bounty Hunters (episode)|Bounty Hunters]]"
 

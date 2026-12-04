@@ -153,43 +153,32 @@ Dogma first appeared in the episode "[[Darkness on Umbara]]" of *[[Star Wars - T
 
    "[[Animated Discussion]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
 - [[Star Wars - The Clone Wars Comic 6.29|*Star Wars: The Clone Wars* Comic 6.29]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC Trooper Fives](https://web.archive.org/web/20140115045643/http://starwars.com/explore/encyclopedia/characters/arctrooperfives) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/arctrooperfives) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dogma](https://web.archive.org/web/20131101072916/http://starwars.com/explore/encyclopedia/characters/dogma) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dogma) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hardcase](https://web.archive.org/web/20131206145402/http://starwars.com/explore/encyclopedia/characters/hardcase) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hardcase) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jesse](https://web.archive.org/web/20131206163602/http://starwars.com/explore/encyclopedia/characters/jesse) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jesse) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tup](https://web.archive.org/web/20131212094800/http://starwars.com/explore/encyclopedia/characters/tup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vixus](https://web.archive.org/web/20131212113341/http://starwars.com/explore/encyclopedia/characters/vixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/vixus) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^DOU-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^Clone-Databank-3]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^General-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"

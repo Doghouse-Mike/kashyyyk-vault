@@ -61,7 +61,6 @@ During the [[Battle of Coruscant]], one of the last major engagements during the
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct) (First identified as Squad Seven)
 - [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] [[Starship Fact File|Starship Fact File: ARC-170 Starfighter]] (First identified as Clone Flight Squad Seven)

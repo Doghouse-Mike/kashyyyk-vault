@@ -108,16 +108,12 @@ Lagos first appeared in "[[The Academy]],"[^The-Academy-3] the sixth episode in 
 
 - ["The Academy" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111129023853/https://www.starwars.com/explore/the-clone-wars/ep306) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep306) is obsolete)
 - ["The Lawless" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130202050440/https://www.starwars.com/explore/the-clone-wars/ep516) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep516) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Amis](https://web.archive.org/web/20140118083003/http://starwars.com/explore/encyclopedia/characters/amis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/amis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Korkie Kryze](https://web.archive.org/web/20140109225629/http://starwars.com/explore/encyclopedia/characters/korkie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/korkie) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lagos](https://web.archive.org/web/20140120075126/http://starwars.com/explore/encyclopedia/characters/lagos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lagos) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Soniee](https://web.archive.org/web/20140120074700/http://starwars.com/explore/encyclopedia/characters/soniee) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/soniee) is defunct)
 - *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*

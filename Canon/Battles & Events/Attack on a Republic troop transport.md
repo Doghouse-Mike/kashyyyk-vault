@@ -38,7 +38,6 @@ Shortly after the [[First Battle of Geonosis]], two [[Confederacy of Independent
 ## Sources
 
 - ["The Deserter" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-deserter-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033652/https://www.starwars.com/series/clone-wars/the-deserter-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cut Lawquane](https://web.archive.org/web/20130430205558/http://starwars.com/explore/encyclopedia/characters/cutlawquane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cutlawquane) is defunct) (Indirect mention only)
 

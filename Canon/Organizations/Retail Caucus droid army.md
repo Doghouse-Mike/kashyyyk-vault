@@ -30,7 +30,6 @@ The [[Retail Caucus]], a minor corporate body[^Front-Lines-4] based on the [[Pla
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct) (First mentioned)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
@@ -38,7 +37,7 @@ The [[Retail Caucus]], a minor corporate body[^Front-Lines-4] based on the [[Pla
 
 ## Notes and references
 
-[^Retail-Caucus-droid-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
+[^Retail-Caucus-droid-1]:  [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
 [^Rise-of-the-Separatists-2]: *[[Rise of the Separatists]]*
 [^Galactic-Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Front-Lines-4]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*

@@ -48,13 +48,10 @@ A **hovertank**—or **hover tank**—also referred to as a **repulsortank**, wa
 ## Sources
 
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hondo Ohnaka](https://web.archive.org/web/20140605144425/http://starwars.com/explore/encyclopedia/characters/hondoohnaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hondoohnaka) is defunct) (as repulsortank)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pirate Speeder Tank](https://web.archive.org/web/20140531011651/http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-speeder-tank) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 - [The Tools to Creating Blockades and Wars, Courtesy of the Trade Federation](https://web.archive.org/web/20180413023333/https://www.starwars.com/news/star-wars-trade-federation-ships-and-vehicles) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-trade-federation-ships-and-vehicles) is obsolete)

@@ -135,7 +135,6 @@ Bric is featured in a [[Canon|non-canonical]] event in the *[[Star Wars - The Cl
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - ["Clone Cadets" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164258/https://www.starwars.com/series/clone-wars/clone-cadets-episode-guide))

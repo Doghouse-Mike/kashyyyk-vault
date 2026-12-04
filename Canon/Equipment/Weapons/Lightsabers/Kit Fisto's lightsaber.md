@@ -62,7 +62,6 @@ tags:
 ## Sources
 
 - ["Lair of Grievous" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lair-of-grievous-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200421171827/https://www.starwars.com/series/clone-wars/lair-of-grievous-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 15|*Star Wars Helmet Collection*: Commander Bacara]] Highlights of the Saga: Palpatine Unmasked

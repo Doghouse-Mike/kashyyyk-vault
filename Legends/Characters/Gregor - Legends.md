@@ -136,17 +136,15 @@ Gregor's helmet markings are based on the hash-marks that [Boston Bruins](https:
    "[[Unexpected Journeys]]" — [[Star Wars Insider 140|*Star Wars Insider* 140]] (reprinted in [[Star Wars Insider Special Edition 2014|Special Edition 2014]] and [[Star Wars - Heroes of the Force|Heroes of the Force]])
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
 
 ## Notes and references
 
-[^Gregor-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
+[^Gregor-1]:  [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
 [^Clone-Databank-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^MIA-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 [^Guide-4]: "[[Guide to the Grand Army of the Republic]]" states that all [[Clone commando - Legends|clone commandos]] were part of the [[Special Operations Brigade - Legends|Special Operations Brigade]].

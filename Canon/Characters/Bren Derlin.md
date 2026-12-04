@@ -123,7 +123,6 @@ Major Bren Derlin first appeared in the [[1980]] [[Original trilogy|original tri
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Highlights of the Saga: Ground Assault on Hoth (Picture only)

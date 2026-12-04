@@ -147,7 +147,6 @@ Initially, it was undecided how Medon was to be realized onscreen–whether a pr
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 
@@ -183,7 +182,7 @@ Initially, it was undecided how Medon was to be realized onscreen–whether a pr
 [^CE-Expanded-Edition-4]: *[[Star Wars - Character Encyclopedia, Updated and Expanded Edition|Star Wars: Character Encyclopedia, Updated and Expanded Edition]]*
 [^RotS-5]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Note-6]: According to  [Tion Medon](https://www.starwars.com/databank/tion-medon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200128213722/https://www.starwars.com/databank/tion-medon)) Tion Medon is a [[Port Administrator]]. Since *[[Collapse of the Republic]]* establishes that all Port Administrators were part of the Utapaun Committee [[Planet|planetary]] government, it can be deduced that Tion Medon was part of the government.
-[^SWE-Tion-Medon-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^SWE-Tion-Medon-7]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^BMF-30-8]: [[Star Wars - Build the Millennium Falcon 30|*Star Wars: Build the Millennium Falcon* 30]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Utapau]]
 [^Collapse-9]: *[[Collapse of the Republic]]*
 [^On-the-Front-Lines-10]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*

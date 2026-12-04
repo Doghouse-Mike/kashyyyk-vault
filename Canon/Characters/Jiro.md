@@ -61,10 +61,8 @@ Jiro first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wa
 
 - ["Revival" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120925000018/https://www.starwars.com/explore/the-clone-wars/ep501) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep501) is obsolete)
 - ["Revival" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revival-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200220160330/https://www.starwars.com/series/clone-wars/revival-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -79,7 +77,7 @@ Jiro first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wa
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
+[^SWE-1]:  [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
 [^Revival-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
 [^Data-3]: [Jiro](https://www.starwars.com/databank/jiro) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191117101034/https://www.starwars.com/databank/jiro))
 [^TCW-f-4]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]

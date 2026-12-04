@@ -58,13 +58,10 @@ The **deactivator hold-out pistol**[^Rush-Clovis-Encyclopedia-4] was a [[Hold-ou
 
 - ["Senate Spy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-spy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/senate-spy-episode-guide))
 - ["Voyage of Temptation" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323033651/https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Duchess Satine Kryze](https://web.archive.org/web/20131218181805/http://starwars.com/explore/encyclopedia/characters/duchesssatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/duchesssatine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mantu](https://web.archive.org/web/20140531062157/http://starwars.com/explore/encyclopedia/characters/mantu) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mantu) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct) (First identified as deactivator hold-out pistol)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* (Picture only)
@@ -74,7 +71,7 @@ The **deactivator hold-out pistol**[^Rush-Clovis-Encyclopedia-4] was a [[Hold-ou
 [^Senate-Spy-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Spy]]"
 [^Voyage-of-Temptation-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
 [^Senate-Murders-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
-[^Rush-Clovis-Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
+[^Rush-Clovis-Encyclopedia-4]:  [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 
 In other languages
 

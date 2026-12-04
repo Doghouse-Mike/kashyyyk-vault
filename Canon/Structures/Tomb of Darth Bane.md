@@ -68,10 +68,8 @@ The tomb of Darth Bane made its first appearance in "[[Sacrifice (episode)|Sacri
 ## Sources
 
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (First identified as tomb of Darth Bane)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]] Databank A-Z: B1 Battle Droid–Bantha
@@ -84,11 +82,11 @@ The tomb of Darth Bane made its first appearance in "[[Sacrifice (episode)|Sacri
 
 ## Notes and references
 
-[^SWE-Moraband-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
+[^SWE-Moraband-1]:  [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 [^Sacrifice-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sacrifice (episode)|Sacrifice]]"
 [^Sacrifice-Episode-Gallery-3]: ["Sacrifice" Episode Gallery](https://www.starwars.com/series/clone-wars/sacrifice-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191016072257/https://www.starwars.com/series/clone-wars/sacrifice-episode-gallery)) (Slide 4)
 [^RotS-4]: *[[Rise of the Separatists]]*
-[^SWEBane-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^SWEBane-5]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^Galactic-Atlas-6]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 
 In other languages

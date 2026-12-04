@@ -68,10 +68,8 @@ In combat, Stone wore [[Phase I clone trooper armor]]. During the mission to Flo
 ## Sources
 
 - ["The Gungan General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232322/https://www.starwars.com/series/clone-wars/the-gungan-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct) (First identified as Stone and CC-5869)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct) (Picture only)
 - [[Star Wars - Build the Millennium Falcon 67|*Star Wars: Build the Millennium Falcon* 67]] [[Starship Fact File|Starship Fact File: *Nu*-class Attack/Transport Shuttle]]
@@ -83,7 +81,7 @@ In combat, Stone wore [[Phase I clone trooper armor]]. During the mission to Flo
 
 ## Notes and references
 
-[^SWE-Stone-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
+[^SWE-Stone-1]:  [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct)
 [^DB-Stone-2]: [Clone Commander Stone](https://www.starwars.com/databank/clone-commander-stone) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170605001652/https://www.starwars.com/databank/clone-commander-stone))
 [^CT-Databank-3]: [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))
 [^The-Gungan-General-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"

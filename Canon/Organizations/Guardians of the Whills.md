@@ -127,7 +127,7 @@ A later, canon interpretation of this scene was featured in *[[Star Wars - The C
 [^Annotated-15]: *[[Star Wars - The Annotated Screenplays|Star Wars: The Annotated Screenplays]]*
 [^MakingOfROTS-16]: *[[The Making of Star Wars Revenge of the Sith]]*
 [^Episode-III-script-17]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] screenplay
-[^Qui-GonSWE-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
+[^Qui-GonSWE-18]:  [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
 [^QuiGonBioGallery-19]: [Qui-Gon Jinn Biography Gallery](https://www.starwars.com/databank/qui-gon-jinn-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200724172818/https://www.starwars.com/databank/qui-gon-jinn-biography-gallery))
 [^Destiny-20]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Destiny (The Clone Wars)|Destiny]]"
 

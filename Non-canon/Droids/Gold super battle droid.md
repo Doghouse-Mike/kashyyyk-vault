@@ -48,6 +48,6 @@ A gold super battle droid loyal to the [[Confederacy of Independent Systems - Le
 
 ## Notes and references
 
-[^SWE-super-battle-droid-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
+[^SWE-super-battle-droid-1]:  [super battle droid](https://web.archive.org/web/20131026120644/http://starwars.com/explore/encyclopedia/technology/superbattledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superbattledroid) is defunct)
 [^SWCE-2]: *[[Star Wars Character Encyclopedia]]*
 [^LEGO-SW-III-3]: *[[LEGO Star Wars III - The Clone Wars|LEGO Star Wars III: The Clone Wars]]*

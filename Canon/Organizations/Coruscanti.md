@@ -71,7 +71,7 @@ Those who identified themselves as Coruscanti often had what some would consider
 [^DB-Coruscant-5]: [Coruscant](https://www.starwars.com/databank/coruscant) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150429/https://www.starwars.com/databank/coruscant))
 [^SWCL-6]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^DB-Letta-7]: [Letta Turmond](https://www.starwars.com/databank/letta-turmond) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200325193403/https://www.starwars.com/databank/letta-turmond))
-[^DB-Divo-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
+[^DB-Divo-8]:  [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
 [^Galactic-Atlas-9]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^MOF-10]: *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]*
 [^Episode-VI-11]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]

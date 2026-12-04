@@ -82,13 +82,10 @@ Sinrich was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: T
    "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 - [[Star Wars - The Clone Wars Comic 6.32|*Star Wars: The Clone Wars* Comic 6.32]]
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [holographic disguise matrix](https://web.archive.org/web/20131028013824/http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/holographicdisguisematrix) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 - [*Star Wars* Blasters: So Uncivilized, But So Awesome](https://web.archive.org/web/20200309142451/https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-blasters-so-uncivilized-but-so-awesome) is obsolete)
@@ -97,7 +94,7 @@ Sinrich was created for the TV series *[[Star Wars - The Clone Wars|Star Wars: T
 
 [^SWI132-1]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: Who's Who: The Bounty Hunters!]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]]
 [^TB-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Box]]"
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
+[^SWE-3]:  [Sinrich](https://web.archive.org/web/20131111211920/http://starwars.com/explore/encyclopedia/characters/sinrich) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sinrich) is defunct)
 [^Trivia-4]: ["The Box" Trivia Gallery](https://www.starwars.com/series/clone-wars/the-box-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200229102709/https://www.starwars.com/series/clone-wars/the-box-trivia-gallery)) (Slide 4)
 
 In other languages

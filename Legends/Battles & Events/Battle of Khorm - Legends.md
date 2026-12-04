@@ -276,7 +276,6 @@ The Battle of Khorm was the focus of the [[2009]] [[Star Wars - The Clone Wars -
 - [[The Official Star Wars Fact File Part 4 (2014)|*The Official Star Wars Fact File Part* 4 (2014)]] SWO 1-2: CK-6 'Freeco' Swoop Bike
 - [[The Official Star Wars Fact File Part 6|*The Official Star Wars Fact File Part* 6]] OZZ 1-2: Kendel Ozzel
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Clone Commander Wolffe](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct) (Indirect mention only)
 - [[The Official Star Wars Fact File Part 23|*The Official Star Wars Fact File Part* 23]] PLO 1-6: Plo Koon

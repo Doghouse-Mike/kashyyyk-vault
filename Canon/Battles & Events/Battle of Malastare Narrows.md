@@ -81,10 +81,8 @@ The Battle of Malastare Narrows was first mentioned in "[[Cat and Mouse]],"[^Cat
 
 - [*The Clone Wars* Episode Guide: Cat and Mouse](https://web.archive.org/web/20110713001323/https://www.starwars.com/theclonewars/guide/episode216.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode216.html) is defunct)
 - ["Cat and Mouse" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161205/https://www.starwars.com/series/clone-wars/cat-and-mouse-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Trench](https://web.archive.org/web/20131212101344/http://starwars.com/explore/encyclopedia/characters/admiraltrench) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiraltrench) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Wulff Yularen](https://web.archive.org/web/20131212102156/http://starwars.com/explore/encyclopedia/characters/yularen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yularen) is defunct)
 - *[[Ultimate Star Wars]]*

@@ -71,7 +71,7 @@ This **MC80 star cruiser** was a [[MC80 Liberty Type Heavy Star Cruiser|MC80 *Li
 
 [^UltimateSW-1]: *[[Ultimate Star Wars]]*
 [^Battlefront-II-2]: *[[Star Wars Battlefront II]]*
-[^Databank-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
+[^Databank-3]:  [Mon Calamari star cruiser](https://web.archive.org/web/20140108203604/http://starwars.com/explore/encyclopedia/technology/moncalcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/moncalcruiser) is defunct)
 
 In other languages
 

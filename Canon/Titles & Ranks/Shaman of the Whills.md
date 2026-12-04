@@ -35,14 +35,13 @@ The final three episodes of the sixth season of the television series *[[Star Wa
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct) (First mentioned)
 - [Qui-Gon Jinn](https://www.starwars.com/databank/qui-gon-jinn) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042334/https://www.starwars.com/databank/qui-gon-jinn))
 
 ## Notes and references
 
-[^Qui-GonSWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
+[^Qui-GonSWE-1]:  [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
 [^TCW-Sacrifice-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sacrifice (episode)|Sacrifice]]"
 [^MakingOfROTS-3]: *[[The Making of Star Wars Revenge of the Sith]]*
 [^Episode-III-Screenplay-4]: [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]

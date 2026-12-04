@@ -41,10 +41,8 @@ During the waning [[Standard day|days]] of the [[Galactic Republic]], such dutie
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct) (First identified as Jedi investigator)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tera Sinube](https://web.archive.org/web/20131112060135/http://starwars.com/explore/encyclopedia/characters/terasinube) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/terasinube) is defunct)
 - *[[Endless Vigil]]*
@@ -63,7 +61,7 @@ During the waning [[Standard day|days]] of the [[Galactic Republic]], such dutie
 ## Notes and references
 
 [^Russo-ISC-Databank-1]: [Russo-ISC](https://www.starwars.com/databank/russo-isc) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051813/https://www.starwars.com/databank/russo-isc))
-[^Russo-ISC-SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+[^Russo-ISC-SWE-2]:  [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 [^Endless-Vigil-3]: *[[Endless Vigil]]*
 [^Tera-Sinube-4]: [Tera Sinube](https://www.starwars.com/databank/tera-sinube) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805042536/https://www.starwars.com/databank/tera-sinube))
 

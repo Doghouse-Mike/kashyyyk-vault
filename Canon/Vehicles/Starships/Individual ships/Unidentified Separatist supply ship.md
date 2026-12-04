@@ -80,7 +80,6 @@ This DH-Omni Support Vessel first appeared in "[[Plan of Dissent]],"[^Plan-of-Di
 ## Sources
 
 - ["Plan of Dissent" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111107162727/https://www.starwars.com/explore/the-clone-wars/ep409) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep409) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 - [[Star Wars - Build the Millennium Falcon 70|*Star Wars: Build the Millennium Falcon* 70]] [[Starship Fact File|Starship Fact File: Separatist Supply Ship]]
@@ -89,9 +88,9 @@ This DH-Omni Support Vessel first appeared in "[[Plan of Dissent]],"[^Plan-of-Di
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
+[^Encyclopedia-1]:  [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 [^Massacre-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
-[^Encyclopedia-Landing-Craft-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
+[^Encyclopedia-Landing-Craft-3]:  [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
 [^Date-4]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places the events of "[[Prisoners]]" and "[[Crisis on Naboo]]" to [[20 BBY]]. As this episode takes place between those two episodes according to  [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)), the events of "[[Plan of Dissent]]," including the destruction of the [[Dual Hemisphere-Omni Support Vessel]] over [[Umbara]], must also take place in 20 [['ABY-BBY' dating system|BBY]].
 [^Plan-of-Dissent-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^Battles-6]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*

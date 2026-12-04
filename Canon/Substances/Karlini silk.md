@@ -109,7 +109,6 @@ Karlini silk was created for *[[Queen's Shadow]]*, a [[2019]] young-adult [[Cano
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]* (Indirect mention only)

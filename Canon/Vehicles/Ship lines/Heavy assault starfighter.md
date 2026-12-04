@@ -39,14 +39,13 @@ A **heavy assault starfighter** was a type of [[Starfighter|starfighter]] used i
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [B-wing fighter](https://web.archive.org/web/20140108201613/http://starwars.com/explore/encyclopedia/technology/bwingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bwingfighter) is defunct) (First identified as heavy assault starfighter)
 - [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] [[Starship Fact File|Starship Fact File: ARC-170 Starfighter]]
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [B-wing fighter](https://web.archive.org/web/20140108201613/http://starwars.com/explore/encyclopedia/technology/bwingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bwingfighter) is defunct)
+[^SWE-1]:  [B-wing fighter](https://web.archive.org/web/20140108201613/http://starwars.com/explore/encyclopedia/technology/bwingfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bwingfighter) is defunct)
 [^BMF-36-2]: [[Star Wars - Build the Millennium Falcon 36|*Star Wars: Build the Millennium Falcon* 36]] [[Starship Fact File|Starship Fact File: ARC-170 Starfighter]]
 [^Card-Trader-3]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [B-wing Fighter](https://starwarscardtrader.fandom.com/wiki/B-wing_Fighter_-_Blueprints)
 [^Blade-Kuat-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron - Kuat|Blade Squadron: Kuat]]" — [[Star Wars Insider 168|*Star Wars Insider* 168]]

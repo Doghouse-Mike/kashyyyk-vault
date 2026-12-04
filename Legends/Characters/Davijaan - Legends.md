@@ -127,7 +127,6 @@ Odd Ball was portrayed by [[Temuera Morrison]] in [[Star Wars - Episode III Reve
 - *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#097: Odd Ball (Clone Pilot)](https://www.rebelscum.com/VC97_Odd_Ball.asp))  ([backup link](https://web.archive.org/web/20210307063719/https://www.rebelscum.com/VC97_Odd_Ball.asp))
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: [Odd Ball](https://www.tcdb.com/viewcard.cfm/sid/94674/cid/6655615/2013-topps-star-wars:-galactic-files-series-2-452-odd-ball)  ([backup link](https://web.archive.org/web/20231209052111/https://www.tcdb.com/viewcard.cfm/sid/94674/cid/6655615/2013-topps-star-wars:-galactic-files-series-2-452-odd-ball)) (First identified as Red Two)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
 

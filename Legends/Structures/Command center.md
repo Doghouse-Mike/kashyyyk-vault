@@ -203,7 +203,6 @@ Command centers appear in the [[2001]] [[Star Wars video games|video game]] *[[S
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [Strategic Command Center](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/strategic-command-center-balance-of-the-force-d01-46)  ([backup link](https://web.archive.org/web/20251106175254/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/strategic-command-center-balance-of-the-force-d01-46))
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [Tactical Command Center](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tactical-command-center-balance-of-the-force-d01-44)  ([backup link](https://web.archive.org/web/20251106180539/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tactical-command-center-balance-of-the-force-d01-44))
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 

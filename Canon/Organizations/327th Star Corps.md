@@ -125,7 +125,6 @@ The 327th appears in the non-canon comic "[[From Top to Bottom]]," which depicts
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Bly](https://web.archive.org/web/20131221190229/http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) is defunct) (First identified as 327th Star Corps)
 - [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order
@@ -173,7 +172,7 @@ The 327th appears in the non-canon comic "[[From Top to Bottom]]," which depicts
 [^SWCEUE-14]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
 [^Battles-15]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 [^Tarkin-16]: [[Tarkin (novel)|*Tarkin*]]
-[^Bly-SWE-17]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Bly](https://web.archive.org/web/20131221190229/http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) is defunct)
+[^Bly-SWE-17]:  [Clone Commander Bly](https://web.archive.org/web/20131221190229/http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) is defunct)
 [^13th-SWCC-Pin-18]: [52041 - Star Wars Celebration 2022 - Mystery Helmets Collection - 327th Star Corps - Misc - Disney Licensed](https://pinandpop.com/pins/52041/star-wars-celebration-2022-mystery-helmets-collection-327th-star-corps) on [pinandpop.com](https://pinandpop.com) ([backup link](https://archive.ph/Y1kwv))
 [^Top2Bottom-19]: ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest) "[[From Top to Bottom]]" — [[LEGO Star Wars 140|*LEGO Star Wars* 140]]
 

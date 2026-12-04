@@ -53,7 +53,6 @@ A **Pirate King**,[^Smuggler-s-Guide-4] or **pirate king**,[^Dawn-1] was a term 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct) (First identified as pirate king)
 - *[[Dawn of Rebellion]]*

@@ -103,7 +103,6 @@ The craft's design was based on original concept art for the [[Lambda-class T-4a
 ## Sources
 
 - ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete) (slide 6)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct) (First identified as HH-87 Starhopper)
 - *[[Lords of Nal Hutta]]*
@@ -111,7 +110,7 @@ The craft's design was based on original concept art for the [[Lambda-class T-4a
 ## Notes and references
 
 [^LoNH-1]: *[[Lords of Nal Hutta]]*
-[^databank-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
+[^databank-2]:  [HH-87 Starhopper](https://web.archive.org/web/20140108215247/http://starwars.com/explore/encyclopedia/technology/hh87starhopper) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hh87starhopper) is defunct)
 [^Escape-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^SW-Annual-2011-4]: *[[Star Wars Annual 2011]]*
 [^trivia-5]: ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete) (slide 6)

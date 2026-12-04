@@ -75,7 +75,7 @@ Flanker was first mentioned in [[The Clone Wars - Cold Snap|*Cold Snap*]], a tie
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ERC-2]: *[[The Essential Reader's Companion]]* dates the [[Battle of Christophsis - Legends|Battle of Christophsis]] to [[22 BBY - Legends|22 BBY]]. As *[[The Clone Wars - Cold Snap|The Clone Wars: Cold Snap]]* depicts Flanker's [[Death - Legends|death]] during that battle, the [[Clone trooper - Legends|clone trooper]] must have passed away on [[Christophsis - Legends|Christophsis]] that [[Standard year - Legends|year]].
 [^The-Clone-Wars-Cold-Snap-3]: *[[The Clone Wars - Cold Snap|The Clone Wars: Cold Snap]]*
 [^clone-troopers-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)

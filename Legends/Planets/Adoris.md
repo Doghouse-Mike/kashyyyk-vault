@@ -64,14 +64,13 @@ The name "Adoris" originated in [[Otherspace (adventure)|*Otherspace*]], a [[198
 
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("adoris feline") (as [[Tooka - Legends|adoris feline]])
 - *[[The Essential Atlas]]* (First described)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct) (as [[Tooka - Legends|Adoris Feline]])
 
 ## Notes and references
 
 [^TEA-1]: *[[The Essential Atlas]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
+[^Encyclopedia-2]:  [tooka](https://web.archive.org/web/20131212104858/http://starwars.com/explore/encyclopedia/characters/tooka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tooka) is defunct)
 [^Otherspace-3]: [[Otherspace (adventure)|*Otherspace*]]
 [^Twinkle-4]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]]
 [^UnlicensedStatus-5]: Email from [[Jason Fry]] on [[July 9]], [[2012]] — Used with permission. [[Lucasfilm]] treats material from the various [[List of unlicensed sources|unlicensed roleplaying game magazines]] as [[Canon|non-canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity, with the only exceptions being the existence of those [[Planet - Legends|worlds]] and [[Star system - Legends|star systems]] that are referenced in *[[The Essential Atlas]]* and its [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]], and any other details that were referenced in, and thus canonized by, an official source.

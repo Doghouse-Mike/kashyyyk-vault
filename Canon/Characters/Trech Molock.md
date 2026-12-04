@@ -94,7 +94,7 @@ In the early drafts of "[[The Summit]]," the fifteenth episode of the [[The Bad 
 [^AIR-3]: "[[An Incident Report]]" — *[[From a Certain Point of View]]*
 [^Rise-4]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
 [^Date-5]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates the events set prior to the [[Battle of Yavin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[1 BBY]].
-[^Motti-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Admiral Motti](https://archive.is/ZQ55Q) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-motti) is defunct)
+[^Motti-6]:  [Admiral Motti](https://archive.is/ZQ55Q) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-motti) is defunct)
 [^Life-Debt-7]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
 [^RiseDate-8]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* states that thirty [[Standard year|years]] have passed since the end of the [[Galactic Civil War]] and [[Standard month|months]] have passed since the [[Battle of Exegol]]. As *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Galactic Concordance|end]] of the war to [[5 ABY]] and the Battle of Exegol to [[35 ABY]], the [[In-universe|in-universe]] *[[The Rise and Fall of the Galactic Empire]]* must have been published in 35 [['ABY-BBY' dating system|ABY]].
 [^TROSVD-9]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*

@@ -45,13 +45,12 @@ The ***Thief's Eye*** was a [[Yacht|yacht]] owned by [[King]] [[Katuunko]] of [[
 ## Sources
 
 - ["Witches of the Mist" Trivia Gallery](https://www.starwars.com/series/clone-wars/witches-of-the-mist-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200407184219/https://www.starwars.com/series/clone-wars/witches-of-the-mist-trivia-gallery))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct) (First identified as *Thief's Eye*)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
+[^SWE-1]:  [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
 [^Ambush-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 [^Witches-of-the-Mist-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Witches of the Mist]]"
 

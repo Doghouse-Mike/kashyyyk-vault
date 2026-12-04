@@ -82,10 +82,8 @@ The character of Daultay Dofine was conceived by director [[George Lucas]] for t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct)
 - [[Star Wars Helmet Collection 22|*Star Wars Helmet Collection*: Phase I Clone Trooper]] Databank A-Z: Gungans–Rako Hardeen (Picture only)
@@ -111,7 +109,7 @@ The character of Daultay Dofine was conceived by director [[George Lucas]] for t
 [^tpm-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^DB-DD-4]: [Daultay Dofine](https://www.starwars.com/databank/daultay-dofine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170806144529/https://www.starwars.com/databank/daultay-dofine))
 [^DB-TF-5]: [Trade Federation](https://www.starwars.com/databank/trade-federation) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200513132616/https://www.starwars.com/databank/trade-federation))
-[^SWE-Dofine-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
+[^SWE-Dofine-6]:  [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
 [^TPM-Journey-7]: *[[Star Wars Journeys - The Phantom Menace|Star Wars Journeys: The Phantom Menace]]*
 [^Battles-that-Changed-the-Galaxy-8]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 [^db-9]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Dofine, Daultay](https://web.archive.org/web/20100422054433/http://starwars.com/databank/character/daultaydofine/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/daultaydofine/index.html) is defunct)

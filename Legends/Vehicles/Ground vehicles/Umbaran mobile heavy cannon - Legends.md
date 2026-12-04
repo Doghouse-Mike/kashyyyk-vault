@@ -85,16 +85,14 @@ As the [[501st Legion - Legends|501st Legion]] of [[Clone trooper - Legends|clon
 
    "[[Notes from the Front Line]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]] (reprinted in [[Star Wars Insider Special Edition 2014|Special Edition 2014]] and [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75013 Umbaran MHC (Mobile Heavy Cannon)](https://brickipedia.fandom.com/wiki/75013_Umbaran_MHC_(Mobile_Heavy_Cannon%29))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct) (First identified as Umbaran mobile heavy cannon)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (First mentioned, as "Umbaran MHC tank")
 
 ## Notes and references
 
-[^SWE-Umbaran-MHC-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
+[^SWE-Umbaran-MHC-1]:  [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
 
 In other languages
 

@@ -90,13 +90,12 @@ During the last decade of the [[Galactic Republic - Legends|Galactic Republic]],
 - [[Star Wars - The Clone Wars Comic 6.50|*Star Wars: The Clone Wars* Comic 6.50]]
 - [[Star Wars - The Clone Wars Magazine 20|*Star Wars: The Clone Wars Magazine* 20]]
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] LEE 1-2: LE-BO2D9
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
 
 ## Notes and references
 
-[^SWE-Hydroid-Medusa-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
+[^SWE-Hydroid-Medusa-1]:  [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
 [^Water-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 
 In other languages

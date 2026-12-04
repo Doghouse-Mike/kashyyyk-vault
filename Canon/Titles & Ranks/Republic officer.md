@@ -66,10 +66,8 @@ However, in the aftermath of the Clone Wars and the subsequent [[Imperial Era|ri
 ## Sources
 
 - ["Storm Over Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030022/https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct) (First identified as Republic officer)
 - *[[Rise of the Separatists]]*

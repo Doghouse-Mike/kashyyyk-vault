@@ -76,7 +76,6 @@ The [[StarWars.com]] [[Encyclopedia (StarWars.com)|Encyclopedia]][^SWE-Guard-7] 
 - ["Duchess of Mandalore" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duchess-of-mandalore-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310191148/https://www.starwars.com/series/clone-wars/duchess-of-mandalore-episode-guide))
 - ["Corruption" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/corruption-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/corruption-episode-guide))
 - ["The Academy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-academy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/the-academy-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 - *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* (First identified as Mandalorian Guard)
@@ -95,7 +94,7 @@ The [[StarWars.com]] [[Encyclopedia (StarWars.com)|Encyclopedia]][^SWE-Guard-7] 
 [^Scum-and-Villainy-4]: *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
 [^TMP-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Mandalore Plot]]"
 [^Mandalorian-Guard-6]: [Mandalorian royal guard](https://www.starwars.com/databank/mandalorian-royal-guard) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260305031537/https://www.starwars.com/databank/mandalorian-royal-guard))
-[^SWE-Guard-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
+[^SWE-Guard-7]:  [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 [^DB-Mando-Guard-8]: [Mandalorian royal guard](https://www.starwars.com/databank/mandalorian-royal-guard) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260305031537/https://www.starwars.com/databank/mandalorian-royal-guard))
 [^Duchess-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
 [^Starfighters-10]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*

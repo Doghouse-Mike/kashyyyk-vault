@@ -198,7 +198,7 @@ Since the release of *The Art of Star Wars: The Clone Wars* reference book,[^The
 [^SoREpGuide-6]: ["Shades of Reason" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130129153015/https://www.starwars.com/explore/the-clone-wars/ep515) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep515) is obsolete)
 [^Corruption-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Corruption (episode)|Corruption]]"
 [^ShadowConspiracy-8]: *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*
-[^MandaloreEncyclopedia-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
+[^MandaloreEncyclopedia-9]:  [Mandalore](https://web.archive.org/web/20131218183826/http://starwars.com/explore/encyclopedia/locations/mandalore) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mandalore) is defunct)
 [^FLT-10]: *[[Friends Like These]]*
 [^TCWIV-11]: *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 [^TERC-12]: *[[The Essential Reader's Companion]]*
@@ -206,7 +206,7 @@ Since the release of *The Art of Star Wars: The Clone Wars* reference book,[^The
 [^TEA-14]: *[[The Essential Atlas]]*
 [^O66-15]: *[[Republic Commando - Order 66|Republic Commando: Order 66]]*
 [^VoT-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
-[^Guard-17]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
+[^Guard-17]:  [Mandalorian Guard](https://web.archive.org/web/20131024041600/http://starwars.com/explore/encyclopedia/groups/mandalorianguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorianguard) is defunct)
 [^DoM-18]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
 [^AFiN-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^Date-20]: According to the novel *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]*, the events of the takeover on Mandalore occur two years after those seen in the Mandalorian episode trilogy from the first season of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*—"[[The Mandalore Plot]]," "[[Voyage of Temptation]]," and "[[Duchess of Mandalore]]." These episodes are noted to take place in the year [[22 BBY - Legends|22 BBY]] by *[[The Essential Reader's Companion]]*.

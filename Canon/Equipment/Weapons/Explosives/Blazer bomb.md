@@ -50,7 +50,6 @@ Blazer bombs first appeared in "[[Liberty on Ryloth]]," the twenty-first epsiode
 ## Sources
 
 - ["Liberty on Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030249/https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide)) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct) (First identified as blazer bomb)
 - *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Pride of Mandalore Reinforcements Pack]] Card: [Blazer Bomb](https://xwing-miniatures-second-edition.fandom.com/wiki/Blazer_Bomb)
@@ -58,7 +57,7 @@ Blazer bombs first appeared in "[[Liberty on Ryloth]]," the twenty-first epsiode
 ## Notes and references
 
 [^Liberty-on-Ryloth-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
-[^hyena-bombers-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
+[^hyena-bombers-2]:  [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
 [^Date-3]: [[Brotherhood (novel)|*Brotherhood*]] is set between the [[First Battle of Geonosis]] and the [[Battle of Christophsis]], both of which are dated to [[22 BBY]] by *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
 [^Brotherhood-4]: [[Brotherhood (novel)|*Brotherhood*]]
 [^Liberty-on-Ryloth-air-date-5]: ["Liberty on Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030249/https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide))

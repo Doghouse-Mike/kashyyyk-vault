@@ -95,16 +95,14 @@ The design of this starship was inspired by the cervical vertebra of the [[Dinos
 
    "[[Super Trooper]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct) (First identified as Umbaran starfighter)
 
 ## Notes and references
 
-[^SWE-Umbaran-starfighter-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
+[^SWE-Umbaran-starfighter-1]:  [Umbaran starfighter](https://web.archive.org/web/20140429085645/http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranstarfighter) is defunct)
 [^Darkness-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^Plan-of-Dissent-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 [^The-General-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"

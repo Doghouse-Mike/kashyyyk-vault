@@ -168,7 +168,6 @@ Rys first appeared in "[[Ambush]]," the first episode in the [[The Clone Wars - 
 
 - [*The Clone Wars* Episode Guide: Ambush](https://web.archive.org/web/20110712020231/https://www.starwars.com/theclonewars/guide/episode001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode001.html) is defunct)
 - ["Ambush" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/ambush-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/ambush-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
 
@@ -204,7 +203,7 @@ Rys first appeared in "[[Ambush]]," the first episode in the [[The Clone Wars - 
 [^Rugosa-11]: [Rugosa](https://www.starwars.com/databank/rugosa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200323023611/https://www.starwars.com/databank/rugosa))
 [^VE-12]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^L-D-13]: "[[Sharing the Same Face]]" — *[[The Clone Wars - Stories of Light and Dark|The Clone Wars: Stories of Light and Dark]]*
-[^Thief-sEye-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
+[^Thief-sEye-14]:  [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
 [^ClonesData-15]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]
 [^Release-date-16]: [*The Clone Wars* Episode Guide: Ambush](https://web.archive.org/web/20110712020231/https://www.starwars.com/theclonewars/guide/episode001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode001.html) is defunct)
 [^Tweet-17]: [[Jason Fry]] ([@jasoncfry](https://twitter.com/jasoncfry)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20200915165731/https://twitter.com/jasoncfry/status/1305897740891762688)): "That last scene we know from ROTS -- Thire's one of the shocktroopers searching for Yoda. The other two glimpses are new. Rys is dead. Jek is wearing mottled armor and listening to his comlink. He reacts with disbelief and regret, but must obey. ..."  ([original link](https://twitter.com/jasoncfry/status/1305897740891762688) is obsolete)

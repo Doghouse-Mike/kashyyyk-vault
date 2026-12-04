@@ -69,7 +69,6 @@ During the [[Clone Wars]], Chancellor Palpatine directed the Republic's [[Republ
 ## Sources
 
 - ["The Zillo Beast Strikes Back" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-zillo-beast-strikes-back-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232324/https://www.starwars.com/series/clone-wars/the-zillo-beast-strikes-back-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct) (as Galactic Senate building)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Databank A-Z: Master Chief Bric–C-3PO (Picture only)

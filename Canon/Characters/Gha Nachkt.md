@@ -127,7 +127,6 @@ Gha Nachkt was created for the television series *[[Star Wars - The Clone Wars|S
 - [*The Clone Wars* Episode Guide: Lightsaber Lost](https://web.archive.org/web/20110615135637/https://www.starwars.com/theclonewars/guide/episode211.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode211.html) is defunct)
 - ["Downfall of a Droid" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/downfall-of-a-droid-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232326/https://www.starwars.com/series/clone-wars/downfall-of-a-droid-episode-guide))
 - ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [R2-D2](https://web.archive.org/web/20140624183233/http://starwars.com/explore/encyclopedia/characters/r2d2) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/r2d2) is defunct)
 - [[Star Wars Helmet Collection 24|*Star Wars Helmet Collection*: MagnaGuard]] Weapons & Uniforms: Terror of the IG-100s (Picture only)

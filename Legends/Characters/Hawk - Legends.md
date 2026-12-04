@@ -174,7 +174,6 @@ Hawk's card in [[Clone Wars Tactics|*Star Wars PocketModel TCG: Clone Wars Tacti
 - [The Clone Wars Answers: MASH Troopers?](https://www.starwars.com/video/the-clone-wars-answers-mash-troopers) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170222155731/https://www.starwars.com/video/the-clone-wars-answers-mash-troopers))
 - [[Star Wars - The Clone Wars Comic 6.46|*Star Wars: The Clone Wars* Comic 6.46]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)
 - ["Darkness on Umbara" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191026094558/https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide))
@@ -189,7 +188,7 @@ Hawk's card in [[Clone Wars Tactics|*Star Wars PocketModel TCG: Clone Wars Tacti
 [^Skin-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct) states that [[Clone trooper - Legends|clone troopers]] have identical faces, which are depicted as having a [[Color - Legends|tan]] complexion in the film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].
 [^TCWf-5]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^The-Hidden-Enemy-Decoded-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Hidden Enemy]]" (*[[Star Wars - The Clone Wars - Decoded|Decoded]]*)
-[^Encyclopedia-Gunship-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)
+[^Encyclopedia-Gunship-7]:  [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)
 [^Wild-Space-8]: *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]*
 [^ERC-9]: *[[The Essential Reader's Companion]]*
 [^The-Hidden-Enemy-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Hidden Enemy]]"
@@ -199,8 +198,8 @@ Hawk's card in [[Clone Wars Tactics|*Star Wars PocketModel TCG: Clone Wars Tacti
 [^Darkness-on-Umbara-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
 [^FF-2014-7-15]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] KAT 1-2: King Katuunko
 [^Explore-Darkness-on-Umbara-16]: ["Darkness on Umbara" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191026094558/https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide))
-[^Encyclopedia-Umbara-17]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
-[^Encyclopedia-Clone-Z-95-18]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
+[^Encyclopedia-Umbara-17]:  [Umbara](https://web.archive.org/web/20131206161513/http://starwars.com/explore/encyclopedia/locations/umbara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/umbara) is defunct)
+[^Encyclopedia-Clone-Z-95-18]:  [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 [^A-War-on-Two-Fronts-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
 [^Death-Sentence-1-20]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]
 [^Crisis-at-the-Heart-21]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Crisis at the Heart]]"

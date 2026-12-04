@@ -70,7 +70,6 @@ The pit droid was voiced by [[David Acord]], who also voiced Albee Dewaw, and [[
 ## Sources
 
 - ["Nomad Droids" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111008181707/https://www.starwars.com/explore/the-clone-wars/ep406) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep406) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [pit droid](https://web.archive.org/web/20131024222921/http://starwars.com/explore/encyclopedia/technology/pitdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pitdroid) is defunct)
 

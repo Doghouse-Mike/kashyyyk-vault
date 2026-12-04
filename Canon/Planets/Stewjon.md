@@ -62,7 +62,6 @@ The name of Obi-Wan Kenobi's homeworld was coined by [[George Lucas]], the creat
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct) (First mentioned)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Obi-Wan Kenobi - Padawan](https://starwarscardtrader.fandom.com/wiki/Obi-Wan_Kenobi_-_Padawan_-_Base_Series_1)
@@ -93,7 +92,7 @@ The name of Obi-Wan Kenobi's homeworld was coined by [[George Lucas]], the creat
 
 [^Timelines-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^SWApp-2]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [[Stewjon system]]
-[^Obi-Wan-Kenobi-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
+[^Obi-Wan-Kenobi-3]:  [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
 [^Age-4]: [[Age of Republic - Obi-Wan Kenobi 1|*Age of Republic - Obi-Wan Kenobi* 1]]
 [^Geektionary-5]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^Date-6]: *Age of Republic - Obi-Wan Kenobi* 1 takes place in between [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places in [[32 BBY]], and *[[Star Wars - Obi-Wan and Anakin|Star Wars: Obi-Wan and Anakin]]*. *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* dates [[Anakin Skywalker]]'s birth to [[41 BBY]], and since Anakin is 12 [[Standard year|years]] old in *Star Wars: Obi-Wan and Anakin*, it must take place in [[29 BBY]]. Therefore, *Age of Republic - Obi-Wan Kenobi* 1 must take place in between 29 [['ABY-BBY' dating system|BBY]] and 32 BBY.

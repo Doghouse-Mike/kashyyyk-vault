@@ -45,7 +45,6 @@ Riorians were originally created for the [[1983]] film [[Star Wars - Episode VI 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Video clip only)
 - *[[Star Wars By the Numbers]]*: [Every Alien Species in the Original Trilogy](https://web.archive.org/web/20201120134330/https://www.youtube.com/watch?v=yHVzcCGUM9U) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=yHVzcCGUM9U) is obsolete) (First identified as Riorian)

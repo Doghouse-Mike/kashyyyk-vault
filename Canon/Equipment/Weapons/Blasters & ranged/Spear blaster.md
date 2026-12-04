@@ -60,7 +60,6 @@ Where most rifles had a buttstock, the spear blaster had a large [[Blade (disamb
 ## Sources
 
 - ["Gungan Attack" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/gungan-attack-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422175122/https://www.starwars.com/series/clone-wars/gungan-attack-episode-guide)) (First identified as Blaster spear)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prince Lee-Char](https://web.archive.org/web/20140306190049/http://starwars.com/explore/encyclopedia/characters/princeleechar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/princeleechar) is defunct) (First identified as spear blaster)
 - *[[Forged in Battle]]* (Picture only)

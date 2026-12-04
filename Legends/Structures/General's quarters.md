@@ -98,7 +98,6 @@ Not long later, the *Invisible Hand* began plummeting towards Coruscant and the 
 - *[[Star Wars - Revenge of the Sith Incredible Cross-Sections|Star Wars: Revenge of the Sith Incredible Cross-Sections]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 

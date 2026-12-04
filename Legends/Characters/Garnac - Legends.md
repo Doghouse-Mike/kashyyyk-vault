@@ -86,7 +86,6 @@ His skills as a hunter were evident by the many trophies found adorning the wall
 - [Clone Card: Garnac](https://www.starwars.com/clonewars/tradingcards/cards/lg_garnac2.jpg) on [[StarWars.com]] (content obsolete and backup link not available)
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Garnac](https://web.archive.org/web/20140209135129/http://starwars.com/explore/encyclopedia/characters/garnac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/garnac) is defunct)
 

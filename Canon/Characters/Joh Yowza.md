@@ -68,14 +68,12 @@ Joh Yowza was added to the extended musical number in the [[The Star Wars Trilog
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt's palace](https://web.archive.org/web/20140508052205/http://starwars.com/explore/encyclopedia/locations/jabbaspalace) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/jabbaspalace) is defunct) (First identified as Joh Yowza, simultaneous with
 
-  ![[_attachments/Encyclopedia-Logo.jpg|81]]
+  
 
    [Sy Snootles](https://web.archive.org/web/20140222212552/http://starwars.com/explore/encyclopedia/characters/sysnootles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sysnootles) is defunct))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sy Snootles](https://web.archive.org/web/20140222212552/http://starwars.com/explore/encyclopedia/characters/sysnootles) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sysnootles) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Weapons & Uniforms: Jabba's Courtiers (Picture only)

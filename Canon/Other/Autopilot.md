@@ -43,7 +43,6 @@ While chasing a giant [[Kyber crystal|kyber crystal]], Skywalker set a [[Unident
 
 - ["Brain Invaders" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/brain-invaders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191005093608/https://www.starwars.com/series/clone-wars/brain-invaders-episode-guide))
 - ["Fugitive" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/fugitive-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320170523/https://www.starwars.com/series/clone-wars/fugitive-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo N-1 starfighter](https://web.archive.org/web/20131216023242/http://starwars.com/explore/encyclopedia/technology/naboostarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/naboostarfighter) is defunct)
 - [[Star Wars Helmet Collection 13|*Star Wars Helmet Collection*: Naboo Pilot]] Highlights of the Saga: The Battle of Naboo

@@ -36,7 +36,6 @@ During the [[Invasion of Naboo]] in [[32 BBY]],[^Timelines-2] the [[Lucrehulk-cl
 ## Sources
 
 - ["Jedi Crash" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031449/https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Highlights of the Saga: Kidnap of the Chancellor

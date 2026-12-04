@@ -32,14 +32,13 @@ Macro protocols were first mentioned in "[[Mystery of a Thousand Moons]]," the e
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jaybo Hood](https://web.archive.org/web/20140108161949/http://starwars.com/explore/encyclopedia/characters/jaybohood) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jaybohood) is defunct)
 
 ## Notes and references
 
 [^Mystery-of-a-Thousand-Moons-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mystery of a Thousand Moons]]"
-[^Jaybo-Hood-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jaybo Hood](https://web.archive.org/web/20140108161949/http://starwars.com/explore/encyclopedia/characters/jaybohood) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jaybohood) is defunct)
+[^Jaybo-Hood-2]:  [Jaybo Hood](https://web.archive.org/web/20140108161949/http://starwars.com/explore/encyclopedia/characters/jaybohood) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jaybohood) is defunct)
 [^Episode-Guide-3]: ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide))
 
 In other languages

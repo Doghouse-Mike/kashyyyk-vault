@@ -54,7 +54,6 @@ Nunb was portrayed by [[Kipsang Rotich]], who, according to [[Ben Burtt]], is a 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Nien Nunb - Millennium Falcon Co-Pilot](https://starwarscardtrader.fandom.com/wiki/Nien_Nunb_-_Millennium_Falcon_Co-Pilot_-_Base_Series_1)

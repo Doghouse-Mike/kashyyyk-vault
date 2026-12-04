@@ -43,6 +43,5 @@ In some battles, beam cannon turrets were constructed by [[Engineer - Legends|en
 - [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Squadrons Over Corellia]]* Card: [Heavy Particle Beam Cannon](https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Particle_Beam_Cannon_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Particle_Beam_Cannon_(card%29.JPG))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)

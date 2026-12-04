@@ -38,7 +38,6 @@ The Rishi Maze shared its name with the planet [[Rishi]] in the galaxy's [[Abrio
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kamino](https://web.archive.org/web/20140222214836/http://starwars.com/explore/encyclopedia/locations/kamino) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kamino) is defunct)
 - *[[Ultimate Star Wars]]*

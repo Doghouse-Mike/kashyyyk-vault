@@ -45,10 +45,8 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boonta Eve Classic Podracer Pilots](https://web.archive.org/web/20140110232645/http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/boontaevepodracers) is defunct) (Picture only) (Podracer only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sebulba](https://web.archive.org/web/20131226180429/http://starwars.com/explore/encyclopedia/characters/sebulba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sebulba) is defunct) (Mentioned under Related Tab; As "Elan Mak")
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Weapons & Uniforms: Sebulba and Rival Pilots

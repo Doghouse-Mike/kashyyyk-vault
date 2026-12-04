@@ -87,7 +87,6 @@ Kalifa appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]
 
 - [*The Clone Wars* Episode Guide: Padawan Lost](https://web.archive.org/web/20110902013605/https://www.starwars.com/theclonewars/guide/episode321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode321.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kalifa](https://web.archive.org/web/20131213012824/http://starwars.com/explore/encyclopedia/characters/kalifa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kalifa) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

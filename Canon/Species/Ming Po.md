@@ -64,16 +64,12 @@ The Ming Po first appeared in "[[A Friend in Need]]." While the [[Databank (2014
 
 - ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 - ["The Disappeared, Part II" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232318/https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Carlac](https://web.archive.org/web/20131025162039/http://starwars.com/explore/encyclopedia/locations/carlac) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/carlac) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tryla](https://web.archive.org/web/20131212102155/http://starwars.com/explore/encyclopedia/characters/tryla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tryla) is defunct)
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -94,7 +90,7 @@ The Ming Po first appeared in "[[A Friend in Need]]." While the [[Databank (2014
 [^4]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* dates the events of "[[The Disappeared, Part II]]" to 19 [[Standard year|years]] before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[19 BBY]] according to *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*.
 [^TCW-The-Disappeared-Part-II-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Disappeared, Part II]]"
 [^SW-The-Disappeared-Part-II-Episode-Guide-The-Clone-Wars-6]: ["The Disappeared, Part II" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232318/https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide))
-[^SWE-Chieftain-Pieter-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
+[^SWE-Chieftain-Pieter-7]:  [Chieftain Pieter](https://web.archive.org/web/20140531225919/http://starwars.com/explore/encyclopedia/characters/chieftainpieter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chieftainpieter) is defunct)
 [^FIN-Trivia-8]: ["A Friend in Need" Trivia Gallery](https://www.starwars.com/series/clone-wars/a-friend-in-need-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418024313/https://www.starwars.com/series/clone-wars/a-friend-in-need-trivia-gallery)) (Slide 2)
 
 In other languages

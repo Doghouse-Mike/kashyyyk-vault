@@ -75,7 +75,6 @@ Perosei was known to be able to assemble and disassemble a [[S-5 heavy blaster p
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Perosei](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Perosei](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct) (Picture only)
 

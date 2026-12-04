@@ -57,7 +57,6 @@ A **Mon Cal uniform jerkin** was an [[Color - Legends|off-white]] sleeveless jac
 - [[The Official Star Wars Fact File 3|*The Official Star Wars Fact File* 3]] ACK 1-4: Admiral Ackbar
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Star Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ackbar](https://web.archive.org/web/20140115060536/http://starwars.com/explore/encyclopedia/characters/ackbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ackbar) is defunct) (Picture only)
 

@@ -126,10 +126,8 @@ Initially, *Routine Valor* did not provide a specific date for the battle, only 
 - [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (*Star Wars* Comic Pack: [#10: Clone Trooper Lieutenant & Clone Trooper (*Routine Valor*)](https://www.rebelscum.com/TLCcomicpacksLC10.asp))  ([backup link](https://web.archive.org/web/20190831060607/https://www.rebelscum.com/TLCcomicpacksLC10.asp))
 - [[Star Wars - The Clone Wars Comic 6.54|*Star Wars: The Clone Wars* Comic 6.54]]
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mister Borkus](https://web.archive.org/web/20131130061426/http://starwars.com/explore/encyclopedia/characters/mister-borkus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mister-borkus) is defunct)
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
@@ -145,7 +143,7 @@ Initially, *Routine Valor* did not provide a specific date for the battle, only 
 [^Missing-in-Action-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 [^FF-2014-80-R2-D2-7]: [[The Official Star Wars Fact File Part 80|*The Official Star Wars Fact File Part* 80]] ART 23-26: R2-D2
 [^DB-Awmetth-8]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Awmetth, Veedaaz](https://web.archive.org/web/20100202152020/http://starwars.com/databank/character/veedaaz/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/veedaaz/index.html) is defunct)
-[^Encyclopedia-Gregor-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
+[^Encyclopedia-Gregor-9]:  [Gregor](https://web.archive.org/web/20131102152802/http://starwars.com/explore/encyclopedia/characters/gregor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gregor) is defunct)
 [^Explore-Missing-in-Action-10]: ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
 [^Hasbro-Lieutenant-Trooper-11]: [[Star Wars - The Legacy Collection|*Star Wars: Legacy Collection*]] (*Star Wars* Comic Pack: [#10: Clone Trooper Lieutenant & Clone Trooper (*Routine Valor*)](https://www.rebelscum.com/TLCcomicpacksLC10.asp))  ([backup link](https://web.archive.org/web/20190831060607/https://www.rebelscum.com/TLCcomicpacksLC10.asp))
 

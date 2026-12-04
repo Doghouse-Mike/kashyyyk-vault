@@ -142,10 +142,8 @@ With the onset of the [[Clone Wars]], numerous *Consular*-class cruisers were co
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct) (First identified as Republic Cruiser)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
 - *[[Ultimate Star Wars]]*

@@ -67,7 +67,7 @@ This article assumes that a specific path is taken in a choose-your-own-adventur
 
 ## Notes and references
 
-[^Enc-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Enc-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Date-2]: 18 is said to have been born 10 [[Standard year - Legends|years]] before the events of [[The Clone Wars - Decide Your Destiny - The Lost Legion|The Lost Legion]]. The book takes place in the [[Clone Wars - Legends|Clone Wars]], which lasted from [[22 BBY - Legends|22]] to [[19 BBY - Legends|19 BBY]], meaning 18's birth had to be between [[32 BBY - Legends|32]] and [[29 BBY - Legends|29 BBY]].
 [^The-Lost-Legion-3]: *[[The Clone Wars - Decide Your Destiny - The Lost Legion|The Clone Wars: Decide Your Destiny: The Lost Legion]]*
 [^Clone-Databank-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)

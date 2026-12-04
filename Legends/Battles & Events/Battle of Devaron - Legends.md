@@ -158,7 +158,6 @@ The script originally called for a group of black painted [[LR-57 combat droid -
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[The Official Star Wars Fact File Part 11|*The Official Star Wars Fact File Part* 11]] SKY 23-26: Anakin Skywalker
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 

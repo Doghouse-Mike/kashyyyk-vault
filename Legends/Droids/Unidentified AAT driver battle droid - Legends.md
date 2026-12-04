@@ -98,7 +98,7 @@ The droid driver's first and only appearance was in the first episode of the ani
 ## Notes and references
 
 [^ERC-1]: *[[The Essential Reader's Companion]]*
-[^Battle-Droid-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^Battle-Droid-2]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^Battle-droids-gender-3]: *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]* established that all [[B1-series battle droid - Legends|B1-Series battle droids]] are masculine programmed. This information also applies to [[AAT Driver Battle Droid - Legends|AAT driver battle droids]] as they are a specialised class of B1 battle droids.
 [^Ambush-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
 

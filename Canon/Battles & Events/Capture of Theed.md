@@ -122,28 +122,20 @@ The capture of Theed appeared in the [[1999]] film [[Star Wars - Episode I The P
 ## Sources
 
 - *[[Star Wars - A Galaxy at War|Star Wars: A Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Captain Panaka](https://web.archive.org/web/20131214224458/http://starwars.com/explore/encyclopedia/characters/captainpanaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/captainpanaka) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nute Gunray](https://web.archive.org/web/20131221030634/http://starwars.com/explore/encyclopedia/characters/nutegunray) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nutegunray) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Obi-Wan Kenobi](https://web.archive.org/web/20140212052514/http://starwars.com/explore/encyclopedia/characters/obiwankenobi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/obiwankenobi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Qui-Gon Jinn](https://web.archive.org/web/20131228015544/http://starwars.com/explore/encyclopedia/characters/quigonjinn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quigonjinn) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rune Haako](https://web.archive.org/web/20131222051728/http://starwars.com/explore/encyclopedia/characters/runehaako) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/runehaako) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sabé](https://web.archive.org/web/20131214235121/http://starwars.com/explore/encyclopedia/characters/sabe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sabe) is defunct)
 

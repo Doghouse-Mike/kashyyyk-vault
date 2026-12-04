@@ -63,14 +63,13 @@ A second vixus was used in the capture of [[Jedi General - Legends|Jedi General]
 
 - ["Darkness on Umbara" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111023194609/https://www.starwars.com/explore/the-clone-wars/ep407) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep407) is obsolete) (First identified as vixus)
 - ["Carnage of Krell" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111113224829/https://www.starwars.com/explore/the-clone-wars/ep410) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep410) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [vixus](https://web.archive.org/web/20131212113341/http://starwars.com/explore/encyclopedia/characters/vixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/vixus) is defunct)
 
 ## Notes and references
 
 [^DOU-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Darkness on Umbara]]"
-[^Vixus-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [vixus](https://web.archive.org/web/20131212113341/http://starwars.com/explore/encyclopedia/characters/vixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/vixus) is defunct)
+[^Vixus-2]:  [vixus](https://web.archive.org/web/20131212113341/http://starwars.com/explore/encyclopedia/characters/vixus) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/vixus) is defunct)
 [^COK-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Carnage of Krell]]"
 
 In other languages

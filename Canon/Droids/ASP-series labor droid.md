@@ -97,7 +97,6 @@ The ASP-series labor droid first appeared in *[[Star Wars - Shadows of the Empir
 ## Sources
 
 - ["Nomad Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422170015/https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [K0-5D](https://web.archive.org/web/20131213081350/http://starwars.com/explore/encyclopedia/technology/ko5d) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/ko5d) is defunct) (First identified as ASP general purpose droid and ASP droid)
 - [[Star Wars - Build the Millennium Falcon 20|*Star Wars: Build the Millennium Falcon* 20]] [[Secrets of Spaceflight|Secrets of Spaceflight: Cargo Handling]] (First identified as ASP-series)

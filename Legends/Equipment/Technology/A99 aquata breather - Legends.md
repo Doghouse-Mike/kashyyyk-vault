@@ -92,7 +92,6 @@ According to [[Hasbro]], Obi-Wan Kenobi kept an A99 aquata breather in a chest i
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [A99 aquata breather](https://web.archive.org/web/20100328111000/http://starwars.com/databank/technology/aquatabreather/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/aquatabreather/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 - *[[Keeping the Peace]]*

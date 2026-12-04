@@ -94,7 +94,7 @@ The ***Acushnet***[^Everything-Updated-5] was a [[Corona-class armed frigate|*Co
 [^Starfighters-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Databank-Pirate-saucer-mothership-2]: [Pirate Saucer Mothership](https://www.starwars.com/databank/pirate-saucer-mothership) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200309204933/https://www.starwars.com/databank/pirate-saucer-mothership))
 [^BMF-72-3]: [[Star Wars - Build the Millennium Falcon 72|*Star Wars: Build the Millennium Falcon* 72]] [[Starship Fact File|Starship Fact File: The *Acushnet* — Hondo Ohnaka's Frigate]]
-[^SWE-Pirate-saucer-mothership-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
+[^SWE-Pirate-saucer-mothership-4]:  [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct)
 [^Everything-Updated-5]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 
 In other languages

@@ -99,20 +99,18 @@ In early artworks by Randy Bontag Orphne's original design had a less flattened 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 2]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170711164705/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-2) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Orphne](https://web.archive.org/web/20130617230739/http://starwars.com/explore/encyclopedia/characters/orphne) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/orphne) is defunct)
 - *[[Nexus of Power]]*
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Orphne](https://web.archive.org/web/20130617230739/http://starwars.com/explore/encyclopedia/characters/orphne) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/orphne) is defunct)
+[^SWE-1]:  [Orphne](https://web.archive.org/web/20130617230739/http://starwars.com/explore/encyclopedia/characters/orphne) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/orphne) is defunct)
 [^Mercy-Mission-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Mercy Mission (episode)|Mercy Mission]]"
 [^SW-Mercy-Mission---The-Clone-Wars-Episode-Guide-3]: ["Mercy Mission" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111001144537/https://www.starwars.com/explore/the-clone-wars/ep405) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep405) is obsolete)
-[^SWE-Kindalo-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
+[^SWE-Kindalo-4]:  [Kindalo](https://web.archive.org/web/20131201082746/http://starwars.com/explore/encyclopedia/groups/kindalo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/kindalo) is defunct)
 [^Nexus-of-Power-5]: *[[Nexus of Power]]*
 [^Legends-Date-6]: [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)) places "[[Mercy Mission (episode)|Mercy Mission]]" between "[[Shadow Warrior]]" and "[[Darkness on Umbara]]", which are both dated to [[20 BBY - Legends|20 BBY]] by [[The Official Star Wars Fact File Part 75|*The Official Star Wars Fact File Part* 75]] 20 BBY 23-24: The Capture of Grievous and [[The Official Star Wars Fact File Part 53|*The Official Star Wars Fact File Part* 53]] 20 BBY 25-28: Battle of Umbara respectively.
 [^The-Zillo-Beast-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"

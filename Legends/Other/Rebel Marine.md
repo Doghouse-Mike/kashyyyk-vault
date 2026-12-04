@@ -59,10 +59,8 @@ Marines were armed with a variety of weapons, including [[Blaster rifle - Legend
 - [Episode IV Visual Guide — Chapter 3: Imperial Boarding Party](https://web.archive.org/web/20070703151154/https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp03.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Troopers](https://web.archive.org/web/20131201084432/http://starwars.com/explore/encyclopedia/groups/rebel-troopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-troopers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 - ![ImperialAssault-Cropped|43](https://static.wikia.nocookie.net/starwars/images/f/f7/ImperialAssault-Cropped.png/revision/latest/scale-to-width-down/800)

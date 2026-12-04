@@ -47,7 +47,6 @@ Yoda and his clone escort in a coral forest.
 
 - [*The Clone Wars* Episode Guide: Ambush](https://web.archive.org/web/20110712020231/https://www.starwars.com/theclonewars/guide/episode001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode001.html) is defunct)
 - ["Ambush" Episode Featurette](https://www.starwars.com/video/ambush-episode-featurette) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230325144818/https://www.starwars.com/video/ambush-episode-featurette))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
 

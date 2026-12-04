@@ -71,7 +71,6 @@ Originally, Level 1313 was developed by [[George Lucas]] for the [[Star Wars - U
 ## Sources
 
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - [[Star Wars - Build the Millennium Falcon 26|*Star Wars: Build the Millennium Falcon* 26]] [[Guide to the Galaxy|Guide to the Galaxy: Coruscant Underworld]]

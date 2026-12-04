@@ -41,7 +41,6 @@ The **Moraband execution chamber**[^Episode-Guide-2] was a massive execution cha
 ## Sources
 
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (First identified as Moraband execution chamber)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct)
 - [[Star Wars - Build the Millennium Falcon 82|*Star Wars: Build the Millennium Falcon* 82]] [[Guide to the Galaxy|Guide to the Galaxy: Moraband — Sith World]]

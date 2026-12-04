@@ -58,17 +58,15 @@ Clone [[Trooper - Legends|trooper]] medics of [[Excelsior Company]] wore standar
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct) (First identified as clone trooper medic) (in source code)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct) (First identified as clone medic)
 
 ## Notes and references
 
 [^Star-Wars-The-Clone-Wars-film--1]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^Kix-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct) (source code)
+[^Kix-2]:  [Kix](https://web.archive.org/web/20131206151504/http://starwars.com/explore/encyclopedia/characters/kix) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kix) is defunct) (source code)
 [^Lost-3]: *[[The Clone Wars - Decide Your Destiny - The Lost Legion|The Clone Wars: Decide Your Destiny: The Lost Legion]]*
 
 In other languages

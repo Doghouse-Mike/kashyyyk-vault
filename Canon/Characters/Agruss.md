@@ -60,14 +60,13 @@ tags:
 
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct) (First identified as Agruss)
 - [Keeper Agruss](https://www.starwars.com/databank/keeper-agruss) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051323/https://www.starwars.com/databank/keeper-agruss))
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
+[^SWE-1]:  [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
 [^Date-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events "[[Prisoners]]" and "[[Crisis on Naboo]]" to [[20 BBY]]. As the episode "[[Escape from Kadavo]]" takes place between the two episodes according to  [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)), Arguss's [[Death|death]] must take place in that [[Standard year|year]].
 [^Escape-from-Kadavo-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^Slaves-of-the-Republic-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"

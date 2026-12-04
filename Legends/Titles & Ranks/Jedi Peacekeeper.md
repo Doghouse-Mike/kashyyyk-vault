@@ -63,7 +63,6 @@ Notable Peacekeepers included [[Jedi Gate Master]] [[Jurokk]][^EPIII-6] and [[Je
 
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]] (real-life book)
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]* (First identified as Jedi Peacekeeper)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

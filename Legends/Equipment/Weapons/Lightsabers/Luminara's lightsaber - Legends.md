@@ -112,10 +112,8 @@ Unduli continued to brandish her green lightsaber in combat, in battles on Nadie
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: Luminara Unduli (Jedi Master)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Luminara Unduli (????)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Luminara Unduli](https://web.archive.org/web/20140106212505/http://starwars.com/explore/encyclopedia/characters/luminaraunduli) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luminaraunduli) is defunct)
 

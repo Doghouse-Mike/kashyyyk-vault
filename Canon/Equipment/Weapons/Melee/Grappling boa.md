@@ -50,7 +50,6 @@ The **grappling boa** was a long and flexible weapon made of triple rows of meta
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Latts Razzi](https://web.archive.org/web/20131203085150/http://starwars.com/explore/encyclopedia/characters/lattsrazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lattsrazzi) is defunct) (First identified as grappling boa)
 - [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]] (Picture only)

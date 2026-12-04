@@ -43,16 +43,12 @@ Ka'rta was first identified in the current *[[Star Wars]]* [[Canon|canon]] in th
 - ["Duchess of Mandalore" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duchess-of-mandalore-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310191148/https://www.starwars.com/series/clone-wars/duchess-of-mandalore-episode-guide)) (Picture only)
 - ["Corruption" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/corruption-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/corruption-episode-guide)) (Picture only)
 - ["The Academy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-academy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/the-academy-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Bo-Katan](https://web.archive.org/web/20131218163223/http://starwars.com/explore/encyclopedia/characters/bokatan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bokatan) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Death Watch](https://web.archive.org/web/20140118044422/http://starwars.com/explore/encyclopedia/groups/deathwatch) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/deathwatch) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct) (Picture only)
 - [[Star Wars Rebels (toy line)|*Star Wars Rebels* Saga Legends]] (Pack: [#07: Jango Fett](https://www.rebelscum.com/SL07-Jango-Fett-Star-Wars-Rebels-Saga-Legends.asp))  ([backup link](https://web.archive.org/web/20190811170357/https://www.rebelscum.com/SL07-Jango-Fett-Star-Wars-Rebels-Saga-Legends.asp)) (Picture only)

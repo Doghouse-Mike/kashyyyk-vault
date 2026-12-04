@@ -44,7 +44,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct) (First identified as Ziro the Hutt's criminal organization)
 - [[Star Wars - Build Your Own R2-D2 5|*Star Wars: Build Your Own R2-D2* 5]] [[Droid Directory|Droid Directory: 2-1B-series Medical Droids, Part 1]] (Picture only)
@@ -56,7 +55,7 @@ tags:
 [^TCW-film-2]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Galactic-Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^R2-16-4]: [[Star Wars - Build Your Own R2-D2 16|*Star Wars: Build Your Own R2-D2* 16]] [[Droid Directory|Droid Directory: IG-series Assassin Droids]]
-[^SWE-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
+[^SWE-5]:  [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 
 In other languages
 

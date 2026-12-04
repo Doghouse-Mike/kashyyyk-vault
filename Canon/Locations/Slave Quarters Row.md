@@ -57,13 +57,10 @@ The real-world locations for the Slave Quarters are [[Ksar Hadada]], [[Ksar Mede
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kitster](https://web.archive.org/web/20140223005317/http://starwars.com/explore/encyclopedia/characters/kitster) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kitster) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mos Espa](https://web.archive.org/web/20131225015410/http://starwars.com/explore/encyclopedia/locations/mosespa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mosespa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wald](https://web.archive.org/web/20140112073602/http://starwars.com/explore/encyclopedia/characters/wald) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wald) is defunct) (as Slave Quarters)
 - *[[Ultimate Star Wars]]*

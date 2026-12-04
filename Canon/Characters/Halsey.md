@@ -89,10 +89,8 @@ Halsey first appeared as an unnamed background character in "[[Grievous Intrigue
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide)) (First identified as Halsey)
 - ["Monster" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/monster-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200428233757/https://www.starwars.com/series/clone-wars/monster-episode-guide))
 - ["Witches of the Mist" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/witches-of-the-mist-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20180324162703/https://www.starwars.com/series/clone-wars/witches-of-the-mist-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Adi Gallia](https://web.archive.org/web/20131206021409/http://starwars.com/explore/encyclopedia/characters/adigallia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/adigallia) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct) (Picture only)
 - *[[Ultimate Star Wars]]*

@@ -37,7 +37,6 @@ The **nocombackie law**[^Biography-Gallery-2] was a ruling handed down by the [[
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct) (First identified as nocombackie law)
 - [Jar Jar Binks](https://www.starwars.com/databank/jar-jar-binks) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201220231148/https://www.starwars.com/databank/jar-jar-binks))

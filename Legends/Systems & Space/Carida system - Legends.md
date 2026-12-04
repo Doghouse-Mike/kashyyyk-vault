@@ -85,7 +85,6 @@ The **Carida system**,[^ERC-7] also known as the **Caridan system**,[^Wizards-3]
 - [[Star Wars - The Official Starships & Vehicles Collection 63|*Star Wars: The Official Starships & Vehicles Collection* 63]] [[Star Wars Planet Index|*Star Wars* Planet Index: Caamas–Christophsis]]
 - *[[The Essential Reader's Companion]]*
 - ["Point of No Return" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130113015344/https://www.starwars.com/explore/the-clone-wars/ep513) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep513) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [BNI-393](https://web.archive.org/web/20131130124738/http://starwars.com/explore/encyclopedia/characters/bni-393) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bni-393) is defunct)
 

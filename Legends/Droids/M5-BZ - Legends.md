@@ -72,19 +72,14 @@ Later he was ejected into hyperspace after he opened an [[Airlock - Legends|airl
 
 - ["A Sunny Day in the Void" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121209025921/https://www.starwars.com/explore/the-clone-wars/ep511) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep511) is obsolete)
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Doctor Gubacher](https://web.archive.org/web/20130618172819/http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/doctor-gubacher) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [M5-BZ](https://web.archive.org/web/20131212102146/http://starwars.com/explore/encyclopedia/characters/m5-bz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/m5-bz) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [QT-KT](https://web.archive.org/web/20131212094752/http://starwars.com/explore/encyclopedia/characters/qt-kt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/qt-kt) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [U9-C4](https://web.archive.org/web/20140411134712/http://starwars.com/explore/encyclopedia/characters/u9-c4) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/u9-c4) is defunct)
 - ["Secret Weapons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221150615/https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide)) (First mentioned)

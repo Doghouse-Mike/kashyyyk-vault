@@ -84,7 +84,6 @@ The story adaptation of "Wookiee Hunt" in *[[Star Wars - The Clone Wars Annual 2
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Show That Changed Star Wars|The Show That Changed *Star Wars*]]" — [[Star Wars Insider 142|*Star Wars Insider* 142]] (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Savage Opress](https://web.archive.org/web/20140103085642/http://starwars.com/explore/encyclopedia/characters/savageopress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/savageopress) is defunct) (Picture only)
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide))
@@ -101,7 +100,7 @@ The story adaptation of "Wookiee Hunt" in *[[Star Wars - The Clone Wars Annual 2
 [^FF-2014-21-7]: [[The Official Star Wars Fact File Part 21|*The Official Star Wars Fact File Part* 21]] 21 BBY 3-6: Intrigues in the Outer Rim
 [^FF-2014-7-8]: [[The Official Star Wars Fact File Part 7|*The Official Star Wars Fact File Part* 7]] KAT 1-2: King Katuunko
 [^Wookiee-Hunt-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Wookiee Hunt]]"
-[^Encyclopedia-Maul-10]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+[^Encyclopedia-Maul-10]:  [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
 [^Wookiee-Hunt-Ep-Guide-11]: [*The Clone Wars* Episode Guide: Wookiee Hunt](https://web.archive.org/web/20110630162442/https://www.starwars.com/theclonewars/guide/episode322.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode322.html) is defunct)
 [^TCW-Annual-2012-12]: *[[Star Wars - The Clone Wars Annual 2012|Star Wars: The Clone Wars Annual 2012]]*
 

@@ -123,7 +123,6 @@ A portion of Colt's death in "ARC Troopers" was removed from the aired episode. 
 - [[Star Wars - The Clone Wars Comic 6.28|*Star Wars: The Clone Wars* Comic 6.28]] (Picture only)
 - *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - ["ARC Troopers" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/arc-troopers-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200320164454/https://www.starwars.com/series/clone-wars/arc-troopers-episode-guide)) (Indirect mention only)

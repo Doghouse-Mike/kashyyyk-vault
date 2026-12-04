@@ -48,7 +48,6 @@ tags:
 ## Sources
 
 - *[[Ultimate Factivity Collection - Star Wars|Ultimate Factivity Collection: Star Wars]]* (First pictured)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [protocol droids](https://web.archive.org/web/20140108215252/http://starwars.com/explore/encyclopedia/technology/protocoldroids) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/protocoldroids) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Weapons & Uniforms: Droid Servants (Picture only)

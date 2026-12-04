@@ -41,7 +41,6 @@ In [[21 BBY]], a **member** of the [[Death Watch]] was dispatched by the [[Confe
 
 - [*The Clone Wars* Episode Guide: The Mandalore Plot](https://web.archive.org/web/20110618103021/https://www.starwars.com/theclonewars/guide/episode212.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode212.html) is defunct)
 - ["The Mandalore Plot" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310222228/https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pre Vizsla](https://web.archive.org/web/20140106031431/http://starwars.com/explore/encyclopedia/characters/previzsla) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/previzsla) is defunct)
 - [*The Clone Wars* Rewatch: "The Mandalore Plot"](https://www.starwars.com/news/the-clone-wars-rewatch-the-mandalore-plot) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200416180616/https://www.starwars.com/news/the-clone-wars-rewatch-the-mandalore-plot))

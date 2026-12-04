@@ -51,11 +51,10 @@ When the [[Devastator - Legends|*Devastator*]] captured the [[Tantive IV - Legen
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[Alien Encounters]]*
 - *[[Geonosis and the Outer Rim Worlds]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [escape pod](https://web.archive.org/web/20140108205740/http://starwars.com/explore/encyclopedia/technology/escapepod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/escapepod) is defunct)
 
 ## Notes and references
 
 [^Star-Wars-1977-1-1]: [[Star Wars (1977) 1|*Star Wars* (1977) 1]]
-[^SWE-Escape-pod-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [escape pod](https://web.archive.org/web/20140108205740/http://starwars.com/explore/encyclopedia/technology/escapepod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/escapepod) is defunct)
+[^SWE-Escape-pod-2]:  [escape pod](https://web.archive.org/web/20140108205740/http://starwars.com/explore/encyclopedia/technology/escapepod) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/escapepod) is defunct)

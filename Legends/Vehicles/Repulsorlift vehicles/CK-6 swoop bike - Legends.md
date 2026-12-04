@@ -107,7 +107,6 @@ The design of the vehicle is based on a [[Darth Maul - Legends|Darth Maul]] Sith
 - [[The Official Star Wars Fact File Part 4 (2013)|*The Official Star Wars Fact File Part* 4 (2013)]] SWO 1-2: CK-6 'Freeco' swoop bike
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - [[The Official Star Wars Fact File Part 4 (2014)|*The Official Star Wars Fact File Part* 4 (2014)]] SWO 1-2: CK-6 'Freeco' Swoop Bike
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Freeco Bike](https://web.archive.org/web/20140105215318/http://starwars.com/explore/encyclopedia/technology/freeco-bike) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/freeco-bike) is defunct)
 

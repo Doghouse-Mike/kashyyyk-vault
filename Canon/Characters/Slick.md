@@ -236,16 +236,12 @@ For Filoni, the idea that the Jedi would use clone soldiers is one of the issues
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - [*The Clone Wars* Episode Guide: Brain Invaders](https://web.archive.org/web/20110905151608/https://www.starwars.com/theclonewars/guide/episode208.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode208.html) is defunct)
 - ["The Hidden Enemy" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025127/https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Asajj Ventress](https://web.archive.org/web/20140605040256/http://starwars.com/explore/encyclopedia/characters/asajjventress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/asajjventress) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Christophsis](https://web.archive.org/web/20131025152743/http://starwars.com/explore/encyclopedia/locations/christophsis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/christophsis) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 - [[Star Wars Helmet Collection 10|*Star Wars Helmet Collection*: Emperor's Royal Guard]] Databank A-Z: Chewbacca–Cloud City (Indirect mention only)

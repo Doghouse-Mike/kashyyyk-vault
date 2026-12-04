@@ -45,9 +45,9 @@ Boro first appeared in the [[2009]] book *[[The Clone Wars - No Prisoners|The Cl
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that all [[Clone trooper - Legends|clone troopers]] [[Cloning|cloned]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]], were [[Gender - Legends|male]] and stood 1.83 [[Meter - Legends|meters]] tall. Since the *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]* portrays Boro as a clone trooper, this article assumes he shares all of these traits.
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that all [[Clone trooper - Legends|clone troopers]] [[Cloning|cloned]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]], were [[Gender - Legends|male]] and stood 1.83 [[Meter - Legends|meters]] tall. Since the *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]* portrays Boro as a clone trooper, this article assumes he shares all of these traits.
 [^No-Prisoners-2]: *[[The Clone Wars - No Prisoners|The Clone Wars: No Prisoners]]*
-[^Jango-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-3]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 [^ERC-4]: *[[The Essential Reader's Companion]]*
 
 In other languages

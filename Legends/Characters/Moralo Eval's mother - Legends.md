@@ -39,7 +39,6 @@ As **[[Moralo Eval - Legends|Moralo Eval's]] mother**, she took care of him and 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moralo Eval](https://web.archive.org/web/20131109234829/http://starwars.com/explore/encyclopedia/characters/moraloeval) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/moraloeval) is defunct)
 

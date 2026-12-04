@@ -104,4 +104,4 @@ For months after the [[Battle of Yavin|battle of Yavin]], the [[Star Destroyer]]
 [^SW24-4]: [[Star Wars (2015) 24|*Star Wars* (2015) 24]]
 [^SW23-5]: [[Star Wars (2015) 23|*Star Wars* (2015) 23]]
 [^Date-6]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars (2015) 25|*Star Wars* (2015) 25]], including the destruction of the *Harbinger*, to [[0 ABY]].
-[^sweISD-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct)
+[^sweISD-7]:  [Imperial Star Destroyer](https://web.archive.org/web/20140106155042/http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/imperialstardestroyer) is defunct)

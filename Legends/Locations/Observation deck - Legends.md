@@ -55,7 +55,6 @@ The Rebels standing on an observation deck on board the [[Redemption - Legends|*
 
 - *[[Platt's Smugglers Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]* (as MOB)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 

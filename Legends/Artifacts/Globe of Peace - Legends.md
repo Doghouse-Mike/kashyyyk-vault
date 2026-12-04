@@ -60,7 +60,6 @@ The **Globe of Peace** was a relic of the [[Naboo (people) - Legends|Naboo peopl
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Ball of Peace](https://swg.fandom.com/wiki/Special:Redirect/file/Ball_of_Peace_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Ball_of_Peace_(card%29.JPG))
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct) (Picture only)
 

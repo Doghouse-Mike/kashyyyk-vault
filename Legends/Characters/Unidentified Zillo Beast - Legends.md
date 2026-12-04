@@ -57,7 +57,6 @@ This **Zillo Beast** was the last member of its [[Zillo Beast - Legends|kind]]. 
 - [*The Clone Wars* Episode Guide: The Zillo Beast Strikes Back](https://web.archive.org/web/20110819205524/https://www.starwars.com/theclonewars/guide/episode219.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode219.html) is defunct)
 - ["The Zillo Beast" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104232849/https://www.starwars.com/explore/the-clone-wars/ep218) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep218) is obsolete)
 - ["The Zillo Beast Strikes Back" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110926174750/https://www.starwars.com/explore/the-clone-wars/ep219) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep219) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zillo Beast](https://web.archive.org/web/20140110221047/http://starwars.com/explore/encyclopedia/characters/zillobeast) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zillobeast) is defunct)
 

@@ -108,7 +108,6 @@ In the [[Black Knight, White Princess, and Pawns|third episode]] of the [[Star W
 - *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
 - [Episode IV Visual Guide — Chapter 4: Artoo's Mission](https://web.archive.org/web/20070613111732/https://www.starwars.com/episode-iv/explore/visualguides/chp04.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides/chp04.html) is defunct)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Star Wars - The Card Game Core Set|Core Set]]* Card: [Heavy Stormtrooper Squad](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/core/heavy-stormtrooper-squad-core-26-4)  ([backup link](https://web.archive.org/web/20220817112338/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/core/heavy-stormtrooper-squad-core-26-4)) (Quote only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 

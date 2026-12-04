@@ -36,16 +36,12 @@ The **monarch of Onderon** was the title held by the ruler of the [[Planet|plane
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Ramsis Dendup](https://web.archive.org/web/20140222091852/http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-ramsis-dendup) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Sanjay Rash](https://web.archive.org/web/20140222210545/http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/king-sanjay-rash) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Onderon rebels](https://web.archive.org/web/20131201084814/http://starwars.com/explore/encyclopedia/groups/onderonrebels) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/onderonrebels) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Saw Gerrera](https://web.archive.org/web/20131027095016/http://starwars.com/explore/encyclopedia/characters/sawgerrera) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/sawgerrera) is defunct) (First identified as monarch of Onderon)
 - [Saw Gerrera](https://www.starwars.com/databank/saw-gerrera) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230329163028/https://www.starwars.com/databank/saw-gerrera))

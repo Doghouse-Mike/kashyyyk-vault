@@ -89,7 +89,7 @@ tags:
 
 [^Facebook-Walkers-1]: Star Wars Rebels ([@starwarsrebels](https://www.facebook.com/starwarsrebels)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/starwarsrebels/photos/a.230754950414469.1073741828.180356405454324/512572825566012) on [[October 25]], [[2015]]): "The iconic behemoth of the battlefield." (screenshot)
 [^SWCT-2]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [General Veers - Galactic Empire](https://starwarscardtrader.fandom.com/wiki/General_Veers_-_Galactic_Empire_-_Base_Series_1)
-[^sweATAT-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+[^sweATAT-3]:  [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
 [^dbATAT-4]: [AT-AT Walker (All Terrain Armored Transport)](https://www.starwars.com/databank/at-at-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220715100707/https://www.starwars.com/databank/at-at-walker))
 [^Star-Wars-2-5]: [[Star Wars (2015) 2|*Star Wars* (2015) 2]]
 [^RSG-6]: *[[Rey's Survival Guide]]*

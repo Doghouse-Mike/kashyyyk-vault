@@ -79,7 +79,6 @@ Despite only being mentioned in the film, Antilles made a few appearances in boo
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Alderaan](https://web.archive.org/web/20140107010405/http://starwars.com/explore/encyclopedia/locations/alderaan) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/alderaan) is defunct)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Bail Organa - Galactic Senate](https://starwarscardtrader.fandom.com/wiki/Bail_Organa_-_Galactic_Senate_-_Base_Series_1)

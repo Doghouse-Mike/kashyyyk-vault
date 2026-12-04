@@ -61,7 +61,6 @@ Sidewa appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Ep
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Prequels Unseen!|*Star Wars* Prequels Unseen!]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]] (reprinted in [[Star Wars Insider Special Edition 2020|Special Edition 2020]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dex's Diner](https://web.archive.org/web/20131113020018/http://starwars.com/explore/encyclopedia/locations/dexsdiner) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dexsdiner) is defunct) (Picture only)
 

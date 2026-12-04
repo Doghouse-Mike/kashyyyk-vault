@@ -54,7 +54,6 @@ The [[Youngling - Legends|younglings]], led by [[Kalifa - Legends|Kalifa]], expl
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[The Official Star Wars Fact File Part 13|*The Official Star Wars Fact File Part* 13]] CHE 1-6: Chewbacca
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Chewbacca](https://web.archive.org/web/20140106231910/http://starwars.com/explore/encyclopedia/characters/chewbacca) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/chewbacca) is defunct) (Indirect mention only)
 - [[The Official Star Wars Fact File Part 23|*The Official Star Wars Fact File Part* 23]] PLO 1-6: Plo Koon (Indirect mention only)

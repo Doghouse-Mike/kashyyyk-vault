@@ -54,10 +54,8 @@ The [[2018]] reference book *[[Star Wars - Alien Archive|Star Wars: Alien Archiv
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Topps Choice 2](https://starwarscardtrader.fandom.com/wiki/Topps_Choice_2), Card: [Orrimaarko](https://starwarscardtrader.fandom.com/wiki/Orrimaarko_-_Topps_Choice_2)

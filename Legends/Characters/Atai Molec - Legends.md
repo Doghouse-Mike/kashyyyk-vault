@@ -82,16 +82,14 @@ The *[[Friends Like These]]* [[Roleplaying game|roleplaying game]] adventure boo
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 
 ## Notes and references
 
-[^MolecEncyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
+[^MolecEncyclopedia-1]:  [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
 [^Friends-2]: *[[Friends Like These]]*
 [^The-Clone-Wars-2-3]: [[The Clone Wars 2|*The Clone Wars* 2]]
 [^Kidnapped-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"

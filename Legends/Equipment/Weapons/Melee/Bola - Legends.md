@@ -63,7 +63,6 @@ The [[Unidentified Verig species|primitive natives]] of the [[Planet - Legends|p
    [Bane, Cad](https://web.archive.org/web/20110902133958/http://starwars.com/databank/character/cadbane/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/cadbane/index.html) is defunct)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Edge of the Empire Game Master's Kit|*Star Wars: Edge of the Empire* Game Master's Kit]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cad Bane](https://web.archive.org/web/20140106044030/http://starwars.com/explore/encyclopedia/characters/cadbane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cadbane) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

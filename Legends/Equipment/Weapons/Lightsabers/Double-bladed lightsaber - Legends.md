@@ -279,7 +279,7 @@ In the video game *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 [^CWC7-31]: ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 7 (Star Wars - Clone Wars)|Chapter 7]]"
 [^J-MW-32]: *[[Jedi - Mace Windu|Jedi: Mace Windu]]*
 [^TCWm-33]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^SWE-34]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
+[^SWE-34]:  [General Pong Krell](https://web.archive.org/web/20140204081342/http://starwars.com/explore/encyclopedia/characters/generalpongkrell) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalpongkrell) is defunct)
 [^SWg-35]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
 [^RotSvd-36]: [[Star Wars - Episode III Revenge of the Sith (video game)|*Star Wars*: Episode III *Revenge of the Sith* video game]]
 [^Purge-37]: [[Purge (comic book)|*Purge*]]

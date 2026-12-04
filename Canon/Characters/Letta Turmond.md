@@ -83,10 +83,8 @@ Letta Turmond was skilled at sabotage, transforming her husband Jackar Bowmani i
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[Star Wars Helmet Collection 41|*Star Wars Helmet Collection*: Jango Fett]] Databank A-Z: 'Occupier' Tank–Oola (Indirect mention only)
@@ -105,7 +103,7 @@ Letta Turmond was skilled at sabotage, transforming her husband Jackar Bowmani i
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
+[^SWE-1]:  [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
 [^Date-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of "[[The Lawless]]" and "[[The Wrong Jedi]]" to [[19 BBY]]. As the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[The Jedi Who Knew Too Much]]" takes place between the two episodes according to  [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)), Letta Turmond's death must take place in that [[Standard year|year]].
 [^The-Jedi-Who-Knew-Too-Much-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"
 [^Sabotage-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"

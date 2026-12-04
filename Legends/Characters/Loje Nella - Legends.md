@@ -105,7 +105,6 @@ Leland Chee went on to say that Nella was seen on the [[Luxury-class sail barge|
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 98|*Star Wars Insider* 98]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Making of Return of the Jedi]]* (as "Toadstool Terror")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Video clip only)
 

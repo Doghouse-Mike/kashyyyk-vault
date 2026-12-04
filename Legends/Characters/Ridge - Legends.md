@@ -76,7 +76,7 @@ Ridge first appeared as a background character in the [[2008]] film [[Star Wars 
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ERC-2]: *[[The Essential Reader's Companion]]*
 [^TCWnovel-3]: [[Star Wars - The Clone Wars (novelization)|*Star Wars: The Clone Wars* novelization]]
 [^TCWfilm-4]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]

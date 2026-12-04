@@ -86,7 +86,6 @@ The traditional colors of the facial tattoos were [[Color - Legends|red]], yello
    [Vos, Quinlan](https://web.archive.org/web/20110629023125/http://starwars.com/databank/character/quinlanvos/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/quinlanvos/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[The Clone Wars - Masters of the Force|The Clone Wars: Masters of the Force]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quinlan Vos](https://web.archive.org/web/20140222035243/http://starwars.com/explore/encyclopedia/characters/quinlanvos) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/quinlanvos) is defunct)
 

@@ -66,7 +66,6 @@ Cariso Smadis first appeared in the [[1977]] original trilogy film, [[Star Wars 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 - [[Star Wars Helmet Collection 20|*Star Wars Helmet Collection*: Rebel Trooper]] Helmets: Rebel Trooper (Picture only)

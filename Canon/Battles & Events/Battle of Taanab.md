@@ -46,10 +46,8 @@ The **Battle of Taanab** was a famous battle[^Geektionary-4] that took place in 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Death Star](https://web.archive.org/web/20140106041742/http://starwars.com/explore/encyclopedia/technology/deathstar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/deathstar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct)
 - *[[Ultimate Star Wars]]*

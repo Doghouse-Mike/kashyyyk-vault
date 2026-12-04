@@ -96,7 +96,7 @@ The naval officer, along with all other clones in the *[[Star Wars - The Clone W
 
 ## Notes and references
 
-[^Encyclopedia-Clone-troopers-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^Encyclopedia-Clone-troopers-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Storm-Over-Ryloth-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]"
 [^TCWCG-3]: *[[The Clone Wars Campaign Guide]]*
 [^Storm-Over-Ryloth-Ep-Guide-4]: [*The Clone Wars* Episode Guide: Storm Over Ryloth](https://web.archive.org/web/20110629040524/https://www.starwars.com/theclonewars/guide/episode019.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode019.html) is defunct)

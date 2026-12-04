@@ -81,7 +81,6 @@ The failure of the initiative for peace convinced Ames that the Republic never a
 
 - ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide))
 - ["Pursuit of Peace" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160917/https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Databank A-Z: C-21–Chandrila
@@ -98,9 +97,9 @@ The failure of the initiative for peace convinced Ames that the Republic never a
 [^The-Solitary-Clone-2]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Solitary Clone]]"
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Pursuit-of-Peace-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Pursuit of Peace]]"
-[^Mina-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Mina-5]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 [^BSEG-6]: ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide))
-[^Naboo-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
+[^Naboo-7]:  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
 [^Bail-DB-8]: [Bail Organa](https://www.starwars.com/databank/bail-organa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150218/https://www.starwars.com/databank/bail-organa))
 [^Farr-9]: [Onaconda Farr](https://www.starwars.com/databank/onaconda-farr) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/databank/onaconda-farr))
 [^Databank-10]: [Halle Burtoni](https://www.starwars.com/databank/halle-burtoni) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150150/https://www.starwars.com/databank/halle-burtoni))

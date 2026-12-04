@@ -50,10 +50,8 @@ The Black Sun ruling council was originally created for "[[Eminence (episode)|Em
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct) (First identified as Black Sun ruling council)
 - [[Star Wars Helmet Collection 6|*Star Wars Helmet Collection*: TIE Fighter Pilot]] Databank A-Z: Jar Jar Binks–B'omarr Order
@@ -71,7 +69,7 @@ The Black Sun ruling council was originally created for "[[Eminence (episode)|Em
 [^Eminence-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
 [^Black-Sun-2]: [Black Sun](https://www.starwars.com/databank/black-sun) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165811/https://www.starwars.com/databank/black-sun))
 [^Galactic-Atlas-3]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Ziton-Moj-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
+[^Ziton-Moj-4]:  [Ziton Moj](https://web.archive.org/web/20140531060157/http://starwars.com/explore/encyclopedia/characters/ziton-moj) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ziton-moj) is defunct)
 [^Xomit-Grunseit-5]: [Xomit Grunseit](https://www.starwars.com/databank/xomit-grunseit) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20151231220215/https://www.starwars.com/databank/xomit-grunseit))
 [^Trivia-Gallery-6]: ["Shades of Reason" Trivia Gallery](https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418132318/https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery)) (Slide 1)
 [^Ultimate-Star-Wars-7]: *[[Ultimate Star Wars]]*

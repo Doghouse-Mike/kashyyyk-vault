@@ -55,10 +55,8 @@ Several hatcheries were scattered throughout [[Tipoca City - Legends|Tipoca City
 ## Sources
 
 - *[[The New Essential Guide to Weapons and Technology]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct) (as "clone hatcheries")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) (First identified as hatcheries)
 

@@ -66,7 +66,6 @@ The Controller FP was employed by [[Bodyguard|bodyguards]] and sentries througho
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Emperor's Royal Guard](https://web.archive.org/web/20140517005828/http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) is defunct)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (First identified as Controller FP)

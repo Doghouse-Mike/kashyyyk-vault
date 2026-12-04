@@ -68,10 +68,8 @@ He wore an elaborate golden headdress and had a staff.[^MM-3]
 ## Sources
 
 - ["Mercy Mission" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111001144537/https://www.starwars.com/explore/the-clone-wars/ep405) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep405) is obsolete) (First mentioned)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Manchucho](https://web.archive.org/web/20131219073228/http://starwars.com/explore/encyclopedia/characters/kingmanchucho) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/kingmanchucho) is defunct)
 - [[Star Wars - Build the Millennium Falcon 56|*Star Wars: Build the Millennium Falcon* 56]] [[Guide to the Galaxy|Guide to the Galaxy: The Dual Worlds of Aleen]]

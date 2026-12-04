@@ -116,10 +116,8 @@ In late [[2011]] and early [[2012]], the *Slaves of the Republic* comics were ad
 ## Sources
 
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide)) (First identified as Agruss)
@@ -127,11 +125,11 @@ In late [[2011]] and early [[2012]], the *Slaves of the Republic* comics were ad
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
+[^SWE-1]:  [Keeper Agruss](https://web.archive.org/web/20131230131852/http://starwars.com/explore/encyclopedia/characters/keeperagruss) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/keeperagruss) is defunct)
 [^Death-date-2]: [[The Official Star Wars Fact File Part 59|*The Official Star Wars Fact File Part* 59]] 20 BBY 29-32: Slaves of Zygerria dates the events of "[[Escape from Kadavo]]" to [[20 BBY - Legends|20 BBY]].
 [^Escape-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 [^Slaves-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
-[^Kadavo-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
+[^Kadavo-5]:  [Kadavo](https://web.archive.org/web/20131031023418/http://starwars.com/explore/encyclopedia/locations/kadavo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kadavo) is defunct)
 [^Slaves-of-the-Republic-Date-6]: [[The Official Star Wars Fact File Part 59|*The Official Star Wars Fact File Part* 59]] 20 BBY 29-32: Slaves of Zygerria dates the events of "[[Slaves of the Republic]]" to [[20 BBY - Legends|20 BBY]].
 [^SW-Slaves-of-the-Republic-Episode-Guide-The-Clone-Wars-7]: ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 [^SW-Escape-from-Kadavo-Episode-Guide-The-Clone-Wars-8]: ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))

@@ -104,7 +104,7 @@ Breaker appeared in [[Ryder Windham]]'s young readers series, *[[Star Wars - The
 
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
 [^SM1-2]: *[[The Clone Wars - Secret Missions 1 - Breakout Squad|The Clone Wars: Secret Missions 1: Breakout Squad]]*
-[^Jango-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
+[^Jango-3]:  [Jango Fett](https://web.archive.org/web/20131230171802/http://starwars.com/explore/encyclopedia/characters/jangofett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jangofett) is defunct)
 [^Strange-Allies-4]: *[[The Clone Wars - Strange Allies|The Clone Wars: Strange Allies]]*
 [^Annual-5]: *[[Star Wars Annual 2011]]* places the [[Battle of the Kaliida Nebula - Legends|Battle of the Kaliida Nebula]] in [[21 BBY - Legends|21 BBY]]. The battle takes place just prior to the *Secret Missions* series.
 [^SM2-6]: *[[The Clone Wars - Secret Missions 2 - Curse of the Black Hole Pirates|The Clone Wars: Secret Missions 2: Curse of the Black Hole Pirates]]*

@@ -130,7 +130,6 @@ Kkkt was not the last Mustafarian to attack the fortress, as [[Criakan]] led his
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mustafar](https://web.archive.org/web/20131227185508/http://starwars.com/explore/encyclopedia/locations/mustafar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/mustafar) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*

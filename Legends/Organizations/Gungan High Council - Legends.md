@@ -90,7 +90,6 @@ A member of the council during the [[Rebellion era]].
 - *[[Star Wars - Battle for Naboo|Star Wars: Battle for Naboo]]*
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Rep Teers)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jar Jar Binks](https://web.archive.org/web/20140108174342/http://starwars.com/explore/encyclopedia/characters/jarjarbinks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jarjarbinks) is defunct) (as "Gungan Rep Council")
 

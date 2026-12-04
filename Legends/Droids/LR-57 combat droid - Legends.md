@@ -85,10 +85,8 @@ The script for the Clone Wars episode "[[Cargo of Doom]]" originally called for 
 - [[Star Wars - The Clone Wars (toy line)|*Star Wars: The Clone Wars* toy line]] (Battle Pack: [Clone Troopers & Droids](https://www.rebelscum.com/TCWBPClones-Droids.asp))  ([backup link](https://web.archive.org/web/20200714014545/https://www.rebelscum.com/TCWBPClones-Droids.asp))
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct) (First identified as Retail Caucus droid)
 

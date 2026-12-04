@@ -36,7 +36,6 @@ A **battle on Aargonar**[^Episode-Guide-2] was fought when [[Clone trooper - Leg
 
 - *[[Star Wars - The Clone Wars - What Is a Sith Warrior_|Star Wars: The Clone Wars: What Is a Sith Warrior?]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]* (First identified as battle on Aargonar)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lux Bonteri](https://web.archive.org/web/20140104072943/http://starwars.com/explore/encyclopedia/characters/luxbonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/luxbonteri) is defunct)
 

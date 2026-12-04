@@ -54,4 +54,4 @@ During the [[Battle of Dathomir - Legends|battle of Dathomir]] in [[20 BBY - Leg
 
 [^Massacre-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Massacre]]"
 [^Massacre-Date-2]: [[The Official Star Wars Fact File Part 100|*The Official Star Wars Fact File Part* 100]] 20 BBY 39-40: Battle of Dathomir dates the events of "[[Massacre]]" to [[20 BBY - Legends|20 BBY]].
-[^SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+[^SWE-3]:  [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)

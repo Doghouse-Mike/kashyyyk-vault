@@ -70,13 +70,12 @@ The Turtle Tank design was inspired by [[Dave Filoni]]'s pet turtle, Goji.[^Triv
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
 
 ## Notes and references
 
-[^Turtle-Tanker-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
+[^Turtle-Tanker-1]:  [Turtle Tanker](https://web.archive.org/web/20131203093859/http://starwars.com/explore/encyclopedia/technology/turtletanker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/turtletanker) is defunct)
 [^Missing-in-Action-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Missing in Action]]"
 [^Trivia-Gallery-3]: ["Revenge" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120313011716/https://www.starwars.com/explore/the-clone-wars/ep422) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep422) is obsolete) (Slide 4)
 

@@ -86,7 +86,6 @@ A panel in [[Republic 78|*Republic* 78]] shows a dark Starbird painted on the bo
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Champions of the Force (SWGTCG)|Champions of the Force]]* Card: [Rebel Signet Ring](https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Signet_Ring_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Signet_Ring_(card%29.JPG)) (Picture only)
 
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Shadow Syndicate]]* Card: [Rebel Insignia Hologram](https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Insignia_Hologram_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Rebel_Insignia_Hologram_(card%29.JPG))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct) (Picture only)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (Picture only)

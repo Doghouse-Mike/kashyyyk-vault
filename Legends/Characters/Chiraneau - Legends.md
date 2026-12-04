@@ -137,7 +137,6 @@ Because an alternate angle of the *Return of the Jedi* scene showing Vader's arr
    "[[The Men Who Built the Empire]]" — [[Star Wars Insider 96|*Star Wars Insider* 96]] (reprinted in [[Star Wars Insider Interview Special|Interview Special]]) (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Death Star Owner's Technical Manual]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[VT-49 Decimator Expansion Pack]] Card: [Rear Admiral Chiraneau — VT-49 Decimator](https://xwing-miniatures.fandom.com/wiki/Rear_Admiral_Chiraneau)

@@ -65,7 +65,6 @@ Concept art of Level 1313
 - [Welcome to level 1313](https://www.youtube.com/watch?v=WCCsGd7_kZM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20191030104146/https://www.youtube.com/watch?v=WCCsGd7_kZM))
 - [Star Wars 1313™ Descent to the Underworld](https://www.youtube.com/watch?v=t6-xJnrl93M) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20191108233509/https://www.youtube.com/watch?v=t6-xJnrl93M))
 - [[2013 Topps Star Wars Illustrated - A New Hope|2013 Topps *Star Wars* Illustrated: *A New Hope*]] Card: One Year Earlier - Ponda Baba and Dr. Evazan
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))

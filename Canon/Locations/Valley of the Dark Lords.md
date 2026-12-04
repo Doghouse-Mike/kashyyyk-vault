@@ -77,10 +77,8 @@ The Valley of the Dark Lords made its first appearance in "[[Sacrifice (episode)
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Moraband](https://web.archive.org/web/20140701104358/http://starwars.com/explore/encyclopedia/locations/moraband) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moraband) is defunct) (First identified as Valley of the Dark Lords)
 - [[Star Wars Helmet Collection 40|*Star Wars Helmet Collection*: Clone Pilot]] Databank A-Z: Moraband–Muftak
@@ -101,9 +99,9 @@ Valley of the Dark Lords
 [^SotS-2]: *[[Star Wars - The Secrets of the Sith|Star Wars: The Secrets of the Sith]]*
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^SW9-4]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
-[^Sith-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-5]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^BMF-82-6]: [[Star Wars - Build the Millennium Falcon 82|*Star Wars: Build the Millennium Falcon* 82]] [[Guide to the Galaxy|Guide to the Galaxy: Moraband — Sith World]]
-[^Bane-SWE-7]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^Bane-SWE-7]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^Galactic-Atlas-8]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^Episode-IX-9]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 [^Sacrifice-Trivia-10]: ["Sacrifice" Trivia Gallery](https://www.starwars.com/series/clone-wars/sacrifice-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191016045710/https://www.starwars.com/series/clone-wars/sacrifice-trivia-gallery))

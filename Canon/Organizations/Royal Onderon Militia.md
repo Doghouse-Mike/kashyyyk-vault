@@ -63,7 +63,6 @@ Members of the Royal Onderon Militia first appeared in "[[The Soft War]]," the f
 
 - ["The Soft War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422180103/https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide)) (First identified as Onderon royal militia and Onderon royal guard)
 - ["Tipping Points" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/tipping-points-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200530042815/https://www.starwars.com/series/clone-wars/tipping-points-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Tandin](https://web.archive.org/web/20131027045848/http://starwars.com/explore/encyclopedia/characters/general-tandin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-tandin) is defunct)
 - *[[Ultimate Star Wars]]*

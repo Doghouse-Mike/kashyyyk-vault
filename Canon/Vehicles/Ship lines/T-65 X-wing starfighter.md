@@ -60,7 +60,6 @@ The **T-65 X-wing starfighter** or **T-65 X-wing** was a line of [[Starfighter|s
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct) (First identified as T-65 X-wing starfighter)
 

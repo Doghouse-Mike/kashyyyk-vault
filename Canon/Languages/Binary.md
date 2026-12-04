@@ -73,7 +73,6 @@ In 2024, Microsoft created a language called Droidspeak to streamline communicat
 ## Sources
 
 - [Meet Chopper, Grumpy Astromech Droid | Star Wars Rebels](https://www.youtube.com/watch?v=ulIPyDqppfM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201119081249/https://www.youtube.com/watch?v=ulIPyDqppfM)) ([Posted on StarWars.com](https://web.archive.org/web/20140706203132/https://www.starwars.com/video/star-wars-rebels-meet-chopper-grumpy-astromech-droid))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Weapons & Uniforms: Droid Servants

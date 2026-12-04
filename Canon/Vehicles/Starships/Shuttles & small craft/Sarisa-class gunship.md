@@ -56,7 +56,6 @@ The ***Sarisa*-class gunship**,[^Ships-and-Vehicles-1] also known as the **Pyke 
 ## Sources
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Pyke starship)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct)
 - ["Together Again" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/together-again-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323162843/https://www.starwars.com/series/clone-wars/together-again-episode-guide))

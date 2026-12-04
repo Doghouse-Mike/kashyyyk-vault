@@ -34,7 +34,6 @@ An ancient **war** was fought between the [[Galactic Republic]] and the [[Mandal
 ## Sources
 
 - ["Shades of Reason" Trivia Gallery](https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418132318/https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct) (First mentioned)
 - *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
@@ -42,7 +41,7 @@ An ancient **war** was fought between the [[Galactic Republic]] and the [[Mandal
 ## Notes and references
 
 [^MandoVG-1]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-[^Gauntlet-fighter-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
+[^Gauntlet-fighter-2]:  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct)
 
 \
 

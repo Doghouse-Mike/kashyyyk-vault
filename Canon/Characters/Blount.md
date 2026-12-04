@@ -60,10 +60,8 @@ The name "Blount" originates in [[Star Wars Legends|*Star Wars* Legends]] [[Cano
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Making Star Wars - Return of the Jedi Unseen!|Making *Star Wars: Return of the Jedi* Unseen! Part I]]" — [[Star Wars Insider 140|*Star Wars Insider* 140]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]] and [[Star Wars - The Original Trilogy|The Original Trilogy]]) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nien Nunb](https://web.archive.org/web/20140112093750/http://starwars.com/explore/encyclopedia/characters/niennunb) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/niennunb) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah

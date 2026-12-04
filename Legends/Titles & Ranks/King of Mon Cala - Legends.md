@@ -44,10 +44,8 @@ The **King of Mon Cala** was the title held by the ruler of [[Dac - Legends|Mon 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Cala](https://web.archive.org/web/20140223004647/http://starwars.com/explore/encyclopedia/locations/moncala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/moncala) is defunct) (First identified as King of Mon Cala)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Mon Calamari](https://web.archive.org/web/20140624014101/http://starwars.com/explore/encyclopedia/groups/moncalamari) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/moncalamari) is defunct)
 - *[[Strongholds of Resistance]]*

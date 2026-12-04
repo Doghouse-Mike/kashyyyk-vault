@@ -42,7 +42,6 @@ When the [[Galactic Empire]] took over most of [[The galaxy|the galaxy]] after t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct)
 - [[Star Wars - Build the Millennium Falcon 31|*Star Wars: Build the Millennium Falcon* 31]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Cato Neimoidia]]

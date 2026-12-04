@@ -56,13 +56,12 @@ The ***Obex*** was a [[Nu-class attack - transport shuttle|*Nu*-class attack/tra
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Rookies](https://web.archive.org/web/20110903084330/https://www.starwars.com/theclonewars/guide/episode005.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode005.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct) (First identified as *Obex*)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
+[^SWE-1]:  [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
 [^Rookies-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Rookies (episode)|Rookies]]," including the destruction of the Obex on the [[Rishi Moon]] to [[22 BBY]].
 

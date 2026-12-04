@@ -50,7 +50,6 @@ The Black Sun fortress made its first appearance in "[[Eminence (episode)|Eminen
 ## Sources
 
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Black Sun fortress)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
 - [[Star Wars Helmet Collection 39|*Star Wars Helmet Collection*: Zam Wesell]] Databank A-Z: Kwazel Maw–Sly Moore
@@ -73,7 +72,7 @@ The Black Sun fortress made its first appearance in "[[Eminence (episode)|Eminen
 [^Databank-Black-Sun-1]: [Black Sun](https://www.starwars.com/databank/black-sun) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165811/https://www.starwars.com/databank/black-sun))
 [^Dark-Disciple-2]: *[[Dark Disciple]]*
 [^Hope-Courage-3]: *[[Forces of Destiny - Tales of Hope & Courage|Forces of Destiny: Tales of Hope & Courage]]*
-[^SWE-Black-Sun-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
+[^SWE-Black-Sun-4]:  [Black Sun](https://web.archive.org/web/20140525175455/http://starwars.com/explore/encyclopedia/groups/black-sun) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/black-sun) is defunct)
 [^TROSVD-5]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 [^Species-From-A-to-Z-6]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 115|*Star Wars - Das offizielle Magazin* 115]]
 [^Eminence-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"

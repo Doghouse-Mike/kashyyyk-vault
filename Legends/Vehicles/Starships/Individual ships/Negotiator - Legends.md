@@ -150,7 +150,6 @@ Following *Negotiator*'s [[July 26]], [[2008]] debut in *[[Star Wars PocketModel
 
    "[[Obi-Wan Kenobi - Wizard of the Desert|Obi-Wan Kenobi: Wizard of the Desert]]" — [[Star Wars Insider 112|*Star Wars Insider* 112]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]])
 - ["Bound for Rescue" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121118034015/https://www.starwars.com/explore/the-clone-wars/ep508) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep508) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Cody](https://web.archive.org/web/20140610025635/http://starwars.com/explore/encyclopedia/characters/clonecommandercody) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommandercody) is defunct)
 

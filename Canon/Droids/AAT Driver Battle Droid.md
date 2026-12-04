@@ -101,7 +101,7 @@ The AAT Driver battle droid first appeared in "[[Ambush]],"[^Ambush-2] the first
 
 [^Join-the-Battle-1]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Ambush-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
-[^battle-droid-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
+[^battle-droid-3]:  [battle droid](https://web.archive.org/web/20140106201856/http://starwars.com/explore/encyclopedia/technology/battledroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/battledroid) is defunct)
 [^Kidnapped-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 [^LEGO-5]: [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75283 Armored Assault Tank (AAT)](https://brickipedia.fandom.com/wiki/75283_Armored_Assault_Tank_(AAT%29))
 [^BFII-6]: *[[Star Wars Battlefront II]]*

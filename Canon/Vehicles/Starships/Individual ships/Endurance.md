@@ -100,7 +100,6 @@ The *Endurance* was introduced and identified in "[[Death Trap]],"[^Death-Trap-1
 - [*The Clone Wars* Episode Guide: Death Trap](https://web.archive.org/web/20110905143551/https://www.starwars.com/theclonewars/guide/episode220.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode220.html) is defunct)
 - [*The Clone Wars* Episode Guide: R2 Come Home](https://web.archive.org/web/20110905141217/https://www.starwars.com/theclonewars/guide/episode221.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode221.html) is defunct)
 - ["Death Trap" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/death-trap-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200407182417/https://www.starwars.com/series/clone-wars/death-trap-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack cruiser](https://web.archive.org/web/20140108214711/http://starwars.com/explore/encyclopedia/technology/republiccruiser) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republiccruiser) is defunct)
 - *[[Ultimate Star Wars]]*

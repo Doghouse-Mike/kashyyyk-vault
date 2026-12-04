@@ -40,7 +40,6 @@ tags:
 
 - [Star Wars: The Clone Wars – The Lost Missions Trailer](https://www.youtube.com/watch?v=dT6gZdTUKQo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200630235739/https://www.youtube.com/watch?v=dT6gZdTUKQo)) ([Posted on StarWars.com](https://web.archive.org/web/20191016044242/https://www.starwars.com/video/star-wars-the-clone-wars-the-lost-missions-trailer)) (Picture only)
 - ["Sacrifice" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sacrifice-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191229060324/https://www.starwars.com/series/clone-wars/sacrifice-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct) (Picture only)
 - [Darth Bane - The Lost Missions Q&A | Star Wars: The Clone Wars](https://www.youtube.com/watch?v=BFeIKu-m6ws) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220528084323/https://www.youtube.com/watch?v=BFeIKu-m6ws)) ([Posted on StarWars.com](https://web.archive.org/web/20191012035953/https://www.starwars.com/video/the-lost-missions-q-and-a-darth-bane)) (Picture only)

@@ -50,7 +50,7 @@ tags:
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
 [^Faster-2]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Faster]]"
-[^CommandoDroidSWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
+[^CommandoDroidSWE-3]:  [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
 [^Faster-AD-4]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Faster]]" (Audio description from [[Disney+]])
 [^Episode-Guide-5]: ["Faster" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/faster-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230208144449/https://www.starwars.com/series/the-bad-batch/faster-episode-guide))
 

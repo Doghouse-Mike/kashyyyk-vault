@@ -101,6 +101,6 @@ The ambush on Tatooine first appeared in the eighth chapter of the [[March]] [[2
 [^NEC-2]: According to *[[The New Essential Chronology]]*, the events of the movie [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] take place in [[32 BBY - Legends|32 BBY]]. Since the ambush on Tatooine occurs within the time frame of the movie, it therefore occurs in 32 BBY as well.
 [^DMJ-3]: *[[Star Wars Journal - Darth Maul|Star Wars Journal: Darth Maul]]*
 [^DMR-4]: *[[Darth Maul's Revenge]]*
-[^EncyclopediaMaul-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+[^EncyclopediaMaul-5]:  [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
 [^Darth-Plagueis-6]: [[Darth Plagueis (novel)|*Darth Plagueis*]]
 [^The-Wrath-of-Darth-Maul-7]: *[[The Wrath of Darth Maul]]*

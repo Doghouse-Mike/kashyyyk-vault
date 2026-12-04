@@ -89,7 +89,6 @@ Two prominent guards were killed in an [[Plot to assassinate Senator Amidala - L
    [Panaka, Captain](https://web.archive.org/web/20110517074311/http://starwars.com/databank/character/captainpanaka/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/captainpanaka/index.html) is defunct)
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*
 - [[2012 Topps Star Wars Galactic Files Series 1|2012 Topps *Star Wars* Galactic Files Series 1]] Card: Naboo Security (Factions)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal guards](https://web.archive.org/web/20131201084426/http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalguards) is defunct)
 

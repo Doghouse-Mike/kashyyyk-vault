@@ -178,7 +178,6 @@ When the Temple was rebuilt in [[35 ABY - Legends|35 ABY]], the room was restore
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Master Yoda](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★)) (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Master Yoda](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#Special_Cards) (Special)) (Picture only)
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (Picture only)
 

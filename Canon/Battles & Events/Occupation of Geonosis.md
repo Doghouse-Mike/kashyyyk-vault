@@ -80,7 +80,6 @@ The occupation of Geonosis was first referenced in the *[[Star Wars - The Clone 
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Landing at Point Rain](https://web.archive.org/web/20110621114454/https://www.starwars.com/theclonewars/guide/episode205.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode205.html) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct) (Indirect mention only)
 - *[[Ultimate Star Wars]]*
@@ -94,7 +93,7 @@ The occupation of Geonosis was first referenced in the *[[Star Wars - The Clone 
 ## Notes and references
 
 [^AOTC-1]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^SWE-Clovis-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
+[^SWE-Clovis-2]:  [Rush Clovis](https://web.archive.org/web/20140111035811/http://starwars.com/explore/encyclopedia/characters/rushclovis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rushclovis) is defunct)
 [^On-the-Front-Lines-3]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^Date-note-4]: The Occupation of Geonosis happened shortly after the First Battle of Geonosis, which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to 22 BBY. Therefore the Occupation must have begun in 22 [['ABY-BBY' dating system|BBY]].
 [^SWGA-5]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*

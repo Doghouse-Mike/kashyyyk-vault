@@ -74,7 +74,7 @@ A [[T-65B X-wing starfighter]] design, dubbed **Exterior Variant /1**, was propo
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^Encyc-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
+[^Encyc-2]:  [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct)
 [^TRF-3]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 [^SYWtBaJ--4]: *[[The Empire Strikes Back - So You Want to Be a Jedi_|The Empire Strikes Back: So You Want to Be a Jedi?]]*
 [^Ships-of-the-Galaxy-5]: *[[Star Wars - Ships of the Galaxy|Star Wars: Ships of the Galaxy]]*

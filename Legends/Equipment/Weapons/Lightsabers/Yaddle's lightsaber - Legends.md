@@ -68,7 +68,6 @@ Master Yaddle then participated on a mission to [[Mawan - Legends|Mawan]], along
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Yaddle](https://web.archive.org/web/20110828221737/http://starwars.com/databank/character/yaddle/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/yaddle/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Yaddle](https://web.archive.org/web/20140108163533/http://starwars.com/explore/encyclopedia/characters/yaddle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yaddle) is defunct)
 

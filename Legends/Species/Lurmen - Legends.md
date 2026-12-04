@@ -185,14 +185,13 @@ The Lurmen in "[[Jedi Crash]]" and "[[Defenders of Peace]]" speak with Irish and
    [mastiff phalone](https://web.archive.org/web/20110913054410/http://starwars.com/databank/creature/mastifphalone/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/mastifphalone/index.html) is defunct)
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - [[Star Wars - The Clone Wars Magazine 22|*Star Wars: The Clone Wars Magazine* 22]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
 ## Notes and references
 
 [^TEA-1]: *[[The Essential Atlas]]*
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
+[^Encyclopedia-2]:  [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 [^JC-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Jedi Crash]]"
 [^Galaxy-at-War-4]: *[[Galaxy at War]]*
 [^LDB-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Lurmen](https://web.archive.org/web/20100328081223/http://starwars.com/databank/species/lurmen/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/lurmen/index.html) is defunct)

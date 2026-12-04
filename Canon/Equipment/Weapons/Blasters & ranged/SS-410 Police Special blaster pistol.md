@@ -48,7 +48,6 @@ The **SS-410 Police Special blaster pistol** was a model of [[Blaster pistol|bla
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
 - *[[Endless Vigil]]* (First identified as SS-410 Police Special blaster pistol)

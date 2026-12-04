@@ -51,7 +51,6 @@ A **grappling boa** was a weapon used by the [[Theelin - Legends|Theelin]] [[Bou
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Latts Razzi](https://web.archive.org/web/20131203085150/http://starwars.com/explore/encyclopedia/characters/lattsrazzi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/lattsrazzi) is defunct)
 

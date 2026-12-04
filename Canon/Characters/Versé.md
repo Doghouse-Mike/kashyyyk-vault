@@ -69,7 +69,7 @@ In an interview, Johnston stated that she explicitly chose to include a scene—
 
 ## Notes and references
 
-[^Naboo-royal-handmaidens-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
+[^Naboo-royal-handmaidens-1]:  [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], including the [[Death|death]] of Versé on [[Coruscant]], to [[22 BBY]].
 [^Episode-II-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Queen-s-Shadow-4]: *[[Queen's Shadow]]*

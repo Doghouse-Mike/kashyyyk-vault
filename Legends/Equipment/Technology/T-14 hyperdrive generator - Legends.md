@@ -67,7 +67,6 @@ During her escape from the [[Trade Federation - Legends|Trade Federation]][^TPM-
 - [[Star Wars - Episode I Jedi Power Battles - Prima's Official Strategy Guide|*Star Wars*: Episode I *Jedi Power Battles*: Prima's Official Strategy Guide]]
 - [[The Official Star Wars Fact File 6|*The Official Star Wars Fact File* 6]] NAB 1-2: Naboo Royal Starship
 - [[The Official Star Wars Fact File 7|*The Official Star Wars Fact File* 7]] WAT 1-4: Watto
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo Royal Starship](https://web.archive.org/web/20140108203609/http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) is defunct)
 

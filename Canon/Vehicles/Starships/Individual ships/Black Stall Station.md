@@ -72,7 +72,6 @@ After Bane was captured kidnapping these children for [[Darth Sidious]], the [[J
 - [*The Clone Wars* Episode Guide: Children of the Force](https://web.archive.org/web/20110623084355/https://www.starwars.com/theclonewars/guide/episode203.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode203.html) is defunct) (First identified as Black Stall Station)
 - [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]]
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jedi T-6 shuttle](https://web.archive.org/web/20140108200752/http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedit6shuttle) is defunct)
 - [[Star Wars Galaxy Map (poster)|*Star Wars* Galaxy Map poster]] (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [[The galaxy|galactic]] map(s))

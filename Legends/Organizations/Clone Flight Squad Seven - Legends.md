@@ -85,7 +85,6 @@ Although V-wings were included as part of the Galactic Navy's assets in [[Star W
 
    [V-wing starfighter](https://web.archive.org/web/20100312054919/http://starwars.com/databank/starship/vwingstarfighter/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/starship/vwingstarfighter/index.html) is defunct)
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
 - [[Star Wars - Build the Millennium Falcon 8|*Star Wars: Build the Millennium Falcon* 8]] [[Guide to the Galaxy|Guide to the Galaxy: Regions of the Galaxy]] (Picture only)

@@ -30,16 +30,12 @@ A **supply ship** was a type of [[Starship|starship]] that served as a type of s
 
 - ["Plan of Dissent" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022107/https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide))
 - ["Crisis at the Heart" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222092840/https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct) (First identified as supply ship)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation battleship](https://web.archive.org/web/20120121011939/http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationbattleship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Trade Federation landing ship](https://web.archive.org/web/20140428201815/http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tradefederationlandingcraft) is defunct)
 - [[Star Wars Helmet Collection 64|*Star Wars Helmet Collection*: Captain Rex]] Highlights of the Saga: Finishing the Fight

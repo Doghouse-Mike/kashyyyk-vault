@@ -65,7 +65,6 @@ The **Gungan personal energy shield** was a model of handheld [[Personal energy 
 ## Sources
 
 - *[[Star Wars - A Galaxy at War|Star Wars: A Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct) (as "personal shield")
 - *[[Ultimate Star Wars]]*
@@ -81,7 +80,7 @@ The **Gungan personal energy shield** was a model of handheld [[Personal energy 
 ## Notes and references
 
 [^Ultimate-Star-Wars-1]: *[[Ultimate Star Wars]]*
-[^SWE-Gungan-Weaponry-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
+[^SWE-Gungan-Weaponry-2]:  [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
 [^Episode-I-The-Phantom-Menace-3]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Databank-Gungan-Personal-Energy-Shield-4]: [Gungan Personal Energy Shield](https://www.starwars.com/databank/gungan-personal-energy-shield) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170110102346/https://www.starwars.com/databank/gungan-personal-energy-shield))
 [^Darth-Vader-4-5]: [[Darth Vader (2020) 4|*Darth Vader* (2020) 4]]

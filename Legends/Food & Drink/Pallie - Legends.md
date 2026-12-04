@@ -64,7 +64,6 @@ tags:
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Jira](https://web.archive.org/web/20110519025309/http://starwars.com/databank/character/jira/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/jira/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jira](https://web.archive.org/web/20131027055604/http://starwars.com/explore/encyclopedia/characters/jira) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jira) is defunct)
 - [[The Official Star Wars Fact File Part 52|*The Official Star Wars Fact File Part* 52]] SHM 5-8: Shmi Skywalker

@@ -213,7 +213,6 @@ After the war, Jango Fett, scarred both by the loss of his True Mandalorian comp
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - *[[Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Prime Minister Almec](https://web.archive.org/web/20140108161618/http://starwars.com/explore/encyclopedia/characters/almec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/almec) is defunct)
 

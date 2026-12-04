@@ -60,7 +60,6 @@ The **Nocombackie Law** (also called the **Not-Coming-Back Law** or **Gungan Law
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Tarpals, Captain](https://web.archive.org/web/20100812015620/http://starwars.com/databank/character/captaintarpals/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/captaintarpals/index.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
 

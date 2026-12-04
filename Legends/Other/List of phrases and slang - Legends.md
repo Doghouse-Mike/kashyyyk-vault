@@ -1681,7 +1681,7 @@ This is a list of **phrases, interjections, slang, insults, and expletives** use
 [^SW7-102]: [[Star Wars (1977) 7|*Star Wars* (1977) 7]]
 [^SWG-AED-103]: *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]
 [^Bloodlines-104]: *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
-[^SenateGuardencyc-105]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^SenateGuardencyc-105]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^SW4-106]: [[Star Wars (1977) 4|*Star Wars* (1977) 4]]
 [^107]: [brainless](https://dictionary.cambridge.org/dictionary/english/brainless) on [Cambridge Dictionary](https://www.dictionary.cambridge.org): "stupid" ([backup link](https://web.archive.org/web/20220503213643/https://dictionary.cambridge.org/dictionary/english/brainless))
 [^Rebel-Dream-108]: *[[The New Jedi Order - Enemy Lines I - Rebel Dream|The New Jedi Order: Enemy Lines I: Rebel Dream]]*

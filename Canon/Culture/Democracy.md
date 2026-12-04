@@ -2515,19 +2515,14 @@ In the non-canon 2022 video game *[[LEGO Star Wars - The Skywalker Saga|LEGO Sta
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Galactic Republic](https://web.archive.org/web/20140106231915/http://starwars.com/explore/encyclopedia/groups/galacticrepublic) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/galacticrepublic) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Patitites](https://web.archive.org/web/20131201082752/http://starwars.com/explore/encyclopedia/groups/patitites) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/patitites) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 
@@ -2683,7 +2678,7 @@ In the non-canon 2022 video game *[[LEGO Star Wars - The Skywalker Saga|LEGO Sta
 [^Rising-Malevolence-128]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rising Malevolence|Rising *Malevolence*]]"
 [^Battle-Tales-5-129]: [[Star Wars Adventures - The Clone Wars – Battle Tales 5|*Star Wars Adventures: The Clone Wars – Battle Tales* 5]]
 [^Obi-Wan-3-130]: [[Obi-Wan 3|*Obi-Wan* 3]]
-[^Mina-SWE-131]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
+[^Mina-SWE-131]:  [Mina Bonteri](https://web.archive.org/web/20131217150913/http://starwars.com/explore/encyclopedia/characters/minabonteri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/minabonteri) is defunct)
 [^Rookies-132]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rookies (episode)|Rookies]]"
 [^BC-51-133]: [[Star Wars Bust Collection 51|*Star Wars Bust Collection*: Mudtroopers]] [[Character|Character: Imperial Mudtroopers]]
 [^Solo-Guide-134]: *[[Solo - A Star Wars Story The Official Guide|Solo: A Star Wars Story The Official Guide]]*

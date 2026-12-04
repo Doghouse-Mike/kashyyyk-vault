@@ -275,7 +275,6 @@ Sarkli is present during the non-canon exploits of fallen [[Jedi Knight - Legend
    [Empire, the](https://web.archive.org/web/20110604045800/http://starwars.com/databank/organization/theempire/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/theempire/index.html) is defunct) (Picture only)
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] – Honor the Fallen Card: [Battle of Endor](https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569919/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-10-Battle-of-Endor)  ([backup link](https://web.archive.org/web/20261018235223/https://www.tcdb.com/ViewCard.cfm/sid/93289/cid/6569919/2013-Topps-Star-Wars-Galactic-Files-Series-2-Honor-the-Fallen-HF-10-Battle-of-Endor))
 - *[[Death Star Owner's Technical Manual]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - [Death Star II Personnel: An Imperial Human Resources Guide](https://web.archive.org/web/20200306133014/https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) is obsolete)

@@ -241,7 +241,6 @@ In "[[Lethal Trackdown]]," Ponds states that his clone designation number is CT-
 
 - ["Innocents of Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200323100303/https://www.starwars.com/series/clone-wars/innocents-of-ryloth-episode-guide))
 - ["Liberty on Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030249/https://www.starwars.com/series/clone-wars/liberty-on-ryloth-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct) (First identified as CC-6454)
 - [[Star Wars Helmet Collection 22|*Star Wars Helmet Collection*: Phase I Clone Trooper]] Helmets: Phase I Clone Trooper (Picture only)
@@ -265,7 +264,7 @@ In "[[Lethal Trackdown]]," Ponds states that his clone designation number is CT-
 
 ## Notes and references
 
-[^Encyclopedia-Ponds-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct)
+[^Encyclopedia-Ponds-1]:  [Clone Commander Ponds](https://web.archive.org/web/20131111000301/http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderponds) is defunct)
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Lethal Trackdown]]," including the [[Death|death]] of Ponds onboard *[[Slave I]]* to [[21 BBY]].
 [^Ponds-3]: [Clone Commander Ponds](https://www.starwars.com/databank/clone-commander-ponds) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170522123707/https://www.starwars.com/databank/clone-commander-ponds))
 [^Databank-Clone-Troopers-4]: [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))

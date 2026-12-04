@@ -55,13 +55,10 @@ The army was summoned by [[Daka]] during the [[Battle of Dathomir]] to combat [[
 ## Sources
 
 - ["Massacre" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/massacre-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200225143352/https://www.starwars.com/series/clone-wars/massacre-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct) (First identified as Nightsister zombies)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - [[The Nightsisters from Dathomir - A History|The Nightsisters from Dathomir: A History]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190909220620/https://www.starwars.com/news/the-nightsisters-from-dathomir-a-history)) ([original link](https://www.starwars.com/news/the-nightsisters-from-dathomir-a-history) is obsolete) (Indirect mention only)

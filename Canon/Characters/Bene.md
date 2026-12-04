@@ -73,14 +73,13 @@ As a Jedi, Bene was [[Force-sensitive]]—a being who possessed a strong [[Midi-
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct) (First identified as Bene)
 
 ## Notes and references
 
 [^SWGA-1]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^SWE-2]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 [^Episode-III-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Jedi-4]: According to the  [Jedi Order](https://www.starwars.com/databank/jedi-order) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220805131008/https://www.starwars.com/databank/jedi-order)), the Jedi were an order of protectors unified by their ability to tap into the power of the Force.
 

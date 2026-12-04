@@ -55,7 +55,6 @@ Types of oils used in cooking included [[Aola]], [[Foyvè oil]], [[Groundnut oil
 - *[[Alien Encounters]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - [[Star Wars - Age of Rebellion Beginner Game|*Star Wars: Age of Rebellion* Beginner Game]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -66,7 +65,7 @@ Types of oils used in cooking included [[Aola]], [[Foyvè oil]], [[Groundnut oil
 [^Memory-Loss-1]: "[[Memory Loss]]" — [[Star Wars Comic 7.13|*Star Wars Comic* 7.13]]
 [^Evil-Plans-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
 [^Deadly-Allies-3]: "[[Deadly Allies]]" — [[Star Wars - The Clone Wars Comic 6.51|*Star Wars: The Clone Wars Comic* 6.51]]
-[^SWE-Lurmen-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
+[^SWE-Lurmen-4]:  [Lurmen](https://web.archive.org/web/20140222232133/http://starwars.com/explore/encyclopedia/groups/lurmen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/lurmen) is defunct)
 
 - Related categories:
 - Oils

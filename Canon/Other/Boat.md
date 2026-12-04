@@ -43,7 +43,6 @@ Most [[Pamarthen|Pamarthens]] of the [[Ocean|ocean]]-dominated [[Planet|planet]]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 53|*Star Wars Helmet Collection*: Nien Nunb]] Highlights of the Saga: Operation Yellow Moon

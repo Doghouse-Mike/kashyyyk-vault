@@ -96,7 +96,6 @@ In [[Stuart Beattie]]'s script for what ultimately became *[[Star Wars - Obi-Wan
 
 - [*The Clone Wars* Episode Guide: Landing at Point Rain](https://web.archive.org/web/20110621114454/https://www.starwars.com/theclonewars/guide/episode205.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode205.html) is defunct)
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct) (First identified as Jet)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
@@ -106,7 +105,7 @@ In [[Stuart Beattie]]'s script for what ultimately became *[[Star Wars - Obi-Wan
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
+[^Encyclopedia-1]:  [Clone Commander Jet](https://web.archive.org/web/20131006071847/http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-jet) is defunct)
 [^Databank-2]: [Clone Commander Jet](https://www.starwars.com/databank/clone-commander-jet) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170522124714/https://www.starwars.com/databank/clone-commander-jet))
 [^TCW-Encyclopedia-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Weight-4]: [[2015 Topps Star Wars Chrome Perspectives|2015 Topps *Star Wars* Chrome Perspectives]] – Jedi Temple Archives Card: [Clone Troopers](https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)  ([backup link](https://web.archive.org/web/20230305210222/https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)) — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]

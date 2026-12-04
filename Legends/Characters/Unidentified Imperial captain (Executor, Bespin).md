@@ -46,7 +46,6 @@ An [[Galactic Empire - Legends|Imperial]] **captain**[^Novelization-2] served ab
 - ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest)
 
    [[Sideshow Collectibles|Militaries of Star Wars]] (Sixth Scale Figure: [Admiral Piett (Imperial Officer, *Executor*)](https://www.rebelscum.com/SSC16Piett.asp))  ([backup link](https://web.archive.org/web/20180726002959/https://www.rebelscum.com/SSC16Piett.asp)) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 

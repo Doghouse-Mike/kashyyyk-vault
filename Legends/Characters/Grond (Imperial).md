@@ -89,7 +89,6 @@ In the [[1997]] [[The Star Wars Trilogy Special Edition|*Special Edition*]] rele
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Death Star Owner's Technical Manual]]* (Picture only)
 - *[[Star Wars - Jedi Battles|Star Wars: Jedi Battles]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Darth Vader](https://web.archive.org/web/20140101141527/http://starwars.com/explore/encyclopedia/characters/darthvader) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/darthvader) is defunct) (Video clip only)
 - [Death Star II Personnel: An Imperial Human Resources Guide](https://web.archive.org/web/20200306133014/https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/death-star-ii-personnel-and-imperial-human-resources) is obsolete)

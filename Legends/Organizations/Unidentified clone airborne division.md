@@ -53,7 +53,7 @@ The clone airborne division was created by [[Hasbro]] as part of their [[2007]] 
 ## Notes and references
 
 [^SW30C-1]: [[Star Wars - 30th Anniversary Collection|*Star Wars: Order 66* (Series 1)]] (Pack: [#4: Anakin Skywalker & Airborne Trooper](https://www.rebelscum.com/tacOrder664.asp))  ([backup link](https://web.archive.org/web/20200924023512/https://www.rebelscum.com/tacOrder664.asp))
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-2]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^Sideshow-AC-3]: ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest) [[Sideshow Collectibles|Militaries of Star Wars]] (Sixth Scale Figure: [212th Attack Battalion: Utapau (2nd Airborne Company)](https://www.rebelscum.com/212th_Attack_Battalion_Utapau_Sideshow_Collectibles.asp))  ([backup link](https://web.archive.org/web/20201029114137/https://www.rebelscum.com/212th_Attack_Battalion_Utapau_Sideshow_Collectibles.asp))
 [^BF-II-4]: *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
 [^RotS-VD-5]: *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*

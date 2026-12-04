@@ -124,7 +124,6 @@ Although the shuttle pictured in *Mouse Hunt* has not been directly identified a
 - *[[Star Wars - The Clone Wars – The Official Episode Guide - Season 1|Star Wars: The Clone Wars – The Official Episode Guide: Season 1]]*
 - *[[Star Wars - The Clone Wars Official Episode Guide Series 1 & 2|Star Wars: The Clone Wars Official Episode Guide Series 1 & 2]]*
 - [[Star Wars Magazine 1 (2014)|*Star Wars Magazine* 1]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
 

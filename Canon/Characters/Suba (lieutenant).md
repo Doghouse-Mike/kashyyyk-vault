@@ -98,7 +98,6 @@ Once the bridge is cleaned, Suba contacts P0-W2 again and orders the droid back 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Admiral Piett](https://web.archive.org/web/20110912224644/http://starwars.com/explore/encyclopedia/characters/admiral-piett) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-piett) is defunct) (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Lieutenant Suba](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★)) (First identified as Suba)

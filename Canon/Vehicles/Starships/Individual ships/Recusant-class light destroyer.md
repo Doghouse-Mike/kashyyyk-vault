@@ -228,7 +228,6 @@ In the current *[[Star Wars]]* [[Canon|canon]], the *Recusant*-class light destr
 ## Sources
 
 - ["Grievous Intrigue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310174945/https://www.starwars.com/series/clone-wars/grievous-intrigue-episode-guide)) (First identified as Separatist destroyer) (First identified as Commerce Guild Destroyer) (First identified as Separatist Support Ship)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous](https://web.archive.org/web/20140108174208/http://starwars.com/explore/encyclopedia/characters/generalgrievous) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/generalgrievous) is defunct)
 - [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Highlights of the Saga: Kidnap of the Chancellor (Picture only)

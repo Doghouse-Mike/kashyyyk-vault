@@ -53,7 +53,6 @@ A **picador** was an individual who rode a domesticated mount beast, and kept or
 
    [orray](https://web.archive.org/web/20100210044243/http://starwars.com/databank/creature/orray/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/orray/index.html) is defunct)
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [acklay](https://web.archive.org/web/20131230150806/http://starwars.com/explore/encyclopedia/characters/acklay) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/acklay) is defunct)
 

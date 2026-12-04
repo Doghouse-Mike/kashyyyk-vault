@@ -191,13 +191,10 @@ Police officers and droids had access to a variety of regular [[Blaster - Legend
 - ["Sphere of Influence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104232905/https://www.starwars.com/explore/the-clone-wars/ep304) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep304) is obsolete)
 - *[[The Essential Reader's Companion]]*
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [police droid](https://web.archive.org/web/20140502064508/http://starwars.com/explore/encyclopedia/technology/policedroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/policedroid) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Tan Divo](https://web.archive.org/web/20130918063046/http://starwars.com/explore/encyclopedia/characters/tandivo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/tandivo) is defunct)
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))

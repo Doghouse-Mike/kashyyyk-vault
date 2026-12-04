@@ -80,7 +80,6 @@ The High Tower Boardroom first appeared in [[1999]] with the release of [[Star W
 - [[The Official Star Wars Fact File 8|*The Official Star Wars Fact File* 8]] NAS 1-4: Boss Nass
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct) (First identified as High Board Room)
 

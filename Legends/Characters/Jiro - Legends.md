@@ -68,19 +68,17 @@ Jiro was a [[Weequay - Legends|Weequay]][^Revival-2] 1.96 [[Meter - Legends|mete
 ## Sources
 
 - *[[Star Wars - The Clone Wars Annual 2014|Star Wars: The Clone Wars Annual 2014]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 
 ## Notes and references
 
-[^SWE-Jiro-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
+[^SWE-Jiro-1]:  [Jiro](https://web.archive.org/web/20131202151842/http://starwars.com/explore/encyclopedia/characters/jiro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jiro) is defunct)
 [^Revival-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
 [^Date-Legends-3]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File Part* 44]] 20 BBY 47-50: Maul on Mandalore dates the events of "[[Revival (episode)|Revival]]" to [[20 BBY - Legends|20 BBY]].
-[^SWE-Weequay-pirates-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
+[^SWE-Weequay-pirates-4]:  [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct)
 
 In other languages
 

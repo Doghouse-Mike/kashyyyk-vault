@@ -60,7 +60,6 @@ After the [[Galactic Republic - Legends|Galactic Republic's]] transformation int
 
    [Tills, Meena](https://web.archive.org/web/20100427064835/http://starwars.com/databank/character/meenatills/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/meenatills/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

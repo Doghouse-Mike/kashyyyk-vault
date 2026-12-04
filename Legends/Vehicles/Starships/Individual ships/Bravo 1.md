@@ -125,7 +125,6 @@ Ric Olié flew *Bravo 1* while fighting with Bravo Squadron.[^Card-3] He was [[R
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Olié, Ric](https://web.archive.org/web/20110517074404/http://starwars.com/databank/character/ricolie/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ricolie/index.html) is defunct) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ric Olié](https://web.archive.org/web/20131016183548/http://starwars.com/explore/encyclopedia/characters/ricolie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ricolie) is defunct) (Picture only)
 

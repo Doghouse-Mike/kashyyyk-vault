@@ -173,7 +173,6 @@ Thire first appeared in [[Star Wars - Episode III Revenge of the Sith|*Star Wars
 - [*The Clone Wars* Episode Guide: Ambush](https://web.archive.org/web/20110712020231/https://www.starwars.com/theclonewars/guide/episode001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode001.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Ambush" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/ambush-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/ambush-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
 

@@ -255,7 +255,6 @@ A militiagung brandishing an electropole.
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Gungan (Stack, short range)) (Picture only)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Gungan (Stack, medium range)) (Picture only)
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan Grand Army](https://web.archive.org/web/20131123174635/http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungangrandarmy) is defunct)
 

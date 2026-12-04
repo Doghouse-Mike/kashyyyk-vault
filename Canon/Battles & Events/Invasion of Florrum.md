@@ -65,7 +65,6 @@ An attack did break out. An army of droids led by [[General]] [[Grievous]] attac
 ## Sources
 
 - ["A Necessary Bond" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121125204536/https://www.starwars.com/explore/the-clone-wars/ep509) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep509) is obsolete) (First identified as invasion of Florrum)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [General Grievous' Speeder](https://web.archive.org/web/20130618130409/http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/general-grievous-speeder) is defunct)
 - [[Star Wars Helmet Collection 41|*Star Wars Helmet Collection*: Jango Fett]] Databank A-Z: 'Occupier' Tank–Oola

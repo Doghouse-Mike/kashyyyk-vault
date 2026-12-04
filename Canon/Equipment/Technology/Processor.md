@@ -33,10 +33,8 @@ A **processor** was the part of a [[Droid|droid]] that did most of the data proc
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [commando droid](https://web.archive.org/web/20140118220841/http://starwars.com/explore/encyclopedia/technology/commandodroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/commandodroid) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]

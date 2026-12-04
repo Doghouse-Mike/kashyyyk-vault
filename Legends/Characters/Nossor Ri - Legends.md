@@ -144,19 +144,16 @@ There was a story arc planned for a season after [[The Clone Wars - The Lost Mis
 - ["Prisoners" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110917142709/https://www.starwars.com/explore/the-clone-wars/ep403) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep403) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.26|*Star Wars: The Clone Wars* Comic 6.26]] (Picture only)
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] LEE 1-2: LE-BO2D9
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Nossor Ri](https://web.archive.org/web/20140602141605/http://starwars.com/explore/encyclopedia/characters/nossorri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nossorri) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Quarren](https://web.archive.org/web/20140117002706/http://starwars.com/explore/encyclopedia/groups/quarren) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/quarren) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Riff Tamson](https://web.archive.org/web/20131111005214/http://starwars.com/explore/encyclopedia/characters/rifftamson) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rifftamson) is defunct)
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Nossor Ri](https://web.archive.org/web/20140602141605/http://starwars.com/explore/encyclopedia/characters/nossorri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nossorri) is defunct)
+[^Encyclopedia-1]:  [Nossor Ri](https://web.archive.org/web/20140602141605/http://starwars.com/explore/encyclopedia/characters/nossorri) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/nossorri) is defunct)
 [^Water-War-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Water War]]"
 [^P-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Prisoners]]"
 [^Water-War-Date-4]: [[The Official Star Wars Fact File Part 41|*The Official Star Wars Fact File Part* 41]] 20 BBY 19-22: The Battle of Mon Cala dates the events of "[[Water War]]" to [[20 BBY - Legends|20 BBY]].

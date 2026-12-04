@@ -50,13 +50,10 @@ The Republic's victory brought Felucia and its surrounding region under its cont
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Felucia](https://web.archive.org/web/20140509053633/http://starwars.com/explore/encyclopedia/locations/felucia) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/felucia) is defunct)
 - [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Databank A-Z: Ewoks–Finn (Indirect mention only)

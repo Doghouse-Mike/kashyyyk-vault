@@ -61,4 +61,4 @@ tags:
 ## Notes and references
 
 [^ARC-Troopers-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[ARC Troopers (episode)|ARC Troopers]]"
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^Encyclopedia-2]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)

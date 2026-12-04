@@ -82,7 +82,6 @@ Gwarm was skilled with blasters, such as the [[E-5C heavy blaster rifle]], which
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Bounty Hunters](https://web.archive.org/web/20110615140336/https://www.starwars.com/theclonewars/guide/episode217.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode217.html) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
 - *[[Ultimate Star Wars]]*

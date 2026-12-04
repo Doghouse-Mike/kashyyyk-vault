@@ -197,13 +197,12 @@ Comet first appeared in [[2009]]'s [[Star Wars comic books|graphic novel]] story
    "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (Picture only)
 - ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete) (Picture only)
 - ["The Lost One" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20140310211953/https://www.starwars.com/explore/the-clone-wars/ep610) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep610) is obsolete) (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct) (slide 6 and 7 in gallery) (Picture only)
 
 ## Notes and references
 
-[^SWE-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 [^ISotR-2-2]: [[The Clone Wars 8|*The Clone Wars* 8]]
 [^ISotR1-3]: [[The Clone Wars 7|*The Clone Wars* 7]]
 [^pl-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Padawan Lost]]"
@@ -218,7 +217,7 @@ Comet first appeared in [[2009]]'s [[Star Wars comic books|graphic novel]] story
 [^Death-13]: [[Darth Maul — Death Sentence 1|*Darth Maul — Death Sentence* 1]]
 [^Lost-One-ep-14]: ["The Lost One" – *The Clone Wars* Episode Guide](https://web.archive.org/web/20140310211953/https://www.starwars.com/explore/the-clone-wars/ep610) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep610) is obsolete)
 [^Hasbro-Clones-Video-15]: ["Clones" Video](https://web.archive.org/web/20240710185613/http://www.cartoonnetwork.com/promos/201007_secretcode/tools/downloads/video2/index.html) on [[Cartoon Network|CartoonNetwork.com]]  ([original site](http://www.cartoonnetwork.com/promos/201007_secretcode/tools/downloads/video2/index.html) is defunct)
-[^Wolffe-16]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
+[^Wolffe-16]:  [Clone Commander Wolffe](https://web.archive.org/web/20140115050248/http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clonecommanderwolffe) is defunct)
 
 In other languages
 

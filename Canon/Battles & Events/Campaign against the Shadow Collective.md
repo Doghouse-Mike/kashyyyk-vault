@@ -206,8 +206,8 @@ In the original scripts for the *Clone Wars* episodes, the war would have includ
 [^DM-2-11]: [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]]
 [^IoN-Date-12]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of [[Star Wars - Episode I The Phantom Menace|'Star Wars*: Episode I* The Phantom Menace]], including the [[Invasion of Naboo]], to [[32 BBY]].
 [^PM-13]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^SWEPalpatine-14]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Palpatine](https://web.archive.org/web/20131230141038/http://starwars.com/explore/encyclopedia/characters/palpatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/palpatine) is defunct)
-[^SWEDooku-15]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
+[^SWEPalpatine-14]:  [Palpatine](https://web.archive.org/web/20131230141038/http://starwars.com/explore/encyclopedia/characters/palpatine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/palpatine) is defunct)
+[^SWEDooku-15]:  [Count Dooku](https://web.archive.org/web/20140130051057/http://starwars.com/explore/encyclopedia/characters/dooku) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dooku) is defunct)
 [^Tarkin-16]: [[Tarkin (novel)|*Tarkin*]]
 [^First-Battle-of-Geonosis-Date-17]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], including the [[First Battle of Geonosis]] and start of the [[Clone Wars]], to [[22 BBY]].
 [^AotC-18]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]

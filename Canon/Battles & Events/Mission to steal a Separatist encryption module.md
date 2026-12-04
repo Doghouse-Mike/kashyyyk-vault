@@ -96,7 +96,6 @@ Although D-Squad successfully stole the encryption module and fled the [[Confede
 - ["A Sunny Day in the Void" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/a-sunny-day-in-the-void-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232329/https://www.starwars.com/series/clone-wars/a-sunny-day-in-the-void-episode-guide))
 - ["Missing in Action" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200202042439/https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide))
 - ["Point of No Return" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/point-of-no-return-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221135936/https://www.starwars.com/series/clone-wars/point-of-no-return-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah

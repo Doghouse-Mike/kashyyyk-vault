@@ -142,22 +142,16 @@ Katooni first appeared in *[[The Clone Wars - Season Five|The Clone Wars: Season
    "[[Rogues Gallery (department)|Rogues Gallery: Ahsoka's Younglings]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]]
 - [[Star Wars - The Clone Wars Comic 6.47|*Star Wars: The Clone Wars* Comic 6.47]]
 - [[Star Wars - The Clone Wars Magazine 19|*Star Wars: The Clone Wars Magazine* 19]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Byph](https://web.archive.org/web/20140222152007/http://starwars.com/explore/encyclopedia/characters/byph) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/byph) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ganodi](https://web.archive.org/web/20140222092810/http://starwars.com/explore/encyclopedia/characters/ganodi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ganodi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungi](https://web.archive.org/web/20131020184442/http://starwars.com/explore/encyclopedia/characters/gungi) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gungi) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Petro](https://web.archive.org/web/20131020162056/http://starwars.com/explore/encyclopedia/characters/petro) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/petro) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zatt](https://web.archive.org/web/20140112073723/http://starwars.com/explore/encyclopedia/characters/zatt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/zatt) is defunct)
 - [[Star Wars Magazine 3 (2014)|*Star Wars Magazine* 3]] (Picture only)
@@ -165,7 +159,7 @@ Katooni first appeared in *[[The Clone Wars - Season Five|The Clone Wars: Season
 ## Notes and references
 
 | [^TG-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gathering (episode)|The Gathering]]"
-[^KatooniSWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
+[^KatooniSWE-2]:  [Katooni](https://web.archive.org/web/20131020211651/http://starwars.com/explore/encyclopedia/characters/katooni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katooni) is defunct)
 [^EP1VD-3]: *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 [^TGGuide-4]: ["The Gathering" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121104184758/https://www.starwars.com/explore/the-clone-wars/ep506) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep506) is obsolete)
 [^ATS-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"

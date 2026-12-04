@@ -122,13 +122,10 @@ Quell's surface has only appeared in the non-canon [[Star Wars video games|video
 - *[[Star Wars - The Clone Wars - Who Are the Jedi_|Star Wars: The Clone Wars: Who Are the Jedi?]]*
 - [[Star Wars Comic 7.1|*Star Wars* Comic 7.1]]
 - [[Star Wars Magazine 1 (2014)|*Star Wars Magazine* 1]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Bly](https://web.archive.org/web/20131221190229/http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) is defunct)
 

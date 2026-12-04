@@ -68,16 +68,12 @@ The Ambush on Rugosa first appeared in "[[Ambush]],"[^Ambush-2] the first episod
 ## Sources
 
 - ["Ambush" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/ambush-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232306/https://www.starwars.com/series/clone-wars/ambush-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Asajj Ventress](https://web.archive.org/web/20140605040256/http://starwars.com/explore/encyclopedia/characters/asajjventress) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/asajjventress) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [King Katuunko](https://web.archive.org/web/20131203084620/http://starwars.com/explore/encyclopedia/characters/katuunko) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/katuunko) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rugosa](https://web.archive.org/web/20131023173140/http://starwars.com/explore/encyclopedia/locations/rugosa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/rugosa) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
 - *[[Ultimate Star Wars]]*

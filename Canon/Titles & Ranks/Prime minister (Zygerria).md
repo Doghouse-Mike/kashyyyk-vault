@@ -36,10 +36,8 @@ The position of **prime minister** was a political title that existed among the 
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
@@ -47,7 +45,7 @@ The position of **prime minister** was a political title that existed among the 
 
 ## Notes and references
 
-[^Atai-Molec-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
+[^Atai-Molec-1]:  [Atai Molec](https://web.archive.org/web/20140222204139/http://starwars.com/explore/encyclopedia/characters/ataimolec) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ataimolec) is defunct)
 
 In other languages
 

@@ -95,7 +95,6 @@ Jaybo Hood was voiced by [[David Kaufman]] in the [[Star Wars - The Clone Wars|*
 - *[[The Art of Star Wars - The Clone Wars|The Art of Star Wars: The Clone Wars]]*
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - *[[Star Wars - The Clone Wars Character Encyclopedia|Star Wars: The Clone Wars Character Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jaybo Hood](https://web.archive.org/web/20140108161949/http://starwars.com/explore/encyclopedia/characters/jaybohood) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jaybohood) is defunct)
 

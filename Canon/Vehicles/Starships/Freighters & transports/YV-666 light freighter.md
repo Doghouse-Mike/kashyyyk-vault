@@ -95,7 +95,6 @@ During the [[Clone Wars]], the [[Phindian]] criminal [[Moralo Eval]] purchased t
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct) (First identified as YV-series freighter)
 - *[[Rebel Journal by Ezra Bridger]]* (First identified as YV-series light freighter)
@@ -127,7 +126,7 @@ During the [[Clone Wars]], the [[Phindian]] criminal [[Moralo Eval]] purchased t
 [^Ezra-s-Gamble-1]: *[[Ezra's Gamble]]*
 [^Starships-and-Speeders-2]: *[[Starships and Speeders]]*
 [^Star-Wars-Rebels-Rebel-Journal-by-Ezra-Bridger-3]: *[[Rebel Journal by Ezra Bridger]]*
-[^SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct)
+[^SWE-4]:  [*Hound's Tooth*](https://web.archive.org/web/20131203085159/http://starwars.com/explore/encyclopedia/technology/houndstooth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/houndstooth) is defunct)
 [^Encyclopedia-of-Starfighter-5]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^No-Disintegrations-6]: [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 [^Friends-and-Enemies-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Friends and Enemies]]"

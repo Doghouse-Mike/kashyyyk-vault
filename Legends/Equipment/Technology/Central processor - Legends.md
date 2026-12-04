@@ -36,6 +36,5 @@ A **central processor** was a [[Computer - Legends|computer]] that governed the 
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]]
 - *[[Hideouts & Strongholds]]* (as central processing computer)
 - *[[The Essential Guide to Droids]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [hyena bombers](https://web.archive.org/web/20140630172509/http://starwars.com/explore/encyclopedia/technology/hyenabombers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hyenabombers) is defunct)

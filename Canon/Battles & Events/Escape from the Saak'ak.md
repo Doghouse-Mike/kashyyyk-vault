@@ -121,7 +121,6 @@ The escape from the *Saak'ak* first appeared as the opening action scene in the 
 ## Sources
 
 - *[[Star Wars - A Galaxy at War|Star Wars: A Galaxy at War]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Supreme Chancellor Valorum](https://web.archive.org/web/20140112073558/http://starwars.com/explore/encyclopedia/characters/valorum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/valorum) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
@@ -146,7 +145,7 @@ The escape from the *Saak'ak* first appeared as the opening action scene in the 
 [^Card-5]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Lott Dod - Senator](https://starwarscardtrader.fandom.com/wiki/Lott_Dod_-_Senator_-_Base_Series_1)
 [^Tarkin-6]: [[Tarkin (novel)|*Tarkin*]]
 [^Battles-that-Changed-the-Galaxy-7]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
-[^Daultay-8]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
+[^Daultay-8]:  [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
 [^Star-Wars-Complete-Vehicles-2018--9]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
 [^Antidar-10]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Antidar Williams](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
 

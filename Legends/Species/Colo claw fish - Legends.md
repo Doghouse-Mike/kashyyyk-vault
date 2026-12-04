@@ -147,7 +147,6 @@ A colo claw fish
 - *[[Totally - The Phantom Menace|Totally: The Phantom Menace]]*
 - [[Back from the Drawing Board|Drawing from the Imagination: Mythological Creatures in *Star Wars*, Part 1]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20140714085853/https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1)) ([original link](https://www.starwars.com/news/drawing-from-the-imagination-mythological-creatures-in-star-wars-part-1) is obsolete)
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [colo claw fish](https://web.archive.org/web/20140115091745/http://starwars.com/explore/encyclopedia/characters/coloclawfish) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/coloclawfish) is defunct)
 - *[[Nexus of Power]]*

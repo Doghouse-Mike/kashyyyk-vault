@@ -83,7 +83,6 @@ Jaybo Hood first appeared in the episode "[[Mystery of a Thousand Moons]]" from 
 
 - [*The Clone Wars* Episode Guide: Mystery of a Thousand Moons](https://web.archive.org/web/20110808084109/https://www.starwars.com/theclonewars/guide/episode018.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode018.html) is defunct)
 - ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jaybo Hood](https://web.archive.org/web/20140108161949/http://starwars.com/explore/encyclopedia/characters/jaybohood) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jaybohood) is defunct)
 - [*The Clone Wars* Rewatch: That's No "Mystery of a Thousand Moons," It's a Security Field](https://www.starwars.com/news/the-clone-wars-rewatch-mystery-of-a-thousand-moons) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200416185229/https://www.starwars.com/news/the-clone-wars-rewatch-mystery-of-a-thousand-moons))

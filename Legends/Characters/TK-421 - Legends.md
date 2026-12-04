@@ -109,7 +109,6 @@ TK-421 appears as Guard 1 with TK-422 as Guard 2 in the non-canonical [[2013]] s
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[May The Facts Be With You - Part Two|May The Facts Be With You: Part Two: #51-100]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]] (reprinted in [[Star Wars Insider Special Edition 2010|Special Edition 2010]] and [[Star Wars - The Original Trilogy|The Original Trilogy]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Stormtroopers](https://web.archive.org/web/20140108171231/http://starwars.com/explore/encyclopedia/groups/stormtroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/stormtroopers) is defunct)
 

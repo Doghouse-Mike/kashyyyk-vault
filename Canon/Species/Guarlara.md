@@ -72,7 +72,7 @@ Guarlaras first appeared as statues in the [[1999]] movie [[Star Wars - Episode 
 [^VE-1]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 [^TPM-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^BF2-3]: *[[Star Wars Battlefront II]]*
-[^sweSB-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
+[^sweSB-4]:  [Sio Bibble](https://web.archive.org/web/20131226175049/http://starwars.com/explore/encyclopedia/characters/siobibble) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/siobibble) is defunct)
 [^Ultimate-SW-5]: *[[Ultimate Star Wars]]*
 [^On-the-Front-Lines-6]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^WoSW-7]: *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*

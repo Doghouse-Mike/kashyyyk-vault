@@ -117,13 +117,10 @@ After [[Battle of Kadavo - Legends|the battle]] at [[Kadavo - Legends|Kadavo]] h
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[100 and Counting]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]] (reprinted in [[Star Wars Insider Special Edition 2018|Special Edition 2018]])
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrian slave ship](https://web.archive.org/web/20140222213629/http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/zygerrianslaveship) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zygerrians](https://web.archive.org/web/20131231052857/http://starwars.com/explore/encyclopedia/groups/zygerrians) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/zygerrians) is defunct)
 
@@ -133,7 +130,7 @@ After [[Battle of Kadavo - Legends|the battle]] at [[Kadavo - Legends|Kadavo]] h
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the portions of the [[Expansion Region - Legends|Expansion Region]] that fall in grid square L-8 in the [[Northern Dependencies - Legends|Northern Dependencies]].
 [^CW1-3]: [[The Clone Wars 1|*The Clone Wars* 1]]
 [^Kidnapped-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
-[^Encyclopedia-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
+[^Encyclopedia-5]:  [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 [^EG411-6]: ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
 [^CW6-7]: [[The Clone Wars 6|*The Clone Wars* 6]]
 

@@ -62,7 +62,7 @@ The Emir of Ryloth position first appeared through Wat Tambor in the *[[Star War
 [^Wat-Tambor-3]: [Wat Tambor](https://www.starwars.com/databank/wat-tambor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170603221250/https://www.starwars.com/databank/wat-tambor))
 [^Liberty-on-Ryloth-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
 [^Bust-Collection-42-5]: [[Star Wars Bust Collection 42|*Star Wars Bust Collection*: Commander Ponds]] [[Star Wars Universe|Star Wars Universe: The Battle of Ryloth]]
-[^Wat-Tambor-SWE-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Wat Tambor](https://web.archive.org/web/20131211122859/http://starwars.com/explore/encyclopedia/characters/wattambor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wattambor) is defunct)
+[^Wat-Tambor-SWE-6]:  [Wat Tambor](https://web.archive.org/web/20131211122859/http://starwars.com/explore/encyclopedia/characters/wattambor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/wattambor) is defunct)
 [^StormOver-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Storm Over Ryloth]]"
 
 In other languages

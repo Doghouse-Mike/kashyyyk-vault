@@ -202,19 +202,14 @@ A pair of [[WLO-5 speeder tank - Legends|WLO-5 speeder tanks]] belonging to Ohna
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad|Launch Pad]]" — [[Star Wars Insider 116|*Star Wars Insider* 116]] (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Clone Commander Stone](https://web.archive.org/web/20140111013436/http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-stone) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Florrum](https://web.archive.org/web/20140130050829/http://starwars.com/explore/encyclopedia/locations/florrum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/florrum) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Hondo Ohnaka](https://web.archive.org/web/20140605144425/http://starwars.com/explore/encyclopedia/characters/hondoohnaka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hondoohnaka) is defunct) (as "Weequay pirates")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Pirate Saucer Mothership](https://web.archive.org/web/20140106201520/http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/pirate-saucer-mothership) is defunct) (as "Weequay pirates")
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Weequay pirates](https://web.archive.org/web/20131202151846/http://starwars.com/explore/encyclopedia/groups/weequaypirates) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/weequaypirates) is defunct) (as "Weequay pirates")
 - *[[Strongholds of Resistance]]* (Indirect mention only)

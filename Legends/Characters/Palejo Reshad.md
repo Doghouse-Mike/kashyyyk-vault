@@ -106,7 +106,6 @@ Reshad appeared as a [non-player character](https://en.wikipedia.org/wiki/Non-pl
 - [[Star Wars Galaxies - Jump to Lightspeed - Prima Official Game Guide|*Star Wars Galaxies: Jump to Lightspeed*: Prima Official Game Guide]]
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Jabba the Hutt](https://web.archive.org/web/20131230142348/http://starwars.com/explore/encyclopedia/characters/jabba) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/jabba) is defunct) (Video clip only)
 

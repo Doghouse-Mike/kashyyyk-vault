@@ -84,10 +84,8 @@ They appeared briefly in [[Star Wars (2013) 4|*Star Wars* (2013) 4]], published 
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - *[[Star Wars Art - Concept|Star Wars Art: Concept]]*
 - [[Star Wars Comic 7.4|*Star Wars* Comic 7.4]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct) (First identified as Coruscant underworld police)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
@@ -96,14 +94,14 @@ They appeared briefly in [[Star Wars (2013) 4|*Star Wars* (2013) 4]], published 
 
 ## Notes and references
 
-[^CSFunderpolice-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
+[^CSFunderpolice-1]:  [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
 [^TCWCatchJedi-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
 [^TCaJEpGu-3]: ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide))
-[^Republicpolicegunship-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
+[^Republicpolicegunship-4]:  [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 [^SWDMDS1-5]: The [[Star Wars comic books|comic]] [[Darth Maul — Death Sentence 1|*Darth Maul—Death Sentence* 1]] established the corresponding [[In-universe|in-universe]] [[Standard year - Legends|year]] for the [[The Clone Wars - Season Five|fifth season]] of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* as [[20 BBY - Legends|20 BBY]].
 [^Senate-Murders-Episode-commentary-6]: ["Senate Murders" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/senate-murders-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221161117/https://www.starwars.com/series/clone-wars/senate-murders-episode-guide))
 [^SofaBS-7]: *[[Under a Black Sun]]*
 [^SW4-8]: [[Star Wars (2013) 4|*Star Wars* (2013) 4]]
-[^Encyclopedia-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
+[^Encyclopedia-9]:  [Coruscant underworld police](https://web.archive.org/web/20131227185420/http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/coruscant-underworld-police) is defunct)
 [^EpgTCAJ-10]: ["To Catch a Jedi" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130223200340/https://www.starwars.com/explore/the-clone-wars/ep519) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep519) is obsolete)
 [^Concept-11]: *[[Star Wars Art - Concept|Star Wars Art: Concept]]*

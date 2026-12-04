@@ -322,7 +322,7 @@ In the [[Star Wars - Episode III Revenge of the Sith (video game)|*Star Wars Epi
 [^TCWGathering-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gathering (episode)|The Gathering]]"
 [^TCWTestOfStrength-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
 [^TCW-25]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*
-[^KyberEncyc-26]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [lightsaber crystals](https://web.archive.org/web/20131030230622/http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) is defunct)
+[^KyberEncyc-26]:  [lightsaber crystals](https://web.archive.org/web/20131030230622/http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber-crystals) is defunct)
 [^Ep3VG-27]: [[Star Wars - Episode III Revenge of the Sith (video game)|*Star Wars*: Episode III *Revenge of the Sith* video game]]
 
 In other languages

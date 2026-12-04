@@ -314,7 +314,6 @@ Saché was portrayed by [[Sofia Coppola]] in the [[1999]] film [[Star Wars - Epi
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)
@@ -337,7 +336,7 @@ Saché was portrayed by [[Sofia Coppola]] in the [[1999]] film [[Star Wars - Epi
 [^Birth-date-2]: *[[Queen's Peril]]* states that Saché was twelve [[Standard year|years]] old when she began serving as [[Queen]] [[Padmé Amidala Naberrie|Padmé Amidala]]'s [[Naboo Royal Handmaidens|handmaiden]]. *[[Star Wars - Timelines|Star Wars: Timelines]]* dates events of *Queen's Peril* to [[32 BBY]]. Therefore, Saché must have born around [[44 BBY]].
 [^Queen-s-Peril-3]: *[[Queen's Peril]]*
 [^Queen-s-Shadow-4]: *[[Queen's Shadow]]*
-[^Height-5]: *[[Queen's Peril]]* establishes that Saché was five [[Centimeter|centimeters]] shorter than [[Padmé Amidala Naberrie|Padmé Amidala]]. As ![[_attachments/Encyclopedia-Logo.jpg|81]] [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) establishes Amidala's height as being 1.65 [[Meter|meters]], it can be deduced that Saché's height was 1.6 meters.
+[^Height-5]: *[[Queen's Peril]]* establishes that Saché was five [[Centimeter|centimeters]] shorter than [[Padmé Amidala Naberrie|Padmé Amidala]]. As  [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) establishes Amidala's height as being 1.65 [[Meter|meters]], it can be deduced that Saché's height was 1.6 meters.
 [^Queen-s-Hope-6]: *[[Queen's Hope]]*
 [^Vader-31-7]: [[Darth Vader (2020) 31|*Darth Vader* (2020) 31]]
 [^Darth-Vader-4-8]: [[Darth Vader (2020) 4|*Darth Vader* (2020) 4]]

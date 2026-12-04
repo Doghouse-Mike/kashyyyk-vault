@@ -93,7 +93,6 @@ Not long after the Republic victory,[^CVD-10] while flying near a [[Bridge city|
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct) (First mentioned)
 - [[Star Wars Helmet Collection 9|*Star Wars Helmet Collection*: AT-AT Pilot]] Databank A-Z: C-21–Chandrila
@@ -127,7 +126,7 @@ Not long after the Republic victory,[^CVD-10] while flying near a [[Bridge city|
 [^OSWM-121-8]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 121|*Star Wars - Das offizielle Magazin* 121]]
 [^TCW-encyclopedia-9]: "[[The Clone Wars (reference book)|The Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^CVD-10]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^SWE-ARC-170-11]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
+[^SWE-ARC-170-11]:  [ARC-170 starfighter](https://web.archive.org/web/20140108214659/http://starwars.com/explore/encyclopedia/technology/arc170starfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/arc170starfighter) is defunct)
 [^Poe-Dameron-20-12]: [[Poe Dameron 20|*Poe Dameron* 20]]
 [^Complete-Locations-13]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^Sabotage-14]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"

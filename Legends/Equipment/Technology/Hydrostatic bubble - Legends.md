@@ -69,7 +69,6 @@ In *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual 
 - *[[Star Wars - Attack of the Clones - The Illustrated Companion|Star Wars: Attack of the Clones: The Illustrated Companion]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan weaponry](https://web.archive.org/web/20131024220811/http://starwars.com/explore/encyclopedia/technology/gungantech) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gungantech) is defunct)
 - *[[Nexus of Power]]*

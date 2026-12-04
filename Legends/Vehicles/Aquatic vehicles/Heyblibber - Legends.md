@@ -63,17 +63,15 @@ The **heyblibber** was a luxury version of the [[Gungan - Legends|Gungan]] [[Sub
 - *[[The New Essential Guide to Vehicles and Vessels]]*
 - *[[Star Wars Annual 2009]]*
 - *[[The Complete Star Wars Encyclopedia]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 - [Star Wars Celebration - DAY 1 Replay](https://www.youtube.com/watch?v=dvrc3KlTW-Q) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250420111332/https://www.youtube.com/watch?v=dvrc3KlTW-Q)) ([livestream](https://web.archive.org/web/20250418115626/https://www.youtube.com/watch?v=vbV-4BmPmxc) no longer available)
 
 ## Notes and references
 
-[^SWE-bongo-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
+[^SWE-bongo-1]:  [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 [^Episode-1-2]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 
 In other languages

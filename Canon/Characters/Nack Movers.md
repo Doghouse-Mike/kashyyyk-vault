@@ -92,10 +92,8 @@ Nack Movers first appeared in the episode "[[Lightsaber Lost]]" of *[[Star Wars 
 ## Sources
 
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ione Marcy](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/ionemarcy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ionemarcy) is defunct)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah

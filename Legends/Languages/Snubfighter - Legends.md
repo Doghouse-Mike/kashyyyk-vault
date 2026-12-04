@@ -57,7 +57,6 @@ In the [[Great Hyperspace War - Legends|Great Hyperspace War]], Republic and [[J
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [TIE Interceptor](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tie-interceptor-balance-of-the-force-d01-23)  ([backup link](https://web.archive.org/web/20210824204048/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tie-interceptor-balance-of-the-force-d01-23))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

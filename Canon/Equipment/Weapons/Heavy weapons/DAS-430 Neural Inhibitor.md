@@ -55,7 +55,6 @@ The **DAS-430 Neural Inhibitor**,[^Galactic-Defense-1] also known as the **Neura
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [IG-88](https://web.archive.org/web/20140108163528/http://starwars.com/explore/encyclopedia/characters/ig88) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ig88) is defunct) (Picture only)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Weapons & Uniforms: Bounty Hunters (as neural inhibitor projectile launcher)

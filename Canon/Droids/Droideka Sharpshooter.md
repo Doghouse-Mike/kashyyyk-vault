@@ -100,7 +100,6 @@ The Sniper Droid's entry in the [[Databank (2014-)|Databank]] falsely features a
 ## Sources
 
 - ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [sniper droid](https://web.archive.org/web/20140504044756/http://starwars.com/explore/encyclopedia/technology/sniperdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/sniperdroid) is defunct) (First identified as sharpshooter droideka)
 - *[[Collapse of the Republic]]* (First identified as Droideka Sharpshooter)

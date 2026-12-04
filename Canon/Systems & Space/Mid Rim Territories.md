@@ -301,7 +301,7 @@ A [[The galaxy|galaxy]] map in [[Daniel Wallace]]'s [[2018]] reference book *[[S
 [^Rebel-Dossier-18]: *[[Star Wars - Rogue One - Rebel Dossier|Star Wars: Rogue One: Rebel Dossier]]*
 [^BMF-43-19]: [[Star Wars - Build the Millennium Falcon 43|*Star Wars: Build the Millennium Falcon* 43]] [[Guide to the Galaxy|Guide to the Galaxy: Kashyyyk's Fight for Freedom]]
 [^Ultimate-Star-Wars-20]: *[[Ultimate Star Wars]]*
-[^Aleen-21]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
+[^Aleen-21]:  [Aleen](https://web.archive.org/web/20140222210550/http://starwars.com/explore/encyclopedia/locations/aleen) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/aleen) is defunct)
 [^TWC-22]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[The Wrong Crowd]]" — [[Star Wars Rebels Magazine 30|*Star Wars Rebels Magazine* 30]]
 [^Aftermath-23]: [[Aftermath (novel)|*Aftermath*]]
 [^Wookiee-Report-24]: [[HoloNet News (Tumblr)|HoloNet News]] [[HoloNet News Report - Wookiee Revolt Quelled on Kashyyyk|Report: Wookiee Revolt Quelled on Kashyyyk]] ([backup link](https://web.archive.org/web/20171211052517/http://www.holonetnews.com/post/92683360686/holonet-news-report-wookiee-revolt-quelled-on)) ([original site](http://www.holonetnews.com/post/92683360686/holonet-news-report-wookiee-revolt-quelled-on) is defunct)

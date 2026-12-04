@@ -33,7 +33,6 @@ The spacers Han Solo and Chewbacca in [[Realspace|space]]
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Wookiees](https://web.archive.org/web/20140108014212/http://starwars.com/explore/encyclopedia/groups/wookiees) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/wookiees) is defunct)
 - *[[Star Wars Rebels - A New Hero|Star Wars Rebels: A New Hero]]*

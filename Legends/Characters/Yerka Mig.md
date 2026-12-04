@@ -83,7 +83,6 @@ Yerka Mig first appeared in [[1977]]'s [[Star Wars - Episode IV A New Hope|*Star
 - [[2010 Topps Star Wars Galaxy Series 5|2010 Topps *Star Wars Galaxy* Series 5]] Card: [#521 - Sandtrooper Patrol](https://www.tcdb.com/ViewCard.cfm/sid/75147/cid/5324393/2010-Topps-Star-Wars-Galaxy-5-521-Sandtrooper-Patrol)  ([backup link](https://web.archive.org/web/20220707203129/https://www.tcdb.com/ViewCard.cfm/sid/75147/cid/5324393/2010-Topps-Star-Wars-Galaxy-5-521-Sandtrooper-Patrol)) (Picture only)
 - [[Star Wars Soundboard|Star Wars: Soundboards]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20110923164952/https://www.starwars.com/play/online-activities/soundboards)) ([original site](https://www.starwars.com/play/online-activities/soundboards) is defunct) (Picture only)
 - *[[Star Wars Character Encyclopedia]]* (Picture only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Video clip only)
 

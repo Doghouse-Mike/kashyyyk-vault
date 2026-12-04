@@ -80,10 +80,8 @@ During the [[Battle of Umbara]], MHCs attacked [[Clone Captain]] [[Rex]] and the
 ## Sources
 
 - ["The General" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-general-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191107022131/https://www.starwars.com/series/clone-wars/the-general-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct) (First identified as Umbaran mobile heavy cannon)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Umbarans](https://web.archive.org/web/20131206155359/http://starwars.com/explore/encyclopedia/groups/umbarans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/umbarans) is defunct)
 - [[Star Wars Helmet Collection 45|*Star Wars Helmet Collection*: Odd Ball]] Weapons & Uniforms: Republic Pilots
@@ -95,7 +93,7 @@ During the [[Battle of Umbara]], MHCs attacked [[Clone Captain]] [[Rex]] and the
 ## Notes and references
 
 [^Databank-Umbaran-MHC-1]: [Umbaran MHC](https://www.starwars.com/databank/umbaran-mhc) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051223/https://www.starwars.com/databank/umbaran-mhc))
-[^SWE-Umbaran-MHC-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
+[^SWE-Umbaran-MHC-2]:  [Umbaran MHC](https://web.archive.org/web/20130803013809/http://starwars.com/explore/encyclopedia/technology/umbaranmhc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/umbaranmhc) is defunct)
 [^Episode-Gallery-3]: ["The General" Episode Gallery](https://www.starwars.com/series/clone-wars/the-general-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418025434/https://www.starwars.com/series/clone-wars/the-general-episode-gallery)) (Slides 9 and 11)
 [^TG-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The General (episode)|The General]]"
 [^Star-Wars-Commander-5]: *[[Star Wars - Commander|Star Wars: Commander]]*

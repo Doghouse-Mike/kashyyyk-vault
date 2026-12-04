@@ -85,7 +85,6 @@ The **Alliance Starfighter Corps**, also referred to as the **Rebel Air Force**,
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - [[Star Wars - Galactic Battlegrounds - Prima's Official Strategy Guide|*Star Wars: Galactic Battlegrounds*: Prima's Official Strategy Guide]]
 - [[Star Wars - ABC|*Star Wars*: ABC]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Rebel Pilots](https://web.archive.org/web/20131205070817/http://starwars.com/explore/encyclopedia/groups/rebel-pilots) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/rebel-pilots) is defunct)
 

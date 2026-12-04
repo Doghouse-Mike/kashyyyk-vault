@@ -121,10 +121,8 @@ The Red Guard did not make its first appearance in the *[[Star Wars - The Clone 
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - ["The Lawless" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130202050440/https://www.starwars.com/explore/the-clone-wars/ep516) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep516) is obsolete)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Emperor's Royal Guard](https://web.archive.org/web/20140517005828/http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 
@@ -133,9 +131,9 @@ The Red Guard did not make its first appearance in the *[[Star Wars - The Clone 
 [^Bloodlines-1]: [[Republic 64|*Republic* 64]]
 [^EpisodeII-2]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^EpisodeIII-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^EncyclopediaERG-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Emperor's Royal Guard](https://web.archive.org/web/20140517005828/http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) is defunct)
+[^EncyclopediaERG-4]:  [Emperor's Royal Guard](https://web.archive.org/web/20140517005828/http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/emperors-royal-guard) is defunct)
 [^Young-Jedi-Knights-Delusions-of-Grandeur-5]: *[[Young Jedi Knights - Delusions of Grandeur|Young Jedi Knights: Delusions of Grandeur]]*
-[^EncyclopediaSG-6]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
+[^EncyclopediaSG-6]:  [Senate Guard](https://web.archive.org/web/20131024062107/http://starwars.com/explore/encyclopedia/groups/senateguard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/senateguard) is defunct)
 [^GAW-7]: *[[Galaxy at War]]*
 [^RRMFundraiser-8]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [RRM Fundraiser a Huge Success](https://web.archive.org/web/20130728113307/http://www.holonetnews.com/53/news/13425_4.html) — [[HoloNet News Vol. 531 53|*HoloNet News Vol. 531* #53]]  ([original site](http://www.holonetnews.com/53/news/13425_4.html) is defunct)
 [^LetsTalk-9]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Palpatine to Separatists: Let's Talk](https://web.archive.org/web/20130728125020/http://www.holonetnews.com/48/news/13321_1.html) — [[HoloNet News Vol. 531 48|*HoloNet News Vol. 531* #48]]  ([original site](http://www.holonetnews.com/48/news/13321_1.html) is defunct)

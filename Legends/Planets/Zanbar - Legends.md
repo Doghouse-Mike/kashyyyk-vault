@@ -90,7 +90,6 @@ In [[20 BBY - Legends|20 BBY]], [[Darth Maul - Legends|Darth Maul]] and [[Savage
 ## Sources
 
 - [Star Wars: The Clone Wars Season 5 Trailer](https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200527004211/https://www.starwars.com/video/star-wars-the-clone-wars-season-5-trailer)) (First pictured)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 
@@ -99,7 +98,7 @@ In [[20 BBY - Legends|20 BBY]], [[Darth Maul - Legends|Darth Maul]] and [[Savage
 [^TEAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the entirety of grid square O-7 in the [[Trans-Hydian - Legends|Trans-Hydian]].
 [^EM-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Eminence (episode)|Eminence]]"
-[^Encyclopedia-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
+[^Encyclopedia-4]:  [Zanbar](https://web.archive.org/web/20131113103322/http://starwars.com/explore/encyclopedia/locations/zanbar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/zanbar) is defunct)
 [^Darth-Maul-Son-of-Dathomir-1-5]: [[Darth Maul — Son of Dathomir 1|*Darth Maul — Son of Dathomir* 1]]
 [^SOR-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shades of Reason]]"
 

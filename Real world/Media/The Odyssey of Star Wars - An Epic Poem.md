@@ -139,7 +139,7 @@ Miscellanea
 [^Timelines-6]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Aftermath-7]: [[Aftermath (novel)|*Aftermath*]]
 [^Ultimate-SW-8]: *[[Ultimate Star Wars]]*
-[^SWE-9]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
+[^SWE-9]:  [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
 
 ## External links
 

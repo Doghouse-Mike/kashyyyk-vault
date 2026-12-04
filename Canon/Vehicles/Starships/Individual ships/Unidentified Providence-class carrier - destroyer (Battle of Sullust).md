@@ -63,5 +63,5 @@ A ***Providence*-class Dreadnought** participated in the [[Battle of Sullust]], 
 ## Notes and references
 
 [^Nightsisters-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Nightsisters (episode)|Nightsisters]]"
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
+[^Encyclopedia-2]:  [Separatist dreadnought](https://web.archive.org/web/20131212101400/http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistdreadnaught) is defunct)
 [^SWT-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Nightsisters]]" to [[20 BBY]].

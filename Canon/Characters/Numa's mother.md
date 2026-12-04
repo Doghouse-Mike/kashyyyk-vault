@@ -51,18 +51,16 @@ Numa's was first indirectly mentioned in "[[Innocents of Ryloth]],"[^Innocents-4
 ## Sources
 
 - ["Innocents of Ryloth" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104225523/https://www.starwars.com/explore/the-clone-wars/ep120) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep120) is obsolete) (Relationships section) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Numa](https://web.archive.org/web/20140306233331/http://starwars.com/explore/encyclopedia/characters/numa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/numa) is defunct) (Indirect mention only)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) (Indirect mention only)
 - *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 
 ## Notes and references
 
-[^Date-1]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episodes "[[Supply Lines]]" and "[[Innocents of Ryloth]]" to [[22 BBY]] and [[21 BBY]] respectively. "Supply Lines" features the start of the [[Confederacy of Independent Systems|Separatists']] [[Battle of Ryloth|occupation]] of [[Ryloth]] and "Innocents of Ryloth" features the liberation of [[Nabat]] where Numa's father had been held captive as established by *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*. [[Numa]]'s father's [[Death|death]] is indirectly mentioned to have taken place during the the Separatists' occupation by ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) and as such, his death must have taken place between 22 [['ABY-BBY' dating system|BBY]] and 21 BBY.
-[^SWE-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
+[^Date-1]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the events of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episodes "[[Supply Lines]]" and "[[Innocents of Ryloth]]" to [[22 BBY]] and [[21 BBY]] respectively. "Supply Lines" features the start of the [[Confederacy of Independent Systems|Separatists']] [[Battle of Ryloth|occupation]] of [[Ryloth]] and "Innocents of Ryloth" features the liberation of [[Nabat]] where Numa's father had been held captive as established by *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*. [[Numa]]'s father's [[Death|death]] is indirectly mentioned to have taken place during the the Separatists' occupation by  [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct) and as such, his death must have taken place between 22 [['ABY-BBY' dating system|BBY]] and 21 BBY.
+[^SWE-2]:  [Ryloth](https://web.archive.org/web/20140604045536/http://starwars.com/explore/encyclopedia/locations/ryloth) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/ryloth) is defunct)
 [^Front-Lines-3]: *[[Star Wars - On the Front Lines|Star Wars: On the Front Lines]]*
 [^Innocents-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
 [^SWGA-5]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*

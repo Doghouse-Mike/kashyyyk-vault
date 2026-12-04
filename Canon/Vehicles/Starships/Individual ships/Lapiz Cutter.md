@@ -107,7 +107,6 @@ The shuttle was designed during production for *The Phantom Menace* by [[Industr
 
 - [*The Clone Wars* Episode Guide: Bombad Jedi](https://web.archive.org/web/20110707053231/https://www.starwars.com/theclonewars/guide/episode008.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode008.html) is defunct)
 - ["Bombad Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Neimoidian escort shuttle](https://web.archive.org/web/20140108200757/http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) is defunct)
 - [[Star Wars - Build the Millennium Falcon 54|*Star Wars: Build the Millennium Falcon* 54]] [[Starship Fact File|Starship Fact File: *Sheathipede*-class Shuttle]] (First identified as *Lapiz Cutter*)

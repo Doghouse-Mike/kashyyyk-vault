@@ -63,10 +63,8 @@ The **rings of Geonosis**[^Slave-I-5] were a set of [[Planetary ring|planetary r
 ## Sources
 
 - ["Landing at Point Rain" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200422181950/https://www.starwars.com/series/clone-wars/landing-at-point-rain-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Geonosis](https://web.archive.org/web/20131227172930/http://starwars.com/explore/encyclopedia/locations/geonosis) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/geonosis) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct) (First identified as rings of Geonosis)
 - *[[Ultimate Star Wars]]*
@@ -85,7 +83,7 @@ The **rings of Geonosis**[^Slave-I-5] were a set of [[Planetary ring|planetary r
 [^Explorer-s-Guide-2]: *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
 [^TFABG-3]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^Attack-of-the-Clones-4]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Slave-I-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct)
+[^Slave-I-5]:  [*Slave I*](https://web.archive.org/web/20140115071917/http://starwars.com/explore/encyclopedia/technology/slavei) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/slavei) is defunct)
 [^Complete-Locations-6]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^Updated-and-Expanded-7]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 

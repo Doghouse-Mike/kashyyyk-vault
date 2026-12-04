@@ -58,7 +58,6 @@ tags:
 ## Sources
 
 - [*The Clone Wars* Episode Guide: Mystery of a Thousand Moons](https://web.archive.org/web/20110808084109/https://www.starwars.com/theclonewars/guide/episode018.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode018.html) is defunct) (First identified as Vindi's shuttle)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Neimoidian escort shuttle](https://web.archive.org/web/20140108200757/http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) is defunct)
 

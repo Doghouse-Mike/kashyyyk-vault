@@ -122,10 +122,8 @@ Bow first appeared in both "Blue Shadow Virus" and the [[Star Wars Legends]] sho
 - [*The Clone Wars* Episode Guide: Blue Shadow Virus](https://web.archive.org/web/20110809030906/https://www.starwars.com/theclonewars/guide/episode017.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode017.html) is defunct)
 - [[Star Wars - The Clone Wars The Complete Season One|*Star Wars: The Clone Wars* The Complete Season One]]
 - ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Gungans](https://web.archive.org/web/20131224070303/http://starwars.com/explore/encyclopedia/groups/gungans) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/gungans) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Neimoidian escort shuttle](https://web.archive.org/web/20140108200757/http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/neimoidianshuttle) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* (Picture only)

@@ -50,7 +50,6 @@ tags:
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo Royal Starship](https://web.archive.org/web/20140108203609/http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/nabooroyalstarship) is defunct)
 - [[Star Wars Helmet Collection 3|*Star Wars Helmet Collection*: C-3PO]] Helmets: C-3PO, Protocol Droid (Indirect mention only)

@@ -111,7 +111,6 @@ Following the [[Declaration of a New Order]], [[Senator - Legends|Senator]] [[Ba
 ## Sources
 
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75046 Coruscant Police Gunship](https://brickipedia.fandom.com/wiki/75046_Coruscant_Police_Gunship))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 - ["To Catch a Jedi" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222144842/https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide)) (First identified as Republic police gunship)
@@ -120,7 +119,7 @@ Following the [[Declaration of a New Order]], [[Senator - Legends|Senator]] [[Ba
 ## Notes and references
 
 [^To-Catch-a-Jedi-gallery-1]: ["To Catch a Jedi" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130223200340/https://www.starwars.com/explore/the-clone-wars/ep519) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep519) is obsolete)
-[^Encyclopedia-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
+[^Encyclopedia-2]:  [Republic police gunship](https://web.archive.org/web/20140120162908/http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republic-police-gunship) is defunct)
 [^To-Catch-a-Jedi-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[To Catch a Jedi]]"
 
 In other languages

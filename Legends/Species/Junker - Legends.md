@@ -74,23 +74,20 @@ In [[2 ABY - Legends|2 ABY]] beings known as "junkers" were present on an artifi
 
 - ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 
 ## Notes and references
 
 [^Brothers-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brothers (episode)|Brothers]]"
-[^SWE-Junkers-2]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
-[^SWE-Lotho-Minor-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
+[^SWE-Junkers-2]:  [Junkers](https://web.archive.org/web/20140529112649/http://starwars.com/explore/encyclopedia/groups/junkers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/junkers) is defunct)
+[^SWE-Lotho-Minor-3]:  [Lotho Minor](https://web.archive.org/web/20140218210039/http://starwars.com/explore/encyclopedia/locations/lothominor) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/lothominor) is defunct)
 [^Star-Wars-The-Clone-Wars-Episode-Guide-4]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-[^SWE-fire-breather-5]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
+[^SWE-fire-breather-5]:  [fire-breather](https://web.archive.org/web/20140502064503/http://starwars.com/explore/encyclopedia/technology/firebreather) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/firebreather) is defunct)
 [^SW-Brothers---The-Clone-Wars-Episode-Guide-6]: ["Brothers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120306003606/https://www.starwars.com/explore/the-clone-wars/ep421) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep421) is obsolete)
 [^FF-2014-24-Maul-7]: [[The Official Star Wars Fact File Part 24|*The Official Star Wars Fact File Part* 24]] MAU 1-2: Darth Maul's Cybernetic Legs
 [^Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear-8]: *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*

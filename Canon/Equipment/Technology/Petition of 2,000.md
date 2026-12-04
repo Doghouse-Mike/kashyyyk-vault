@@ -27,7 +27,6 @@ The Petition of 2,000 was made [[Canon|canon]] with a mention of it in [[Meena T
 
 ## Sources
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct) (First mentioned)
 - *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
@@ -38,7 +37,7 @@ The Petition of 2,000 was made [[Canon|canon]] with a mention of it in [[Meena T
 
 [^Meena-Tills-1]: [Meena Tills](https://www.starwars.com/databank/meena-tills) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055033/https://www.starwars.com/databank/meena-tills))
 [^Rebel-Files-2]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^Meena-Tills-SWE-3]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
+[^Meena-Tills-SWE-3]:  [Meena Tills](https://web.archive.org/web/20131213205203/http://starwars.com/explore/encyclopedia/characters/meenatills) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/meenatills) is defunct)
 [^novelization-4]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^Revenge-of-the-Sith-5]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 

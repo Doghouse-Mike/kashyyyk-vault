@@ -137,7 +137,7 @@ In 2014, Hasbro made a toy of the Inquisitor's TIE advanced prototype as part of
 [^Databank-Inquisitor-s-TIE-1]: [Inquisitor's TIE Advanced Prototype](https://www.starwars.com/databank/inquisitor-s-tie-advanced-prototype) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200324140500/https://www.starwars.com/databank/inquisitor-s-tie-advanced-prototype))
 [^Star-Wars-Rebels-Head-to-Head-2]: *[[Star Wars Rebels - Head to Head|Star Wars Rebels: Head to Head]]*
 [^beware-3]: *[[Star Wars Rebels - Beware the Inquisitor!|Star Wars Rebels: Beware the Inquisitor!]]*
-[^SWE-4]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [TIE fighter](https://web.archive.org/web/20140111013622/http://starwars.com/explore/encyclopedia/technology/tie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tie) is defunct)
+[^SWE-4]:  [TIE fighter](https://web.archive.org/web/20140111013622/http://starwars.com/explore/encyclopedia/technology/tie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/tie) is defunct)
 [^Empire-Day-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Empire Day (episode)|Empire Day]]"
 [^Fire-Across-the-Galaxy-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Fire Across the Galaxy]]"
 [^Rebel-Files-7]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*

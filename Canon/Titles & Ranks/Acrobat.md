@@ -35,7 +35,6 @@ An **acrobat** was a type of [[Entertainer|performer]]. [[Preigo's Traveling Wor
 ## Sources
 
 - ["Bound for Rescue" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105055214/https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide))
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Preigo](https://web.archive.org/web/20140531062607/http://starwars.com/explore/encyclopedia/characters/preigo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/preigo) is defunct)
 - [[Star Wars - Build the Millennium Falcon 89|*Star Wars: Build the Millennium Falcon* 89]] [[Guide to the Galaxy|Guide to the Galaxy: Florrum — Pirate World]]

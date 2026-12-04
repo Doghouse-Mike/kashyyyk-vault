@@ -100,7 +100,6 @@ The [[Invisible Hand - Legends|*Invisible Hand*]], under heavy fire from Republi
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[Legendary Craft|Legendary Craft: The *Recusant*-class Light Destroyer]]
 - [[Star Wars - The Official Starships & Vehicles Collection 77|*Star Wars: The Official Starships & Vehicles Collection* 77]] [[Action Stations|Action Stations: Grievous Damage]]
 
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct)
 

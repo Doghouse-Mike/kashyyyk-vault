@@ -43,7 +43,6 @@ Chrome could also be used for [[Blaster pistol - Legends|blaster pistols]][^H2H-
 
    [Yoxgit](https://web.archive.org/web/20110726102149/http://starwars.com/databank/character/yoxgit/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/yoxgit/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Naboo N-1 starfighter](https://web.archive.org/web/20131216023242/http://starwars.com/explore/encyclopedia/technology/naboostarfighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/naboostarfighter) is defunct)
 

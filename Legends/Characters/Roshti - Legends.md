@@ -98,17 +98,15 @@ According to [[Dave Filoni]], the script originally had Roshti knowing or having
 - ["Slaves of the Republic" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111127070552/https://www.starwars.com/explore/the-clone-wars/ep412) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep412) is obsolete)
 - [[Star Wars - The Clone Wars Comic 6.28|*Star Wars: The Clone Wars* Comic 6.28]]
 - [[Star Wars - The Clone Wars Magazine 10|*Star Wars: The Clone Wars Magazine* 10]]
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
-- ![[_attachments/Encyclopedia-Logo.jpg|81]]
 
    [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 - [[The Official Star Wars Fact File Part 59|*The Official Star Wars Fact File Part* 59]] 20 BBY 29-32: Slaves of Zygerria
 
 ## Notes and references
 
-[^Encyclopedia-1]: ![[_attachments/Encyclopedia-Logo.jpg|81]] [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
+[^Encyclopedia-1]:  [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
 [^The-Clone-Wars-1-2]: [[The Clone Wars 1|*The Clone Wars* 1]]
 [^K-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
 [^SotR-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
