@@ -1,0 +1,70 @@
+---
+title: "Category:R4 astromech droids"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# R4 astromech droids
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Arfour]]
+- [[B3-3P5]]
+- [[D4-R4B]]
+- [[G4-S8]]
+- [[J-4CK]]
+- [[J1-B2]]
+- [[K-3RNL]]
+- [[L4-R6]]
+- [[LM-7B]]
+- [[M1-L0]]
+- [[M5-BZ]]
+- [[M5-BZ - Legends|M5-BZ/Legends]]
+- [[M5-NT]]
+- [[R4 (Black Squadron)]]
+- [[R4 (Rebel Alliance)]]
+- [[R4 (Rokana Raiders)]]
+- [[R4-00]]
+- [[R4-6D0]]
+- [[R4-A22]]
+- [[R4-A22 - Legends|R4-A22/Legends]]
+- [[R4-B0018]]
+- [[R4-B11]]
+- [[R4-C2]]
+- [[R4-C4]]
+- [[R4-C4 - Legends|R4-C4/Legends]]
+- [[R4-D12]]
+- [[R4-D23]]
+- [[R4-D5]]
+- [[R4-D6]]
+- [[R4-D6 - Legends|R4-D6/Legends]]
+- [[R4-DT]]
+- [[R4-E1]]
+- [[R4-E1 - Legends|R4-E1/Legends]]
+- [[R4-H18]]
+- [[R4-I9]]
+- [[R4-I9 - Legends|R4-I9/Legends]]
+- [[R4-J1]]
+- [[R4-J9]]
+- [[R4-L9]]
+- [[R4-M1]]
+- [[R4-M1 - Legends|R4-M1/Legends]]
+- [[R4-M17]]
+- [[R4-M4]]
+- [[R4-M9]]
+- [[R4-M9 - Legends|R4-M9/Legends]]
+- [[R4-MS]]
+- [[R4-S2]]
+- [[R4-T1]]
+- [[R4-T8]]
+- [[R4-T9]]
+- [[R4-TR3]]
+- [[R4-W9]]
+- [[R4-X2]]
+- [[RG-G1]]
+- [[Unidentified black astromech droid]]
+- [[Unidentified R4 unit (Millanti)]]
+- [[Unidentified R4 unit (Okinaa)]]

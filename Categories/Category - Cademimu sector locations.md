@@ -1,0 +1,71 @@
+---
+title: "Category:Cademimu sector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Cademimu sector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Ajan Kloss]]
+- [[Ajara]]
+- [[Ajara system]]
+- [[Aldhani]]
+- [[Aldhani crystal belt]]
+- [[Aldhani system]]
+- [[Bazarre]]
+- [[Bazarre system]]
+- [[Brel (planet)]]
+- [[Brooksdion Station]]
+- [[Burna system]]
+- [[Burna system - Legends|Burna system/Legends]]
+- [[Cademimu system]]
+- [[Cademimu system - Legends|Cademimu system/Legends]]
+- [[Cademimu V]]
+- [[Depatar]]
+- [[Depatar system]]
+- [[Ekuda system]]
+- [[Entana system]]
+- [[Entana system - Legends|Entana system/Legends]]
+- [[Escalan]]
+- [[Escalan system]]
+- [[Frezno]]
+- [[Frezno system]]
+- [[Hitaka]]
+- [[Hitaka system]]
+- [[Hitaka system - Legends|Hitaka system/Legends]]
+- [[Lenico system]]
+- [[Lenico system - Legends|Lenico system/Legends]]
+- [[Lost Souls]]
+- [[Lost Souls system]]
+- [[Mosu system]]
+- [[Oznek]]
+- [[Oznek system]]
+- [[Oznek system - Legends|Oznek system/Legends]]
+- [[Paarin Minor]]
+- [[Paarin Minor system]]
+- [[Paarin Minor system - Legends|Paarin Minor system/Legends]]
+- [[Patch system]]
+- [[Patch system - Legends|Patch system/Legends]]
+- [[Patch-4]]
+- [[Phaeda system]]
+- [[Phaeda system - Legends|Phaeda system/Legends]]
+- [[Phaeda - Legends|Phaeda/Legends]]
+- [[Phaedacomm]]
+- [[Port Haven]]
+- [[Port Haven - Legends|Port Haven/Legends]]
+- [[Smarck]]
+- [[Smarck system]]
+- [[Smarck system - Legends|Smarck system/Legends]]
+- [[Tsevuka]]
+- [[Tsevuka system]]
+- [[Unidentified planet (Depatar)]]
+- [[Whendyll system]]
+- [[Whendyll system - Legends|Whendyll system/Legends]]
+- [[Wilpiet]]
+- [[Wilpiet system]]
+- [[Wilpiet system - Legends|Wilpiet system/Legends]]

@@ -1,0 +1,37 @@
+---
+title: "Category:Holodramas"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Holodramas
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (24)
+
+- [[Baradium Dynasty]]
+- [[Episode XXIV - Death on the Rim|Episode XXIV: Death on the Rim]]
+- [[Family of the Frontier Worlds]]
+- [[Galactic Bandits]]
+- [[Glarnok & Yabassi]]
+- [[High Winds]]
+- [[Life Debt (holodrama)]]
+- [[Light the Sky on Fire (holodrama)]]
+- [[Love on Deck 5]]
+- [[Love on the Rift]]
+- [[Republic Medcenter]]
+- [[Rodian Kisses]]
+- [[Ryloth Place!]]
+- [[Socorro Jayme and the Starcave of Sharu]]
+- [[Space Wars]]
+- [[The Adventures of Flux Magnetar]]
+- [[The Guns of Kelrodo-Ai]]
+- [[The Last Betrayal]]
+- [[The Octave Stairway]]
+- [[The Voyages of the VSD Protector]]
+- [[Troops]]
+- [[True Tales of the Ancient Republic]]
+- [[Unidentified Mon Calamari holodrama]]
+- [[Zeltrons in Love]]

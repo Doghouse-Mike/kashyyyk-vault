@@ -1,0 +1,48 @@
+---
+title: "Category:Maldrood sector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Maldrood sector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (35)
+
+- [[Abhean]]
+- [[Abhean system]]
+- [[Abhean system - Legends|Abhean system/Legends]]
+- [[Abhean - Legends|Abhean/Legends]]
+- [[Bamayar]]
+- [[Bamayar IX]]
+- [[Bamayar system]]
+- [[Besh Gorgon system]]
+- [[Besh Gorgon system - Legends|Besh Gorgon system/Legends]]
+- [[Centares system]]
+- [[Centares system - Legends|Centares system/Legends]]
+- [[Elgamor 5]]
+- [[Elgamor system]]
+- [[Entiia system]]
+- [[Entiia system - Legends|Entiia system/Legends]]
+- [[Esseveya system]]
+- [[Ganzik]]
+- [[Ganzik system]]
+- [[Ganzik system - Legends|Ganzik system/Legends]]
+- [[J'doytzin system]]
+- [[Jendiria system]]
+- [[Jendiria system - Legends|Jendiria system/Legends]]
+- [[Lenguin system]]
+- [[Madurs]]
+- [[Mileva]]
+- [[Mileva system]]
+- [[Mileva system - Legends|Mileva system/Legends]]
+- [[New Holstice]]
+- [[New Holstice system]]
+- [[New Holstice system - Legends|New Holstice system/Legends]]
+- [[New Holstice - Legends|New Holstice/Legends]]
+- [[Synjax]]
+- [[Synjax system]]
+- [[Unidentified planet (Oolan)]]
+- [[Yotch]]

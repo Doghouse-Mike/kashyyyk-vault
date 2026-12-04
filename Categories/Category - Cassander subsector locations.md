@@ -1,0 +1,23 @@
+---
+title: "Category:Cassander subsector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Cassander subsector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (10)
+
+- [[Altunna]]
+- [[Altunna system - Legends|Altunna system/Legends]]
+- [[Cassander]]
+- [[Cassander system - Legends|Cassander system/Legends]]
+- [[Forsen]]
+- [[Forsen system - Legends|Forsen system/Legends]]
+- [[Ord Canfre system - Legends|Ord Canfre system/Legends]]
+- [[Ord Canfre - Legends|Ord Canfre/Legends]]
+- [[Peldon Minor]]
+- [[Peldon Minor system - Legends|Peldon Minor system/Legends]]

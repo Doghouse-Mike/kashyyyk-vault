@@ -1,0 +1,70 @@
+---
+title: "Category:Alliance Military enlisted personnel"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Alliance Military enlisted personnel
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Able Nereno]]
+- [[Alain (Human)]]
+- [[Andry Ked]]
+- [[Arro Basteren]]
+- [[Bistan]]
+- [[Blake (Rebel)]]
+- [[Blanch Sproull]]
+- [[Deena Shan]]
+- [[Dek Laffer]]
+- [[Dunston Karell]]
+- [[Emon Kref]]
+- [[Eskro Casrich]]
+- [[Euwood Gor]]
+- [[Farsin Kappehl]]
+- [[Feswe]]
+- [[Flinor Tekkirl]]
+- [[Gale Torg]]
+- [[Hakin]]
+- [[Harge]]
+- [[Jav Mefran]]
+- [[Jen (Human)]]
+- [[Jyn Erso]]
+- [[Kala Tanto]]
+- [[Kish]]
+- [[Krugh Agovast]]
+- [[Larq Thur]]
+- [[Lisa Mandrake]]
+- [[Maashan]]
+- [[Marmor]]
+- [[Paodok'Draba'Takat Sap'De'Rekti Nik'Linke'Ti' Ki'Vef'Nik'NeSevef'Li'Kek]]
+- [[Parek]]
+- [[Rallan]]
+- [[Redlio]]
+- [[Rodma Maddel]]
+- [[Ruescott Melshi]]
+- [[Sai'torr Kal Fas - Legends|Sai'torr Kal Fas/Legends]]
+- [[Sena Pakkallo]]
+- [[Serchill Rostok]]
+- [[Skorg Jameson]]
+- [[Stordan Tonc]]
+- [[Sunsbringer]]
+- [[Swanze]]
+- [[Taki (Rebel)]]
+- [[Tenzigo Weems]]
+- [[Trey Callum]]
+- [[Trol]]
+- [[Tuck Tyrell]]
+- [[Unidentified Rebel corporal]]
+- [[Unidentified rebel corporal (2)|Unidentified rebel corporal]]
+- [[Unidentified rebel private]]
+- [[Unidentified Rebel sergeant (Arbra)]]
+- [[Unidentified Rodian Rebel]]
+- [[Unidentified Wookiee navigator]]
+- [[Valera (Human)]]
+- [[Voren Na'al - Legends|Voren Na'al/Legends]]
+- [[Yendor Brethen]]
+- [[Yosh Calfor]]

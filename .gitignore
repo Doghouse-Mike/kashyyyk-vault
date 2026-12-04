@@ -1,0 +1,8 @@
+# the script's download state and model work files, only useful on your machine
+.fandom2obsidian.sqlite
+.eras/
+# image files may not share the text's licence
+_attachments/
+# your personal Obsidian setup (theme, plugins, open tabs)
+.obsidian/
+.trash/

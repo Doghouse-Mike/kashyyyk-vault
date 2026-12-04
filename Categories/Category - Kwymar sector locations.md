@@ -1,0 +1,73 @@
+---
+title: "Category:Kwymar sector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Kwymar sector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Artus Five]]
+- [[Artus Prime]]
+- [[Artus Prime system]]
+- [[Artus system]]
+- [[Bizikia system]]
+- [[Bizikia system - Legends|Bizikia system/Legends]]
+- [[Doniphon]]
+- [[Doniphon system]]
+- [[Doniphon system - Legends|Doniphon system/Legends]]
+- [[Gralack]]
+- [[Gralack system]]
+- [[Haaridin]]
+- [[Haaridin system]]
+- [[Haaridin system - Legends|Haaridin system/Legends]]
+- [[Jelucan]]
+- [[Jelucan system]]
+- [[Kestos Minor]]
+- [[Kestos Minor system]]
+- [[Kestos Minor system - Legends|Kestos Minor system/Legends]]
+- [[Kestos Minor - Legends|Kestos Minor/Legends]]
+- [[Korlings]]
+- [[Korlings system]]
+- [[Korlings system - Legends|Korlings system/Legends]]
+- [[Listehol system]]
+- [[Listehol system - Legends|Listehol system/Legends]]
+- [[Lyjdaa system]]
+- [[Onasi Station]]
+- [[Picutorion]]
+- [[Picutorion system]]
+- [[Picutorion system - Legends|Picutorion system/Legends]]
+- [[Picutorion - Legends|Picutorion/Legends]]
+- [[Protazk]]
+- [[Protazk system]]
+- [[Protazk system - Legends|Protazk system/Legends]]
+- [[Rakrir]]
+- [[Rakrir system]]
+- [[Rakrir system - Legends|Rakrir system/Legends]]
+- [[Rya]]
+- [[Rya system]]
+- [[Rya system - Legends|Rya system/Legends]]
+- [[Seelos]]
+- [[Seelos system]]
+- [[Sipo]]
+- [[Sipo system]]
+- [[Spuma Flats]]
+- [[Tandhor system]]
+- [[Tandhor-Six]]
+- [[Tantive system]]
+- [[Tantive system - Legends|Tantive system/Legends]]
+- [[Teagan]]
+- [[Teagan system]]
+- [[Teagan system - Legends|Teagan system/Legends]]
+- [[Telos system]]
+- [[Telos system - Legends|Telos system/Legends]]
+- [[Vendara]]
+- [[Vendara system]]
+- [[Vendara system - Legends|Vendara system/Legends]]
+- [[Werncin 3]]
+- [[Werncin system]]
+- [[Werncin system - Legends|Werncin system/Legends]]

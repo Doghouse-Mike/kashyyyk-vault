@@ -1,0 +1,71 @@
+---
+title: "Category:Jedi Order organizations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Jedi Order organizations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Acquisition Division]]
+- [[Acquisition Division - Legends|Acquisition Division/Legends]]
+- [[Army of Light]]
+- [[Army of Light - Legends|Army of Light/Legends]]
+- [[Brendok four]]
+- [[Circle of Jedi Healers]]
+- [[Circle of Jedi Healers - Legends|Circle of Jedi Healers/Legends]]
+- [[Clan (Jedi)]]
+- [[Clan (Jedi) - Legends|Clan (Jedi)/Legends]]
+- [[Dahgee Jedi]]
+- [[Gray Paladin]]
+- [[Heroes of Bothawui]]
+- [[Jedi assault team - Legends|Jedi assault team/Legends]]
+- [[Jedi command - Legends|Jedi command/Legends]]
+- [[Jedi high command]]
+- [[Jedi Jewels]]
+- [[Jedi mystic]]
+- [[Jedi Restoration Concord]]
+- [[Jedi Service Corps]]
+- [[Jedi Service Corps - Legends|Jedi Service Corps/Legends]]
+- [[Jedi Starfighter Corps]]
+- [[Jedi Temple Guard]]
+- [[Jedi Temple Guard - Legends|Jedi Temple Guard/Legends]]
+- [[Jedi-Republic task force]]
+- [[Kashyyyk team]]
+- [[Keeve's crew]]
+- [[Khofar Jedi task force]]
+- [[Knights of the Force Squad]]
+- [[Laypeople]]
+- [[Librarian's Assembly]]
+- [[Luminous Nine]]
+- [[Mace Windu's squad]]
+- [[Medical Corps]]
+- [[Meditation team]]
+- [[Music Chamber Ensemble]]
+- [[Old Guard]]
+- [[Order of the Silver Jedi]]
+- [[Ossus Colonization Initiative]]
+- [[Other Nine]]
+- [[Padawan Pack]]
+- [[Peacekeepers]]
+- [[Satele Shan's followers]]
+- [[Scarlet Skulls]]
+- [[Sixth Line]]
+- [[Stormwall Defense Fleet]]
+- [[Taris Four]]
+- [[Task Force Nova]]
+- [[Tech Management]]
+- [[Technical division]]
+- [[Technical division - Legends|Technical division/Legends]]
+- [[Temple Security Force]]
+- [[Temple staff]]
+- [[The Holochess Club]]
+- [[The Padawan Observer]]
+- [[Unidentified Jedi task force]]
+- [[Unidentified task force (Plo Koon)]]
+- [[Unidentified youngling team]]
+- [[Unified Republic Task Force]]

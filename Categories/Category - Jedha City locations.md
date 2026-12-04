@@ -1,0 +1,72 @@
+---
+title: "Category:Jedha City locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Jedha City locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[Archivist Zumeg's office]]
+- [[Blessing Way]]
+- [[Brotherhood of the Ninth Door temple]]
+- [[Checkpoint 7]]
+- [[Convocation Chambers]]
+- [[Denic's garage]]
+- [[Division Wall]]
+- [[Dome of Deliverance]]
+- [[Dome of the Anointed]]
+- [[Dragigan Annals]]
+- [[Eastern Wall]]
+- [[Emitter of Constant Hope]]
+- [[Enlightenment]]
+- [[First Spire]]
+- [[Fountains of Plenty]]
+- [[Gesh's Tapcafe]]
+- [[Gimm sisters' orphanage]]
+- [[Hall of Reflection]]
+- [[Healing house]]
+- [[Holy City private landing field]]
+- [[Holy Quarter]]
+- [[Hopper Town]]
+- [[Imperial Headquarters (Jedha)]]
+- [[Invocation Way]]
+- [[Jedha City spaceport]]
+- [[Jedha Markets]]
+- [[Khubai Shanty]]
+- [[Kyber Mirrors]]
+- [[LZ-Aurek]]
+- [[LZ-Besh]]
+- [[LZ-Cresh]]
+- [[LZ-Dorn]]
+- [[Midwalls]]
+- [[New Market]]
+- [[Old Market]]
+- [[Old Shadow]]
+- [[Old Shadows]]
+- [[Outpost J-33]]
+- [[Path of Judgments]]
+- [[Pilgrim's Gate]]
+- [[Pilgrim's Walk]]
+- [[Resupply Base No. 4]]
+- [[Roalj Temple]]
+- [[Second Spire]]
+- [[Second Spire medical station]]
+- [[Shrine of Sarrav]]
+- [[South Wall]]
+- [[Square of Stars]]
+- [[Square of the Supplicants]]
+- [[Steya and Tok's storefront]]
+- [[Temple of the Kyber]]
+- [[Temple Quarter]]
+- [[The Blade]]
+- [[Tythoni Square]]
+- [[Unidentified smokehouse]]
+- [[Unidentified spamel barn]]
+- [[Varnos Square]]
+- [[Waiting of Night]]
+- [[Wayfarer Quarter]]

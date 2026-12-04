@@ -1,0 +1,71 @@
+---
+title: "Category:Eriadu locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Eriadu locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Abandoned lommite mines]]
+- [[Adrens quarters]]
+- [[Arkorayal Cabaret Cantina]]
+- [[Artillery command tower]]
+- [[Bay of Conquest]]
+- [[Beacon Base]]
+- [[Bri-Phrang City]]
+- [[Carrion Plateau]]
+- [[Carrion Spike (location)]]
+- [[Crash Ongwa's HQ]]
+- [[District five]]
+- [[Doubton family estate]]
+- [[Emple Ortok's apartment]]
+- [[Eriadu City]]
+- [[Eriadu City - Legends|Eriadu City/Legends]]
+- [[Eriadu Governor's Palace]]
+- [[Eriadu Manufacturing Shipyards]]
+- [[Eriadu Planetary Security Launchport]]
+- [[Eriadu Spaceport]]
+- [[Imperial Academy of Eriadu]]
+- [[Ja highlands]]
+- [[Ja Knoll]]
+- [[Jova Tarkin's cabin]]
+- [[Junior Academy]]
+- [[Krevlin Tarkin's greenhouse]]
+- [[Lommite processing plants]]
+- [[Mount Veermok]]
+- [[Old Town Factoryville]]
+- [[Orrineswa River]]
+- [[Orrineswa River - Legends|Orrineswa River/Legends]]
+- [[Phelar]]
+- [[Phelar Floe]]
+- [[Phelar Port - Legends|Phelar Port/Legends]]
+- [[Phelar Spaceport]]
+- [[Phelar University]]
+- [[Phelar University Archive]]
+- [[Phelar - Legends|Phelar/Legends]]
+- [[Planetary defense station]]
+- [[Port Sawwer]]
+- [[Raven's Peak]]
+- [[Raven's Peak Sky Rail]]
+- [[Raven's Peak starfighter depot]]
+- [[Rivoche Ranges]]
+- [[Safe House]]
+- [[Sector 4 (Eriadu)]]
+- [[Seswenna Hall]]
+- [[Seswenna Hall - Legends|Seswenna Hall/Legends]]
+- [[Seswenna Sector Bank]]
+- [[Silverlight Bay]]
+- [[Slendo's]]
+- [[Tarkin Estate]]
+- [[Tarkin Memorial Conference Center]]
+- [[The Warden's stronghold]]
+- [[Unidentified air scrubber farm]]
+- [[Unidentified commissary]]
+- [[Unidentified galaxy-class spaceport]]
+- [[Unidentified public shipyard]]
+- [[Wilhuff Tarkin's mansion]]

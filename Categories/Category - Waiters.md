@@ -1,0 +1,70 @@
+---
+title: "Category:Waiters"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Waiters
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Astri Oddo]]
+- [[Bez]]
+- [[Cholly]]
+- [[Dia]]
+- [[Elarles]]
+- [[Gru (waiter)]]
+- [[Harmony (Human)]]
+- [[Hermione Bagwa]]
+- [[Hermione Bagwa - Legends|Hermione Bagwa/Legends]]
+- [[Hukno Rit]]
+- [[Hurrwarr]]
+- [[Hétis]]
+- [[Ilippi Skirata]]
+- [[Iziz Cantina waitress]]
+- [[JillJoo Jab]]
+- [[Juahir Madras]]
+- [[Jynne Celwik]]
+- [[Kantam Sy]]
+- [[Kitster Chanchani Banai]]
+- [[Koyi Komad]]
+- [[Laseema]]
+- [[Liddy Ravora]]
+- [[Mara Jade Skywalker]]
+- [[Meeba]]
+- [[Mykka]]
+- [[Nan Syboeseb]]
+- [[Nandi]]
+- [[Natala Yooms]]
+- [[Ooda]]
+- [[Renzii]]
+- [[Sassi]]
+- [[Sassi - Legends|Sassi/Legends]]
+- [[Slyssk]]
+- [[Soronna]]
+- [[Squeaky (droid)]]
+- [[Sylva]]
+- [[Tam (Telerath)]]
+- [[Tup (thief)]]
+- [[Unidentified Chadra-Fan hostess]]
+- [[Unidentified Chadra-Fan waitress]]
+- [[Unidentified Human waiter]]
+- [[Unidentified Mon Calamari server]]
+- [[Unidentified Rebel waiter]]
+- [[Unidentified Rodian waiter]]
+- [[Unidentified server (Meltdown Café)]]
+- [[Unidentified serving droid (Takodana)]]
+- [[Unidentified Sljee]]
+- [[Unidentified Sullustan server]]
+- [[Unidentified Trandoshan waitress]]
+- [[Unidentified waitress]]
+- [[Valnir Nai]]
+- [[Volt Vescuso's girlfriend]]
+- [[Wanda (human)]]
+- [[Weez]]
+- [[Woana]]
+- [[Ylla Nalooma]]
+- [[Zana]]

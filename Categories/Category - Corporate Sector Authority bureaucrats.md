@@ -1,0 +1,31 @@
+---
+title: "Category:Corporate Sector Authority bureaucrats"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Corporate Sector Authority bureaucrats
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (18)
+
+- [[Brollyx]]
+- [[Chils Meplin]]
+- [[Coromun]]
+- [[Cray Linlok]]
+- [[Gogh Pleetik]]
+- [[Hart-and-Parn Gorra-Fiolla]]
+- [[Ilm Vaz-Weplinn]]
+- [[Jace Lorrin]]
+- [[Karrek Flim]]
+- [[Lounha]]
+- [[Mirkovig Hirken]]
+- [[N'zaet Nir]]
+- [[Naven Crel]]
+- [[Odumin]]
+- [[Riga Lanchenzoor]]
+- [[Tanna Odann]]
+- [[Thaive]]
+- [[Unidentified Assistant Advisory Undersecretary of Media]]

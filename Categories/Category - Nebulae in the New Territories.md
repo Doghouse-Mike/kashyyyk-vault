@@ -1,0 +1,35 @@
+---
+title: "Category:Nebulae in the New Territories"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Nebulae in the New Territories
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (22)
+
+- [[Bakisian Drift - Legends|Bakisian Drift/Legends]]
+- [[Cauldron Nebula - Legends|Cauldron Nebula/Legends]]
+- [[Cowl Crucible]]
+- [[Crombach Nebula]]
+- [[Crombach Nebula - Legends|Crombach Nebula/Legends]]
+- [[Dark Force Nebula]]
+- [[Dreighton Nebula]]
+- [[Ferionic Nebula]]
+- [[Fusion Clouds of Tartaglia]]
+- [[H'Grathi Nebulae]]
+- [[Heart of Dathomir]]
+- [[Kalki Nebula]]
+- [[Kalki Nebula - Legends|Kalki Nebula/Legends]]
+- [[Kitaros Nebula - Legends|Kitaros Nebula/Legends]]
+- [[Lurid Aurora Nebula]]
+- [[Maelstrom Nebula - Legends|Maelstrom Nebula/Legends]]
+- [[Marcellus Nebula]]
+- [[Nebula Forso - Legends|Nebula Forso/Legends]]
+- [[Ryyk Nebula]]
+- [[Sanguinus Veil Nebula]]
+- [[Veil Nebula - Legends|Veil Nebula/Legends]]
+- [[Vorpal Nebula]]

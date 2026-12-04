@@ -1,0 +1,73 @@
+---
+title: "Category:Gold Squadron personnel"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Gold Squadron personnel
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Ace Azzameen - Legends|Ace Azzameen/Legends]]
+- [[Brace Marko]]
+- [[Broan Danurs]]
+- [[Bross]]
+- [[Crix Madine - Legends|Crix Madine/Legends]]
+- [[Datchi Creel]]
+- [[Davish Krail]]
+- [[Davish Krail - Legends|Davish Krail/Legends]]
+- [[Dex Tiree]]
+- [[Evaan Verlaine]]
+- [[Ezra Bridger]]
+- [[Gazdo Woolcob]]
+- [[Gold Eight]]
+- [[Gold Eight - Legends|Gold Eight/Legends]]
+- [[Gold Five]]
+- [[Gold Five (Archeon Nebula)]]
+- [[Gold Five - Legends|Gold Five/Legends]]
+- [[Gold Four]]
+- [[Gold Four (Archeon Nebula)]]
+- [[Gold Four - Legends|Gold Four/Legends]]
+- [[Gold Leader]]
+- [[Gold Leader - Legends|Gold Leader/Legends]]
+- [[Gold Nine]]
+- [[Gold Seven]]
+- [[Gold Seven - Legends|Gold Seven/Legends]]
+- [[Gold Six]]
+- [[Gold Six (Battle of Endor)]]
+- [[Gold Six - Legends|Gold Six/Legends]]
+- [[Gold Three]]
+- [[Gold Three - Legends|Gold Three/Legends]]
+- [[Gold Two]]
+- [[Gold Two (rebellion)]]
+- [[Gold Two - Legends|Gold Two/Legends]]
+- [[Greni]]
+- [[Hamo Blastwell]]
+- [[Hol Okand]]
+- [[Hol Okand - Legends|Hol Okand/Legends]]
+- [[Jake Farrell]]
+- [[Jon Vander]]
+- [[Jon Vander - Legends|Jon Vander/Legends]]
+- [[Keyan Farlander - Legends|Keyan Farlander/Legends]]
+- [[Lando Calrissian - Legends|Lando Calrissian/Legends]]
+- [[Landonis Balthazar Calrissian]]
+- [[Lepira]]
+- [[Lepira - Legends|Lepira/Legends]]
+- [[Nien Nunb]]
+- [[Nien Nunb - Legends|Nien Nunb/Legends]]
+- [[Norra Wexley]]
+- [[R2-BHD]]
+- [[R5-F7]]
+- [[R5-G4]]
+- [[R5-T3]]
+- [[Ryle Torsyn]]
+- [[Ryle Torsyn - Legends|Ryle Torsyn/Legends]]
+- [[Samuel Raider]]
+- [[Tiree - Legends|Tiree/Legends]]
+- [[Tyson (Gold Squadron)]]
+- [[Unidentified astromech droid (Gold Two)]]
+- [[Wona Goban]]
+- [[Zyrka Tuhn]]

@@ -1,0 +1,73 @@
+---
+title: "Category:Control powers"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Control powers
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Accelerate Healing]]
+- [[Alter Mind]]
+- [[Altus sopor]]
+- [[Art of Movement]]
+- [[Battle meditation - Legends|Battle meditation/Legends]]
+- [[Battlemind]]
+- [[Breath control]]
+- [[Concentration]]
+- [[Consume Essence]]
+- [[Contort - Escape|Contort/Escape]]
+- [[Control Another's Disease]]
+- [[Control Another's Pain]]
+- [[Control Disease]]
+- [[Control Pain]]
+- [[Curato salva]]
+- [[Detoxify Poison]]
+- [[Detoxify Poison in Another]]
+- [[Electronic Manipulation]]
+- [[Energy resistance]]
+- [[Enhance Attribute]]
+- [[Essence transfer]]
+- [[Farsight - Legends|Farsight/Legends]]
+- [[Flashburn]]
+- [[Force Body]]
+- [[Force drain - Legends|Force drain/Legends]]
+- [[Force Enlightenment]]
+- [[Force Enrage]]
+- [[Force ghost - Legends|Force ghost/Legends]]
+- [[Force harmony]]
+- [[Force jump - Legends|Force jump/Legends]]
+- [[Force resistance]]
+- [[Force speed - Legends|Force speed/Legends]]
+- [[Force stealth]]
+- [[Force storm (wormhole)]]
+- [[Force Sustenance]]
+- [[Force-stick]]
+- [[Hassat-durr]]
+- [[Hibernation trance - Legends|Hibernation trance/Legends]]
+- [[Inflict Pain]]
+- [[Instinctive Astrogation Control]]
+- [[Many Shades of the Force]]
+- [[Meditation of Emptiness]]
+- [[Memory rub - Legends|Memory rub/Legends]]
+- [[Morichro - Legends|Morichro/Legends]]
+- [[Oneness - Legends|Oneness/Legends]]
+- [[Palawa hibernation trance]]
+- [[Place in Hibernation Trance]]
+- [[Projective Telepathy]]
+- [[Quy'Tek meditation]]
+- [[Qâzoi Kyantuska]]
+- [[Reduce Injury]]
+- [[Remain Conscious]]
+- [[Remove Fatigue]]
+- [[Resist Stun]]
+- [[Return to Consciousness]]
+- [[Serenity (trance)]]
+- [[Short-term memory enhancement]]
+- [[Thought shield]]
+- [[Transfer Force]]
+- [[Tutaminis]]

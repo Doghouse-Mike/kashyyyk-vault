@@ -1,0 +1,70 @@
+---
+title: "Category:Ball sports"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Ball sports
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Anti-gravball]]
+- [[Borgleball]]
+- [[Botekin]]
+- [[Bowling]]
+- [[Chin-bret - Legends|Chin-bret/Legends]]
+- [[Crashball]]
+- [[Dive-ball - Legends|Dive-ball/Legends]]
+- [[Dodgeball]]
+- [[Football]]
+- [[Football - Legends|Football/Legends]]
+- [[Get'shuk]]
+- [[Golf]]
+- [[Gooth ball]]
+- [[Grav-ball]]
+- [[Grav-ball - Legends|Grav-ball/Legends]]
+- [[Graviball]]
+- [[Greenputt]]
+- [[Gulliball]]
+- [[Gulliball - Legends|Gulliball/Legends]]
+- [[Hi-lo ball]]
+- [[Hoverball]]
+- [[Hoverball - Legends|Hoverball/Legends]]
+- [[Huttball]]
+- [[Huttball - Legends|Huttball/Legends]]
+- [[Juggling]]
+- [[Lightball]]
+- [[Limmie]]
+- [[Limmie - Legends|Limmie/Legends]]
+- [[Mag-ball]]
+- [[Moopsball]]
+- [[Nega-ball]]
+- [[Net-ball]]
+- [[Nuna-ball]]
+- [[Nuna-ball - Legends|Nuna-ball/Legends]]
+- [[Ongeball]]
+- [[Phaseball]]
+- [[Phaseball - Legends|Phaseball/Legends]]
+- [[Phrenbi]]
+- [[Scoopball]]
+- [[Scramball]]
+- [[Shockball]]
+- [[Shockball - Legends|Shockball/Legends]]
+- [[Slap ball]]
+- [[Slingball]]
+- [[Smashball]]
+- [[Smashball - Legends|Smashball/Legends]]
+- [[Soccer]]
+- [[Soccer - Legends|Soccer/Legends]]
+- [[Soli]]
+- [[Speedball]]
+- [[Speedball - Legends|Speedball/Legends]]
+- [[Touchball]]
+- [[Unidentified sport]]
+- [[Wallball]]
+- [[Wegsphere]]
+- [[Wicket ball]]
+- [[Wiffle ball]]

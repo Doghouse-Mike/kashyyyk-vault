@@ -1,0 +1,14 @@
+---
+title: "Category:Asteroids in the Trans-Hydian Borderlands"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Asteroids in the Trans-Hydian Borderlands
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (1)
+
+- [[Rukabi Major]]

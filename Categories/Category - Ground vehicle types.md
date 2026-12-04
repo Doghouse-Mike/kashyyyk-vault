@@ -1,0 +1,73 @@
+---
+title: "Category:Ground vehicle types"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Ground vehicle types
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Armored personnel carrier (2)|Armored personnel carrier]]
+- [[Armored personnel carrier - Legends|Armored personnel carrier/Legends]]
+- [[Assault vehicle - Legends|Assault vehicle/Legends]]
+- [[Bulldozer - Legends|Bulldozer/Legends]]
+- [[Cargo loadlifter]]
+- [[Cart]]
+- [[Combat Assault Vehicle]]
+- [[Convertible]]
+- [[Crane transport]]
+- [[Crawler (vehicle)]]
+- [[Drink cart]]
+- [[Drone truck]]
+- [[Excavator (vehicle)]]
+- [[Forklift]]
+- [[Forklift - Legends|Forklift/Legends]]
+- [[Fuel truck]]
+- [[Fusion cart]]
+- [[Ground assault vehicle]]
+- [[Ground assault vehicle - Legends|Ground assault vehicle/Legends]]
+- [[Groundcar]]
+- [[Groundcar - Legends|Groundcar/Legends]]
+- [[Groundcarry]]
+- [[Harvester]]
+- [[Harvester - Legends|Harvester/Legends]]
+- [[Heavy assault vehicle]]
+- [[Hovercraft]]
+- [[Hovertank]]
+- [[Hovertank - Legends|Hovertank/Legends]]
+- [[Infantry fighting vehicle]]
+- [[Mining loader]]
+- [[Personnel carrier]]
+- [[Rail truck]]
+- [[Robo-delivery truck]]
+- [[Robo-dumpster]]
+- [[Runcart]]
+- [[Sandskimmer]]
+- [[Service float]]
+- [[Skateboard]]
+- [[Steam rover]]
+- [[Surface Assault Vehicle]]
+- [[Tank]]
+- [[Tank - Legends|Tank/Legends]]
+- [[Taxicart]]
+- [[Toboggan]]
+- [[Toboggan - Legends|Toboggan/Legends]]
+- [[Tow-motor]]
+- [[Tractor]]
+- [[Tractor - Legends|Tractor/Legends]]
+- [[Travois]]
+- [[Travois - Legends|Travois/Legends]]
+- [[Treadable]]
+- [[Treadtruck]]
+- [[Tri-wheeler]]
+- [[Tube car]]
+- [[Wagon]]
+- [[Wagon - Legends|Wagon/Legends]]
+- [[Walker]]
+- [[Walker - Legends|Walker/Legends]]
+- [[War chariot]]
+- [[Wheelchair]]

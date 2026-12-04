@@ -1,0 +1,14 @@
+---
+title: "Category:Battles in the Yarith sector"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Battles in the Yarith sector
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (1)
+
+- [[Battle of Bettel]]

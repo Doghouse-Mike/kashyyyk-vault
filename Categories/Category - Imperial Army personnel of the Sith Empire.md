@@ -1,0 +1,70 @@
+---
+title: "Category:Imperial Army personnel of the Sith Empire"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Imperial Army personnel of the Sith Empire
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Aleksei Dorne]]
+- [[Azabi]]
+- [[Bladedust]]
+- [[Boibole]]
+- [[Camm (Sith Empire)]]
+- [[Cote]]
+- [[Deepenbroke]]
+- [[Edease]]
+- [[Elara Dorne]]
+- [[Elek]]
+- [[Erelut]]
+- [[Evan Zorn]]
+- [[Farsal]]
+- [[For'senn]]
+- [[Fu'Jessom]]
+- [[Ganbar]]
+- [[Garvimm]]
+- [[Haddon]]
+- [[Handro]]
+- [[Haranexlah]]
+- [[Haxet]]
+- [[Hepswick]]
+- [[Herron (Taris)]]
+- [[Hirra]]
+- [[Hooll]]
+- [[Imperial commando (Sith Empire)]]
+- [[Jilain]]
+- [[Kaldeni]]
+- [[Kateo]]
+- [[Kilon-Roc]]
+- [[Kodo]]
+- [[Korus (Cold War)]]
+- [[Lanoyo]]
+- [[Leen (corporal)]]
+- [[Lees Brannin]]
+- [[Lida]]
+- [[Molik]]
+- [[Morint]]
+- [[Rint]]
+- [[Rix Kilis]]
+- [[Sertah Feux]]
+- [[Suzoku]]
+- [[Taia]]
+- [[Tannrel]]
+- [[Tavon]]
+- [[Tek'lor]]
+- [[Ukadan]]
+- [[Unidentified female Imperial soldier (Darth Marr's flagship)]]
+- [[Unidentified Imperial soldier (Ossus)]]
+- [[Vendelik]]
+- [[Vrath Xizor]]
+- [[Wexell]]
+- [[Wicke]]
+- [[Wilem]]
+- [[Xanta]]
+- [[Yashia]]
+- [[Zarik]]

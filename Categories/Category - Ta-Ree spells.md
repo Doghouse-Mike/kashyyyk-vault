@@ -1,0 +1,65 @@
+---
+title: "Category:Ta-Ree spells"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Ta-Ree spells
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (52)
+
+- [[Awaken]]
+- [[Battle mastery]]
+- [[Battle sense (Ta-Ree)]]
+- [[Blindness]]
+- [[Block pain]]
+- [[Boost attribute]]
+- [[Boost senses]]
+- [[Cloak presence]]
+- [[Darkness (Ta-Ree spell)]]
+- [[Deadly touch]]
+- [[Deafness]]
+- [[Detect life]]
+- [[Detect Ta-Ree]]
+- [[Duplicate]]
+- [[Energy blade]]
+- [[Entangle]]
+- [[Escape (Ta-Ree spell)]]
+- [[Generate lightning]]
+- [[Generate wind]]
+- [[Heal]]
+- [[Heat]]
+- [[Lessen another's fatigue]]
+- [[Lessen another's pain]]
+- [[Lessen fatigue]]
+- [[Lessen injury]]
+- [[Light (Ta-Ree spell)]]
+- [[Manipulate flame]]
+- [[Memory enhancement]]
+- [[Nullify toxin]]
+- [[Nullify toxin in another]]
+- [[Predict weather]]
+- [[Projective empathy]]
+- [[Psychokinesis]]
+- [[Psychokinetic attack]]
+- [[Pyrospray]]
+- [[Receptive empathy]]
+- [[Sense danger]]
+- [[Sense life]]
+- [[Sense Ta-Ree]]
+- [[Shadowstrike]]
+- [[Shield (Ta-Ree spell)]]
+- [[Shift perceptions]]
+- [[Sleep (Ta-Ree spell)]]
+- [[Slow]]
+- [[Speed healing]]
+- [[Stay conscious]]
+- [[Stumble]]
+- [[Trance]]
+- [[Translate]]
+- [[Wall]]
+- [[Web (spell)]]
+- [[Withstand stun]]

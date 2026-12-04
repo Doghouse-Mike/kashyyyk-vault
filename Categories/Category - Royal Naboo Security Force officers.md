@@ -1,0 +1,73 @@
+---
+title: "Category:Royal Naboo Security Force officers"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Royal Naboo Security Force officers
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Al'art]]
+- [[Arven Wendik]]
+- [[Arven Wendik - Legends|Arven Wendik/Legends]]
+- [[Baras Perosei]]
+- [[Carlon Brandes]]
+- [[Chamberlyn]]
+- [[Chary]]
+- [[Chrin]]
+- [[Cid Rushing]]
+- [[Dagrus Rhine]]
+- [[Daneska Varbarós]]
+- [[Danzal Galak Sr|Danzal Galak Sr.]]
+- [[Davonn]]
+- [[Dineé Ellberger]]
+- [[Dineé Ellberger - Legends|Dineé Ellberger/Legends]]
+- [[Dinge]]
+- [[Dulios]]
+- [[Essara Till - Legends|Essara Till/Legends]]
+- [[Gavyn Sykes - Legends|Gavyn Sykes/Legends]]
+- [[Gregar Typho]]
+- [[Gregar Typho - Legends|Gregar Typho/Legends]]
+- [[Harvin Franchels]]
+- [[Hogan Tinmar]]
+- [[Hogan Tinmar - Legends|Hogan Tinmar/Legends]]
+- [[Irya Kirsch]]
+- [[Jenn Smeel]]
+- [[Jenn Smeel - Legends|Jenn Smeel/Legends]]
+- [[Jerus Jannick - Legends|Jerus Jannick/Legends]]
+- [[Jonni Skaak]]
+- [[Kael (officer)]]
+- [[Karenna Dunnels]]
+- [[Korro]]
+- [[Lutin Hollis]]
+- [[Lutin Hollis - Legends|Lutin Hollis/Legends]]
+- [[Mariek Panaka]]
+- [[Maris Magneta]]
+- [[Naboo-1]]
+- [[Nathaniel Camaran]]
+- [[Nok (Ithorian)]]
+- [[Orden Tarc]]
+- [[Oron Wintree]]
+- [[Paddy Accu - Legends|Paddy Accu/Legends]]
+- [[Palmer (Royal Naboo Security Forces)]]
+- [[Pedric Tosh]]
+- [[Quarsh Panaka]]
+- [[Quarsh Panaka's sister]]
+- [[Quarsh Panaka - Legends|Quarsh Panaka/Legends]]
+- [[Ric Olié]]
+- [[Ric Olié - Legends|Ric Olié/Legends]]
+- [[Rya Kirsch]]
+- [[Sundria Khartoor]]
+- [[Theomet Danlé]]
+- [[Theomet Danlé - Legends|Theomet Danlé/Legends]]
+- [[Tish (Naboo)]]
+- [[Tobias Pall]]
+- [[Tonra]]
+- [[Trayl Caltos]]
+- [[Turon Adala]]
+- [[Unidentified Naboo security guard]]
+- [[Vedd Deviss]]

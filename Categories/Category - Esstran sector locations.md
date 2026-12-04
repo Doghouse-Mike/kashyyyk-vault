@@ -1,0 +1,73 @@
+---
+title: "Category:Esstran sector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Esstran sector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Antared III]]
+- [[Antared system]]
+- [[Antared system - Legends|Antared system/Legends]]
+- [[Asog]]
+- [[Asog system]]
+- [[Buamlon Central]]
+- [[Buamlon Central system]]
+- [[Buamlon Central system - Legends|Buamlon Central system/Legends]]
+- [[Corbos]]
+- [[Corbos system]]
+- [[Corbos system - Legends|Corbos system/Legends]]
+- [[Critoki system]]
+- [[Critoki system - Legends|Critoki system/Legends]]
+- [[Daluba]]
+- [[Daluba system]]
+- [[Daluba system - Legends|Daluba system/Legends]]
+- [[Droxine]]
+- [[Droxine system]]
+- [[Droxine system - Legends|Droxine system/Legends]]
+- [[Emperor's Fortress]]
+- [[Haffrin]]
+- [[Haffrin system]]
+- [[Haffrin system - Legends|Haffrin system/Legends]]
+- [[Jaga's Cluster]]
+- [[Jaga's Cluster - Legends|Jaga's Cluster/Legends]]
+- [[Jagomir]]
+- [[Jagomir system]]
+- [[Kursid]]
+- [[Kursid system - Legends|Kursid system/Legends]]
+- [[Lapez 3]]
+- [[Lapez system]]
+- [[Lapez system - Legends|Lapez system/Legends]]
+- [[Lorattick Nebula]]
+- [[Lorattick Nebula - Legends|Lorattick Nebula/Legends]]
+- [[Marranis]]
+- [[Marranis system]]
+- [[Marranis system - Legends|Marranis system/Legends]]
+- [[Melldia]]
+- [[Melldia system]]
+- [[Melldia system - Legends|Melldia system/Legends]]
+- [[Odacer-Faustin]]
+- [[Odacer-Faustin system - Legends|Odacer-Faustin system/Legends]]
+- [[Ord Radama]]
+- [[Ord Radama system]]
+- [[Ord Radama system - Legends|Ord Radama system/Legends]]
+- [[Ord Radama - Legends|Ord Radama/Legends]]
+- [[Radama Void]]
+- [[Radama Void - Legends|Radama Void/Legends]]
+- [[Ralgos system]]
+- [[Reaver Station]]
+- [[Saarn]]
+- [[Saarn system]]
+- [[Saarn system - Legends|Saarn system/Legends]]
+- [[Sith Worlds]]
+- [[Sith Worlds - Legends|Sith Worlds/Legends]]
+- [[Thurra system]]
+- [[Thurra system - Legends|Thurra system/Legends]]
+- [[Tirn III]]
+- [[Tirn system]]
+- [[XV-344H system]]

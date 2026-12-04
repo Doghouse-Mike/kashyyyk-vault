@@ -1,0 +1,72 @@
+---
+title: "Category:Outer Rim Territories regions"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Outer Rim Territories regions
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[400100500260026]]
+- [[Anx Space]]
+- [[Argazdan Redoubt]]
+- [[Back Spiral]]
+- [[Blue Swirl]]
+- [[Boz Pity Salient]]
+- [[Cassandran Worlds]]
+- [[Cassandran Worlds - Legends|Cassandran Worlds/Legends]]
+- [[Ciutric Hegemony]]
+- [[Cloak of the Sith - Legends|Cloak of the Sith/Legends]]
+- [[Commonality]]
+- [[Dead Zone]]
+- [[Exploitation Region]]
+- [[Far Indrexu]]
+- [[Foundry of the Confederacy]]
+- [[Foundry of the Confederacy - Legends|Foundry of the Confederacy/Legends]]
+- [[Galactic Frontier]]
+- [[Galactic Frontier - Legends|Galactic Frontier/Legends]]
+- [[Gardaji Rift - Legends|Gardaji Rift/Legends]]
+- [[Greater Javin]]
+- [[Greater Tion]]
+- [[Guavian Drift]]
+- [[Gulf of Tatooine]]
+- [[Gulf of Tatooine - Legends|Gulf of Tatooine/Legends]]
+- [[Hutt dependencies]]
+- [[Inner Ferro systems]]
+- [[Inner Zuma Region]]
+- [[Jebble-Vanquo-Tarnith line]]
+- [[Kallidahin Space]]
+- [[Kathol Outback - Legends|Kathol Outback/Legends]]
+- [[Kobothi Space]]
+- [[Kreetan Narrows]]
+- [[Lesser Space]]
+- [[Loop Worlds]]
+- [[Marcol Void - Legends|Marcol Void/Legends]]
+- [[Metharian Nebula Territories]]
+- [[Mugaari Space]]
+- [[Mugaari Space - Legends|Mugaari Space/Legends]]
+- [[No-Space]]
+- [[Occlusion Zone]]
+- [[Open Sea]]
+- [[Open Sea - Legends|Open Sea/Legends]]
+- [[Outer Zuma]]
+- [[Outland Regions]]
+- [[Radama Void]]
+- [[Radama Void - Legends|Radama Void/Legends]]
+- [[Regency Worlds - Legends|Regency Worlds/Legends]]
+- [[Rocun Cluster]]
+- [[Seat of The Empire]]
+- [[Spice Triangle]]
+- [[Spice Triangle - Legends|Spice Triangle/Legends]]
+- [[Starless Expanse]]
+- [[The Hexagon]]
+- [[The Long Shadow]]
+- [[Tingel Arm]]
+- [[Tingel Arm - Legends|Tingel Arm/Legends]]
+- [[Velcar Free Commerce Zone]]
+- [[Void of Chopani - Legends|Void of Chopani/Legends]]
+- [[Zone of Sullust]]

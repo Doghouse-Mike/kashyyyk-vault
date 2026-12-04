@@ -1,0 +1,73 @@
+---
+title: "Category:Asteroid bases"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Asteroid bases
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Airtight Base - Legends|Airtight Base/Legends]]
+- [[Aral tukor Viest's clearinghouse]]
+- [[Asteroid Base]]
+- [[Asteroid base (Bellassa)]]
+- [[Asteroid base (Kashyyyk system)]]
+- [[Attila]]
+- [[AX-456]]
+- [[Bandin Dobah's asteroid base]]
+- [[Banvhar Station]]
+- [[Blayne's asteroid base]]
+- [[Buula's Rocky Home]]
+- [[Cairn Installation]]
+- [[Cantrosian asteroid base]]
+- [[Cavrilhu's Kauron base]]
+- [[Chancey Yarrow's laboratory]]
+- [[Crseih Station]]
+- [[Crustai asteroid base]]
+- [[Cularin Militia asteroid base]]
+- [[Darkside (space station)]]
+- [[Desolation Station - Legends|Desolation Station/Legends]]
+- [[Emperor's plague storehouse]]
+- [[Fort Anaxes]]
+- [[Fostar Haven]]
+- [[Fujari asteroid base]]
+- [[Hammer Station]]
+- [[Hidden Hand asteroid base]]
+- [[Imdaar Alpha research station]]
+- [[Imperial artificial asteroids]]
+- [[Imperial supply depot]]
+- [[Iron Mine]]
+- [[Jabba's Star]]
+- [[Mattri asteroid base]]
+- [[Maul's asteroid base]]
+- [[Maw Installation]]
+- [[Meerou's fortress]]
+- [[Mek-Sha]]
+- [[Natural ice mining station]]
+- [[Nematiec Gang's asteroid base]]
+- [[Ordo Eris]]
+- [[Outpost AS-27]]
+- [[Peragus Mining Facility]]
+- [[Quarantine World III]]
+- [[Ring of Kafrene]]
+- [[Separatist munitions factory]]
+- [[StarForge Station]]
+- [[Starlag XIX]]
+- [[Station Gamma]]
+- [[Talon Karrde's asteroid base]]
+- [[Tanquilla Beach - Legends|Tanquilla Beach/Legends]]
+- [[The Dump (Keldimar system)]]
+- [[The Shattered Rock]]
+- [[To-phalion Base]]
+- [[Trading Post Sh'ung-tesk]]
+- [[Unidentified asteroid base]]
+- [[Unidentified asteroid mining station]]
+- [[Unidentified asteroid monitoring station]]
+- [[Unidentified Separatist asteroid base]]
+- [[Vergesso Base]]
+- [[Vizsla Keep 09]]
+- [[Woern's pirate base]]

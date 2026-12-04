@@ -1,0 +1,70 @@
+---
+title: "Category:Star Wars original trilogy production staff"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Star Wars original trilogy production staff
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Angela Leaper]]
+- [[Ben Burtt]]
+- [[Bob Hart]]
+- [[Bruce Nicholson]]
+- [[Bruce Vecchitto]]
+- [[Chad Taylor]]
+- [[Chris Bushman]]
+- [[Daniel McNamara]]
+- [[David Berry]]
+- [[Doug Jones]]
+- [[Eric Tomlinson]]
+- [[Gary A. Rizzo]]
+- [[Gary Summers]]
+- [[Grant Guenin]]
+- [[Herbert W. Spencer]]
+- [[Howard Gersh]]
+- [[James Hagedorn]]
+- [[John Williams]]
+- [[Jon Berg]]
+- [[Joshua Pines]]
+- [[Julie Neary]]
+- [[Ken Ralston]]
+- [[Ken Wannberg]]
+- [[Kenneth Strickfaden]]
+- [[Leon Briggs]]
+- [[Lisa Todd]]
+- [[Lorne Peterson]]
+- [[Marcia Lucas]]
+- [[Mary Helen Leasman]]
+- [[Miki Herman]]
+- [[Norman Reynolds]]
+- [[Patricia Carr]]
+- [[Paul Theren]]
+- [[Pete Comandini]]
+- [[Peter Diamond]]
+- [[Peter Kuran]]
+- [[Phil Tippett]]
+- [[Phillip Feiner]]
+- [[Ray Sabo]]
+- [[Richard Edlund]]
+- [[Rita Zimmerman]]
+- [[Robert J. Raring]]
+- [[Robert Marty]]
+- [[Robert Watts]]
+- [[Ronald G. Roumas]]
+- [[Ronn Brown]]
+- [[Samuel Hinckley]]
+- [[Selwyn Eddy]]
+- [[Steve Gawley]]
+- [[Stuart Freeborn]]
+- [[Stuart Maschwitz]]
+- [[Stuart Ziff]]
+- [[Teresa Eckton]]
+- [[Terry Chostner]]
+- [[Tim Fox]]
+- [[Tom M. Christopher]]
+- [[William Mather]]

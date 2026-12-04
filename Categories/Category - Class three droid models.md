@@ -1,0 +1,73 @@
+---
+title: "Category:Class three droid models"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Class three droid models
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Administrative droid]]
+- [[Administrative droid - Legends|Administrative droid/Legends]]
+- [[Architect droid]]
+- [[Architect droid - Legends|Architect droid/Legends]]
+- [[Bartender droid]]
+- [[Bartender droid - Legends|Bartender droid/Legends]]
+- [[BD10-series assay support droid]]
+- [[Brochure droid]]
+- [[C-class VoxPop advocate droid]]
+- [[C4LR litigation droid]]
+- [[Cam droid]]
+- [[Cam droid - Legends|Cam droid/Legends]]
+- [[Communications droid]]
+- [[Communications droid - Legends|Communications droid/Legends]]
+- [[Controller droid]]
+- [[Controller droid - Legends|Controller droid/Legends]]
+- [[Cooking droid]]
+- [[Cooking droid - Legends|Cooking droid/Legends]]
+- [[Courier droid]]
+- [[Courier droid - Legends|Courier droid/Legends]]
+- [[Dealer droid]]
+- [[Dealer droid - Legends|Dealer droid/Legends]]
+- [[Design droid]]
+- [[Droid lifeguard]]
+- [[E3 Companion Droid]]
+- [[Entertainment droid]]
+- [[Entertainment droid - Legends|Entertainment droid/Legends]]
+- [[FA-5 valet droid]]
+- [[Housekeeping droid]]
+- [[Housekeeping droid - Legends|Housekeeping droid/Legends]]
+- [[Legal analyst droid]]
+- [[Legal-analyst droid]]
+- [[Librarian droid]]
+- [[Librarian droid - Legends|Librarian droid/Legends]]
+- [[Mark IV architect droid]]
+- [[Massage droid]]
+- [[Mediator droid]]
+- [[MILL-247-EE industrial droid]]
+- [[Musician droid]]
+- [[Nanny droid]]
+- [[Nanny droid - Legends|Nanny droid/Legends]]
+- [[Protocol droid]]
+- [[Protocol droid - Legends|Protocol droid/Legends]]
+- [[Sailing droid]]
+- [[Secretary droid]]
+- [[Secretary droid - Legends|Secretary droid/Legends]]
+- [[Service droid]]
+- [[Service droid - Legends|Service droid/Legends]]
+- [[Shopkeeper droid]]
+- [[Shopkeeper droid - Legends|Shopkeeper droid/Legends]]
+- [[Supervisor droid]]
+- [[Supervisor droid - Legends|Supervisor droid/Legends]]
+- [[Therapy droid]]
+- [[Therapy droid - Legends|Therapy droid/Legends]]
+- [[Translator droid]]
+- [[Translator droid - Legends|Translator droid/Legends]]
+- [[Transportation droid]]
+- [[TT-40 librarian droid]]
+- [[Tutor droid]]
+- [[Tutor droid - Legends|Tutor droid/Legends]]

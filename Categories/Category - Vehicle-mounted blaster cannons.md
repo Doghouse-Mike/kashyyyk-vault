@@ -1,0 +1,38 @@
+---
+title: "Category:Vehicle-mounted blaster cannons"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Vehicle-mounted blaster cannons
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (25)
+
+- [[17 kv anti-personnel blaster]]
+- [[17kv antipersonnel twin blaster]]
+- [[5-XV Light Blaster Cannon]]
+- [[88i twin light blaster cannon]]
+- [[Ax-20 blaster cannon]]
+- [[Ax-20 blaster cannon - Legends|Ax-20 blaster cannon/Legends]]
+- [[Ax-25 blaster cannon]]
+- [[FF-4 medium repeating blaster]]
+- [[Hellcaster cannon]]
+- [[JB-37 blaster cannon]]
+- [[Mk 1 - S medium blaster cannon|Mk 1/S medium blaster cannon]]
+- [[Mk 1 - W twin blaster cannon|Mk 1/W twin blaster cannon]]
+- [[Mk 2 - S heavy blaster cannon|Mk 2/S heavy blaster cannon]]
+- [[Mk 2 - S light blaster cannon|Mk 2/S light blaster cannon]]
+- [[Mk 2e - S medium blaster cannon|Mk 2e/S medium blaster cannon]]
+- [[Mk 2e - W heavy blaster cannon|Mk 2e/W heavy blaster cannon]]
+- [[Mk 2e - W medium blaster cannon|Mk 2e/W medium blaster cannon]]
+- [[Mk 3 - S heavy blaster cannon|Mk 3/S heavy blaster cannon]]
+- [[Mk 3e - S medium blaster cannon|Mk 3e/S medium blaster cannon]]
+- [[Mk 4e - S medium blaster cannon|Mk 4e/S medium blaster cannon]]
+- [[MS-4 twin blaster cannon]]
+- [[MS-4 twin blaster cannon - Legends|MS-4 twin blaster cannon/Legends]]
+- [[R-90C medium blaster]]
+- [[SC4 Heavy Blaster Cannon]]
+- [[Thunderbolt 595 quad blaster cannon]]

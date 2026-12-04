@@ -1,0 +1,71 @@
+---
+title: "Category:Republic Navy captains"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Republic Navy captains
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Bask Modl]]
+- [[Bethanie Melan]]
+- [[Brisha Shard]]
+- [[Bythen Forral]]
+- [[Captain of the Fortitude]]
+- [[Chel Dorat]]
+- [[Cori]]
+- [[Dace Golliard]]
+- [[Dal (Cathar)]]
+- [[Dondo Foth]]
+- [[Duma]]
+- [[Exteen]]
+- [[Ferrel]]
+- [[Frist]]
+- [[Gek]]
+- [[Gilad Pellaeon - Legends|Gilad Pellaeon/Legends]]
+- [[Harbinger Captain]]
+- [[Jace Dallin]]
+- [[Jan Dodonna - Legends|Jan Dodonna/Legends]]
+- [[Jarl (captain)]]
+- [[Jenn Devaad]]
+- [[Joron Tal'vor]]
+- [[Joser]]
+- [[Kendal Ozzel - Legends|Kendal Ozzel/Legends]]
+- [[Lench]]
+- [[Lozz Beraf]]
+- [[Luhar]]
+- [[Martz]]
+- [[Meeba (Republic Navy)]]
+- [[Nico Medina]]
+- [[Nitch]]
+- [[Ofaree]]
+- [[Opelle]]
+- [[Orley Vanicus]]
+- [[Persid]]
+- [[Pharl McQuarrie - Legends|Pharl McQuarrie/Legends]]
+- [[Pietrangelo]]
+- [[Pipalidi]]
+- [[Quegh]]
+- [[Ralen (Human)]]
+- [[Sagoro Autem]]
+- [[Serros]]
+- [[Suubrin]]
+- [[Talbot]]
+- [[Teelo Vang]]
+- [[Terrinald Screed - Legends|Terrinald Screed/Legends]]
+- [[Trask (captain)]]
+- [[Trence Vosh]]
+- [[Trent (Republic Navy officer)]]
+- [[Tyrus (Esseles)]]
+- [[Unidentified captain (Sarapin Wanderer)]]
+- [[Unidentified Republic captain (Aurora)]]
+- [[Unidentified Republic captain (Cassus Fett)]]
+- [[Unidentified Republic Navy captain]]
+- [[Voss Parck - Legends|Voss Parck/Legends]]
+- [[Weni Darooga]]
+- [[Wilhuff Tarkin]]
+- [[Yelto]]

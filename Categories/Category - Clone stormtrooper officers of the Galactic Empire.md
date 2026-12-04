@@ -1,0 +1,70 @@
+---
+title: "Category:Clone stormtrooper officers of the Galactic Empire"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Clone stormtrooper officers of the Galactic Empire
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Appo]]
+- [[Appo - Legends|Appo/Legends]]
+- [[Basher (stormtrooper)]]
+- [[Bly]]
+- [[Bly - Legends|Bly/Legends]]
+- [[Boss (clone commando) - Legends|Boss (clone commando)/Legends]]
+- [[Bow (clone stormtrooper)]]
+- [[Bow (clone stormtrooper) - Legends|Bow (clone stormtrooper)/Legends]]
+- [[CC-1226]]
+- [[CC-4816]]
+- [[Cody]]
+- [[Cody - Legends|Cody/Legends]]
+- [[Corvo]]
+- [[Crest]]
+- [[Crosshair]]
+- [[DSS-0956 - Legends|DSS-0956/Legends]]
+- [[DV-692]]
+- [[Fox]]
+- [[Fox (501st Legion) - Legends|Fox (501st Legion)/Legends]]
+- [[Galle - Legends|Galle/Legends]]
+- [[Gett]]
+- [[Gregor]]
+- [[Grey (clone trooper)]]
+- [[Hilo]]
+- [[Howzer]]
+- [[Hunter]]
+- [[Kagi - Legends|Kagi/Legends]]
+- [[Keller (clone commander)]]
+- [[Klick (clone trooper) - Legends|Klick (clone trooper)/Legends]]
+- [[Lassar]]
+- [[Mayday]]
+- [[Neyo]]
+- [[Neyo - Legends|Neyo/Legends]]
+- [[Niner Skirata]]
+- [[Salvo (clone trooper)]]
+- [[Sarge (clone commando)]]
+- [[Scorch]]
+- [[Styles]]
+- [[Thire]]
+- [[Thire - Legends|Thire/Legends]]
+- [[TK-622]]
+- [[Torrent]]
+- [[Triton Squad Leader]]
+- [[Triton Squad's second commander]]
+- [[Two-Two]]
+- [[Unidentified 501st Legion lieutenant]]
+- [[Unidentified Advanced Recon Force Scout Trooper officer]]
+- [[Unidentified ARC trooper commander]]
+- [[Unidentified clone commando]]
+- [[Unidentified clone stormtrooper]]
+- [[Unidentified clone trooper officer (203rd Division)]]
+- [[Unidentified garrison commander (Jaguada)]]
+- [[Unidentified shock trooper quartermaster]]
+- [[Vill]]
+- [[Voca]]
+- [[Wilco]]
+- [[Wolffe]]

@@ -1,0 +1,71 @@
+---
+title: "Category:Heads of government and state"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Heads of government and state
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Alliance Commander]]
+- [[Almec]]
+- [[Amisus]]
+- [[Arcann]]
+- [[Axion (Zakuul)]]
+- [[Baiuntu]]
+- [[Berethron e Solo]]
+- [[Bosmihi]]
+- [[Chandra Hobat]]
+- [[Cryalira]]
+- [[Daclif Gallamby]]
+- [[Darth Acina]]
+- [[Darth Vowrawn]]
+- [[Dooku]]
+- [[Drelomon]]
+- [[Dupas Thomree]]
+- [[Dur Gejjen]]
+- [[Duttes Mer]]
+- [[Ferece]]
+- [[Feynir]]
+- [[Gol dosLa]]
+- [[Gwarrk]]
+- [[Hagrin Zeed]]
+- [[Hortentious Clee]]
+- [[Juvex Lords]]
+- [[Keeramak]]
+- [[Kelko Dev]]
+- [[Kep Fortuna]]
+- [[Krax]]
+- [[Kurlin Vos]]
+- [[Maeril]]
+- [[Markren Pellias]]
+- [[Mazong]]
+- [[Nakirre]]
+- [[Nil Spaar]]
+- [[Nimondro]]
+- [[Nuso Esva]]
+- [[Oola's father - Legends|Oola's father/Legends]]
+- [[Prime Oligarch]]
+- [[Revan - Legends|Revan/Legends]]
+- [[Rokur Gepta]]
+- [[Senex Lords]]
+- [[Shyla Merricope]]
+- [[Sris Lehhett]]
+- [[Tavell Geen]]
+- [[Tenebrae]]
+- [[Tinté Vos]]
+- [[Torphceris]]
+- [[Torul Blom]]
+- [[Unidentified Aqualish governor]]
+- [[Unidentified liege-lord]]
+- [[Unidentified Miskara (Jorj Car'das)]]
+- [[Unidentified Prefect (assassination)]]
+- [[Unidentified Prefect (successor)]]
+- [[Unidentified Shreeftut]]
+- [[Unidentified Tamarin sector senator]]
+- [[Wimateeka]]
+- [[Zharia Vos]]

@@ -1,0 +1,30 @@
+---
+title: "Category:Tregillis sector locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Tregillis sector locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (17)
+
+- [[Gavens]]
+- [[Gavens system]]
+- [[Gavens system - Legends|Gavens system/Legends]]
+- [[Gom system]]
+- [[Gom system - Legends|Gom system/Legends]]
+- [[Karatha]]
+- [[Karatha system]]
+- [[Karatha system - Legends|Karatha system/Legends]]
+- [[Leyaki system]]
+- [[Nakadia]]
+- [[Nakadia system]]
+- [[Ramodi]]
+- [[Ramodi system]]
+- [[Ramodi system - Legends|Ramodi system/Legends]]
+- [[Tregillis]]
+- [[Tregillis system]]
+- [[Tregillis system - Legends|Tregillis system/Legends]]

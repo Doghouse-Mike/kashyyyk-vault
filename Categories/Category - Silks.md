@@ -1,0 +1,72 @@
+---
+title: "Category:Silks"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Silks
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[Aeien silk]]
+- [[Aeien silk - Legends|Aeien silk/Legends]]
+- [[Bardottan silk]]
+- [[Bernillan silk]]
+- [[Cantonican golden silk]]
+- [[Chersilk]]
+- [[Chersilk - Legends|Chersilk/Legends]]
+- [[Choloropede silk]]
+- [[Clingsilk]]
+- [[Critokian silk]]
+- [[Cyrene silk]]
+- [[Cyrene silk - Legends|Cyrene silk/Legends]]
+- [[Dathomiri spider silk]]
+- [[Dathomiri spider-silk]]
+- [[Demicot silk]]
+- [[Denebrillan star silk]]
+- [[Durasilk]]
+- [[Durasilk - Legends|Durasilk/Legends]]
+- [[Egarian silk]]
+- [[Firrerean silk]]
+- [[Ghorman silk]]
+- [[Hisp-silk]]
+- [[Huaqing silk]]
+- [[Jalavash worm silk]]
+- [[Karlini silk]]
+- [[Kashyyyk treeworm silk]]
+- [[Kidron silk]]
+- [[Killik silk]]
+- [[Koolach silk]]
+- [[Lashaa silk]]
+- [[Lashaa silk - Legends|Lashaa silk/Legends]]
+- [[Meelweekian silk]]
+- [[Nanosilk]]
+- [[Nanosilk - Legends|Nanosilk/Legends]]
+- [[Onderon silk]]
+- [[Ottegan silk]]
+- [[Ottegan silk - Legends|Ottegan silk/Legends]]
+- [[Pantora-silk]]
+- [[Ramordian silk]]
+- [[Rodian flame silk]]
+- [[Saava silk]]
+- [[Saava silk - Legends|Saava silk/Legends]]
+- [[Septsilk]]
+- [[Septsilk - Legends|Septsilk/Legends]]
+- [[Shadda silk]]
+- [[Shadowsilk]]
+- [[Shadowsilk - Legends|Shadowsilk/Legends]]
+- [[Shell spider silk]]
+- [[Shimmersilk]]
+- [[Shimmersilk - Legends|Shimmersilk/Legends]]
+- [[Shraa silk]]
+- [[Shraa silk - Legends|Shraa silk/Legends]]
+- [[Silk of the umbraspider]]
+- [[Silkweed]]
+- [[Sleedaran silk]]
+- [[Synthsilk]]
+- [[Synthsilk - Legends|Synthsilk/Legends]]
+- [[Uris silk]]
+- [[Vine-silk]]

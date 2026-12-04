@@ -1,0 +1,71 @@
+---
+title: "Category:Jedi trainees of the New Jedi Order"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Jedi trainees of the New Jedi Order
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Allana Djo Solo]]
+- [[Anja Gallandro]]
+- [[Azlyn Rae]]
+- [[Bandy Geffer]]
+- [[Bhixen]]
+- [[Brakiss]]
+- [[Cade Skywalker]]
+- [[Callista Ming]]
+- [[Chitter]]
+- [[Cray Mingla]]
+- [[Dal Konur]]
+- [[Darth Maladi]]
+- [[Derek]]
+- [[Desann]]
+- [[Ellu Viss]]
+- [[Finn Galfridian]]
+- [[Gantoris]]
+- [[Gray Jedi student]]
+- [[Havet Storm]]
+- [[Jem Ysanna]]
+- [[Josat]]
+- [[Kani Asari]]
+- [[Kueller]]
+- [[Lyric]]
+- [[Marr Idi-Shael]]
+- [[Melari Ruxon]]
+- [[Nichos Marr - Legends|Nichos Marr/Legends]]
+- [[Orange Jedi student]]
+- [[Raharra Lapti]]
+- [[Rayf Ysanna]]
+- [[Reeqo Swen]]
+- [[Romor]]
+- [[Rosh Penin]]
+- [[Sannah]]
+- [[Thrynni Vae]]
+- [[Ull Murub]]
+- [[Unidentified avian Jedi trainee]]
+- [[Unidentified Bith Jedi (13 ABY)]]
+- [[Unidentified brown Jedi student]]
+- [[Unidentified Defel Jedi]]
+- [[Unidentified female Jedi trainee]]
+- [[Unidentified Human male apprentice]]
+- [[Unidentified Jedi student]]
+- [[Unidentified Kitonak Jedi]]
+- [[Unidentified Mon Calamari apprentice]]
+- [[Unidentified Nautolan youngling (Ossus)]]
+- [[Unidentified Quarren Jedi student]]
+- [[Unidentified reptilian Jedi trainee]]
+- [[Unidentified Rodian Jedi (New Jedi Order)]]
+- [[Unidentified Squib Jedi]]
+- [[Unidentified Togruta youngling]]
+- [[Unidentified tree-like Jedi]]
+- [[Unidentified Twi'lek Jedi (New Jedi Order)]]
+- [[Unidentified Vrassh Jedi]]
+- [[Unidentified Wookiee Jedi]]
+- [[Unidentified Zabrak Jedi trainee]]
+- [[Vekki]]
+- [[Vestara Khai]]

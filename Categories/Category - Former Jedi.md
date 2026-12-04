@@ -1,0 +1,73 @@
+---
+title: "Category:Former Jedi"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Former Jedi
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Ardun Kothe]]
+- [[Aryn Leneer]]
+- [[Aurra Sing]]
+- [[Azlin Rell]]
+- [[B'etoni]]
+- [[Cohmac Vitus]]
+- [[Crovan Dane]]
+- [[Dairoki]]
+- [[Dak Vesser]]
+- [[Danni Quee]]
+- [[Dazen Mok]]
+- [[Dee-Lynn Cance]]
+- [[Deelguh - Legends|Deelguh/Legends]]
+- [[Dunbai]]
+- [[Eeth Koth]]
+- [[Ephaan Kenzon]]
+- [[Eremin Tarn]]
+- [[Ferus Olin]]
+- [[Feyra Akaris]]
+- [[Galen Besk]]
+- [[Gehren Rand]]
+- [[Gheyr]]
+- [[Gruu Dunrik]]
+- [[Heezo]]
+- [[Jarid DeBell]]
+- [[Jelph Marrian]]
+- [[Jolee Bindo]]
+- [[Kantam Sy]]
+- [[Lah Zhima]]
+- [[Languss Tuno]]
+- [[Leia Skywalker Organa Solo]]
+- [[Leor Hal]]
+- [[Lula Mrala-Talisola]]
+- [[Melari Ruxon]]
+- [[Meloria]]
+- [[Naq Med]]
+- [[Noody Pu]]
+- [[Rawk]]
+- [[Reeqo Swen]]
+- [[Rennax Omani]]
+- [[Ring-Sol Ambase]]
+- [[Ruu]]
+- [[Seek Ryontarr]]
+- [[Serifa Altunen]]
+- [[Sharad Hett]]
+- [[Sskeer]]
+- [[Taselda]]
+- [[Tenel Ka Djo]]
+- [[The Ronin]]
+- [[The Shroud]]
+- [[The Traveler]]
+- [[Thracia Cho Leem]]
+- [[Tula Markona's grandmother]]
+- [[Ty Yorrick]]
+- [[Verosha Aniseya]]
+- [[Yshal]]
+- [[Zachary O'Halleran]]
+- [[Zayne Carrick]]
+- [[Zez-Kai Ell]]
+- [[Zharva Kall]]

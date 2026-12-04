@@ -1,0 +1,72 @@
+---
+title: "Category:Legends Young Readers"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Legends Young Readers
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[A New Hope (Shimmer Book)]]
+- [[Anakin Skywalker (book)]]
+- [[Anakin Skywalker - A Jedi's Journal|Anakin Skywalker: A Jedi's Journal]]
+- [[Anakin's Race for Freedom]]
+- [[Battle in the Arena]]
+- [[Classic Star Wars - A New Hope (flap book)|Classic Star Wars: A New Hope (flap book)]]
+- [[Classic Star Wars - A New Hope (Random House)|Classic Star Wars: A New Hope (Random House)]]
+- [[Classic Star Wars - Return of the Jedi (Random House)|Classic Star Wars: Return of the Jedi (Random House)]]
+- [[Classic Star Wars - The Empire Strikes Back (Random House)|Classic Star Wars: The Empire Strikes Back (Random House)]]
+- [[Darth Vader's Mission - The Search for the Secret Plans|Darth Vader's Mission: The Search for the Secret Plans]]
+- [[Fairy Tales - Jaina and the Hanadak|Fairy Tales: Jaina and the Hanadak]]
+- [[Fairy Tales - The Twins and the Taloden|Fairy Tales: The Twins and the Taloden]]
+- [[Han Solo's Rescue]]
+- [[Han Solo's Rescue Mission]]
+- [[How to Speak Droid with R2-D2]]
+- [[How to Speak Wookiee]]
+- [[Introducing Darth Vader]]
+- [[Introducing Han Solo]]
+- [[Introducing Luke Skywalker]]
+- [[Introducing Princess Leia]]
+- [[Jabba's Palace Pop-up Book]]
+- [[Jar Jar Binks (book)]]
+- [[Luke Skywalker's Race Against Time]]
+- [[Luke's Fate]]
+- [[R2-D2's Mission - A Little Hero's Journey|R2-D2's Mission: A Little Hero's Journey]]
+- [[Return of the Jedi (Star Wars Flip Book)]]
+- [[Shiny as a Droid]]
+- [[Star Wars Episode I Great Big Flap Book]]
+- [[Star Wars Episode I - Junior Jedi Training Manual|Star Wars Episode I: Junior Jedi Training Manual]]
+- [[Star Wars - 123|Star Wars: 123]]
+- [[Star Wars - A Galactic Pop-Up Adventure|Star Wars: A Galactic Pop-Up Adventure]]
+- [[Star Wars - A New Hope (Star Wars Flip Book)|Star Wars: A New Hope (Star Wars Flip Book)]]
+- [[Star Wars - A Pop-Up Guide to the Galaxy|Star Wars: A Pop-Up Guide to the Galaxy]]
+- [[Star Wars - ABC|Star Wars: ABC]]
+- [[Star Wars - Episode I - Queen Amidala Paper Doll Book|Star Wars: Episode I - Queen Amidala Paper Doll Book]]
+- [[Star Wars - Head-to-Head|Star Wars: Head-to-Head]]
+- [[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]
+- [[Star Wars - Heroes|Star Wars: Heroes]]
+- [[Star Wars - Shadows of the Empire (junior novelization)|Star Wars: Shadows of the Empire (junior novelization)]]
+- [[Star Wars - Spaceships|Star Wars: Spaceships]]
+- [[Star Wars - The Clone Wars - Head-to-Head|Star Wars: The Clone Wars: Head-to-Head]]
+- [[Star Wars - The Clone Wars - Heroes - A Pop-up Storybook|Star Wars: The Clone Wars: Heroes: A Pop-up Storybook]]
+- [[Star Wars - The Clone Wars - Villains - A Pop-up Storybook|Star Wars: The Clone Wars: Villains: A Pop-up Storybook]]
+- [[Star Wars - The Death Star|Star Wars: The Death Star]]
+- [[Star Wars - The Empire Strikes Back Panorama Book|Star Wars: The Empire Strikes Back Panorama Book]]
+- [[Star Wars - The Empire Strikes Back - Mix or Match Storybook|Star Wars: The Empire Strikes Back: Mix or Match Storybook]]
+- [[Star Wars - The Making of the Movie|Star Wars: The Making of the Movie]]
+- [[Star Wars - The Millennium Falcon (children's book)|Star Wars: The Millennium Falcon (children's book)]]
+- [[Star Wars - Villains|Star Wars: Villains]]
+- [[The Empire Strikes Back (Star Wars Flip Book)]]
+- [[The Galactic Empire—Ships of the Fleet]]
+- [[The Maverick Moon]]
+- [[The Mystery of the Rebellious Robot]]
+- [[The Queen's Amulet]]
+- [[The Rebel Alliance—Ships of the Fleet]]
+- [[The Star Wars Book About Flight]]
+- [[The Wookiee Storybook]]
+- [[Watch out for the Wookiee!]]
+- [[Watch Out, Jar Jar!]]

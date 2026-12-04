@@ -1,0 +1,56 @@
+---
+title: "Category:Bothawui locations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Bothawui locations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (43)
+
+- [[Blee'starn]]
+- [[Bothan relay station]]
+- [[Bothawui planetary shield]]
+- [[Breil]]
+- [[Cedrian Terrace]]
+- [[Consul-General Pring's diplomatic estate]]
+- [[Covepi'starn]]
+- [[Debate - Retreat Center|Debate/Retreat Center]]
+- [[Dreel'starn]]
+- [[Drev'starn]]
+- [[Fevye'starn]]
+- [[Fey'starn]]
+- [[Gna She'starn]]
+- [[Gre Shev'starn]]
+- [[Holm'starn]]
+- [[Imperial communications and sensors station]]
+- [[Institute for Quantitative Studies]]
+- [[Intergalactic Trade Mission]]
+- [[Kolme'starn]]
+- [[Krrsantan's hideout]]
+- [[Kurual'grast Mountains]]
+- [[Liah'starn]]
+- [[Lktim]]
+- [[Luxury hunting lodge]]
+- [[Melan's office]]
+- [[Mesa 291]]
+- [[Mesdri'starn]]
+- [[Mountain base]]
+- [[Navshe'starn]]
+- [[North Pole (Bothawui)]]
+- [[Odve'starn]]
+- [[Rebel safehouse]]
+- [[Regal Bothan Hotel]]
+- [[Rhan'starn]]
+- [[Rhyde'vak]]
+- [[Rylle'vak]]
+- [[Sal Vhe'starn]]
+- [[Shevre'starn]]
+- [[South Pole (Bothawui)]]
+- [[Tiaran'grast Sling Course]]
+- [[Unidentified Drev'starn tapcafe]]
+- [[Urval'starn]]
+- [[Velhom'starn]]

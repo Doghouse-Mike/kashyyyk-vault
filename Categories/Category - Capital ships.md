@@ -1,0 +1,70 @@
+---
+title: "Category:Capital ships"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Capital ships
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Anlage]]
+- [[Arkanian Legacy]]
+- [[Bloodshield]]
+- [[Bloodstar]]
+- [[Breath of the Balyeg]]
+- [[Chedaki's blockade runner]]
+- [[Chu'unthor]]
+- [[Cularin 1]]
+- [[Cularin IV]]
+- [[Dark Jedi Starship]]
+- [[Deathknell]]
+- [[Defiance's Banner]]
+- [[Dellaltian warship]]
+- [[Desolate]]
+- [[Destiny (Imperial starship)]]
+- [[Dominator (Galactic Republic)]]
+- [[Eternal Flagship]]
+- [[Five's warship]]
+- [[Gorgorror]]
+- [[Harramin]]
+- [[Havelon]]
+- [[Honor]]
+- [[Hym Jemuro's capital ship]]
+- [[Industrious Thoughts]]
+- [[Intractable]]
+- [[Ionic Ring Ship]]
+- [[Kaywhite]]
+- [[Kragg's Fury]]
+- [[Kuat Drive Yards' corporate flagship]]
+- [[Kuratcha]]
+- [[Malik Carr's personal ship]]
+- [[Mandalore's flagship]]
+- [[Mon Julpa's command ship]]
+- [[New Crucible]]
+- [[Peacebringer]]
+- [[Pelagia's Moon]]
+- [[Penumbra]]
+- [[Pride of Honor]]
+- [[Raptor (starship)]]
+- [[Reverent]]
+- [[Rightful Dominion]]
+- [[Robida Colossus]]
+- [[Rokak'k Baran]]
+- [[Sarpentia]]
+- [[Teljkon Vagabond]]
+- [[Trench's flagship]]
+- [[Trench's flagship - Legends|Trench's flagship/Legends]]
+- [[Undying]]
+- [[Unidentified pirate capital ship]]
+- [[Unidentified rebel capital ship]]
+- [[Unidentified warship]]
+- [[Unidentified Yuuzhan Vong capital ship]]
+- [[Upright]]
+- [[Victorious (capital ship)]]
+- [[Viscount (Galactic Republic starship)]]
+- [[Wesk Herf]]
+- [[Whirlwind (Chiss)]]

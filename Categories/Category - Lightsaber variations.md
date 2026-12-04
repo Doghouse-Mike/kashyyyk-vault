@@ -1,0 +1,70 @@
+---
+title: "Category:Lightsaber variations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Lightsaber variations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Battle saber]]
+- [[Broadsaber]]
+- [[Contained energy axe]]
+- [[Crossguard lightsaber]]
+- [[Crossguard lightsaber - Legends|Crossguard lightsaber/Legends]]
+- [[Curved-hilt lightsaber]]
+- [[Curved-hilt lightsaber - Legends|Curved-hilt lightsaber/Legends]]
+- [[Darksaber]]
+- [[Darksaber - Legends|Darksaber/Legends]]
+- [[Double-bladed lightsaber]]
+- [[Double-bladed lightsaber - Legends|Double-bladed lightsaber/Legends]]
+- [[Double-bladed spinning lightsaber]]
+- [[Dual-phase lightsaber]]
+- [[Dual-phase lightsaber - Legends|Dual-phase lightsaber/Legends]]
+- [[First Blade]]
+- [[Flickerphase blade]]
+- [[Forcesaber]]
+- [[Great lightsaber]]
+- [[Guard shoto]]
+- [[Guard shoto - Legends|Guard shoto/Legends]]
+- [[Hinged double-bladed lightsaber]]
+- [[Holographic lightsaber]]
+- [[Interlocking hilt]]
+- [[Katana lightsaber]]
+- [[Kyber Saber]]
+- [[Lightclub]]
+- [[Lightfoil]]
+- [[Lightfoil - Legends|Lightfoil/Legends]]
+- [[Lightsaber gauntlet]]
+- [[Lightsaber parasol]]
+- [[Lightsaber pike]]
+- [[Lightsaber pike - Legends|Lightsaber pike/Legends]]
+- [[Lightsaber rifle]]
+- [[Lightsaber-baton]]
+- [[Lightsaber-blaster hybrid]]
+- [[Lightwhip]]
+- [[Lightwhip - Legends|Lightwhip/Legends]]
+- [[Lohim Nara's lightsaber]]
+- [[Long-handle lightsaber]]
+- [[Octo-bladed lightsaber]]
+- [[Phase-knife]]
+- [[Protosaber]]
+- [[Rainbow lightsaber]]
+- [[Sabercane]]
+- [[Sabercane - Legends|Sabercane/Legends]]
+- [[Sapith lightsaber]]
+- [[Shoto lightsaber]]
+- [[Shoto lightsaber - Legends|Shoto lightsaber/Legends]]
+- [[Sickle-bladed lightsaber]]
+- [[Sith lightsaber]]
+- [[Sith lightsaber - Legends|Sith lightsaber/Legends]]
+- [[Soulsaber]]
+- [[Split saber]]
+- [[Training lightsaber]]
+- [[Training lightsaber - Legends|Training lightsaber/Legends]]
+- [[Transdimensional lightsaber]]
+- [[Unidentified imitation lightsaber]]

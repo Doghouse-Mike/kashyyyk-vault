@@ -1,0 +1,71 @@
+---
+title: "Category:Sense powers"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Sense powers
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Alter Mind]]
+- [[Animal telepathy]]
+- [[Battle meditation - Legends|Battle meditation/Legends]]
+- [[Beast Language]]
+- [[Comprehend Speech]]
+- [[Corpse vision]]
+- [[Daen nosi]]
+- [[Dim Other's Senses]]
+- [[Ears of the Chiroptix]]
+- [[Essence transfer]]
+- [[Eyes of the Force]]
+- [[Farsight - Legends|Farsight/Legends]]
+- [[Field Detection]]
+- [[Fighting-sight]]
+- [[Flow-walking]]
+- [[Force drain - Legends|Force drain/Legends]]
+- [[Force empathy]]
+- [[Force empathy - Legends|Force empathy/Legends]]
+- [[Force harmony]]
+- [[Force sense - Legends|Force sense/Legends]]
+- [[Force sight]]
+- [[Force smell]]
+- [[Force storm (wormhole)]]
+- [[Force Track]]
+- [[Force vision - Legends|Force vision/Legends]]
+- [[Force Wind]]
+- [[Force-meld]]
+- [[Instinctive astrogation]]
+- [[Jedi Concentration]]
+- [[Life Detection]]
+- [[Life Sense]]
+- [[Life web]]
+- [[Magnify Senses]]
+- [[Memory rub - Legends|Memory rub/Legends]]
+- [[Merge Senses]]
+- [[Mind probe (Force power) - Legends|Mind probe (Force power)/Legends]]
+- [[Precognition - Legends|Precognition/Legends]]
+- [[Predict Natural Disaster]]
+- [[Projective Telepathy]]
+- [[Psychometry - Legends|Psychometry/Legends]]
+- [[Qâzoi Kyantuska]]
+- [[Receptive Telepathy]]
+- [[Revelation]]
+- [[Sense Force]]
+- [[Sense Force Potential]]
+- [[Sense of the Veshet]]
+- [[Sense Path]]
+- [[Shadow Vision]]
+- [[Shatterpoint - Legends|Shatterpoint/Legends]]
+- [[Shift Sense]]
+- [[Summon fear]]
+- [[Technometry]]
+- [[Telepathy - Legends|Telepathy/Legends]]
+- [[Theran Force-listening]]
+- [[Thought wave]]
+- [[Truth-sense]]
+- [[Vongsense]]
+- [[Weather Sense]]

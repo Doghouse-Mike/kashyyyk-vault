@@ -1,0 +1,58 @@
+---
+planet: "[[Ulabos ice bands]]"
+continuity: "Legends"
+region:
+  - "[[Core Worlds - Legends]]"
+sector:
+  - "[[Corusca sector - Legends]]"
+  - "[[Coruscant sector - Legends]]"
+system:
+  - "[[Coruscant system - Legends]]"
+grid_square: "L-9"
+trade_routes:
+  - "[[Corellian Run - Legends]]"
+  - "[[Coruscant–Dantooine hyperlane]]"
+  - "[[Koros Trunk Line - Legends]]"
+  - "[[Leisure Corridor]]"
+  - "[[Martial Cross]]"
+  - "[[Metellos Trade Route - Legends]]"
+  - "[[Namadii Corridor - Legends]]"
+  - "[[Perlemian Trade Route - Legends]]"
+  - "[[Shawken Spur]]"
+place_names:
+  - "Core Worlds - Legends"
+  - "Corusca sector - Legends"
+  - "Coruscant sector - Legends"
+  - "Coruscant system - Legends"
+route_names:
+  - "Corellian Run - Legends"
+  - "Coruscant–Dantooine hyperlane"
+  - "Koros Trunk Line - Legends"
+  - "Leisure Corridor"
+  - "Martial Cross"
+  - "Metellos Trade Route - Legends"
+  - "Namadii Corridor - Legends"
+  - "Perlemian Trade Route - Legends"
+  - "Shawken Spur"
+eras_covered: 0
+generated_by: "cheatsheets.py"
+tags:
+  - cheatsheet
+---
+*Legends* · [[Ulabos ice bands|Full article]]
+
+> [!abstract] Location
+> **Grid square:** L-9  
+> **Region:** [[Core Worlds - Legends]]  
+> **Sector:** [[Corusca sector - Legends]], [[Coruscant sector - Legends]]  
+> **System:** [[Coruscant system - Legends]]  
+> **Orbits:** [[Ulabos]]  
+> **Trade routes:** [[Corellian Run - Legends]], [[Coruscant–Dantooine hyperlane]], [[Koros Trunk Line - Legends]], [[Leisure Corridor]], [[Martial Cross]], [[Metellos Trade Route - Legends]], [[Namadii Corridor - Legends]], [[Perlemian Trade Route - Legends]], [[Shawken Spur]]  
+
+> [!note] World
+> **Class:** Planetary rings  
+
+## Through the eras
+
+*The article has too little history for an era breakdown; see [[Ulabos ice bands]].*
+

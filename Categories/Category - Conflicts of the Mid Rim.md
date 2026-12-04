@@ -1,0 +1,73 @@
+---
+title: "Category:Conflicts of the Mid Rim"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Conflicts of the Mid Rim
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Alaris Prime colonial war]]
+- [[Aleena–Kindalo war]]
+- [[Andoan Wars]]
+- [[Andoan Wars - Legends|Andoan Wars/Legends]]
+- [[Anselmi–Nautolan war]]
+- [[Aqualish Civil War]]
+- [[Aqualish–Republic War]]
+- [[Black Sun civil war]]
+- [[Cargamalis Street Wars]]
+- [[Corellian - Aqualish war|Corellian/Aqualish war]]
+- [[Crimson Days]]
+- [[Drogheda Civil War]]
+- [[Dug-Gran conflict]]
+- [[Dug–ZeHethbra war]]
+- [[Eberon–Kashyyyk War]]
+- [[Eddelian-Empire War]]
+- [[Eiattu Civil War]]
+- [[Eiram and E'ronoh War]]
+- [[Entruvia Conflict]]
+- [[Fifth Alsakan Conflict]]
+- [[First Pius Dea Crusade]]
+- [[Fourth Alsakan Conflict]]
+- [[Galactic Republic–Mugaari war]]
+- [[Garosian civil war]]
+- [[Gerrigon civil war]]
+- [[Goelitz-Ylix War]]
+- [[Great Northern Crusade]]
+- [[Gungan tribal war]]
+- [[Gungan-Naboo dispute]]
+- [[Gungan–Naboo War]]
+- [[Horos Spine Incident]]
+- [[Human-Gungan conflicts]]
+- [[Human-Gungan conflicts - Legends|Human-Gungan conflicts/Legends]]
+- [[Invasion of Naboo]]
+- [[Invasion of Naboo - Legends|Invasion of Naboo/Legends]]
+- [[Ithorian Spore crisis]]
+- [[Jedi-Sith War]]
+- [[Mourner's Wail Syndicate–Unbroken Clan war]]
+- [[Nazzri civil war]]
+- [[Reslian Purge]]
+- [[Rodian Clan Wars]]
+- [[Second Alsakan Conflict]]
+- [[Second Imperium Crisis]]
+- [[Separatist War]]
+- [[Shu-Torun War]]
+- [[Summertime War]]
+- [[Swarm War]]
+- [[Third Pius Dea Crusade]]
+- [[Time of Suffering]]
+- [[Time of Suffering - Legends|Time of Suffering/Legends]]
+- [[Trade Conflicts]]
+- [[Turf war with the Dank Graks]]
+- [[Twelfth Pius Dea Crusade]]
+- [[Twenty-Third Pius Dea Crusade]]
+- [[Wanderers' Siege]]
+- [[War between Garos 4 and Sundari]]
+- [[War of the Bounty Hunters]]
+- [[War of the Gungan tribes]]
+- [[War on Kashyyyk]]
+- [[Zolan Civil War]]

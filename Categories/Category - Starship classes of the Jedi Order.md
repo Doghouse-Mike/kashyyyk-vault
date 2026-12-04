@@ -1,0 +1,73 @@
+---
+title: "Category:Starship classes of the Jedi Order"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Starship classes of the Jedi Order
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Alpha-class starfighter]]
+- [[Chryya-class very fast courier]]
+- [[Corellian Colonizer]]
+- [[Defender-class light corvette]]
+- [[Defender-class light corvette - Legends|Defender-class light corvette/Legends]]
+- [[Delta-12 Skysprite]]
+- [[Delta-12 Skysprite-class]]
+- [[Delta-6 Sprite-class starfighter]]
+- [[Delta-7 Aethersprite-class light interceptor]]
+- [[Delta-7 Aethersprite-class light interceptor - Legends|Delta-7 Aethersprite-class light interceptor/Legends]]
+- [[Delta-7B Aethersprite-class light interceptor]]
+- [[Delta-7B Aethersprite-class light interceptor - Legends|Delta-7B Aethersprite-class light interceptor/Legends]]
+- [[E3-standard starship lifeboat]]
+- [[E3-standard starship lifeboat - Legends|E3-standard starship lifeboat/Legends]]
+- [[Eta-2 Actis-class interceptor - Legends|Eta-2 Actis-class interceptor/Legends]]
+- [[Eta-2 Actis-class light interceptor]]
+- [[Eta-5 interceptor]]
+- [[Eta-class shuttle]]
+- [[Eta-class shuttle - Legends|Eta-class shuttle/Legends]]
+- [[ExplorCorps scout ship]]
+- [[Infiltrator (starfighter)]]
+- [[J-1 shuttle]]
+- [[Jedi bomber]]
+- [[Jedi Cruiser]]
+- [[Jedi Justice Cruiser]]
+- [[Jedi shuttle (High Republic Era)]]
+- [[Jedi starfighter (700 BBY)]]
+- [[Jedi training cruiser - Legends|Jedi training cruiser/Legends]]
+- [[Jedi transportation ship]]
+- [[Jedi Vector]]
+- [[Owool Interceptor]]
+- [[Padawan Academic Cruiser]]
+- [[Paladin-class corvette]]
+- [[Penumbra-1 shattersprite]]
+- [[Polan-717 Jedi transport]]
+- [[Praxeum ship]]
+- [[Praxeum ship - Legends|Praxeum ship/Legends]]
+- [[Redshift]]
+- [[Rendili StarDrive Y-wing]]
+- [[Rho-1 Limulus-class courier]]
+- [[Rho-1 Limulus-class courier - Legends|Rho-1 Limulus-class courier/Legends]]
+- [[S-100 Stinger-class starfighter]]
+- [[Savage Star fighter]]
+- [[Sojourner Transport]]
+- [[Star Saber XC-01 starfighter]]
+- [[StealthX]]
+- [[T-1 shuttle (Jedi Order)]]
+- [[T-5 shuttle]]
+- [[T-6 shuttle]]
+- [[T-6 shuttle - Legends|T-6 shuttle/Legends]]
+- [[T-65XJ3 X-wing starfighter]]
+- [[Unidentified starship (Luke Skywalker's Jedi Temple)]]
+- [[Vanya-class Jedi courier ship]]
+- [[Vector V-3.2 Tandem light interceptor]]
+- [[VKCE-7100x Starcutter]]
+- [[Whitecloak fighter]]
+- [[X-83 TwinTail starfighter]]
+- [[XJ5 X-wing starfighter]]
+- [[XJ6 X-wing starfighter]]
+- [[Yoda's Jedi Attack Fighter]]

@@ -1,0 +1,73 @@
+---
+title: "Category:Laser weaponry"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Laser weaponry
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[Advanced blasters]]
+- [[Asteroid Laser Battery]]
+- [[Automated laser trap]]
+- [[Automatic laser]]
+- [[BL-155 Laser ax]]
+- [[Boring-laser]]
+- [[Class VI automated laser projector]]
+- [[Collimator shaft]]
+- [[Composite beam proton superlaser]]
+- [[Composite-beam laser]]
+- [[Composite-beam pinpoint laser turret]]
+- [[Death Mark laser]]
+- [[Double-barreled laser cannon]]
+- [[Dur-24 wrist laser]]
+- [[Dur-24 wrist laser - Legends|Dur-24 wrist laser/Legends]]
+- [[Electrified laser blade]]
+- [[Electrified laser blade - Legends|Electrified laser blade/Legends]]
+- [[G-type rotolaser]]
+- [[Heating laser]]
+- [[Kuat Vonak A2-C dorsal laser turret]]
+- [[Laser array]]
+- [[Laser Bazooka]]
+- [[Laser beams]]
+- [[Laser cannon]]
+- [[Laser cannon - Legends|Laser cannon/Legends]]
+- [[Laser carbine]]
+- [[Laser cutter]]
+- [[Laser generator]]
+- [[Laser knife - Legends|Laser knife/Legends]]
+- [[Laser pistol]]
+- [[Laser rifle]]
+- [[Laser rifle - Legends|Laser rifle/Legends]]
+- [[Laser ring]]
+- [[Laser trip mine]]
+- [[Laser web]]
+- [[Laser web - Legends|Laser web/Legends]]
+- [[Laser-sniper]]
+- [[Laserfile]]
+- [[LaserWeb Defense Station]]
+- [[LaserWeb Defense Station - Legends|LaserWeb Defense Station/Legends]]
+- [[LG-5 laser gauntlet]]
+- [[Maad-21 heavy laser cannon]]
+- [[Malarian laser pistol]]
+- [[Microlaser]]
+- [[Mine Type A]]
+- [[Mining laser]]
+- [[Mining laser - Legends|Mining laser/Legends]]
+- [[Model RLW-77]]
+- [[Needlebeamer - Legends|Needlebeamer/Legends]]
+- [[Orbital cannon]]
+- [[Particle-beam weapon]]
+- [[Spectrum laser]]
+- [[Tri-beam laser]]
+- [[Tri-laser pulse-cannon]]
+- [[Trilaser Cannon]]
+- [[Tripod laser]]
+- [[TriShot]]
+- [[TU-C6 laser turret]]
+- [[Unidentified laser device]]
+- [[Wrist laser]]

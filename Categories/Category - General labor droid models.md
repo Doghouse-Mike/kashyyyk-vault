@@ -1,0 +1,73 @@
+---
+title: "Category:General labor droid models"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# General labor droid models
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (60)
+
+- [[11-88 factory droid]]
+- [[12-4C-41 - b|12-4C-41/b]]
+- [[AG droid]]
+- [[AMP Walker]]
+- [[APA-5 droid]]
+- [[AR-2B Utility Droid]]
+- [[ASP-2]]
+- [[ASP-7 labor droid]]
+- [[ASP-7 labor droid - Legends|ASP-7 labor droid/Legends]]
+- [[ASP-series labor droid]]
+- [[ASP-series labor droid - Legends|ASP-series labor droid/Legends]]
+- [[B8G labor droid]]
+- [[Baggage-robo]]
+- [[Baggage-robo - Legends|Baggage-robo/Legends]]
+- [[BAL-Core]]
+- [[BFL]]
+- [[BLX labor droid]]
+- [[Builder Droid BD-17]]
+- [[DA worker droid]]
+- [[EG labor droid]]
+- [[F2 Exploration Droid]]
+- [[Factory droid]]
+- [[FUS-3]]
+- [[G-40]]
+- [[G1 series equipment operator droid]]
+- [[H4-5D Heavy Labor Droid]]
+- [[I2F-5]]
+- [[J9 worker drone]]
+- [[L2 Base Labor Droid]]
+- [[Loader droid (2)|Loader droid]]
+- [[Loader droid - Legends|Loader droid/Legends]]
+- [[LOW-MO]]
+- [[LUG-G]]
+- [[Machinist Droid MC-12]]
+- [[Mecha-Droid]]
+- [[Mono-WLKR]]
+- [[Opti-Pod]]
+- [[OX9]]
+- [[PK-series worker droid]]
+- [[PK-series worker droid - Legends|PK-series worker droid/Legends]]
+- [[PK-Ultra worker droid]]
+- [[PKN-49 worker droid]]
+- [[Proto-Roller]]
+- [[RIC-920 rickshaw droid]]
+- [[RIC-series general labor droid]]
+- [[RIC-series general labor droid - Legends|RIC-series general labor droid/Legends]]
+- [[RIV-3T]]
+- [[RO-D-series droid]]
+- [[ROLL-R]]
+- [[S-3P5 Labor Droid]]
+- [[SE-2 worker droid]]
+- [[SEN-TRI]]
+- [[Slave Droid SD-9]]
+- [[Snic 2-4-2]]
+- [[Tracked labor droid]]
+- [[Unidentified Imperial labor droid]]
+- [[Unidentified labor droid]]
+- [[WHL-Ex]]
+- [[XT labor droid]]
+- [[YOL general worker droid]]

@@ -1,0 +1,72 @@
+---
+title: "Category:Alliance Special Forces personnel"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Alliance Special Forces personnel
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[Antilles (sniper)]]
+- [[Arecelis Acosta]]
+- [[Bergan]]
+- [[Bervin]]
+- [[Bistan]]
+- [[Crix Madine]]
+- [[Crix Madine - Legends|Crix Madine/Legends]]
+- [[Deke Holman]]
+- [[Dervis - Legends|Dervis/Legends]]
+- [[Eskro Casrich]]
+- [[Fisk Csino]]
+- [[Frorral]]
+- [[Harles]]
+- [[Hoff (Rebel Alliance mechanic)]]
+- [[Ivey]]
+- [[Jai Raventhorn]]
+- [[Jav Mefran]]
+- [[Jess Allashane]]
+- [[Jungen]]
+- [[Kichiir]]
+- [[Kryndal]]
+- [[Leong]]
+- [[Levardio]]
+- [[Lokmarcha]]
+- [[Meenan Atraxas]]
+- [[Mercos]]
+- [[Merqs]]
+- [[Miko Beski]]
+- [[Mishowan Shigormallan]]
+- [[Nareel Dre'lara]]
+- [[Ni-Ke-Vanz]]
+- [[Onassi]]
+- [[Oriss Khan]]
+- [[Osira Mavron]]
+- [[Paodok'Draba'Takat Sap'De'Rekti Nik'Linke'Ti' Ki'Vef'Nik'NeSevef'Li'Kek]]
+- [[Pitt Onoran]]
+- [[Purpruff]]
+- [[Ractivelle]]
+- [[Reyé Hollis]]
+- [[Reyé Hollis - Legends|Reyé Hollis/Legends]]
+- [[Serchill Rostok]]
+- [[Shawn Valdez]]
+- [[Sikes]]
+- [[Spane Covis]]
+- [[Stordan Tonc]]
+- [[Taidu Sefla]]
+- [[Tanner Helton]]
+- [[Teracca Torrh]]
+- [[Thi'in Lis]]
+- [[Titus Froud]]
+- [[Trey Callum - Legends|Trey Callum/Legends]]
+- [[Ubin Des]]
+- [[Unidentified Rebel commando]]
+- [[Unidentified Rebel SpecForce Commando]]
+- [[Vildar Blin]]
+- [[Vin Northal - Legends|Vin Northal/Legends]]
+- [[Vu Nin]]
+- [[Walea Timker]]
+- [[Zast]]

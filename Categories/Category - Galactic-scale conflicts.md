@@ -1,0 +1,71 @@
+---
+title: "Category:Galactic-scale conflicts"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Galactic-scale conflicts
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Alsakan Conflicts - Legends|Alsakan Conflicts/Legends]]
+- [[Clone Wars]]
+- [[Clone Wars - Legends|Clone Wars/Legends]]
+- [[Cold War]]
+- [[Cold War (Galactic Republic–Sith Empire)]]
+- [[Cremlevian War]]
+- [[Dark Wars]]
+- [[Desolator crisis]]
+- [[Early rebellion against the Galactic Empire]]
+- [[Far galaxy war]]
+- [[First Great Schism]]
+- [[First Jedi Purge]]
+- [[First Order-Resistance War]]
+- [[Galactic Civil War]]
+- [[Galactic Civil War - Legends|Galactic Civil War/Legends]]
+- [[Galactic War]]
+- [[Great Galactic War]]
+- [[Great Hunt (Jedi)]]
+- [[Great Hyperspace War]]
+- [[Great Hyperspace War - Legends|Great Hyperspace War/Legends]]
+- [[Great Jedi Purge]]
+- [[Great Jedi Purge - Legends|Great Jedi Purge/Legends]]
+- [[Great Sith War - Legends|Great Sith War/Legends]]
+- [[Hundred-Year Darkness - Legends|Hundred-Year Darkness/Legends]]
+- [[Imperial Civil War]]
+- [[Jedi Civil War]]
+- [[Krath Holy Crusade]]
+- [[Light and Darkness War]]
+- [[Lost Tribe of Sith emergence]]
+- [[Mandalorian civil war (Third Galactic War)]]
+- [[Mandalorian Crusades]]
+- [[Mandalorian Wars]]
+- [[Nawaam's galactic conquest]]
+- [[New Sith Wars]]
+- [[Nihil conflict]]
+- [[Old Sith Wars]]
+- [[Pius Dea Crusades]]
+- [[Purge of Alderaanians]]
+- [[Rakatan revolt]]
+- [[Reconquest of the Rim]]
+- [[Second Galactic Civil War]]
+- [[Second Imperial Civil War]]
+- [[Separatist Crisis]]
+- [[Separatist Crisis - Legends|Separatist Crisis/Legends]]
+- [[Silentium–Abominor War]]
+- [[Sith Wars]]
+- [[Sith Wars - Legends|Sith Wars/Legends]]
+- [[Sith–Imperial War]]
+- [[Third Galactic War]]
+- [[Third Jedi Purge]]
+- [[Tionese War]]
+- [[Unidentified war]]
+- [[Uprising against the First Order]]
+- [[Uprisings against the Eternal Alliance]]
+- [[Uprisings against the Galactic Empire]]
+- [[War against Celestial client species]]
+- [[War against Zakuul]]
+- [[Yuuzhan Vong War]]

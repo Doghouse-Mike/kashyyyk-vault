@@ -1,0 +1,71 @@
+---
+title: "Category:Call signs"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Call signs
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[76-19]]
+- [[Air Eleven]]
+- [[Blackmoon Eight]]
+- [[Blackmoon Leader]]
+- [[Blackmoon Two]]
+- [[Blue Mynock]]
+- [[Cloak Leader (Rebel)]]
+- [[Cygnus Five]]
+- [[Dancer One]]
+- [[Dewback (call sign)]]
+- [[Drift Leader]]
+- [[Echo Eight]]
+- [[Echo Four]]
+- [[Echo Nine]]
+- [[Echo Seven]]
+- [[Echo Seven - Legends|Echo Seven/Legends]]
+- [[Echo Three]]
+- [[Echo Three - Legends|Echo Three/Legends]]
+- [[Echo Two]]
+- [[Far Needle Theta]]
+- [[Hunter Lead]]
+- [[Hunter One]]
+- [[I-3]]
+- [[Inferno Four]]
+- [[Inferno Leader]]
+- [[Inferno Three]]
+- [[Inferno Two]]
+- [[Izzy Six]]
+- [[Jenth Grek 51]]
+- [[Kappa Nine]]
+- [[L-5]]
+- [[Laserbird One]]
+- [[Massassi One]]
+- [[Mauler Control]]
+- [[Midnight Leader]]
+- [[Nightwing]]
+- [[Prodigal-One]]
+- [[Range Lead]]
+- [[Ravager One]]
+- [[Red One]]
+- [[Rescue Leader]]
+- [[Rock Hound]]
+- [[Search Team Borra]]
+- [[Shadow-Six]]
+- [[Spectre Leader]]
+- [[ST-1-1]]
+- [[ST-1-2]]
+- [[Stardog One]]
+- [[Stealth One]]
+- [[Thylefire Nine]]
+- [[Thylefire One]]
+- [[Thylefire Six]]
+- [[Thylefire Ten]]
+- [[Thylefire Thirteen]]
+- [[Thylefire Three]]
+- [[Thylefire Two]]
+- [[Victor Three]]
+- [[Victor Two]]

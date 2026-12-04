@@ -1,0 +1,70 @@
+---
+title: "Category:Amphibian sentient species"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Amphibian sentient species
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Akwin]]
+- [[Amphi-Hydrus]]
+- [[Aqualish - Legends|Aqualish/Legends]]
+- [[Balinaka]]
+- [[Battrach - Legends|Battrach/Legends]]
+- [[Blubreen]]
+- [[Chagrian]]
+- [[Chagrian - Legends|Chagrian/Legends]]
+- [[Chelidae]]
+- [[Drabatan]]
+- [[Fluggrian - Legends|Fluggrian/Legends]]
+- [[Gabdorin]]
+- [[Gorph]]
+- [[Gorph - Legends|Gorph/Legends]]
+- [[Gungan]]
+- [[Gungan - Legends|Gungan/Legends]]
+- [[Ishi Tib]]
+- [[Ishi Tib - Legends|Ishi Tib/Legends]]
+- [[Issori]]
+- [[Jungle Felucian]]
+- [[Jungle Felucian - Legends|Jungle Felucian/Legends]]
+- [[Kalleran]]
+- [[Kaminoan]]
+- [[Karkarodon]]
+- [[Khamarill]]
+- [[Lacertilo]]
+- [[Lomin]]
+- [[Mon Calamari]]
+- [[Mon Calamari - Legends|Mon Calamari/Legends]]
+- [[Nautolan]]
+- [[Nautolan - Legends|Nautolan/Legends]]
+- [[Octeroid]]
+- [[Ongree]]
+- [[Ootoolan]]
+- [[Pan-preneur]]
+- [[Patrolian]]
+- [[Povanarian]]
+- [[Punn Rimbaud's species]]
+- [[Punn Rimbaud's species - Legends|Punn Rimbaud's species/Legends]]
+- [[Quarren]]
+- [[Querm Rybet]]
+- [[Qwohog (species)]]
+- [[Rakatan]]
+- [[Rayeth]]
+- [[Rybet]]
+- [[Rybet - Legends|Rybet/Legends]]
+- [[Selkath - Legends|Selkath/Legends]]
+- [[Shawda Ubb]]
+- [[Shawda Ubb - Legends|Shawda Ubb/Legends]]
+- [[Sollux]]
+- [[Sunesi]]
+- [[T'Laeem]]
+- [[Taï]]
+- [[Unidentified finned amphibious species]]
+- [[Unidentified finned amphibious species - Legends|Unidentified finned amphibious species/Legends]]
+- [[Urodel]]
+- [[Zarian]]

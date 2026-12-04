@@ -1,0 +1,15 @@
+---
+title: "Category:Battles in the Authala sector"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Battles in the Authala sector
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (2)
+
+- [[Destruction of Emberlene]]
+- [[Job on Kullgroon]]

@@ -1,0 +1,71 @@
+---
+title: "Category:Locations in grid square I-18"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Locations in grid square I-18
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (58)
+
+- [[Brint-wo]]
+- [[Brint-wo Colony]]
+- [[Brint-wo system]]
+- [[Brint-wo system - Legends|Brint-wo system/Legends]]
+- [[Coveway]]
+- [[Coveway system]]
+- [[Coveway system - Legends|Coveway system/Legends]]
+- [[Hospital (XQ2 Platform)]]
+- [[Imperial Harbor Control space station]]
+- [[Kobal's World]]
+- [[Kobal's World system]]
+- [[Kobal's World system - Legends|Kobal's World system/Legends]]
+- [[Kobal's World - Legends|Kobal's World/Legends]]
+- [[Koda Space Station]]
+- [[Koda Station]]
+- [[Koda system]]
+- [[Koradin sector]]
+- [[Koradin sector - Legends|Koradin sector/Legends]]
+- [[Kovor]]
+- [[Kovor system]]
+- [[Kovor system - Legends|Kovor system/Legends]]
+- [[Lafete]]
+- [[Lafete system]]
+- [[Lipsec system]]
+- [[Lipsec system - Legends|Lipsec system/Legends]]
+- [[Niran]]
+- [[Niran system]]
+- [[Niran system - Legends|Niran system/Legends]]
+- [[Ostor]]
+- [[Ostor system]]
+- [[Ostor system - Legends|Ostor system/Legends]]
+- [[Radhii]]
+- [[Radhii system]]
+- [[Samovar]]
+- [[Samovar system]]
+- [[Shuraden]]
+- [[Shuraden system]]
+- [[Sump]]
+- [[Sump system]]
+- [[Sump system - Legends|Sump system/Legends]]
+- [[Sump - Legends|Sump/Legends]]
+- [[Sunspot]]
+- [[Sunspot Prison]]
+- [[Talpiddi system]]
+- [[Thune]]
+- [[Thune system]]
+- [[Tunka sector]]
+- [[Tunka sector - Legends|Tunka sector/Legends]]
+- [[Usean II]]
+- [[Usean system]]
+- [[Usean system - Legends|Usean system/Legends]]
+- [[Virgillia]]
+- [[Virgillia 7]]
+- [[Virgillia system]]
+- [[Virgillia system - Legends|Virgillia system/Legends]]
+- [[Virgillia's forested moon]]
+- [[Wazta sector]]
+- [[Wazta sector - Legends|Wazta sector/Legends]]

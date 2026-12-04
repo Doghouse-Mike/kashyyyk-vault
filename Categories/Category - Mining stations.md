@@ -1,0 +1,43 @@
+---
+title: "Category:Mining stations"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Mining stations
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (30)
+
+- [[Arah mining facility]]
+- [[Asteroid Belt Gas Refinery]]
+- [[Carreras Minor ice mining platform]]
+- [[CMC-A14 mining facility]]
+- [[Czerka asteroid mining facility]]
+- [[Firebase Alpha]]
+- [[GemDiver Station]]
+- [[H-5 70 Mining Facility]]
+- [[Hauler's Keep]]
+- [[Locke Station]]
+- [[Mek-Sha]]
+- [[Mendicat]]
+- [[Mining Outpost (Dathomir system)]]
+- [[Mining station]]
+- [[Mining Station Alpha]]
+- [[Nallera's Mining Station]]
+- [[Navlaas Triad]]
+- [[Nightside]]
+- [[Oasis mining colony]]
+- [[Orbital mining station]]
+- [[Orbital One]]
+- [[ORO Mining Station LM0228]]
+- [[Peragus Mining Facility]]
+- [[Sirilla mining station]]
+- [[TaggeCo orbital processing plant]]
+- [[Toshaal Atmospheric Mining Station]]
+- [[Triad Station Daralto]]
+- [[Unidentified Paccosh mining station]]
+- [[Void Anvil]]
+- [[Yorn Skot mining station]]

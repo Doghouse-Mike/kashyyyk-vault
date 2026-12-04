@@ -1,0 +1,36 @@
+---
+title: "Category:Holodrama characters"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Holodrama characters
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (23)
+
+- [[Bellis (Love on Deck 5)]]
+- [[Brin]]
+- [[C-85]]
+- [[Captain (Love on Deck 5)]]
+- [[Chief officer (Love on Deck 5)]]
+- [[Derc]]
+- [[Diara]]
+- [[Diara's mother]]
+- [[Doc (Family of the Frontier Worlds)]]
+- [[Dornigar]]
+- [[Flux Magnetar]]
+- [[Frudeki]]
+- [[Glarnok]]
+- [[Kane (Space Wars)]]
+- [[Malina]]
+- [[Nojak]]
+- [[Pema]]
+- [[Suna]]
+- [[Talesh Makeric]]
+- [[Talesh Makeric's father]]
+- [[Taryn]]
+- [[Unidentified droidsmith (Glarnok & Yabassi)]]
+- [[Yabassi]]

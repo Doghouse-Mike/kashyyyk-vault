@@ -1,0 +1,70 @@
+---
+title: "Category:Air vehicle types"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Air vehicle types
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Aerospace transport]]
+- [[Air cruiser]]
+- [[Air skimmer]]
+- [[Airbus]]
+- [[Airbus - Legends|Airbus/Legends]]
+- [[Airflow car]]
+- [[Airgun]]
+- [[Airhook]]
+- [[Airship]]
+- [[Airship - Legends|Airship/Legends]]
+- [[Airspeeder]]
+- [[Airspeeder - Legends|Airspeeder/Legends]]
+- [[Airtruck]]
+- [[Atmospheric fighter]]
+- [[Atmospheric fighter - Legends|Atmospheric fighter/Legends]]
+- [[Binder Wing Transport]]
+- [[Cargo hauler - Legends|Cargo hauler/Legends]]
+- [[Cargo lifter]]
+- [[Cloud bus]]
+- [[Dirigible]]
+- [[Drone - Legends|Drone/Legends]]
+- [[Exodrive craft]]
+- [[Flier]]
+- [[Floater (ship)]]
+- [[Flyer]]
+- [[Flying leaf]]
+- [[Glider (vehicle)]]
+- [[Glider (vehicle) - Legends|Glider (vehicle)/Legends]]
+- [[Gondola]]
+- [[Gondola - Legends|Gondola/Legends]]
+- [[Gunship]]
+- [[Gunship - Legends|Gunship/Legends]]
+- [[Gyrocraft]]
+- [[Hang-glider]]
+- [[Hang-glider - Legends|Hang-glider/Legends]]
+- [[Heli-vehicle]]
+- [[Hot air balloon]]
+- [[Hoverdisk]]
+- [[Kite]]
+- [[Maintenance wagon]]
+- [[Microlight glider]]
+- [[Para-sail]]
+- [[Para-wing glider]]
+- [[Parawings]]
+- [[Parawings - Legends|Parawings/Legends]]
+- [[Rotorcraft]]
+- [[Signblimp]]
+- [[Skim speeder]]
+- [[Sky-king]]
+- [[Skyboat]]
+- [[Skycar - Legends|Skycar/Legends]]
+- [[Skyship]]
+- [[Stormsailer]]
+- [[Sub-orbital freighter]]
+- [[Trans-oceanic shuttle]]
+- [[Wookiee dropship]]
+- [[Zeppelin]]

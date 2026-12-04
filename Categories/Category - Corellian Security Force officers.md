@@ -1,0 +1,72 @@
+---
+title: "Category:Corellian Security Force officers"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# Corellian Security Force officers
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (59)
+
+- [[Alana Walden]]
+- [[Cole Cantarus]]
+- [[Cora (Human)]]
+- [[Corran Costi]]
+- [[Corran Horn - Legends|Corran Horn/Legends]]
+- [[Crissom]]
+- [[Danod]]
+- [[Davit]]
+- [[Donovan (captain)]]
+- [[Dool]]
+- [[Druno Kener]]
+- [[Durgur Pyne]]
+- [[Echdo Bervekk]]
+- [[Egan Garrud]]
+- [[Erinn Bonette]]
+- [[Falthina Sharest]]
+- [[Gil Bastra]]
+- [[Hal Horn]]
+- [[Hanley]]
+- [[Hirka]]
+- [[Iella Wessiri Antilles]]
+- [[Jark]]
+- [[Jax (officer)]]
+- [[Jonah Carter]]
+- [[Joth]]
+- [[Kal Braggan]]
+- [[Keela Hevis]]
+- [[Klusoe]]
+- [[Llek Hawser]]
+- [[Lon Cope]]
+- [[Loru Denholt]]
+- [[Lunce Targettal]]
+- [[Mac Varley]]
+- [[Mack Jasper]]
+- [[Mener]]
+- [[Moro]]
+- [[Moss Shelby]]
+- [[Nevis Kitt]]
+- [[Nola Indervin]]
+- [[Raddus Venn]]
+- [[Rhea]]
+- [[Rikkh]]
+- [[Rostek Horn]]
+- [[Sal Dakron]]
+- [[Sassich]]
+- [[Shaedra Valouri]]
+- [[Shepprd Barron]]
+- [[Silas (CorSec)]]
+- [[Sola Hus]]
+- [[Talte]]
+- [[Thale Dustrunner]]
+- [[Themog]]
+- [[Tibbs]]
+- [[Ulaire Roye]]
+- [[Unidentified CorSec officer]]
+- [[Varias]]
+- [[Vitala Baize]]
+- [[Wilfred Quelsh]]
+- [[Wolroff]]

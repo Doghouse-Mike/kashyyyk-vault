@@ -1,0 +1,70 @@
+---
+title: "Category:General starship components"
+tags:
+  - fandom/starwars
+  - fandom/starwars/category
+---
+
+# General starship components
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (57)
+
+- [[Acceleration compensator]]
+- [[Acceleration compensator - Legends|Acceleration compensator/Legends]]
+- [[Activation cylinder]]
+- [[Antishock field]]
+- [[Atmospheric processor]]
+- [[Atmospheric thruster]]
+- [[Atomic drive - Legends|Atomic drive/Legends]]
+- [[Attitude thruster]]
+- [[Aural sensor - Legends|Aural sensor/Legends]]
+- [[Backup hyperdrive]]
+- [[Black box (2)|Black box]]
+- [[Black box - Legends|Black box/Legends]]
+- [[Carbon-Durasteel Armor]]
+- [[Dedicated energy receptor]]
+- [[Dedicated energy receptor - Legends|Dedicated energy receptor/Legends]]
+- [[Drop-seat bay]]
+- [[Dual-drive system]]
+- [[Electromagnetic discharge filter]]
+- [[Electrotelescope - Legends|Electrotelescope/Legends]]
+- [[Enviro filter]]
+- [[Flight data recorder]]
+- [[Full-spectrum transceiver]]
+- [[Full-spectrum transceiver - Legends|Full-spectrum transceiver/Legends]]
+- [[Hull]]
+- [[Hull - Legends|Hull/Legends]]
+- [[Hyperdrive]]
+- [[Hyperdrive motivator]]
+- [[Hyperdrive motivator - Legends|Hyperdrive motivator/Legends]]
+- [[Hyperdrive - Legends|Hyperdrive/Legends]]
+- [[Ion engine]]
+- [[Ion engine - Legends|Ion engine/Legends]]
+- [[KDY Servo Circuit surface]]
+- [[Kineso-switch]]
+- [[Landing jet]]
+- [[Landing jet - Legends|Landing jet/Legends]]
+- [[Lateral thruster]]
+- [[Magnetic turbine]]
+- [[Main drive]]
+- [[Maneuvering jet]]
+- [[Maneuvering jet - Legends|Maneuvering jet/Legends]]
+- [[Microthruster]]
+- [[Navigation computer]]
+- [[Navigation computer - Legends|Navigation computer/Legends]]
+- [[Optical transducer panel]]
+- [[Proximity sensor - Legends|Proximity sensor/Legends]]
+- [[Reactant agitator injector]]
+- [[Repulsorlift array]]
+- [[Repulsorlift generator - Legends|Repulsorlift generator/Legends]]
+- [[Repulsorlift - Legends|Repulsorlift/Legends]]
+- [[Retrorocket]]
+- [[Retrorocket - Legends|Retrorocket/Legends]]
+- [[Starship sensor array]]
+- [[Sublight engine]]
+- [[Sublight engine - Legends|Sublight engine/Legends]]
+- [[Turbo injector]]
+- [[Vitus-Series Attitude Thrusters]]
+- [[WD condenser pod]]
