@@ -1,0 +1,56 @@
+---
+title: "Cameron Davidson, Jr."
+aliases:
+  - "Cameron Davidson, Jr."
+source: "https://starwars.fandom.com/wiki/Cameron_Davidson,_Jr."
+revision: 15838462
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Skeleton Crew production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Cameron Davidson, Jr.** worked as a Set Foreman on the television series *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]*.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]" | Set Foreman |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Way, Way Out Past the Barrier]]" | Set Foreman |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Very Interesting, As an Astrogation Problem]]" | Set Foreman |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Can't Say I Remember No At Attin]]" | Set Foreman |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[You Have a Lot to Learn About Pirates]]" | Set Foreman |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]" | Set Foreman |
+| [[2025]] | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]" | Set Foreman |
+| 2025 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]" | Set Foreman |
+
+## Sources
+
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Way, Way Out Past the Barrier]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Very Interesting, As an Astrogation Problem]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Can't Say I Remember No At Attin]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[You Have a Lot to Learn About Pirates]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]"

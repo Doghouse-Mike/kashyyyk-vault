@@ -1,0 +1,35 @@
+---
+title: "Suraj Hanumant Malusare"
+source: "https://starwars.fandom.com/wiki/Suraj_Hanumant_Malusare"
+revision: 15864385
+archived: 2026-12-03
+categories:
+  - "[[Category - SDFX Studios employees]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Suraj Hanumant Malusare
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Roto department[^TROS-1] |
+> | Companies | [[SDFX Studios\|Stereo D]][^TROS-1] |
+
+**Suraj Hanumant Malusare** worked in the roto department for [[SDFX Studios|Stereo D]] on the [[2019]] [[Sequel trilogy|sequel trilogy]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^TROS-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2019]] | [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars*: Episode IX *The Rise of Skywalker*]] | Roto Department[^TROS-1] |
+
+## Sources
+
+- [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+
+## Notes and references
+
+[^TROS-1]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]

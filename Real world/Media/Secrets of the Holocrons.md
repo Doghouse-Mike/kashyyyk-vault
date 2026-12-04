@@ -1,0 +1,36 @@
+---
+title: "Secrets of the Holocrons"
+source: "https://starwars.fandom.com/wiki/Secrets_of_the_Holocrons"
+revision: 15523720
+archived: 2026-12-03
+categories:
+  - "[[Category - 2020 articles and stories]]"
+  - "[[Category - Star Wars Insider 196 articles]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|other-media] "Secrets of the Holocrons"
+> ![SecretsoftheHolocrons|250](https://static.wikia.nocookie.net/starwars/images/2/22/SecretsoftheHolocrons.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Author(s) | [[Jay Stobie]] |
+> | **Publication information** | |
+> | Publisher | [[Titan Magazines]][^SWI-196-1] |
+> | Release date | [[March 17]], [[2020]][^Titan-2] |
+> | Published in | [[Star Wars Insider 196\|*Star Wars Insider* 196]][^SWI-196-1] |
+
+"**Secrets of the Holocrons**" is a magazine article published in [[Star Wars Insider 196|*Star Wars Insider* 196]][^SWI-196-1] on [[March 17]], [[2020]],[^Titan-2] and featuring [[Holocron|holocrons]].[^SWI-196-1]
+
+## Media
+
+### Collected in
+
+- [[Star Wars Insider 196|*Star Wars Insider* 196]]
+
+## Notes and references
+
+[^SWI-196-1]: [[Star Wars Insider 196|*Star Wars Insider* 196]]
+[^Titan-2]: [Star Wars Insider #196](https://www.titan-comics.com/m/38-star-wars-insider-196) on [[Titan Magazines|Titan Comics]]' [official website](https://titan-comics.com) ([backup link](https://web.archive.org/web/20260116202138/https://www.titan-comics.com/m/38-star-wars-insider-196))

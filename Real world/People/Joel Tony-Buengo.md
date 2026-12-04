@@ -1,0 +1,43 @@
+---
+title: "Joel Tony-Buengo"
+source: "https://starwars.fandom.com/wiki/Joel_Tony-Buengo"
+revision: 14773774
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Andor actors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Joel Tony-Buengo
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Actor[^Kassa-1] |
+
+**Joel Tony-Buengo** is an actor who portrayed [[Unidentified Pre-Mor officer 4|Officer #4]] in *[[Star Wars - Andor|Star Wars: Andor]]*.[^Kassa-1]
+
+## Filmography
+
+| Year | Title | Series | Contribution(s) |
+| --- | --- | --- | --- |
+| [[2022]] | "[[Kassa (episode)\|Kassa]]" | *[[Star Wars - Andor\|Star Wars: Andor]]* | [[Unidentified Pre-Mor officer 4\|Officer #4]][^Kassa-1] |
+| 2022 | "[[That Would Be Me]]" | *[[Star Wars - Andor\|Star Wars: Andor]]* | Officer #4[^That-Would-Be-Me-2] |
+
+## Sources
+
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Kassa (episode)|Kassa]]"
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[That Would Be Me]]"
+
+## Notes and references
+
+[^Kassa-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Kassa (episode)|Kassa]]"
+[^That-Would-Be-Me-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[That Would Be Me]]"
+
+## External links
+
+- [Joel Tony-Buengo](https://www.imdb.com/name/nm10732753) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

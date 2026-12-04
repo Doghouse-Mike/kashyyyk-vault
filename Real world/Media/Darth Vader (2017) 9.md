@@ -1,0 +1,176 @@
+---
+title: "Darth Vader (2017) 9"
+aliases:
+  - "Darth Vader: Dark Lord of the Sith 9"
+  - "Darth Vader: Dark Lord of the Sith 9: The Dying Light, Part III"
+source: "https://starwars.fandom.com/wiki/Darth_Vader_(2017)_9"
+revision: 15623390
+archived: 2026-12-02
+categories:
+  - "[[Category - 2017 releases]]"
+  - "[[Category - Canon media]]"
+  - "[[Category - Star Wars - Darth Vader (2017) issues]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|comic] Darth Vader 9
+> ![Darth Vader Dark Lord of the Sith 9|250](https://static.wikia.nocookie.net/starwars/images/8/8c/Darth_Vader_Dark_Lord_of_the_Sith_9.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Writer | [[Charles Soule]] |
+> | Penciller | [[Giuseppe Camuncoli]] |
+> | Inker | [[Daniele Orlandini]] |
+> | Letterer | [[Joe Caramagna]] |
+> | Colorist | [[David Curiel]] |
+> | Cover artist | • Giuseppe Camuncoli<br>• [[Francesco Mattina]] |
+> | Editor | [[Jordan D. White]] |
+> | **Publication information** | |
+> | Publisher | [[Marvel Comics]] |
+> | Publication date | [[December 6]], [[2017]][^Marvel-1] |
+> | Pages | 21 |
+> | [UPC](https://en.wikipedia.org/wiki/Universal_Product_Code) | 759606086665 |
+> | **Chronological information** | |
+> | Timeline | [[19 BBY]][^Date-2] |
+> | Series | [[Star Wars - Darth Vader (2017)\|*Star Wars: Darth Vader* (2017)]] |
+> | Issue number | 9 |
+> | Preceded by | [[Darth Vader (2017) 8\|*Darth Vader* (2017) 8]] |
+> | Followed by | [[Darth Vader (2017) 10\|*Darth Vader* (2017) 10]] |
+
+***Darth Vader* 9** is the ninth issue of the [[Canon|canon]] [[Star Wars comic books|comic book]] series [[Star Wars - Darth Vader (2017)|*Star Wars: Darth Vader* (2017)]]. It was written by [[Charles Soule]], illustrated by [[Giuseppe Camuncoli]], and published on [[December 6]], [[2017]] by [[Marvel Comics]].
+
+## Publisher's summary
+
+*As the threat of the Jedi continues to menace the fledgling Empire, Vader finds himself on the trail of \[a\] Jedi his master has commanded him…to keep alive?*
+
+## Opening crawl
+
+| THE DYING LIGHT Part III |
+| --- |
+| ``` The fledgling Galactic Empire has only just begun its reign across the galaxy. Darth Vader, Emperor Palpatine's Sith apprentice, struggles to come into his own in his new role in charge of the Inquisitors, a group of former Jedi fallen to the dark side.  Formerly a Jedi Knight known as Anakin Skywalker, Vader betrayed the Order and took the lead in their slaughter. Now, the Sith Emperor has given Vader and his new team of Inquisitors the mission of hunting down the Jedi archivist Jocasta Nu.  However, Jocasta is already upon her hunters, as she has broken into the old Jedi temple to retrieve the list of all Force-sensitive children in the galaxy. Her patience is tested, though, when an old pupil is caught dishonoring the archive.... ``` |
+|  |
+
+## Plot summary
+
+### Vader's arrival
+
+On [[Coruscant]], [[Anakin Skywalker|Darth Vader]] travels on an [[Airspeeder|airspeeder]] to the former [[Imperial Palace|Jedi Temple]], which is guarded by [[Coruscant Guard|Coruscant Guards]] and [[Coruscant underworld police (2)|Coruscant underworld police]]. [[Clone Commander]] [[Fox]] informs him that the Temple has been sealed and asks Lord Vader what are is orders. Vader says that no one is allowed to enter or leave the Temple unless authorized by the [[Darth Sidious|Emperor]] or him.
+
+Fox informs him that they have two full companies of [[Clone trooper|Clone troopers]] plus a large contingent of the [[Coruscant Security Force]]. When Fox inquires about the nature of the threat they are facing, Lord Vader asks him whether he was involved with the implementation of [[Order 66]]. After Fox confirms this is the case, Vader remarks that he missed some.
+
+### Settling old scores
+
+Meanwhile, [[Jedi Master]] [[Jocasta Nu]] confronts the [[Grand Inquisitor]], demanding to know who he is and chastising him for defiling the Temple. A bitter Grand Inquisitor reminds Master Nu that she had denied his requests for access to the higher archives when he was still in the Jedi Order. After recognizing him, Master Nu denounces the Grand Inquisitor as a traitor. The Grand Inquisitor counters that the Jedi are now traitors and the engage in a [[Lightsaber duel|lightsaber duel]].
+
+When Master Nu asks if he is a [[Sith]], the Grand Inquisitor says not yet but close enough. The Inquisitor says he relishes in using his fury to fuel his [[Dark side of the Force|dark side]] powers. When Master Nu asks why he would betray his brothers and sisters in [[The Force|the Force]], the Grand Inquisitor says that the Jedi took him from his family as a child. Exposed only to the [[Light side of the Force|light side of the Force]], the Inquisitor believed that the Jedi had always denied him something. The Grand Inquisitor says that his emptiness has been filled by the dark side.
+
+When the Inquisitor expresses bitterness that Master Nu denied him access to the higher archives, she counters that the secrets within the [[Jedi Archives]] are deep, complex, strange and not for everyone. She explains that she denied his requests because she did not believe he was ready before hurling him aside. When Master Nu affirms her duties as a Jedi archivist, the Grand Inquisitor taunts her that the [[Jedi Order]] is gone and that there is nothing she can do to keep him from the knowledge that he desires.
+
+A skilled lightsaber duelist, the Grand Inquisitor gains the upper hand and knocks Master Nu to the ground, separating her from her [[Jocasta Nu's lightsaber|lightsaber]]. As he prepares to strike her down with [[The Grand Inquisitor's lightsaber|his double-bladed spinning lightsaber]], Master Nu embraces her fate, saying that she is one with the Force. However, the Grand Inquisitor is stopped by Darth Vader, who blocks his blade with [[Vader's lightsaber|his lightsaber]].
+
+### Sith versus Jedi
+
+The Grand Inquisitor demands to know why Lord Vader is stopping him from executing Master Nu. Remembering the Emperor's orders not to share information about Master Nu's importance with the [[Inquisitorius]], Lord Vader merely replies that he does not wish for her to be executed. When the Grand Inquisitor demands to know why, Vader reiterates his orders. Not trusting Vader's loyalty, the Grand Inquisitor suggests that Lord Vader deactivate his lightsaber first as a sign of trust. Vader counters that he only demands the Inquisitor's obedience.
+
+Taking advantage of Vader and the Grand Inquisitor's distraction, she uses the Force to hurl several [[Holobook|holobooks]] at her opponents. Summoning the Force, Master Nu runs up a pillar and climbs onto the balcony. While the Inquisitor is knocked out, Vader continues the pursuit. He orders Master Nu to surrender, promising not to harm her. Through the Force, Master Nu senses that Vader is a genuine Sith who played a role in the [[Great Jedi Purge]]. Realizing that Vader wants her alive so that the Sith can obtain the secrets of the Archives, Master Nu initiates an authorization code ordering the Archives' computers to delete all information stored on their holobooks in order to deny the Jedi Order's secrets to the Sith.
+
+Entering the Jedi Archive vault, Vader finds his path blocked by the [[Security droid|security droid]] [[Cator]], who recognizes him as [[Anakin Skywalker]] based on his bioscans. He tells Skywalker that his presence in the vault is not authorized and tells him to comply with Master Nu's procedures to request user privileges. Lord Vader hurls his lightsaber but the droid intercepts it. Identifying himself as a guardian-protector of a sensitive area within the Jedi Temple, Cator says that he is programmed to defend against any threat including Jedi lightsaber attacks. Recognizing Skywalker as a Sith based on his red lightsaber he orders him to leave.
+
+Vader charges at the droid, ripping off his left arm. The droid strikes back by crushing one of his mechanical hands. Lord Vader finally destroys the droid by smashing its head with his fists. Meanwhile, Master Nu finds a [[Lightsaber rifle|lightsaber rifle]] within the vault and attacks Vader, knocking him to the ground. She vows that it is his turn.
+
+## Media
+
+### Editions
+
+- UPC 759606086665; [[December 6]], [[2017]]; [[Marvel Comics]][^Marvel-1]
+  - 00911; Cover A; [[Giuseppe Camuncoli]], [[Francesco Mattina]]
+
+### Cover gallery
+
+![Cover A|185](https://static.wikia.nocookie.net/starwars/images/8/8c/Darth_Vader_Dark_Lord_of_the_Sith_9.jpg/revision/latest/scale-to-width-down/800)
+
+Cover A
+
+![Cover A, unlettered|185](https://static.wikia.nocookie.net/starwars/images/c/cb/DarthVader-DLotS-9-no.jpg/revision/latest/scale-to-width-down/800)
+
+Cover A, unlettered
+
+### Collected in
+
+- *[[Star Wars - Darth Vader - Dark Lord of the Sith Vol. 2 — Legacy's End|Star Wars: Darth Vader: Dark Lord of the Sith Vol. 2 — Legacy's End]]*
+- *[[Star Wars - Darth Vader - Dark Lord of the Sith Vol. 1|Star Wars: Darth Vader - Dark Lord of the Sith Vol. 1]]*
+- *[[Star Wars - Darth Vader by Charles Soule Omnibus|Star Wars: Darth Vader by Charles Soule Omnibus]]*
+- *[[Star Wars - Darth Vader Modern Era Epic Collection - The Chosen One|Star Wars: Darth Vader Modern Era Epic Collection: The Chosen One]]*
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Cator]] - [[Fox]] - [[The Grand Inquisitor]] - [[Jocasta Nu]] - [[Darth Sidious]] (Mentioned only) - [[Unidentified one-eyed Jedi Master]] (Bust only) - [[Anakin Skywalker\|Darth Vader]] |
+| --- |
+
+Droid models
+
+| - [[GC-8]] - [[Security droid]] |
+| --- |
+
+Events
+
+| - [[Imperial Era]]   - [[Great Jedi Purge]]     - [[Hunt for Jocasta Nu]] - [[Operation - Knightfall\|Operation: Knightfall]] (Indirect mention only) |
+| --- |
+
+Locations
+
+| - [[Core Worlds]]   - [[Corusca sector]]     - [[Coruscant subsector]]       - [[Coruscant system]]         - [[Coruscant]]           - [[Imperial City]]             - [[Federal District]]               - [[Imperial Palace]]                 - [[Council Towers]]                   - [[High Council Tower]]                 - [[Jedi Archives]]                   - Jedi Archive vault                 - [[Processional Way]]             - [[Uscru District]]               - [[Galaxies Opera House]] |
+| --- |
+
+Organizations and titles
+
+| - [[Galactic Empire]]   - [[Coruscant Security Force]]     - [[Coruscant underworld police (2)\|Coruscant underworld police]]   - [[Galactic Emperor]] (Mentioned only)   - [[Imperial Military]]     - [[Imperial Army]]       - [[Coruscant Guard]]         - [[Imperial shock trooper]]       - [[Stormtrooper Corps]]         - [[Stormtrooper]]           - [[Clone trooper]]     - [[Imperial Navy]]       - [[Imperial Navy Trooper]]   - [[Inquisitorius]]     - [[Inquisitor]]       - [[Grand Inquisitor]] - [[Jedi]]   - [[Jedi Order]] (Emblem only)     - [[Chief Librarian]]     - [[Consular Jedi]]     - [[Jedi Knight]] (Mentioned only; in the opening crawl)     - [[Jedi Master]]     - [[Lost Twenty]] (Appears as statues) - [[Jedi hunter]] - [[Law enforcement agency]]   - [[Police officer]] - [[Librarian]] - [[Lord]] - [[Sith]]   - [[Dark Lord of the Sith]]   - [[Darth]]   - [[Sith apprentice]]   - [[Sith Lord]]   - [[Sith Master]] (Indirect mention only) - [[Skywalker family]] |
+| --- |
+
+Sentient species
+
+| - [[Human]]   - [[Cloning\|Clone]]   - [[Coruscanti]]   - [[Cyborg]] - [[Pau'an]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Repulsorcraft]]   - [[Speeder]]     - [[Airspeeder]] |
+| --- |
+
+Weapons and technology
+
+| - [[Armor]]   - [[Clone trooper armor]]     - [[Phase II clone trooper armor]]   - [[Darth Vader's armor]] - [[Bioscan]] - [[Blaster]]   - [[Blaster rifle]]     - [[DC-15A blaster rifle]] - [[Lightsaber rifle]] (First appearance) - [[Computer]] - [[Datapad]] - [[Droid]] - [[Holobook]] - [[Lightsaber]]   - [[Curved-hilt lightsaber]]     - [[Vader's lightsaber\|Kirak Infil'a's lightsaber]]   - [[Double-bladed lightsaber]]     - [[Double-bladed spinning lightsaber]]       - [[The Grand Inquisitor's lightsaber]]   - [[Jocasta Nu's lightsaber]]   - [[Sith lightsaber]] (Cover only)     - [[Dual-phase lightsaber]] (Cover only)       - [[Darth Vader's lightsaber]] (Cover only) |
+| --- |
+
+Miscellanea
+
+| - [[Book]] - [[Capital]] - [[City]] - [[Clothing]]   - [[Cape]] - [[Company]] - [[Death]] - [[Dream]] (Mentioned only) - [[The Force]]   - [[Dark side of the Force]]   - [[Force power]]     - [[Force jump]]     - [[Force push]]     - [[Telekinesis]]   - [[Force-sensitive]]   - [[Light side of the Force]] (Mentioned only) - [[Guardian's Mantra]] - [[Imperial crest]] - [[Jedi temple]] - [[Library]] - [[Lightsaber combat]]   - [[Lightsaber duel]] - [[Order 66]] (Mentioned only) - [[Plasma]] - [[Plastoid]] - [[Time]]   - [[Standard day]] |
+| --- |
+
+## Notes and references
+
+[^Marvel-1]: [Darth Vader (2017) #9](https://www.marvel.com/comics/issue/65273/darth_vader_2017_9) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190227031638/https://www.marvel.com/comics/issue/65273/darth_vader_2017_9))
+[^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Darth Vader* (2017) 9 to [[19 BBY]].
+
+## External links
+
+- [Darth Vader (2017) #9](https://www.marvel.com/comics/issue/65273/darth_vader_2017_9) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190227031638/https://www.marvel.com/comics/issue/65273/darth_vader_2017_9))
+
+\
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Darth_Vader:_Lord_Oscuro_9)
+- [français](https://starwars.fandom.com/fr/wiki/Dark_Vador_:_Le_Seigneur_Noir_des_Sith_9_:_Les_T%C3%A9n%C3%A8bres_%C3%89touffent_la_Lumi%C3%A8re_3)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%90%E1%83%A0%E1%83%97_%E1%83%95%E1%83%94%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98_(2017%29_9)
+- [polski](https://www.ossus.pl/biblioteka/Darth_Vader:_Mroczny_Lord_Sith%C3%B3w_9:_Gasn%C4%85cy_blask,_cz%C4%99%C5%9B%C4%87_3)

@@ -1,0 +1,26 @@
+---
+title: "Eye of the Sun trilogy"
+source: "https://starwars.fandom.com/wiki/Eye_of_the_Sun_trilogy"
+revision: 15264503
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends media]]"
+  - "[[Category - Living Force adventures]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+The **Eye of the Sun trilogy** written by [[Morrie Mullins (real person)|Morrie Mullins]], launched the [[Living Force (roleplaying campaign)|*Living Force*]] campaign. It introduced the players to the planet [[Cularin - Legends|Cularin]], the towns of [[Gadrin and Hedrett]], and the [[Hiironi irstat]]. The trilogy featured the heroes helping [[Cularin - Legends|Cularin's]] residents to uncover illegal actions taken by the [[Metatheran Cartel]]'s rogue leader, [[Velin Wir]].
+
+The adventures debuted at the [[Winter Fantasy 2001]] convention, and were supported by some articles on the [[Wizards of the Coast]] website.
+
+## Contents
+
+- [[Eye of the Sun - A Cularin Presence|*A Cularin Presence*]]
+- [[Eye of the Sun - The Resistance Within|*The Resistance Within*]]
+- [[Eye of the Sun - Revelation and Refutation|*A Revelation*]]
+- *[[An Uneasy Peace]]* (associated interactive)
+
+## Sources
+
+- [[Two Heads Aren't Better Than One]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20020417061327/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010906a_dua&c=swlfc)) ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010906a_dua&c=swlfc) is defunct)

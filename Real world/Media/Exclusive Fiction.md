@@ -1,0 +1,65 @@
+---
+title: "Exclusive Fiction"
+aliases:
+  - "A Flash of Inspiration (Star Wars Insider 165)"
+  - "Journey into Darkness"
+  - "Rebels United"
+  - "Revan Returns"
+  - "Turning Point (Insider 164)"
+source: "https://starwars.fandom.com/wiki/Exclusive_Fiction"
+revision: 15542822
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars Insider departments]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|other-media] Exclusive Fiction
+> ![Revan Returns|250](https://static.wikia.nocookie.net/starwars/images/b/b7/Revan_Returns.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Publication information** | |
+> | Publisher | [[Titan Magazines]] |
+> | Published in | *[[Star Wars Insider]]* |
+> | First issue | [[Star Wars Insider 53\|*Star Wars Insider* 53]] |
+
+The "**Exclusive Fiction**" section of *[[Star Wars Insider]]* is a recurring feature that either includes new short stories, or exclusive excerpts of upcoming *[[Star Wars]]* novels. It featured many [[Clone Wars - Legends|Clone Wars]] short stories during the years leading up to [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]'s release, but was put on hiatus after issue 88, only returning from issue 124 onward with new fiction, published under the heading "Exclusive Fiction." Excerpts of upcoming novels were sometimes published under the "Fiction Extract" header instead.
+
+## Contents
+
+| - [[Star Wars Insider 124\|*Star Wars Insider* 124]] — "[[The Old Republic - The Third Lesson\|The Old Republic: The Third Lesson]]" - [[Star Wars Insider 125\|*Star Wars Insider* 125]] — "[[First Blood (short story)\|First Blood]]" - [[Star Wars Insider 126\|*Star Wars Insider* 126]] — "[[Buyer's Market (Insider 126)\|Buyer's Market]]" - [[Star Wars Insider 127\|*Star Wars Insider* 127]] — "Revan Returns" (*[[The Old Republic - Revan\|The Old Republic: Revan]]*) - [[Star Wars Insider 128\|*Star Wars Insider* 128]] — "[[And Leebo Makes Three]]" - [[Star Wars Insider 129\|*Star Wars Insider* 129]] — "[[A Fair Trade]]" - [[Star Wars Insider Special Edition 2012\|*Star Wars Insider* Special Edition 2012]] — "[[Vader Adrift]]" - [[Star Wars Insider 130\|*Star Wars Insider* 130]] — "[[The Tenebrous Way]]" - [[Star Wars Insider 131\|*Star Wars Insider* 131]] — "[[Maze Run]]" - [[Star Wars Insider 132\|*Star Wars Insider* 132]] — "[[The Guns of Kelrodo-Ai (short story)\|The Guns of Kelrodo-Ai]]" - [[Star Wars Insider 133\|*Star Wars Insider* 133]] — "[[Hunting the Gorach]]" - [[Star Wars Insider 134\|*Star Wars Insider* 134]] — "[[Getaway]]" - [[Star Wars Insider 135\|*Star Wars Insider* 135]] — "[[Roll of the Dice]]" - [[Star Wars Insider 136\|*Star Wars Insider* 136]] — "[[Reputation (Cad Bane)\|Reputation]]" - [[Star Wars Insider 137\|*Star Wars Insider* 137]] — "[[The Last Battle of Colonel Jace Malcom]]" - [[Star Wars Insider 138\|*Star Wars Insider* 138]] — "[[Heist]]" - [[Star Wars Insider 139\|*Star Wars Insider* 139]] — "[[Speaking Silently]]" - [[Star Wars Insider 140\|*Star Wars Insider* 140]] — *Dark Matters" (*[[Dawn of the Jedi - Into the Void\|Dawn of the Jedi: Into the Void]]*)* - [[Star Wars Insider 141\|*Star Wars Insider* 141]] — "[[Eruption]]" - [[Star Wars Insider 142\|*Star Wars Insider* 142]] — "[[Good Hunting]]" - [[Star Wars Insider 143\|*Star Wars Insider* 143]] — "[[Incognito]]" - [[Star Wars Insider 144\|*Star Wars Insider* 144]] — "[[Hondo Ohnaka's Not-So-Big Score]]" - [[Star Wars Insider 145\|*Star Wars Insider* 145]] — "[[Constant Spirit (short story)\|Constant Spirit]]" - [[Star Wars Insider 146\|*Star Wars Insider* 146]] — "[[The Syrox Redemption]]" - [[Star Wars Insider 147\|*Star Wars Insider* 147]] — "[[Hammer (short story)\|Hammer]]" - [[Star Wars Insider 148\|*Star Wars Insider* 148]] — "[[Silver and Scarlet]]" - [[Star Wars Insider 149\|*Star Wars Insider* 149]]–[[Star Wars Insider 150\|150]] — "[[Blade Squadron (short story)\|Blade Squadron]]" - [[Star Wars Insider 151\|*Star Wars Insider* 151]] — "[[One Thousand Levels Down]]" - [[Star Wars Insider 152\|*Star Wars Insider* 152]] — "Rebels United" ([[A New Dawn (novel)\|*A New Dawn*]]) - [[Star Wars Insider 153\|*Star Wars Insider* 153]] — "An Exclusive Extract from [[Tarkin (novel)\|*Tarkin*]]" (part of "[[Talking Tarkin!\|Talking Tarkin]]") - [[Star Wars Insider 154\|*Star Wars Insider* 154]] — "[[The End of History]]" - [[Star Wars Insider 155\|*Star Wars Insider* 155]] — "Journey into Darkness" (*[[Heir to the Jedi]]*) - [[Star Wars Insider 156\|*Star Wars Insider* 156]] — "[[Last Call at the Zero Angle]]" - [[Star Wars Insider 157\|*Star Wars Insider* 157]] — "[[Orientation]]" - [[Star Wars Insider 158\|*Star Wars Insider* 158]] — "[[Rebel Bluff]]" - [[Star Wars Insider 159\|*Star Wars Insider* 159]] — "[[Kindred Spirits]]" - [[Star Wars Insider 160\|*Star Wars Insider* 160]] — "[[Blade Squadron - Zero Hour\|Blade Squadron: Zero Hour]]" - [[Star Wars Insider 161\|*Star Wars Insider* 161]] — "[[Inbrief]]" - [[Star Wars Insider 162\|*Star Wars Insider* 162]] — "[[Bait]]" - [[Star Wars Insider 163\|*Star Wars Insider* 163]] — "[[The Perfect Weapon]]" - [[Star Wars Insider 164\|*Star Wars Insider* 164]] — "Turning Point" (*[[Battlefront - Twilight Company\|Battlefront: Twilight Company]]*) - [[Star Wars Insider 165\|*Star Wars Insider* 165]] — "[[Scorched]]" - [[Star Wars Insider 166\|*Star Wars Insider* 166]] — "[[TK-462 (short story)\|TK-462]]" - [[Star Wars Insider 168\|*Star Wars Insider* 168]] — "[[Blade Squadron - Kuat\|Blade Squadron: Kuat]]" - [[Star Wars Insider 169\|*Star Wars Insider* 169]] — "[[Turning Point (Jason Hough)\|Turning Point]]" - [[Star Wars Insider 170\|*Star Wars Insider* 170]] — "[[The Voice of the Empire]]" - [[Star Wars Insider 172\|*Star Wars Insider* 172]] — "[[Blade Squadron - Jakku\|Blade Squadron: Jakku]]" - [[Star Wars Insider 175\|*Star Wars Insider* 175]] — "Novel Preview: *[[Battlefront II - Inferno Squad\|Battlefront II: Inferno Squad]]*" - [[Star Wars Insider 176\|*Star Wars Insider* 176]] — "Novel Preview: [[Phasma (novel)\|*Phasma*]]" - [[Star Wars Insider 199\|*Star Wars Insider* 199]]–[[Star Wars Insider 200\|200]] — "[[Starlight - Go Together\|Starlight: Go Together]]" - [[Star Wars Insider 201\|*Star Wars Insider* 201]]–[[Star Wars Insider 202\|202]] — "[[Starlight - First Duty\|Starlight: First Duty]]" - [[Star Wars Insider 203\|*Star Wars Insider* 203]]–[[Star Wars Insider 204\|204]] — "[[Starlight - Hidden Danger\|Starlight: Hidden Danger]]" - [[Star Wars Insider 205\|*Star Wars Insider* 205]]–[[Star Wars Insider 206\|206]] — "[[Starlight - Past Mistakes\|Starlight: Past Mistakes]]" - [[Star Wars Insider 207\|*Star Wars Insider* 207]]–[[Star Wars Insider 208\|208]] — "[[Starlight - Shadows Remain\|Starlight: Shadows Remain]]" - [[Star Wars Insider 209\|*Star Wars Insider* 209]] — "[[Galactic Tales - The Wesell Run\|Galactic Tales: The Wesell Run]]" - [[Star Wars Insider 210\|*Star Wars Insider* 210]] — "[[Galactic Tales - Saber Truth\|Galactic Tales: Saber Truth]]" - [[Star Wars Insider 211\|*Star Wars Insider* 211]] — "[[Galactic Tales - Inheritance\|Galactic Tales: Inheritance]]" - [[Star Wars Insider 212\|*Star Wars Insider* 212]] — "[[Galactic Tales - From The Shadows Come The Kran\|Galactic Tales: From The Shadows Come The Kran]]" - [[Star Wars Insider 213\|*Star Wars Insider* 213]]–[[Star Wars Insider 214\|214]] — "[[Tales of Enlightenment - New Prospects\|Tales of Enlightenment: New Prospects]]" - [[Star Wars Insider 215\|*Star Wars Insider* 215]] — "[[Tales of Enlightenment - A Different Perspective\|Tales of Enlightenment: A Different Perspective]]" - [[Star Wars Insider 216\|*Star Wars Insider* 216]] — "[[Tales of Enlightenment - The Unusual Suspect\|Tales of Enlightenment: The Unusual Suspect]]" - [[Star Wars Insider 217\|*Star Wars Insider* 217]]–[[Star Wars Insider 218\|218]] — "[[Tales of Enlightenment - No Such Thing as a Bad Customer\|Tales of Enlightenment: No Such Thing as a Bad Customer]]" - [[Star Wars Insider 219\|*Star Wars Insider* 219]] — "[[Tales of Enlightenment - Last Orders\|Tales of Enlightenment: Last Orders]]" - [[Star Wars Insider 220\|*Star Wars Insider* 220]] — "[[Galactic Tales - Shockwave\|Galactic Tales: Shockwave]]" - [[Star Wars Insider 221\|*Star Wars Insider* 221]] — "[[Galactic Tales - Lost in the Woods\|Galactic Tales: Lost in the Woods]]" - [[Star Wars Insider 222\|*Star Wars Insider* 222]] — "[[Galactic Tales - Valnir and Laizhu\|Galactic Tales: Valnir and Laizhu]]" - [[Star Wars Insider 222\|*Star Wars Insider* 222]] — "[[Tales from the Occlusion Zone - No Big Deal\|Tales from the Occlusion Zone: No Big Deal]]" - [[Star Wars Insider 223\|*Star Wars Insider* 223]] — "[[Tales from the Occlusion Zone - Friend or Foe_\|Tales from the Occlusion Zone: Friend or Foe?]]" - [[Star Wars Insider 224\|*Star Wars Insider* 224]] — "[[Tales from the Occlusion Zone - Survivors\|Tales from the Occlusion Zone: Survivors]]" - [[Star Wars Insider 225\|*Star Wars Insider* 225]] — "[[Tales from the Occlusion Zone - Pathogen\|Tales from the Occlusion Zone: Pathogen]]" - [[Star Wars Insider 226\|*Star Wars Insider* 226]] — "[[Tales from the Occlusion Zone - Family Ties\|Tales from the Occlusion Zone: Family Ties]]" - [[Star Wars Insider 227\|*Star Wars Insider* 227]] — "[[Chronicles of Corellia - Heir Apparent\|Chronicles of Corellia: Heir Apparent]]" - [[Star Wars Insider 228\|*Star Wars Insider* 228]] — "[[Chronicles of Corellia - Cracking the Mask\|Chronicles of Corellia: Cracking the Mask]]" - [[Star Wars Insider 229\|*Star Wars Insider* 229]] — "[[Tales from the Occlusion Zone - The Fate of Eriadu\|Tales from the Occlusion Zone: The Fate of Eriadu]]" - [[Star Wars Insider 230\|*Star Wars Insider* 230]] — "[[Tales from the Occlusion Zone - Sparks Fly\|Tales from the Occlusion Zone: Sparks Fly]]" - [[Star Wars Insider 231\|*Star Wars Insider* 231]] — "[[Tales from the Occlusion Zone - Out with a Bang\|Tales from the Occlusion Zone: Out with a Bang]]" - [[Star Wars Insider 232\|*Star Wars Insider* 232]] — "[[Tales from the Occlusion Zone - The Will to Fight\|Tales from the Occlusion Zone: The Will to Fight]]" - [[Star Wars Insider 233\|*Star Wars Insider* 233]] — "[[Galactic Tales - The Failing of the Light\|Galactic Tales: The Failing of the Light]]" - [[Star Wars Insider 234\|*Star Wars Insider* 234]] — "[[Galactic Tales - The Crimson Corsair and the Sinister Secret of the Binary Star\|Galactic Tales: The Crimson Corsair and the Sinister Secret of the Binary Star]]" - [[Star Wars Insider 235\|*Star Wars Insider* 235]] — "[[Galactic Tales - A Loose Connection\|Galactic Tales: A Loose Connection]]" - [[Star Wars Insider 236\|*Star Wars Insider* 236]] — "[[Galactic Tales - A Death in Elderblock 26-0640\|Galactic Tales: A Death in Elderblock 26-0640]]" - [[Star Wars Insider 237\|*Star Wars Insider* 237]] — "[[Galactic Tales - Another Face in the Crowd\|Galactic Tales: Another Face in the Crowd]]" |
+| --- |
+
+Original fiction/excerpts published prior to *Star Wars Insider* 124:
+
+- [[Star Wars Insider 53|*Star Wars Insider* 53]] — *[[The Essential Guide to Alien Species (real-world book)|The Essential Guide to Alien Species]]*
+- [[Star Wars Insider 60|*Star Wars Insider* 60]] — [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones novelization*]]
+- [[Star Wars Insider 62|*Star Wars Insider* 62]]–[[Star Wars Insider 64|64]] — "[[Emissary of the Void]]"
+- [[Star Wars Insider 65|*Star Wars Insider* 65]] — "[[The Pengalan Tradeoff]]"
+- [[Star Wars Insider 66|*Star Wars Insider* 66]] — "[[Elusion Illusion]]"
+- [[Star Wars Insider 67|*Star Wars Insider* 67]] — "[[The Trouble with Squibs]]"
+- [[Star Wars Insider 68|*Star Wars Insider* 68]]–[[Star Wars Insider 70|70]] — "[[Hero of Cartao]]"
+- [[Star Wars Insider 73|*Star Wars Insider* 73]] — "[[The League of Spies]]"
+- [[Star Wars Insider 74|*Star Wars Insider* 74]] — "[[Pearls in the Sand]]"
+- [[Star Wars Insider 75|*Star Wars Insider* 75]] — "[[Or Die Trying]]"
+- [[Star Wars Insider 76|*Star Wars Insider* 76]]–[[Star Wars Insider 77|77]] — "[[Changing Seasons]]"
+- [[Star Wars Insider 79|*Star Wars Insider* 79]] — "[[Death in the Catacombs]]"
+- [[Star Wars Insider 81|*Star Wars Insider* 81]] — "[[Omega Squad - Targets|Omega Squad: Targets]]"
+- [[Star Wars Insider 83|*Star Wars Insider* 83]] — "[[MedStar - Intermezzo|MedStar: Intermezzo]]"
+- [[Star Wars Insider 85|*Star Wars Insider* 85]] — "[[A Two-Edged Sword]]"
+- [[Star Wars Insider 87|*Star Wars Insider* 87]] — "[[Odds]]"
+- [[Star Wars Insider 88|*Star Wars Insider* 88]] — "[[Ghosts of the Sith]]"
+
+## Media
+
+### Cover gallery
+
+!["Revan Returns" title|185](https://static.wikia.nocookie.net/starwars/images/b/b7/Revan_Returns.jpg/revision/latest/scale-to-width-down/800)
+
+"Revan Returns" title
+
+!["Journey into Darkness" title|185](https://static.wikia.nocookie.net/starwars/images/d/dd/JourneyintoDarkness.png/revision/latest/scale-to-width-down/800)
+
+"Journey into Darkness" title

@@ -1,0 +1,33 @@
+---
+title: "Ai-Dong Yu"
+source: "https://starwars.fandom.com/wiki/Ai-Dong_Yu"
+revision: 14563265
+archived: 2026-12-02
+categories:
+  - "[[Category - Animators]]"
+  - "[[Category - Star Wars - The Bad Batch production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Ai-Dong Yu
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Animator[^War-Mantle-1] |
+
+**Ai-Dong Yu** is an animator who contributed to seven episodes of the animated television series *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]*.
+
+## Sources
+
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Rampage (episode)|Rampage]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Reunion]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Bounty Lost]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Common Ground]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Devil's Deal]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Rescue on Ryloth (episode)|Rescue on Ryloth]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[War-Mantle]]"
+
+## Notes and references
+
+[^War-Mantle-1]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[War-Mantle]]"

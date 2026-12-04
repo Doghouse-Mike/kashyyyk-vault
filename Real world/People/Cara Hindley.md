@@ -1,0 +1,28 @@
+---
+title: "Cara Hindley"
+source: "https://starwars.fandom.com/wiki/Cara_Hindley"
+revision: 15854837
+archived: 2026-12-02
+categories:
+  - "[[Category - Rogue One - A Star Wars Story production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Cara Hindley** worked as a QC assistant department manager for the [[2016]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*.[^Rogue-One-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2016]] | *[[Rogue One - A Star Wars Story\|Rogue One: A Star Wars Story]]* | QC assistant department manager[^Rogue-One-1] |
+
+## Sources
+
+- *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
+
+## Notes and references
+
+[^Rogue-One-1]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*

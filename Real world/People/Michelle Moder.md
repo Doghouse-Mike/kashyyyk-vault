@@ -1,0 +1,36 @@
+---
+title: "Michelle Moder"
+source: "https://starwars.fandom.com/wiki/Michelle_Moder"
+revision: 15842797
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - The Book of Boba Fett production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Michelle Moder** worked as a Key Costumer on the television series *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]*.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2021]] | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land\|Chapter 1: Stranger in a Strange Land]]" | Key Costumer |
+| [[2022]] | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine\|Chapter 2: The Tribes of Tatooine]]" | Key Costumer |
+| 2022 | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 3 - The Streets of Mos Espa\|Chapter 3: The Streets of Mos Espa]]" | Key Costumer |
+| 2022 | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm\|Chapter 4: The Gathering Storm]]" | Key Costumer |
+| 2022 | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" | Key Costumer |
+| 2022 | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger\|Chapter 6: From the Desert Comes a Stranger]]" | Key Costumer |
+| 2022 | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 7 - In the Name of Honor\|Chapter 7: In the Name of Honor]]" | Key Costumer |
+
+## Sources
+
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]"
+- *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 7 - In the Name of Honor|Chapter 7: In the Name of Honor]]"

@@ -1,0 +1,34 @@
+---
+title: "Karim Agha"
+source: "https://starwars.fandom.com/wiki/Karim_Agha"
+revision: 15846928
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars Outlaws production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Karim Agha
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Dev relations manager[^Outlaws-1] |
+
+**Karim Agha** worked as a dev relations manager for Online Services in Canada on the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*.[^Outlaws-1]
+
+## Works
+
+### Gameography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | *[[Star Wars Outlaws]]* | Dev Relations Manager[^Outlaws-1] |
+
+## Sources
+
+- *[[Star Wars Outlaws]]*
+
+## Notes and references
+
+[^Outlaws-1]: *[[Star Wars Outlaws]]*

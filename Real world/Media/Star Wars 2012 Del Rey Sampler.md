@@ -1,0 +1,54 @@
+---
+title: "Star Wars 2012 Del Rey Sampler"
+source: "https://starwars.fandom.com/wiki/Star_Wars_2012_Del_Rey_Sampler"
+revision: 15757850
+archived: 2026-12-03
+categories:
+  - "[[Category - 2012 releases]]"
+  - "[[Category - Del Rey Promotional samplers]]"
+  - "[[Category - Legends media]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] Star Wars 2012 Del Rey Sampler
+> ![DelReySWSampler2012|250](https://static.wikia.nocookie.net/starwars/images/1/12/DelReySWSampler2012.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Author(s) | • [[Aaron Allston]][^Sampler-1]<br>• [[Christie Golden]][^Sampler-1]<br>• [[Drew Karpyshyn]][^Sampler-1]<br>• [[James Luceno]][^Sampler-1]<br>• [[Jeff Grubb]][^Sampler-1]<br>• [[John Jackson Miller]][^Sampler-1]<br>• [[Maya Kaathryn Bohnhoff]][^Sampler-1]<br>• [[Michael Reaves]][^Sampler-1]<br>• [[Paul S. Kemp]][^Sampler-1]<br>• [[Ryder Windham]][^Sampler-1]<br>• [[Timothy Zahn]][^Sampler-1]<br>• [[Troy Denning]][^Sampler-1] |
+> | Cover artist | • [[Paul Youll]][^Sampler-1]<br>• [[Scott Biel]][^Sampler-1] |
+> | **Publication information** | |
+> | Publisher | [[Del Rey]][^Sampler-1] |
+> | Release date | [[July 12]], [[2012]][^Bibliothek-2] |
+> | Media type | Paperback[^Sampler-1] |
+> | Pages | 80[^Sampler-1] |
+> | **Chronology** | |
+> | Followed by | *[[Star Wars 2013 Del Rey Sampler]]* |
+
+***Star Wars 2012 Del Rey Sampler*** is a sampler paperback published by [[Del Rey]] containing excerpts from their books and short stories from *[[Star Wars Insider]]*. It was first released on [[July 12]], [[2012]] at [San Diego Comic-Con](https://en.wikipedia.org/wiki/San_Diego_Comic-Con), before also being featured at [[Celebration VI]] and later at [New York Comic-Con](https://en.wikipedia.org/wiki/New_York_Comic-Con) the same year.[^Bibliothek-2]
+
+## Contents
+
+- *[[Darth Plagueis]]* (excerpt)
+- *[[Fate of the Jedi - Apocalypse|Fate of the Jedi: Apocalypse]]* (excerpt)
+- [[Scourge (novel)|*Scourge*]] (excerpt)
+- *[[Star Wars - Lost Tribe of the Sith - The Collected Stories|Star Wars: Lost Tribe of the Sith: The Collected Stories]]* (excerpt)
+- *[[X-Wing - Mercy Kill|X-Wing: Mercy Kill]]* (excerpt)
+- *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]* (excerpt)
+- *[[Scoundrels]]* (excerpt)
+- "[[First Blood (short story)|First Blood]]"
+- "[[Buyer's Market (Insider 126)|Buyer's Market]]"
+- "[[And Leebo Makes Three]]"
+- "[[A Fair Trade]]"
+- "[[Vader Adrift]]"
+
+## Notes and references
+
+[^Sampler-1]: *Star Wars 2012 Del Rey Sampler*
+[^Bibliothek-2]: [Star Wars 2012 Del Rey Sampler](https://jedi-bibliothek.de/datenbank/literatur/star-wars-2012-del-rey-sampler) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20251218022108/https://jedi-bibliothek.de/datenbank/literatur/star-wars-2012-del-rey-sampler))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_Del_Rey-%E1%83%A1_2012_%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%A7%E1%83%95%E1%83%94%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98)

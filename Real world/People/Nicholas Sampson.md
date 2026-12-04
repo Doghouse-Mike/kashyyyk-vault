@@ -1,0 +1,28 @@
+---
+title: "Nicholas Sampson"
+source: "https://starwars.fandom.com/wiki/Nicholas_Sampson"
+revision: 15858696
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Episode VII The Force Awakens production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Nicholas Sampson** worked as a stand-in for the [[2015]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^TFA-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2015]] | [[Star Wars - Episode VII The Force Awakens\|*Star Wars*: Episode VII *The Force Awakens*]] | Stand-in[^TFA-1] |
+
+## Sources
+
+- [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+
+## Notes and references
+
+[^TFA-1]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]

@@ -1,0 +1,20 @@
+---
+title: "Graham Haley"
+source: "https://starwars.fandom.com/wiki/Graham_Haley"
+revision: 15854523
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Droids voice actors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Graham Haley** was born in Africa. After numerous years odd-jobbing, Graham began acting in theater, radio, film, and television. He immigrated to Canada in 1978, where he founded The Comedy Bank. This association led him all the way to a comedy series on Canadian radio. Graham is best known for his TV show Haley's Hints. Since its launch, the show has expanded from Canada to the United States to South America to Europe to Asia, and to Africa. He recorded the guide track for [[C-3PO - Legends|C-3PO]] on the [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars Droids*]] series.
+
+## Personal life
+
+He currently lives in Toronto with his wife Rosemary and daughters Erin, Kerry, and Anna. He spends time outside of the Haley's Hints performing voice-overs for TV and radio commercials.
+
+## External links
+
+- [Graham Haley](https://en.wikipedia.org/wiki/Graham_Haley) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)

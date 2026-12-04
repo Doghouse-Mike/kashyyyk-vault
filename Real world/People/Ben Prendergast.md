@@ -1,0 +1,67 @@
+---
+title: "Ben Prendergast"
+source: "https://starwars.fandom.com/wiki/Ben_Prendergast"
+revision: 15858082
+archived: 2026-12-02
+categories:
+  - "[[Category - Actors who have portrayed Armitage Hux]]"
+  - "[[Category - Actors who have portrayed Maul]]"
+  - "[[Category - Star Wars Resistance voice actors]]"
+  - "[[Category - The LEGO Star Wars Holiday Special voice actors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Ben Prendergast
+> ![BenPrendergast|250](https://static.wikia.nocookie.net/starwars/images/b/bb/BenPrendergast.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Born | [[January 8]][^Birthday-1]\<br>[Melbourne](https://en.wikipedia.org/wiki/Melbourne), [Australia](https://en.wikipedia.org/wiki/Australia)[^Supanova-2] |
+> | Listed pronouns | He/him[^OfficialWebsite-3] |
+> | **Career** | |
+> | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^OfficialWebsite-3] |
+> | Official website | [benprendergast.com](https://benprendergast.com) |
+
+**Ben Prendergast** (born [[January 8]][^Birthday-1] in [Melbourne](https://en.wikipedia.org/wiki/Melbourne), [Australia](https://en.wikipedia.org/wiki/Australia))[^Supanova-2] is an [Australian](https://en.wikipedia.org/wiki/Australians) actor known for his role as [Týr](https://godofwar.fandom.com/wiki/T%C3%BDr) in the [[Star Wars video games|video game]] [*God of War Ragnarök*](https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k). He[^OfficialWebsite-3] voiced the [[First Order]] [[General]] [[Armitage Hux]] in the animated television series *[[Star Wars Resistance]]* in "[[Station to Station]],"[^Station-to-Station-4] which premiered on [[December 15]], [[2019]].[^Disney-Press-5]
+
+Prendergast reprised his role as Hux's voice actor in *[[The LEGO Star Wars Holiday Special]]*, a [[2020]] [[LEGO Star Wars|LEGO *Star Wars*]] short film. He also voiced the [[Zabrak]] [[Maul|Darth Maul]] in the film.[^HolidaySpecial-6] Prendergast's favorite voiced scene in *The LEGO Star Wars Holiday Special* was one in which Hux crushed over[^FavScene-7] First Order [[Supreme Leader]][^HolidaySpecial-6] [[Ben Solo|Kylo Ren]] when he was shirtless.[^FavScene-7]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) | Notes |
+| --- | --- | --- | --- |
+| [[2019]] | ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[Station to Station]]" | [[Armitage Hux]] | Voice[^Station-to-Station-4] |
+| [[2020]] | *[[The LEGO Star Wars Holiday Special]]* | Armitage Hux, [[Maul]] | Voice[^HolidaySpecial-6] |
+
+## Sources
+
+- ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars Resistance]]* — "[[Station to Station]]"
+- *[[The LEGO Star Wars Holiday Special]]*
+
+## Notes and references
+
+[^Birthday-1]: Ben Prendergast ([@benjipea](https://twitter.com/benjipea)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/benjipea/status/1612222083936948224) on [[January 8]], [[2023]]): "Thanks for the birthday love everyone, and happy birthday to Sir Bowie and Mr Presley." ([backup link](https://megalodon.jp/2026-1125-1833-32/https://x.com:443/benjipea/status/1612222083936948224))
+[^Supanova-2]: [Ben Prendergast - Supanova Comic Con & Gaming](https://www.supanova.com.au/guests/ben-prendergast) on [www.supanova.com.au](https://www.supanova.com.au) ([backup link](https://web.archive.org/web/20230311111755/https://www.supanova.com.au/guests/ben-prendergast))
+[^OfficialWebsite-3]: [Ben Prenderfast - Actor](https://benprendergast.com) on [benprendergast.com](https://benprendergast.com) ([backup link](https://web.archive.org/web/20231021145255/https://benprendergast.com))
+[^Station-to-Station-4]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[Station to Station]]"
+[^Disney-Press-5]: [Star Wars Resistance](https://web.archive.org/web/20200229102930/https://www.wdtvpress.com/disneychannel/shows/star-wars-resistance/episodes) on [Walt Disney TV Press website](https://www.wdtvpress.com)  ([original link](https://www.wdtvpress.com/disneychannel/shows/star-wars-resistance/episodes) is obsolete)
+[^HolidaySpecial-6]: *[[The LEGO Star Wars Holiday Special]]*
+[^FavScene-7]: Ben Prendergast ([@benjipea](https://instagram.com/benjipea)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/CN0pSQ-nIzF) on [[April 18]], [[2021]]): "Throwback to my favourite ever voiced scene, me as Hux crushing on Kylo #kylux ❤️" ([backup link](https://megalodon.jp/2026-1020-1205-25/https://www.instagram.com:443/p/CN0pSQ-nIzF))
+
+## External links
+
+- [Official website](https://benprendergast.com) ([backup link](https://web.archive.org/web/20231021145255/https://benprendergast.com))
+- Ben Prendergast ([@benjipea](https://instagram.com/benjipea)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1114-1100-19/https://www.instagram.com:443/benjipea))
+- [@BoppyPea](https://www.twitch.com/BoppyPea)'s channel on [Twitch](https://twitch.com) ([backup link](https://web.archive.org/web/20250118011352/https://www.twitch.com/BoppyPea))
+- Ben Prendergast ([@benjipea](https://twitter.com/benjipea)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20160815075949/https://twitter.com/benjipea))
+- [Ben Prendergast](https://www.youtube.com/@benjipea) on [YouTube](https://www.youtube.com/) ([backup link](https://web.archive.org/web/20240304212525/https://www.youtube.com/@benjipea))
+- [Ben Prendergast](https://www.penguinrandomhouse.com/authors/2261034/ben-prendergast) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20231021150613/https://www.penguinrandomhouse.com/authors/2261034/ben-prendergast))
+- [Ben Prendergast: Movies, TV, and Bio](https://www.amazon.com/prime-video/actor/Ben-Prendergast/amzn1.dv.gti.4c0b39da-9872-4bd7-8101-3e2addebdff4) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20231122141128/https://www.amazon.com/prime-video/actor/Ben-Prendergast/amzn1.dv.gti.4c0b39da-9872-4bd7-8101-3e2addebdff4))
+- [Ben Prendergast](https://www.imdb.com/name/nm3363314) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+- [Ben Prendergast](https://www.mobygames.com/person/1116767/ben-prendergast) on [MobyGames](https://en.wikipedia.org/wiki/MobyGames)

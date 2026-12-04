@@ -1,0 +1,415 @@
+---
+title: "January"
+source: "https://starwars.fandom.com/wiki/January"
+revision: 15530836
+archived: 2026-12-02
+categories:
+  - "[[Category - Dates]]"
+kind: "Timeline"
+tags:
+  - fandom/starwars
+---
+**January** is the first month of the year in the [Gregorian calendar](https://en.wikipedia.org/wiki/Gregorian_calendar). It has 31 days.
+
+## Births & deaths
+
+- **[[January 1|Jan 1]]** – [[Angela Harry]] is born in 1963.
+- **Jan 1** – [[Tim Lebbon]] is born in 1969.
+- **Jan 1** – [[Navin Chowdhry]] is born in 1971.
+- **Jan 1** – [[Jennifer Hale]] is born in 1972.
+- **Jan 1** – [[Anna Brewster]] is born in 1986.
+- **Jan 1** – [[Alaïs Lawson]] is born in 1990.
+- **Jan 1** – [[Bob Anderson]] dies in 2012.
+- **[[January 2|Jan 2]]** – [[Georgina Cordova]] is born in 1980.
+- **[[January 3|Jan 3]]** – [[Angelique Perrin]] is born in 1969.
+- **Jan 3** – [[Dario Cioni]] is born in 1970.
+- **Jan 3** – [[Jason Marsden]] is born in 1975.
+- **[[January 4|Jan 4]]** – [[Chic Stone]] is born in 1923.
+- **Jan 4** – [[Pauline Rennie]] is born in 1945
+- **Jan 4** – [[Greg Cipes]] is born in 1980.
+- **[[January 5|Jan 5]]** – [[Russ Manning]] is born in 1929.
+- **Jan 5** – [[Clancy Brown]] is born in 1959.
+- **Jan 5** – [[Jiang Wen]] is born in 1963.
+- **[[January 6|Jan 6]]** – [[Wayne Douglas Barlowe]] is born in 1958.
+- **Jan 6** – [[Johnny Yong Bosch]] is born in 1976.
+- **Jan 6** – [[Genevieve O'Reilly]] is born in 1977.
+- **Jan 6** – [[Hugh Skinner]] is born in 1985.
+- **Jan 6** – [[William Morgan Sheppard]] dies in 2019.
+- **[[January 7|Jan 7]]** – [[Paul Weston]] is born in 1940.
+- **Jan 7** – [[Jarion Monroe]] is born in 1948.
+- **Jan 7** – [[George Buza]] is born in 1949.
+- **Jan 7** – [[Robert Petkoff]] is born in 1963.
+- **[[January 8|Jan 8]]** – [[Sidney Ganis]] is born in 1940.
+- **Jan 8** – [[Terry Brooks]] is born in 1944.
+- **Jan 8** – [[Geoff Bell]] is born in 1963.
+- **Jan 8** – [[Susie Porter]] is born in 1971.
+- **Jan 8** – [[Tommy Lee Edwards]] is born in 1973.
+- **Jan 8** – [[Juan Frigeri]] is born in 1983.
+- **[[January 9|Jan 9]]** – [[Ann Firbank]] is born in 1933.
+- **Jan 9** – [[Philip Tanzini]] is born in 1967.
+- **[[January 10|Jan 10]]** – [[George Alec Effinger]] is born in 1947.
+- **Jan 10** – [[Diane Polley]] dies in 1990.
+- **Jan 10** – [[Oliver Maguire]] dies in 2012.
+- **[[January 12|Jan 12]]** – [[Long John Baldry]] is born in 1941.
+- **Jan 12** – [[John Jackson Miller]] in born in 1968.
+- **Jan 12** – [[Russ Manning]] dies in 1981.
+- **[[January 13|Jan 13]]** – [[Chris Wiggins]] is born in 1931.
+- **Jan 13** – [[Mike Edmonds]] is born in 1944.
+- **Jan 13** – [[L'ain Freefall]] is born in 1984.
+- **[[January 14|Jan 14]]** – [[Carl Weathers]] is born in 1948.
+- **Jan 14** – [[Lawrence Kasdan]] is born in 1949.
+- **Jan 14** – [[Mark Jones]] dies in 2010.
+- **[[January 15|Jan 15]]** – [[Richard Franklin]] is born in 1936.
+- **Jan 15** – [[Dean Mitchell]] is born in 1970.
+- **Jan 15** – [[Aubree Miller]] is born in 1979.
+- **Jan 15** – [[Dove Cameron]] is born in 1996.
+- **Jan 15** – [[Mark Haigh-Hutchinson]] dies in 2008.
+- **[[January 16|Jan 16]]** – [[Peter Lurie]] is born in 1962.
+- **Jan 16** – [[Garth Ennis]] is born in 1970.
+- **Jan 16** – [[Lin-Manuel Miranda]] is born in 1980.
+- **[[January 17|Jan 17]]** – [[James Earl Jones]] is born in 1931.
+- **Jan 17** – [[Ann Nocenti]] is born in 1957.
+- **Jan 17** – [[Genndy Tartakovsky]] is born in 1970.
+- **Jan 17** – [[Shea Standefer]] is born in 1985.
+- **Jan 17** – [[Kelly Marie Tran]] is born in 1989.
+- **[[January 18|Jan 18]]** – [[Jamie Alcroft]] is born in 1949.
+- **Jan 18** – [[Hossein Amini]] is born in 1966.
+- **Jan 18** – [[Daniel José Older]] is born in 1980.
+- **Jan 18** – [[Ingvild Deila]] is born in 1987.
+- **Jan 18** – [[Graeme Campbell]] dies in 1992.
+- **[[January 19|Jan 19]]** – [[Nash Edgerton]] is born in 1973.
+- **Jan 19** – [[Allison Shearmur]] dies in 2018.
+- **[[January 20|Jan 20]]** – [[Tom Baker]] is born 1934.
+- **Jan 20** – [[Dave Fennoy]] is born in 1952.
+- **Jan 20** – [[R. A. Salvatore]] is born in 1959.
+- **Jan 20** – [[Gary Barlow]] is born in 1971.
+- **[[January 21|Jan 21]]** – [[Ken Leung]] is born in 1970.
+- **Jan 21** – [[Merwin Goldsmith]] dies in 2019.
+- **[[January 22|Jan 22]]** – [[Olivia d'Abo]] is born in 1969.
+- **[[January 23|Jan 23]]** – [[Greg Hildebrandt|Greg]] and [[Tim Hildebrandt]] are born in 1939.
+- **Jan 23** – [[Ann Sachs]] is born in 1948.
+- **Jan 23** – [[Klaus Janson]] is born in 1952.
+- **Jan 23** – [[David Rabbitte]] is born in 1970.
+- **Jan 23** – [[Julia Jones]] is born in 1981.
+- **Jan 23** – [[Pepe Larraz]] is born in 1981.
+- **Jan 23** – [[Ross Beadman]] is born in 1998.
+- **[[January 24|Jan 24]]** – [[John Hollis]] is born in 1931.
+- **Jan 24** – [[Adrian Edmondson]] is born in 1957.
+- **Jan 24** – [[Phil LaMarr]] is born in 1967.
+- **Jan 24** – [[Jonathan Aris]] is born in 1971.
+- **Jan 24** – [[Daveed Diggs]] is born in 1982.
+- **[[January 25|Jan 25]]** – [[Jordan Stephens]] is born in 1992.
+- **[[January 26|Jan 26]]** – [[Sal Buscema]] is born in 1936.
+- **Jan 26** – [[Yoon Ha Lee]] is born in 1979.
+- **Jan 26** – [[Pat Welsh]] dies in 1995.
+- **Jan 26** – [[Len Carlson]] dies in 2006.
+- **Jan 26** – [[Ian Abercrombie]] dies in 2012.
+- **[[January 27|Jan 27]]** – [[Peter Burroughs]] is born in 1947.
+- **Jan 27** – [[Steve Leialoha]] is born in 1952.
+- **Jan 27** – [[Richard Bremmer]] is born in 1953.
+- **Jan 27** – [[Frank Miller]] is born in 1957.
+- **Jan 27** – [[David Jeremiah]] is born in 1960.
+- **Jan 27** – [[Chris Sotomayor]] is born in 1973.
+- **Jan 27** – [[Bill E. Martin]] dies in 2016.
+- **[[January 28|Jan 28]]** – [[Andrew Jack]] is born in 1944.
+- **Jan 28** – [[Rachel Butera]] is born in 1972.
+- **Jan 28** – [[Jason Aaron]] is born in 1973.
+- **Jan 28** – [[Elijah Wood]] is born in 1981.
+- **Jan 28** – [[Pierce Brown]] is born in 1988.
+- **Jan 28** – [[Paul Kantner]] dies in 2016.
+- **[[January 29|Jan 29]]** – [[Peter Sumner]] is born in 1942.
+- **Jan 29** – [[Matthew Stover]] is born in 1962.
+- **Jan 29** – [[Brian Wood]] is born in 1972.
+- **Jan 29** – [[Anna Acton]] is born in 1977.
+- **[[January 30|Jan 30]]** – [[Marty Balin]] is born in 1942.
+- **Jan 30** – [[Valene Kane]] is born in 1987.
+- **Jan 30** – [[Dominik Mayer]] is born in 1991.
+- **[[January 31|Jan 31]]** – [[Eddie Byrne]] is born in 1911.
+- **Jan 31** – Chris Truswell is born in 1966.
+- **Jan 31** – [[Eric Walker]] is born in 1970.
+- **Jan 31** – [[Christian Simpson]] is born in 1973.
+- **Jan 31** – [[Bobby Moynihan]] is born in 1977.
+- **Jan 31** – [[Gil Kane]] dies in 2000.
+- **Jan 31** – [[Alan Harris]] dies in 2020.
+
+## Publication dates
+
+- **[[January 1|Jan 1]]** – *[[Mission from Mount Yoda]]* in 1993.
+- **Jan 1** – [[Classic Star Wars 6|*Classic Star Wars* 6]] in 1993.
+- **Jan 1** – [[Tales of the Jedi 4|*Tales of the Jedi* 4]] in 1994.
+- **Jan 1** – [[Tales of the Jedi – The Sith War 6|*Tales of the Jedi – The Sith War* 6]] in 1997.
+- **Jan 1** – *[[Tales from Jabba's Palace]]* in 1996.
+- **Jan 1** – *[[X-Wing - Rogue Squadron|X-Wing: Rogue Squadron]]* in 1996.
+- **Jan 1** – *[[Classic Star Wars Volume 3 - Escape to Hoth|Classic Star Wars Volume 3: Escape to Hoth]]* in 1996.
+- **Jan 1** – [[Tales of the Jedi – The Golden Age of the Sith 4|*Tales of the Jedi – The Golden Age of the Sith* 4]] in 1997.
+- **Jan 1** – [[Young Jedi Knights - Shards of Alderaan|*Shards of Alderaan*]] in 1997.
+- **Jan 1** – *[[Star Wars - A New Hope - The Special Edition 1|Star Wars: A New Hope - The Special Edition 1]]* and [[Star Wars - A New Hope - The Special Edition (trade paperback)|*Star Wars: A New Hope - The Special Edition* trade paperback]] in 1997.
+- **Jan 1** – [[Star Wars - Droids - Rebellion|*Star Wars Droids: Rebellion* trade paperback]] in 1997.
+- **Jan 1** – *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]* in 1997.
+- **Jan 1** – *[[Young Jedi Knights - The Emperor's Plague|Young Jedi Knights: The Emperor's Plague]]* in 1998.
+- **Jan 1** – *[[Star Wars Missions 5 - The Hunt for Han Solo|Star Wars Missions 5: The Hunt for Han Solo]]* in 1998.
+- **Jan 1** – *[[Star Wars Missions 17 - Darth Vader's Return|Star Wars Missions 17: Darth Vader's Return]]* in 1999.
+- **Jan 1** – [[Star Wars Insider 51|*Star Wars Insider* 51]] in 2001.
+- **Jan 1** – [[Star Wars Insider 80|*Star Wars Insider* 80]] in 2005.
+- **Jan 1** – [[Star Wars Insider 98|*Star Wars Insider* 98]] in 2008.
+- **Jan 1** – [[Star Wars Insider 106|*Star Wars Insider* 106]] in 2009.
+- **Jan 1** – *[[Rebel Force - Trapped|Rebel Force: Trapped]]* in 2010.
+- **Jan 1** – [[Star Wars Insider 115|*Star Wars Insider* 115]] in 2010.
+- **Jan 1** – *[[Star Wars - Heroes|Star Wars: Heroes]]*
+- **Jan 1** – *[[The Wrath of Darth Maul]]* in 2012.
+- **Jan 1** – *[[Star Wars - The Phantom Menace 3D Storybook|Star Wars: The Phantom Menace 3D Storybook]]* in 2012.
+- **Jan 1** – *[[LEGO Star Wars - Darth Maul's Mission|LEGO Star Wars: Darth Maul's Mission]]* in 2012.
+- **Jan 1** – [[LEGO Star Wars - The Padawan Menace (book)|*LEGO Star Wars: The Padawan Menace*]] in 2012.
+- **Jan 1** – *[[LEGO Star Wars - Anakin - Space Pilot|LEGO Star Wars: Anakin: Space Pilot]]* in 2012.
+- **Jan 1** – *[[The Clone Wars - Darth Maul - Shadow Conspiracy|The Clone Wars: Darth Maul: Shadow Conspiracy]]* in 2013.
+- **Jan 1** – *[[Scoundrels]]* in 2013.
+- **Jan 1** – *[[Star Wars (2020) 1|*Star Wars* (2020) 1]]* in 2020.
+- **[[January 2|Jan 2]]** – [[Star Wars Weekly 97|*Star Wars Weekly* 97]] in 1980.
+- **Jan 2** – [[Empire 4|*Empire* 4]] in 2003.
+- **Jan 2** – *[[Star Wars - Legacy (2006) 0½|Star Wars: Legacy 0½]]* in 2008.
+- **Jan 2** – [[Legacy (2006) 18|*Legacy* (2006) 18]] in 2008.
+- **Jan 2** – [[Age of Republic - Obi-Wan Kenobi 1|*Age of Republic* - *Obi-Wan Kenobi* 1]] in 2019.
+- **Jan 2** – [[Han Solo - Imperial Cadet 3|*Han Solo - Imperial Cadet* 3]] in 2019.
+- **[[January 3|Jan 3]]** – [[Star Wars Weekly 48|*Star Wars Weekly* 48]] in 1979.
+- **Jan 3** – [[Classic Star Wars - The Early Adventures 6|*Classic Star Wars: The Early Adventures* 6]] in 1995.
+- **Jan 3** – [[Star Wars Insider 47|*Star Wars Insider* 47]] in 2000.
+- **Jan 3** – *[[Coruscant and the Core Worlds]]* in 2003.
+- **Jan 3** – [[Star Wars Insider 65|*Star Wars Insider* 65]] in 2003.
+- **Jan 3** – *[[The Phantom Menace Read-Along Storybook and CD]]* in 2017.
+- **Jan 3** – [[Star Wars - Han Solo (trade paperback)|*Star Wars: Han Solo*]] in 2017.
+- **Jan 3** – *[[Star Wars - I Am a Stormtrooper|Star Wars: I Am a Stormtrooper]]* in 2017.
+- **Jan 3** – *[[Star Wars - Rey to the Rescue!|Star Wars: Rey to the Rescue!]]* in 2017.
+- **Jan 3** – [[Star Wars (2015) 41|*Star Wars* (2015) 41]] in 2018.
+- **Jan 3** – *[[Forces of Destiny—Leia]]* in 2018.
+- **[[January 4|Jan 4]]** – [[Return of the Jedi Weekly 29|*Return of the Jedi Weekly* 29]] in 1984.
+- **Jan 4** – [[Republic 81|*Republic* 81]] in 2006.
+- **Jan 4** – [[The Story of the Faithful Wookiee (Little Golden Book)|*The Story of the Faithful Wookiee* Little Golden Book adaptation]] in 2022.
+- **[[January 5|Jan 5]]** – [[Return of the Jedi Weekly 81|*Return of the Jedi Weekly* 81]] in 1985.
+- **Jan 5** – *[[Star Wars Tales 2]]* in 2000.
+- **Jan 5** – "[[Destabilization (article)|Destabilization]]" in 2004.
+- **Jan 5** – *[[Star Wars - Darth Vader Vol. 2 — Shadows and Secrets|Star Wars: Darth Vader Vol. 2 — Shadows and Secrets]]* in 2016.
+- **Jan 5** – *[[Star Wars - I Am a Droid (Golden Book)|Star Wars: I Am a Droid]]* in 2016.
+- **Jan 5** – *[[Star Wars - I Am a Jedi (Golden Book)|Star Wars: I Am a Jedi]]* in 2016.
+- **Jan 5** – *[[Star Wars - I Am a Pilot (Golden Book)|Star Wars: I Am a Pilot]]* in 2016.
+- **Jan 5** – [[Star Wars - The Force Awakens (novelization)|Novelization]] of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] in 2016.
+- **[[January 6|Jan 6]]** – [[The Clone Wars 12|*The Clone Wars* 12]] in 2010.
+- **Jan 6** – *[[Sabine's Art Attack]]* in 2015.
+- **Jan 6** – *[[LEGO Star Wars - Vader Chronicles|LEGO Star Wars: Vader Chronicles]]* in 2015.
+- **[[January 7|Jan 7]]** – [[X-Wing Rogue Squadron 26|*X-Wing Rogue Squadron* 26]] in 1998.
+- **Jan 7** – [[The Clone Wars - Day One|The Clone Wars: Day One]] in 2010.
+- **Jan 7** – [[Ghosts of Geonosis]] in 2017.
+- **Jan 7** – *[[Star Wars Adventures Omnibus, Volume 1]]* in 2020.
+- **[[January 8|Jan 8]]** – [[Republic 48|*Republic* 48]] in 2003.
+- **Jan 8** – *[[Star Wars - The Classic Newspaper Comics Vol. 2|Star Wars: The Classic Newspaper Comics Vol. 2]]* in 2018.
+- **Jan 8** – *[[Pirate's Price]]* in 2019.
+- **Jan 8** – *[[Star Wars - Doctor Aphra Vol. 4 — The Catastrophe Con|Star Wars: Doctor Aphra Vol. 4 — The Catastrophe Con]]* in 2019.
+- **Jan 8** – *[[Star Wars Resistance - Meet the Pilots|Star Wars Resistance: Meet the Pilots]]* in 2019.
+- **Jan 8** – [[The Rise of Kylo Ren 2|*The Rise of Kylo Ren* 2]] in 2020.
+- **[[January 9|Jan 9]]** – [[Star Wars Weekly 98|*Star Wars Weekly* 98]] in 1980.
+- **Jan 9** – [[Starfighter - Crossbones 1|*Starfighter: Crossbones* 1]] in [[2002]].
+- **Jan 9** – [[Star Wars Insider 58|*Star Wars Insider* 58]] in 2002.
+- **Jan 9** – [[Star Wars - Dark Times Volume 1—The Path to Nowhere|*Star Wars: Dark Times Volume 1: The Path to Nowhere* trade paperback]] in 2008.
+- **Jan 9** – [[Star Wars (2013) 1|*Star Wars* (2013) 1]] in 2013.
+- **Jan 9** – [[Age of Republic - Jango Fett 1|*Age of Republic - Jango Fett* 1]] in 2019.
+- **Jan 9** – [[Star Wars (2015) 59|*Star Wars* (2015) 59]] in 2019.
+- **Jan 9** – [[Star Wars Adventures - Destroyer Down 3|*Star Wars Adventures: Destroyer Down* 3]] in 2019.
+- **[[January 10|Jan 10]]** – [[Star Wars Weekly 49|*Star Wars Weekly* 49]] in 1979.
+- **Jan 10** – [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]] in 1995.
+- **Jan 10** – [[Underworld - The Yavin Vassilika 2|*Underworld: The Yavin Vassilika* 2]] in [[2001]].
+- **Jan 10** – *[[Star Wars - Chewbacca (Dark Horse trade paperback)|Star Wars: Chewbacca (Dark Horse TPB)]]* in 2001.
+- **Jan 10** – [[Legacy (2006) 7|*Legacy* (2006) 7]] in [[2007]].
+- **Jan 10** – [[Knights of the Old Republic 12|*Knights of the Old Republic* 12]] in 2007.
+- **Jan 10** – *[[Star Wars - Clone Wars Adventures Volume 7|Star Wars: Clone Wars Adventures Volume 7]]* in 2007.
+- **Jan 10** – [[Darth Plagueis (novel)|*Darth Plagueis*]] in 2012.
+- **Jan 10** – *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]* in 2017.
+- **Jan 10** – *[[Star Wars - Rebel Heroes|Star Wars: Rebel Heroes]]* in 2017.
+- **Jan 10** – [[Darth Vader (2017) 10|*Darth Vader* (2017) 10]] in 2018.
+- **Jan 10** – *[[Forces of Destiny—Rey]]* in 2018.
+- **[[January 11|Jan 11]]** – [[Empire 39|*Empire* 39]] in 2006.
+- **Jan 11** – [[Republic 82|*Republic* 82]] in 2006.
+- **Jan 11** – [[Agent of the Empire – Iron Eclipse 2|*Agent of the Empire – Iron Eclipse* 2]] in 2012.
+- **Jan 11** – [[Knights of the Old Republic - War 1|*Knights of the Old Republic: War* 1]] in 2012.
+- **Jan 11** – [[Star Wars - Legacy — War (trade paperback)|*Star Wars: Legacy—War*]] in 2012.
+- **Jan 11** – [[Poe Dameron 10|*Poe Dameron* 10]] in 2017.
+- **[[January 12|Jan 12]]** – [[Return of the Jedi Weekly 82|*Return of the Jedi Weekly* 82]] in 1985.
+- **Jan 12** – *[[Galaxy of Fear - The Swarm|Galaxy of Fear: The Swarm]]* in 1998.
+- **Jan 12** – [[Union 3|*Union* 3]] in 2003.
+- **Jan 12** – *[[What's The Story_|What's The Story?]]* [Episode I (Round 8)](http://www.starwars.com/databank/updates/news20070112.html) published in the [[Databank (original)|Databank]] in 2007.
+- **Jan 12** – *Knight Errant: Aflame* 4 in 2011.
+- **[[January 13|Jan 13]]** – [[Crimson Empire II - Council of Blood 3|*Crimson Empire II: Council of Blood* 3]] in [[1999]].
+- **Jan 13** – [[Star Wars Insider 73|*Star Wars Insider* 73]] in 2004.
+- **Jan 13** – [[Star Wars - Knights of the Old Republic Volume 8 - Destroyer|*Star Wars Knights of the Old Republic: Destroyer* trade paperback]] in 2010.
+- **Jan 13** – [[Star Wars Omnibus - Shadows of the Empire|*Omnibus: Shadows of the Empire*]] in 2010.
+- **[[January 14|Jan 14]]** – *[[The Art of Star Wars Episode IV - A New Hope|The Art of Star Wars Episode IV: A New Hope]]* re-released in 1997.
+- **Jan 14** – [[Star Wars (2015) 1|*Star Wars* (2015) 1]] in 2015.
+- **Jan 15** – "[[You Can Draw - Star Wars|You Can Draw: Star Wars]]" in 2007.
+- **Jan 15** – [[Star Wars Insider 99|*Star Wars Insider* 99]] in 2008.
+- **Jan 15** – *[[Star Wars - The Last Jedi Look and Find|Star Wars: The Last Jedi Look and Find]]* in 2018.
+- **[[January 16|Jan 16]]** – [[Star Wars Weekly 99|*Star Wars Weekly* 99]] in 1980.
+- **Jan 16** – [[Age of Republic Special 1|*Age of Republic Special* 1]] in 2019.
+- **[[January 17|Jan 17]]** – *[[The Fight in the Forest (book)]]* in 2017.
+- **Jan 17** – *[[Poe and the Missing Ship]]* in 2017.
+- **Jan 17** – [[Star Wars Adventures (2017) 6|*Star Wars Adventures* (2017) 6]] in 2018.
+- **Jan 17** – [[Star Wars (2015) 42|*Star Wars* (2015) 42]] in 2018.
+- **Jan 17** – *[[Forces of Destiny—Hera]]* in 2018.
+- **[[January 18|Jan 18]]** – [[Return of the Jedi Weekly 31|*Return of the Jedi Weekly* 31]] in 1984.
+- **Jan 18** – [[Doctor Aphra (2016) 3|*Doctor Aphra* (2016) 3]] in 2017.
+- **[[January 19|Jan 19]]** – [[Chewbacca (2000) 1|*Chewbacca* (2000) 1]] in 2000.
+- **Jan 19** – *[[Galaxy of Intrigue]]* in 2010.
+- **Jan 19** – *[[Star Wars Omnibus - A Long Time Ago.... Volume 3|Star Wars Omnibus: A Long Time Ago.... Volume 3]]* in 2011.
+- **Jan 19** – *[[The Clone Wars - The Secret Villain|The Clone Wars: The Secret Villain]]* in 2012.
+- **[[January 20|Jan 20]]** – *[[The Clone Wars Campaign Guide]]* in [[2009]].
+- **Jan 20** – [[Dark Times 15|*Dark Times* 15]] in 2010.
+- **Jan 20** – [[Knights of the Old Republic 49|*Knights of the Old Republic* 49]] in 2010.
+- **Jan 20** – [[Star Wars Insider 155|*Star Wars Insider* 155]] in 2015.
+- **[[January 21|Jan 21]]** – *[[Star Wars - Boba Fett - Death, Lies, & Treachery|Star Wars: Boba Fett: Death, Lies, & Treachery]]* in 1998.
+- **Jan 21** – [[Star Wars Insider 65|*Star Wars Insider* 65]] in 2003.
+- **Jan 21** – *[[Shadows of Darkness]]* in [[2005]].
+- **Jan 21** – [[Knights of the Old Republic 37|*Knights of the Old Republic* 37]] in 2009.
+- **Jan 21** – *[[Star Wars - Legacy Volume 5 - The Hidden Temple|Star Wars: Legacy Volume 5: The Hidden Temple]]* in 2009.
+- **Jan 21** – *[[The Clone Wars - Neighbors|The Clone Wars: Neighbors]]* in 2009.
+- **Jan 21** – *[[Star Wars Omnibus - Rise of the Sith|Star Wars Omnibus: Rise of the Sith]]* in 2009.
+- **Jan 21** – [[Star Wars Insider 107|*Star Wars Insider* 107]] in 2009.
+- **Jan 21** – [[Star Wars Insider 147|*Star Wars Insider* 147]] in 2014.
+- **Jan 21** – *[[Star Wars Legends - Forever Crimson|Star Wars Legends: Forever Crimson]]* in 2020.
+- **[[January 22|Jan 22]]** – *[[It's a Trap]]* [[Star Wars comic books|comic strip]] concludes in [[1983]].
+- **Jan 22** – *[[Jedi Search]]* [UK](https://en.wikipedia.org/wiki/United_Kingdom) abridged cassette in 1996.
+- **Jan 22** – *[[Star Wars - A Long Time Ago... Volume 4 - Screams in the Void|Star Wars: A Long Time Ago... Volume 4: Screams in the Void]]* in 2003.
+- **Jan 22** – [[Republic 49|*Republic* 49]] in 2003.
+- **Jan 22** – [[Legacy (2013) 11|*Legacy* (2013) 11]] in 2014.
+- **[[January 23|Jan 23]]** – [[Star Wars Weekly 100|*Star Wars Weekly* 100]] in 1980.
+- **Jan 23** – [[Star Wars (1998) 38|*Star Wars* (1998) 38]] in 2002.
+- **Jan 23** – *[[Star Wars - Knights of the Old Republic Volume 3 - Days of Fear, Nights of Anger|Star Wars: Knights of the Old Republic Volume 3: Days of Fear, Nights of Anger]]* in 2008.
+- **Jan 23** – [[Star Wars (2015) 60|*Star Wars* (2015) 60]] in 2019.
+- **[[January 24|Jan 24]]** – [[Dark Empire II 2|*Dark Empire II* 2]] in 1995.
+- **Jan 24** – [[Dark Times 2|*Dark Times* 2]] in 2007.
+- **Jan 24** – [[Poe Dameron 23|*Poe Dameron* 23]] in 2018.
+- **Jan 24** – *[[Forces of Destiny—Ahsoka & Padmé]]* in 2018.
+- **[[January 25|Jan 25]]** – [[Return of the Jedi Weekly 32|*Return of the Jedi Weekly* 32]] in 1984.
+- **Jan 25** – *[[Labyrinth of Evil]]* in 2005.
+- **Jan 25** – [[Knights of the Old Republic 1|Issue 1]] of the [[Star Wars - Knights of the Old Republic (comic series)|*Star Wars: Knights of the Old Republic*]] in 2006.
+- **Jan 25** – *[[Star Wars Tales Volume 6]]* in 2006.
+- **Jan 25** – [[Star Wars Insider 123|*Star Wars Insider* 123]] in 2011.
+- **Jan 25** – [[Knight Errant (novel)|*Knight Errant*]] in 2011.
+- **Jan 25** – [[Star Wars (2015) 27|*Star Wars* (2015) 27]] in 2017.
+- **[[January 26|Jan 26]]** – [[Return of the Jedi Weekly 84|*Return of the Jedi Weekly* 84]] in 1985.
+- **Jan 26** – [[Star Wars (1998) 14|*Star Wars* (1998) 14]] in 2000.
+- **Jan 26** – *[[Crosscurrent]]* in 2010.
+- **Jan 26** – [[The Dark Times (Star Wars Miniatures)|*Star Wars Miniatures: The Dark Times*]] in 2010.
+- **Jan 26** – [[Darth Vader and the Lost Command 1|*Darth Vader and the Lost Command* 1]] in 2011.
+- **Jan 26** – [[Legacy — War 2|*Legacy—War* 2]] in 2011.
+- **Jan 26** – [[Star Wars Adventures - The Clone Wars – Battle Tales (trade paperback)|*Star Wars Adventures: The Clone Wars – Battle Tales* trade paperback]] to be published in 2021.
+- **Jan 26** – *[[Star Wars Adventures - Beware Vader's Castle|Star Wars Adventures: Beware Vader's Castle]]* to be published in 2021.
+- **[[January 27|Jan 27]]** – [[Boba Fett - Enemy of the Empire 1|*Boba Fett: Enemy of the Empire* 1]] in 1999.
+- **Jan 27** – [[Star Wars (1998) 2|*Star Wars* (1998) 2]] in 1999.
+- **Jan 27** – [[Star Wars Manga - The Empire Strikes Back 1|*Star Wars Manga: The Empire Strikes Back* 1]] in 1999.
+- **Jan 27** – [[Jedi Academy - Leviathan 4|*Jedi Academy: Leviathan* 4]] in 1999.
+- **Jan 27** – *[[The Pengalan Tradeoff]]* in 2006.
+- **Jan 27** – [[Legacy (2006) 44|*Legacy* (2006) 44]] in 2010.
+- **Jan 27** – [[Kanan 10|*Kanan* 10]] in 2016.
+- **[[January 28|Jan 28]]** – [[Crimson Empire 2|*Crimson Empire* 2]] in 1998.
+- **Jan 28** – [[Republic 60|*Republic* 60]] in 2004.
+- **Jan 28** – [[Empire 16|*Empire* 16]] in 2004.
+- **Jan 28** – [[Star Wars Infinities - Return of the Jedi 2|*Star Wars Infinities: Return of the Jedi* 2]] in 2004.
+- **Jan 28** – [[Legacy (2006) 32|*Legacy* (2006) 32]] in 2009.
+- **Jan 28** – *[[The Clone Wars - Holocron Hunters|The Clone Wars: Holocron Hunters]]* in 2010.
+- **Jan 28** – *[[The Clone Wars - Decide Your Destiny - Crisis on Coruscant|The Clone Wars: Decide Your Destiny: Crisis on Coruscant]]* in 2010.
+- **Jan 28** – *[[The Clone Wars - Decide Your Destiny - Dooku's Secret Army|The Clone Wars: Decide Your Destiny: Dooku's Secret Army]]* in 2010.
+- **Jan 28** – *[[The Clone Wars - Stand Aside - Bounty Hunters!|The Clone Wars: Stand Aside - Bounty Hunters!]]* in 2010.
+- **Jan 28** – *[[Maul - Lockdown|Maul: Lockdown]]* in 2014.
+- **Jan 28** – *[[Star Wars - The Original Trilogy — The Movie Adaptations|Star Wars: The Original Trilogy — The Movie Adaptations]]* in 2020.
+- **[[January 29|Jan 29]]** – *[[The Approaching Storm]]* in 2002.
+- **Jan 29** – *[[Star Wars Tales Volume 4]]* in 2004.
+- **Jan 29** – [[Star Wars Insider 139|*Star Wars Insider* 139]] in 2013.
+- **Jan 29** – [[Star Wars (2020) 2|*Star Wars* (2020) 2]] in 2020.
+- **Jan 29** – [[Star Wars Adventures (2017) 30|*Star Wars Adventures* (2017) 30]] in 2020.
+- **[[January 30|Jan 30]]** – [[Star Wars Weekly 101|*Star Wars Weekly* 101]] in 1980.
+- **Jan 30** – *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]* in 2001.
+- **Jan 30** – [[Allegiance (novel)|*Allegiance*]] in 2007.
+- **Jan 30** – [[Dark Times 8|*Dark Times* 8]] in 2008.
+- **Jan 30** – [[Knights of the Old Republic 25|*Knights of the Old Republic* 25]] in 2008.
+- **Jan 30** – *[[Star Wars - Knights of the Old Republic Volume 3 - Days of Fear, Nights of Anger|Star Wars: Knights of the Old Republic Volume 3: Days of Fear, Nights of Anger]]* in 2008.
+- **Jan 30** – [[Star Wars Omnibus - Infinities|*Omnibus: Infinities*]] in 2013.
+- **Jan 30** – [[Agent of the Empire – Hard Targets 4|*Agent of the Empire – Hard Targets* 4]] in 2013.
+- **Jan 30** – [[Solo - A Star Wars Story Adaptation 4|*Solo: A Star Wars Story Adaptation* 4]] in 2019.
+- **Jan 30** – [[Doctor Aphra (2016) 28|*Doctor Aphra* (2016) 28]] in 2019.
+- **Jan 30** – [[Star Wars Adventures (2017) 17|*Star Wars Adventures* (2017) 17]] in 2019.
+- **[[January 31|Jan 31]]** – *[[Star Wars - Droids Special|Star Wars: Droids Special]]* in 1995.
+- **Jan 31** – [[Star Wars (1998) 26|*Star Wars* (1998) 26]] in 2001.
+- **Jan 31** – [[Outbound Flight (novel)|*Outbound Flight*]] in 2006.
+- **Jan 31** – [[Knights of the Old Republic 13|*Knights of the Old Republic* 13]] in 2007.
+- **Jan 31** – [[Star Wars Insider 131|*Star Wars Insider* 131]] in 2012.
+- **Jan 31** – *[[Star Wars Vol. 4 - Last Flight of the Harbinger|Star Wars Vol. 4: Last Flight of the Harbinger]]* trade paperback in 2017.
+- **Jan 31** – *[[Rogue One - A Star Wars Story – The Official Collector's Edition|Rogue One: A Star Wars Story – The Official Collector's Edition]]* in 2017.
+- **Jan 31** – *[[The Last Jedi – DJ – Most Wanted 1]]* in 2018.
+- **Jan 31** – *[[Forces of Destiny—Rose & Paige]]* in 2018.
+- **Jan 31** – [[Doctor Aphra (2016) 16|*Doctor Aphra* (2016) 16]] in 2018.
+
+## Film releases & TV airings
+
+- **Jan 2** – *[[Dooku Captured]]*, the 11th episode of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* airs on [[Cartoon Network]] in 2009.
+- **Jan 5** – *[[Missing in Action]]*, the 100th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Jan 5** – *[[Path of the Jedi]]*, the 10th episode of *[[Star Wars Rebels]]* airs on [[Disney XD]] in 2015.
+- **Jan 5** – *[[The Mutiny]]*, the 35th episode of [[Star Wars Resistance|*Star Wars Resistance*]] *airs on [[Disney Channel]] in 2020.*
+- **Jan 5** – *[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]*, the 2nd episode of *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* airs on [[Disney+]] in [[2022]].
+- **Jan 6** – *[[Escape from Kadavo]]*, the 76th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Jan 7** – *[[Nightsisters]]*, the 56th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Jan 9** – *[[The Gungan General]]*, the 12th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Jan 10** – [[Battle for the Sunstar|The last episode]] of [[Ewoks (television series)|*Ewoks*]] airs on [[ABC Television Network|ABC]] in [[1987]].
+- **Jan 12** – *[[Point of No Return (The Clone Wars)|Point of No Return]]*, the 102nd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Jan 12** – *[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]*, the 3rd episode of *The Book of Boba Fett* airs on Disney+ in 2022.
+- **Jan 13** – *[[A Friend in Need]]*, the 80th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Jan 13** – *[[Bibo (episode)]]*, the 12th episode of *Star Wars Resistance* airs on Disney Channel in 2019.
+- **Jan 14** – *[[Monster]]*, the 57th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Jan 14** – "[[Warhead (episode)|Warhead]]," the 12th episode of *Star Wars Rebels* [[Star Wars Rebels Season Three|Season Three]] airs on Disney XD in [[2017]].
+- **Jan 16** – *[[Jedi Crash]]*, the 13th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Jan 18** – "[[Luke Skywalker vs. Darth Vader – Join Me]]" airs on YouTube in 2019.
+- **Jan 19** – [[Eminence (episode)|*Eminence*]], the 102nd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Jan 19** – *[[Idiot's Array (episode)]]*, the 11th episode of *Star Wars Rebels* airs on Disney XD in 2015.
+- **Jan 19** – *[[Chapter 4 - The Gathering Storm|Chapter 4: The Gathering Storm]]*, the 4th episode of *The Book of Boba Fett* airs on Disney+ in 2022.
+- **Jan 20** – *[[Deception]]*, the 81st episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Jan 20** – *[[A Princess on Lothal]]*, the 27th episode of *Star Wars Rebels* airs on Disney XD in 2016.
+- **Jan 20** – *[[Dangerous Business]]*, the 13th episode of *Star Wars Resistance* airs on Disney Channel in 2019.
+- **Jan 21** – *[[Witches of the Mist]]*, the 58th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Jan 21** – *[[Trials of the Darksaber]]*, the 52nd episode of *Star Wars Rebels* airs on Disney XD in 2017.
+- **Jan 22** – *[[Lightsaber Lost]]*, the 33rd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2010.
+- **Jan 23** – *[[Defenders of Peace]]*, the 14th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Jan 26** – *[[Shades of Reason]]*, the 103rd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Jan 26** – *[[The Escape (episode)|The Escape]]*, the 39th, 40th, and final episodes of *Star Wars Resistance* air on Disney Channel in 2020.
+- **Jan 26** – *[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]*, the 5th episode of *The Book of Boba Fett* airs on Disney+ in 2022.
+- **Jan 27** – *[[Friends and Enemies]]*, the 82nd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Jan 27** – *[[The Doza Dilemma]]*, the 14th episode of *Star Wars Resistance* airs on Disney Channel in 2019.
+- **Jan 28** – *[[Overlords]]*, the 59th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Jan 29** – *[[The Mandalore Plot]]*, the 34th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2010.
+- **Jan 30** – *[[Trespass]]*, the 15th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Jan 31** – The [[The Star Wars Trilogy Special Edition|Special Edition]] of [[Star Wars - Episode IV A New Hope|*A New Hope*]] is released in theaters in 1997.
+
+## Video game releases
+
+- **Jan 30** – [[LEGO Star Wars - Microfighters (video game)|*LEGO Star Wars: Microfighters*]] in [[2014]].
+- **Jan 31** – *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* in 1998.
+
+## Events concerning [[Wookieepedia]]
+
+- **Jan 7** – Wookieepedia becomes Wikicities' Wiki of the Month in 2006.
+- **Jan 13** – [Star Wars Wiki en Español](https://starwars.fandom.com/es/wiki/Portada) is created in 2006.
+
+## Other *[[Star Wars]]* events
+
+- **Jan 9** – [[Star Tours (real-world)|*Star Tours*]] opens at [[Disneyland]] in 1987.
+- **Jan 10** – [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] receives two People's Choice Awards, for Favorite Movie and Favorite Movie, Drama in 2006.
+- **Jan 11** – Actor [[Mark Hamill]] is injured in a car accident, requiring reconstructive facial surgery in [[1977]].
+- **Jan 11** – Filming for [[Star Wars - Episode VI Return of the Jedi|*Return of the Jedi*]] begins under the false project name, *[[Blue Harvest]]*, in [[1982]].
+- **Jan 16** – [[Mark Hamill]], [[Anthony Daniels]] and [[Peter Mayhew]] guest star on [[The Muppet Show]] in [[1980]].
+- **Jan 23** – The five finalists of the [[Darth Who Contest]] are revealed in 2007.
+- **Jan 26** – Seven Los Angeles *Star Wars* fans plead guilty to pirating [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], with the possibility of one-year prison sentences each in 2006.
+
+---
+
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Januar)
+- [español](https://starwars.fandom.com/es/wiki/Enero)
+- [français](https://starwars.fandom.com/fr/wiki/Janvier)
+- [suomi](https://www.jedipedia.fi/wiki/Tammikuu)
+- [Türkçe](https://starwarsturkiye.com/wiki/Ocak)

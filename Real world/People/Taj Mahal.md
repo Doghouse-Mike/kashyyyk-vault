@@ -1,0 +1,34 @@
+---
+title: "Taj Mahal"
+source: "https://starwars.fandom.com/wiki/Taj_Mahal"
+revision: 14037415
+archived: 2026-12-03
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Taj Mahal
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Composer[^Phineas-1] |
+
+**Taj Mahal** is a composer who is credited for the title song and additional music television series [[Ewoks (television series)|*Ewoks*]].[^Phineas-1]
+
+## Work
+
+### Filmography
+
+| Year | Series | Contribution(s) |
+| --- | --- | --- |
+| [[1986]] | [[Ewoks (television series)\|*Ewoks*]] | Title song, additional music[^Phineas-1] |
+
+## Sources
+
+- ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Ewoks (television series)|Ewoks]]* — "[[The Cries of the Trees]]"
+
+## Notes and references
+
+[^Phineas-1]: ![Ewoks logo|49](https://static.wikia.nocookie.net/starwars/images/e/e1/Ewoks_logo.png/revision/latest/scale-to-width-down/800) *[[Ewoks (television series)|Ewoks]]* — "[[The Crystal Cloak]]"

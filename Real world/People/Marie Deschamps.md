@@ -1,0 +1,35 @@
+---
+title: "Marie Deschamps"
+source: "https://starwars.fandom.com/wiki/Marie_Deschamps"
+revision: 15874087
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars Outlaws production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Marie Deschamps
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Talent acquisition director[^Outlaws-1] |
+> | Companies | [[Ubisoft\|Ubisoft Annecy]][^Outlaws-1] |
+
+**Marie Deschamps** worked as a talent acquisition director for [[Ubisoft|Ubisoft Annecy's]] studio team on the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*.[^Outlaws-1]
+
+## Works
+
+### Gameography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | *[[Star Wars Outlaws]]* | Talent Acquisition Director[^Outlaws-1] |
+
+## Sources
+
+- *[[Star Wars Outlaws]]*
+
+## Notes and references
+
+[^Outlaws-1]: *[[Star Wars Outlaws]]*

@@ -1,0 +1,74 @@
+---
+title: "Keith Stache"
+source: "https://starwars.fandom.com/wiki/Keith_Stache"
+revision: 15845045
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Droids - The Adventures of R2-D2 and C-3PO production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Keith Stache** worked as a Assistant on the television series *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]*.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[1985]] | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The White Witch]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Escape Into Terror]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Trigon Unleashed]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[A Race to the Finish]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Lost Prince]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The New King]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Pirates of Tarnoonga]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Revenge of Kybo Ren]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Coby and the Starhunters]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Tail of the Roon Comets]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Roon Games]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Across the Roon Sea]]" | Assistant |
+| 1985 | ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO\|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Frozen Citadel]]" | Assistant |
+
+## Sources
+
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The White Witch]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Escape Into Terror]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Trigon Unleashed]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[A Race to the Finish]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Lost Prince]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The New King]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Pirates of Tarnoonga]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Revenge of Kybo Ren]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Coby and the Starhunters]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Tail of the Roon Comets]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Roon Games]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[Across the Roon Sea]]"
+- ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Frozen Citadel]]"

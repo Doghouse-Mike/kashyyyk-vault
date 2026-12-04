@@ -1,0 +1,44 @@
+---
+title: "Jacob Petrakos"
+source: "https://starwars.fandom.com/wiki/Jacob_Petrakos"
+revision: 15843635
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Andor production staff]]"
+  - "[[Category - Star Wars - Obi-Wan Kenobi production staff]]"
+  - "[[Category - Star Wars - Skeleton Crew production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Jacob Petrakos** worked as a visual effects artist for [[Soho VFX]] on several live-action *[[Star Wars]]* television series.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2022]] | ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]" | Visual effects artist |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Eye]]" | Visual effects artist |
+| [[2025]] | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]" | Visual effects artist |
+| 2025 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]" | Visual effects artist |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Sagrona Teema]]" | Visual effects artist |
+
+## Sources
+
+- ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]"
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]"
+- ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Sagrona Teema]]"

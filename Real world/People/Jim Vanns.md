@@ -1,0 +1,35 @@
+---
+title: "Jim Vanns"
+source: "https://starwars.fandom.com/wiki/Jim_Vanns"
+revision: 15862438
+archived: 2026-12-02
+categories:
+  - "[[Category - Industrial Light & Magic employees]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Jim Vanns
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Technology[^TROS-1] |
+> | Companies | [[Industrial Light & Magic]][^TROS-1] |
+
+**Jim Vanns** worked in technology for [[Industrial Light & Magic]] on the [[2019]] [[Sequel trilogy|sequel trilogy]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].[^TROS-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2019]] | [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars*: Episode IX *The Rise of Skywalker*]] | Technology[^TROS-1] |
+
+## Sources
+
+- [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+
+## Notes and references
+
+[^TROS-1]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]

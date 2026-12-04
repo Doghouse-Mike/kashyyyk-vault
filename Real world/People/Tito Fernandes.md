@@ -1,0 +1,28 @@
+---
+title: "Tito Fernandes"
+source: "https://starwars.fandom.com/wiki/Tito_Fernandes"
+revision: 15851958
+archived: 2026-12-03
+categories:
+  - "[[Category - Star Wars - Episode VII The Force Awakens production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Tito Fernandes** worked as a previs lead for the [[2015]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]] as part of Halon Entertainment LLC.[^TFA-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2015]] | [[Star Wars - Episode VII The Force Awakens\|*Star Wars*: Episode VII *The Force Awakens*]] | Previs lead[^TFA-1] |
+
+## Sources
+
+- [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+
+## Notes and references
+
+[^TFA-1]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]

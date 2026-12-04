@@ -1,0 +1,38 @@
+---
+title: "Alexandra Lange-Baehr"
+source: "https://starwars.fandom.com/wiki/Alexandra_Lange-Baehr"
+revision: 14433442
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars voice actors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Alexandra Lange-Baehr
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Voice actor[^Heir-1] |
+
+**Alexandra Lange-Baehr** is a voice actor who voiced [[Mon Mothma - Legends|Mon Mothma]] in the audio dramas [[Heir to the Empire (German audio drama)|*Heir to the Empire*]], [[Dark Force Rising (German audio drama)|*Dark Force Rising*]] and [[The Last Command (German audio drama)|*The Last Command*]][^Heir-1]
+
+## Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2012]] | "[[Heir to the Empire (German audio drama)\|*Heir to the Empire*]]" | [[Mon Mothma - Legends\|Mon Mothma]][^Heir-1] |
+| [[2013]] | "[[Dark Force Rising (German audio drama)\|*Dark Force Rising*]]" | Mon Mothma[^Dark-Force-2] |
+| [[2014]] | "[[The Last Command (German audio drama)\|*The Last Command*]]" | Mon Mothma[^Command-3] |
+
+## Sources
+
+- [[Heir to the Empire (German audio drama)|*Heir to the Empire*]]
+- [[Dark Force Rising (German audio drama)|*Dark Force Rising*]]
+- [[The Last Command (German audio drama)|*The Last Command*]]
+
+## Notes and references
+
+[^Heir-1]: [[Heir to the Empire (German audio drama)|*Heir to the Empire*]]
+[^Dark-Force-2]: [[Dark Force Rising (German audio drama)|*Dark Force Rising*]]
+[^Command-3]: [[The Last Command (German audio drama)|*The Last Command*]]

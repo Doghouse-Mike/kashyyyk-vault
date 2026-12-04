@@ -1,0 +1,42 @@
+---
+title: "Tom Orzechowski"
+source: "https://starwars.fandom.com/wiki/Tom_Orzechowski"
+revision: 15491518
+archived: 2026-12-03
+categories:
+  - "[[Category - Comic book letterers]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Tom Orzechowski
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Comic book letterer |
+
+**Tom Orzechowski** is a [[Star Wars comic books|comic book]] letterer. He worked on a number of [[Star Wars (1977)|*Marvel Star Wars*]] comics.
+
+## Sources
+
+- [[Star Wars (1977) 2|*Star Wars* (1977) 2]]
+- [[Star Wars (1977) 3|*Star Wars* (1977) 3]]
+- [[Star Wars (1977) 4|*Star Wars* (1977) 4]]
+- [[Star Wars (1977) 5|*Star Wars* (1977) 5]]
+- [[Star Wars (1977) 104|*Star Wars* 104]]
+- [[Star Wars (1977) 105|*Star Wars* 105]]
+- [[Star Wars (1977) 106|*Star Wars* 106]]
+- [[Star Wars (1977) 107|*Star Wars* 107]]
+- *[[The Marvel Comics Illustrated Version of Star Wars]]*
+- *[[Marvel Special Edition Featuring Star Wars 1]]*
+- *[[Marvel Special Edition Featuring Star Wars 2]]*
+- *[[Marvel Special Edition Featuring Star Wars 3]]*
+- *[[Marvel Movie Showcase 1]]*
+- *[[Marvel Movie Showcase 2]]*
+- *[[Classic Star Wars - A New Hope 1|Classic Star Wars: A New Hope 1]]*
+- *[[Classic Star Wars - A New Hope 2|Classic Star Wars: A New Hope 2]]*
+- [[Classic Star Wars - A New Hope (trade paperback)|*Classic Star Wars: A New Hope*]]
+- *[[Classic Star Wars Box Set]]*
+- *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld|Star Wars: A Long Time Ago... Volume 1: Doomworld]]*
+- *[[Star Wars - A Long Time Ago... Volume 7 - Far, Far Away|Star Wars: A Long Time Ago... Volume 7: Far, Far Away]]*
+- [[Star Wars Manga - Return of the Jedi 3|*Star Wars Manga: Return of the Jedi* 3]]

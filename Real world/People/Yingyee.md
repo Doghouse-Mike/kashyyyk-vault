@@ -1,0 +1,37 @@
+---
+title: "Yingyee"
+source: "https://starwars.fandom.com/wiki/Yingyee"
+revision: 15861545
+archived: 2026-12-03
+categories:
+  - "[[Category - Olm Asia employees]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Yingyee
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Inbetween animator[^Tatooine-1] |
+> | Companies | [[Olm Asia]][^Tatooine-1] |
+
+**Yingyee** worked as an inbetween animator under [[Olm Asia]] for the *[[Star Wars - Visions|Star Wars: Visions]]* short film, "[[Tatooine Rhapsody]]."[^Tatooine-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2021]] | ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions\|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]" | Inbetween animation[^Tatooine-1] |
+
+## Sources
+
+- ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]"
+
+## Notes and references
+
+[^Tatooine-1]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]"

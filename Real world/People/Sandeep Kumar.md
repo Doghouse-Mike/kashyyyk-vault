@@ -1,0 +1,36 @@
+---
+title: "Sandeep Kumar"
+source: "https://starwars.fandom.com/wiki/Sandeep_Kumar"
+revision: 14237811
+archived: 2026-12-03
+categories:
+  - "[[Category - Animators]]"
+  - "[[Category - Star Wars Resistance production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Sandeep Kumar
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Animator[^The-Platform-Classic-1] |
+> | Companies | [[Polygon Pictures\|Polygon Pictures, Inc.]][^The-Platform-Classic-1] |
+
+**Sandeep Kumar** is an animator for [[Polygon Pictures|Polygon Pictures, Inc.]].[^The-Platform-Classic-1]
+
+## Filmography
+
+### *Star Wars* Resistance
+
+| Year | Title | Contribution |
+| --- | --- | --- |
+| [[2018]] | "[[The Platform Classic]]" | Animator[^The-Platform-Classic-1] |
+
+## Sources
+
+![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Platform Classic]]"
+
+## Notes and references
+
+[^The-Platform-Classic-1]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Platform Classic]]"

@@ -1,0 +1,35 @@
+---
+title: "Rita Branco"
+source: "https://starwars.fandom.com/wiki/Rita_Branco"
+revision: 15848253
+archived: 2026-12-03
+categories:
+  - "[[Category - Star Wars Outlaws production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Rita Branco
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | VFX artist[^Outlaws-1] |
+> | Companies | [[Ubisoft\|Ubisoft Montpellier]][^Outlaws-1] |
+
+**Rita Branco** worked as a VFX artist for [[Ubisoft|Ubisoft Montpellier]] on the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*.[^Outlaws-1]
+
+## Works
+
+### Gameography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | *[[Star Wars Outlaws]]* | VFX Artist[^Outlaws-1] |
+
+## Sources
+
+- *[[Star Wars Outlaws]]*
+
+## Notes and references
+
+[^Outlaws-1]: *[[Star Wars Outlaws]]*

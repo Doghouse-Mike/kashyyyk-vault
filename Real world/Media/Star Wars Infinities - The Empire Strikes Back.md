@@ -1,0 +1,148 @@
+---
+title: "Star Wars Infinities: The Empire Strikes Back"
+aliases:
+  - "Star Wars Infinities: The Empire Strikes Back"
+  - "Infinities: The Empire Strikes Back"
+  - "Star Wars: The Empire Strikes Back: Infinities"
+source: "https://starwars.fandom.com/wiki/Star_Wars_Infinities:_The_Empire_Strikes_Back"
+revision: 15610716
+archived: 2026-12-03
+categories:
+  - "[[Category - Dark Horse Comics comic miniseries]]"
+  - "[[Category - Infinities]]"
+  - "[[Category - Non-canon Legends media]]"
+  - "[[Category - Non-canon comic miniseries]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|comic] Star Wars Infinities: The Empire Strikes Back
+> ![InfinitiesEmpireTPB|250](https://static.wikia.nocookie.net/starwars/images/b/be/InfinitiesEmpireTPB.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Writer(s) | [[David Land\|Dave Land]] |
+> | Penciller(s) | [[Davidé Fabbri]] |
+> | Inker(s) | [[Christian Dalla Vecchia]] |
+> | Letterer(s) | [[Steve Dutro]] |
+> | Colorist(s) | [[Dan Jackson]] |
+> | Cover artist(s) | [[Chris Bachalo]] |
+> | **Publication information** | |
+> | Publisher | [[Dark Horse Comics]] |
+> | Start date | [[July 10]], [[2002]][^DarkHorse-1] |
+> | End date | [[November 20]], [[2002]][^DarkHorse4-2] |
+> | Schedule | Monthly |
+> | Format | Completed |
+> | Issues | 4 |
+
+***Star Wars Infinities: The Empire Strikes Back*** is a 4-part [[Star Wars comic books|comic]] sub-series of *[[Star Wars Infinities]]*. It was published from [[July 2]], [[2002]] to [[November 20]], 2002, then compiled as a trade paperback on [[April 2]], [[2003]].
+
+It deals with what would have happened if [[Luke Skywalker - Legends|Luke Skywalker]] had died in the frozen wastelands of [[Hoth - Legends|Hoth]], leaving [[Han Solo - Legends|Han Solo]] to go to [[Dagobah - Legends|Dagobah]].
+
+## Publisher's summary
+
+*Take the events and characters from one of the classic* Star Wars *films, throw in one happenstance, mishap, or technical glitch beyond the characters' control, and watch how that changes everything. In Dark Horse's first foray into* Infinities *(*Star Wars Infinities: A New Hope*), Luke Skywalker's valiant torpedo attack on the Death Star failed due to a faulty detonator -- an event no one could have foreseen -- and the Rebellion was dealt a debilitating setback. In* Infinities -- The Empire Strikes Back*, Han Solo's desperate attempt to locate his friend Luke in the icy wastes of the planet Hoth is thwarted when the tauntaun he's riding succumbs to the cold while Han is still a mile from Luke's location. Han arrives too late, barely in time to hear Luke's dying words about Jedi training and the planet Dagobah...*
+
+*Thus begins an adventure far different than the one seen in the motion picture. Along the way, a famous bounty hunter is frozen in carbonite, Han and Chewie are captured on Tatooine by Jabba the Hutt, and Princess Leia and Yoda have a fateful jungle showdown with Darth Vader!*
+
+## Plot summary
+
+On the ice planet [[Hoth - Legends|Hoth]], [[Luke Skywalker - Legends|Luke Skywalker]] is scouting the vast wastelands when he is attacked by a [[Wampa - Legends|wampa]]. Freeing himself and escaping its cave, he collapses in the snow, hearing the voice of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], telling him to go to [[Dagobah - Legends|Dagobah]] to train under [[Yoda - Legends|Yoda]]. Events begin to change when Han's Tauntaun dies before Han can find the missing Luke. A short time later, [[Han Solo - Legends|Han Solo]] arrives, but it is too late for the young Jedi. Luke tells Han to train as a Jedi, then dies in the Corellian's arms.
+
+![Luke Skywalker's funeral|220](https://static.wikia.nocookie.net/starwars/images/9/9a/Funeral_of_Luke_Skywalker_Infinities.png/revision/latest/scale-to-width-down/800)
+
+Luke Skywalker's funeral
+
+The next day, the Alliance forces hold a [[Funeral of Luke Skywalker|funeral for Luke]]. Han tells Leia that he has to go to Dagobah, believing that he is to train as Jedi. The funeral is interrupted by the arrival of the invading [[Galactic Empire - Legends|Imperial]] forces consisting of [[TIE - ln space superiority starfighter - Legends|TIE fighters]], [[All Terrain Armored Transport - Legends|AT-AT walkers]] and [[Cold assault stormtrooper|Snowtroopers]]. [[Wedge Antilles - Legends|Wedge Antilles]] and [[Wes Janson - Legends|Wes Janson]] die during the ensuing battle, although much of the Rebel force escapes, including Han, [[Leia Organa Solo - Legends|Leia Organa]], [[Chewbacca - Legends|Chewbacca]], [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]] onboard the [[Millennium Falcon - Legends|*Millennium Falcon*]]. The Falcon is unable to effectively escape the Hoth System due to a malfunctioning hyperdrive.
+
+Evading the blockading Imperial ships, the Falcon travels to [[Bespin - Legends|Bespin]], where Han and the others are met by Han's gambling buddy, [[Lando Calrissian - Legends|Lando Calrissian]]. Although skeptical of Han's claim of being a Jedi, Lando offers to fix the Falcon and keep them company. When he returns to his office, Lando then meets with another recent arrival: [[Boba Fett - Legends|Boba Fett]] sitting at his desk.
+
+Fett demands that Lando take him to Han and the others, but what Boba does not know is that they have already arrived (as Han decided not to go into the asteroid field). Lando does so, quietly signaling to [[Lobot - Legends|Lobot]] to inform Cloud City Police for assistance. Fett is led into a trap and knocked unconscious in the ensuing battle. Lando tells the others that Fett was here on his employer's wishes. Thinking that Fett meant [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]], Han, Leia, Chewbacca and Threepio depart Cloud City after the repairs are finished and head for Dagobah.
+
+Shortly thereafter, Lando is relaxing in his office and admiring his new desk, which is crafted using Boba Fett's carbonite-encased body, when [[Anakin Skywalker - Legends|Darth Vader]] arrives in orbit demanding to speak with the bounty hunter. Shocked and dismayed, Lando says that neither Fett nor the Rebels are there. Vader, using the admission as a reason to declare Cloud City as a secret Rebel base, utterly destroys the city. Although some ships manage to escape the destruction, the majority of the population are killed, including Lando.
+
+En route to Dagobah, Han comforts Leia on what he assumes is the events of the past few days catching up with her (actually the subconscious disruption in [[The Force - Legends|the Force]] with the destruction of Cloud City). Once arriving on the planet, they are met by [[Yoda - Legends|Yoda]], who plainly tells the group that it is Leia, not Han, who is to be trained as a Jedi. Yoda tells Leia that Luke was her brother and her father is Darth Vader, as well as that he even knew [[Padmé Amidala - Legends|her mother]]. With great reluctance, Han departs Dagobah to deal with his deathmark, while Leia remains to be trained with Yoda.
+
+Three months pass, Han gathers together the money he needs to pay off Jabba, and Leia continues to grow strong in the Force, while Vader continues to search for his son, not knowing the youth's fate; aggressively dismissing any rumor that he was killed during the [[Battle of Hoth - Legends|Battle of Hoth]], Vader insists that he can still sense Luke's presence.
+
+Vader even led an operation to a forest planet. The Sith Lord's forces left behind a path of fiery destruction among native settlements, but their efforts turned up no signs of Skywalker or Solo, and Vader grew impatient, despite an officer's suggestion to focus his efforts elsewhere (possibly on the construction of [[Palpatine - Legends|The Emperor's]] [[Death Star II - Legends|new battle station]]).
+
+![Uncle Villie betrays Han and the others.|220](https://static.wikia.nocookie.net/starwars/images/3/3a/UncleVillie.jpg/revision/latest/scale-to-width-down/800)
+
+Uncle Villie betrays Han and the others.
+
+Meanwhile on [[Tatooine - Legends|Tatooine]], Han, Chewbacca, C-3PO and R2-D2 arrive in [[Mos Eisley - Legends|Mos Eisley]] to pay off Jabba the Hutt, using the services of an aged [[Vilmarh Grahrk]] to transfer the money over to Jabba. Instead of helping them, however, "Uncle Villie" betrays Han and the others, who are captured by Jabba's thugs and taken to [[Jabba's Palace - Legends|Jabba's Palace]] and the Falcon is stolen by Villie.
+
+The following evening, Han, Chewbacca and the droids are brought before Jabba and, despite Han's best efforts to convince the Hutt otherwise, are sentenced to death by fighting a pair of [[Nexu - Legends|nexu]] that Jabba keeps in a pit beneath his audience chamber, where [[Jabba's rancor - Legends|the rancor]] used to be. With everyone's attention diverted, Artoo secretly frees Han and Chewbacca, who escape while the nexu—likewise freed from their imprisonment—tear the palace apart, and even kills a lot of people in the palace and injures Jabba. In the confusion and chaos, Han, Chewbacca and R2 are able to board a Hutt shuttlecraft and escape to retrieve the docked Falcon in Mos Eisley and return to Dagobah to see if Leia has completed her training, leaving 3PO behind in the chaos and confusion. After the disaster with the nexu, a wounded Jabba orders [[Bib Fortuna - Legends|his advisor]] to get a pet that's "more controllable" like a [[Rancor - Legends|rancor]].
+
+Arriving the next day, Darth Vader arrives at the damaged palace, with a legion of [[Desert stormtrooper - Legends|Sandtroopers]] in tow, and demands that Jabba turn over Han and Chewbacca. Jabba says that they escaped and he does not know where Han is now, and that he hopes to never see them again, but Vader finds something of more interest: the droid he built as [[Anakin Skywalker - Legends|Anakin Skywalker]] and demands that his former creation be handed over to him. Jabba hands over C-3PO to the evil sith lord, and then orders his advisor to get a new translator droid. Taking C-3PO back to the [[Executor - Legends|*Executor*]], Vader reveals himself as the droid's Maker, and learns from the droid the location of "Skywalker": Dagobah, by torturing the droid.
+
+![Leia training on Dagobah.|170](https://static.wikia.nocookie.net/starwars/images/7/7c/JediLeia-SWITESB3.jpg/revision/latest/scale-to-width-down/800)
+
+Leia training on Dagobah.
+
+Back on Dagobah, Leia is in the last stages of her training and senses the presence of a [[Lightsaber crystal - Legends|lightsaber crystal]] from a nearby cave. Yoda sends her off to retrieve them, saying that she will soon become a Jedi. Shortly after she leaves, Vader arrives and demands that Yoda turn over Luke to him. The two then engage in a battle of minds that sees Vader harmed by the spirits of Jedi he knew during his time as Anakin Skywalker, specifically [[Obi-Wan Kenobi - Legends|Obi-Wan]], [[Qui-Gon Jinn - Legends|Qui-Gon Jinn]] and [[Mace Windu - Legends|Mace Windu]]. During the confrontation, Vader learns of Luke's death.
+
+Leia retrieves the crystals and, upon inserting them into her [[Lightsaber - Legends|lightsaber]], has a vision of Yoda in danger. She rushes back, but is too late, for Vader has delivered a death blow to the old Jedi Master through the mental link, severing the Jedi's lock on his mind. Leia and Vader engage in a lightsaber duel and Leia severs Vader's right arm. Vader offers her the chance to join him and rule the galaxy, but Leia refuses. Before Vader can strike her down, Han and Chewbacca arrive in the Falcon. Han then fires at Vader, which kills and instantly redeems him. Leia then removes her dying father's mask to reveal his face. Anakin's last words were "I had… *have*… a daughter." Before Yoda dies, he encourages Leia to pass what she has learned on to others. Leia then burns her father's body in a funeral pyre.
+
+With both Yoda and Anakin dead, and Leia now a [[Jedi Knight - Legends|Jedi Knight]], she, Han and Chewbacca now leave on the Falcon and prepare themselves for the eventual return of the Jedi, by rejoining the Rebels and bringing everlasting peace to the galaxy...
+
+## Media
+
+### Issues
+
+- [[Star Wars Infinities - The Empire Strikes Back 1|*Star Wars Infinities: The Empire Strikes Back* 1]]
+- [[Star Wars Infinities - The Empire Strikes Back 2|*Star Wars Infinities: The Empire Strikes Back* 2]]
+- [[Star Wars Infinities - The Empire Strikes Back 3|*Star Wars Infinities: The Empire Strikes Back* 3]]
+- [[Star Wars Infinities - The Empire Strikes Back 4|*Star Wars Infinities: The Empire Strikes Back* 4]]
+
+### Collected in
+
+- [[Star Wars Infinities - The Empire Strikes Back (trade paperback)|*Star Wars Infinities: The Empire Strikes Back* trade paperback]]
+- *[[Star Wars Omnibus - Infinities|Star Wars Omnibus: Infinities]]*
+- *[[Star Wars Legends Epic Collection - Infinities|Star Wars Legends Epic Collection: Infinities]]*
+- *[[Star Wars Legends - The Rebellion Omnibus Vol. 3|Star Wars Legends: The Rebellion Omnibus Vol. 3]]*
+
+## Sources
+
+- [August 2002 Comics](https://web.archive.org/web/20080602124730/https://www.starwars.com/eu/lit/comics/news20020514.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/news20020514.html) is defunct)
+- [September 2002 Comics](https://web.archive.org/web/20080602124730/https://www.starwars.com/eu/lit/comics/news20020610.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/news20020610.html) is defunct)
+- [October 2002 Comics](https://web.archive.org/web/20080602124730/https://www.starwars.com/eu/lit/comics/news20020703.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/news20020703.html) is defunct)
+- [Infinities Strike Back](https://web.archive.org/web/20050205133846/https://www.starwars.com/eu/lit/comics/news20020709.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/news20020709.html) is defunct)
+- [All's Fair in Love, War and Comics](https://web.archive.org/web/20080602124730/https://www.starwars.com/eu/lit/comics/news20020802b.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/news20020802b.html) is defunct)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Comics Link]]" — [[Star Wars Insider 71|*Star Wars Insider* 71]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]]
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]*
+- *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[50 Facts About The Expanded Universe]]" — [[Star Wars Insider Special Edition 2010|*Star Wars Insider* Special Edition 2010]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Dark Horse - Phase Two|Dark Horse: Phase Two]]" — [[Star Wars Insider 115|*Star Wars Insider* 115]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]] and [[The Best of Star Wars Insider Volume 4|*The Best of Star Wars Insider* Volume 4]])
+- *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 139|*Star Wars Insider* 139]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 161|*Star Wars Insider* 161]]
+
+## Notes and references
+
+[^DarkHorse-1]: [Star Wars Infinities: The Empire Strikes Back 1](https://www.darkhorse.com/Comics/00-213/Star-Wars-Infinities---The-Empire-Strikes-Back-1-of-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102093329/https://www.darkhorse.com/Comics/00-213/Star-Wars-Infinities---The-Empire-Strikes-Back-1-of-4))
+[^DarkHorse4-2]: [Star Wars Infinities: The Empire Strikes Back 4](https://www.darkhorse.com/Comics/00-222/Star-Wars-Infinities---The-Empire-Strikes-Back-4-of-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102150329/https://www.darkhorse.com/Comics/00-222/Star-Wars-Infinities---The-Empire-Strikes-Back-4-of-4))
+
+In other languages
+
+- [Deutsch](https://www.jedipedia.net/wiki/Das_Imperium_schl%C3%A4gt_zur%C3%BCck_(Infinities%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9E%E1%83%90%E1%83%A1%E1%83%A3%E1%83%AE%E1%83%9D_%E1%83%A8%E1%83%94%E1%83%A2%E1%83%94%E1%83%95%E1%83%90)
+- [polski](https://www.ossus.pl/biblioteka/Infinities:_The_Empire_Strikes_Back)
+
+- Related categories:
+- Star Wars Infinities: The Empire Strikes Back issues

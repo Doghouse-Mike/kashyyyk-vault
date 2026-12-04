@@ -1,0 +1,28 @@
+---
+title: "Pip Norris"
+source: "https://starwars.fandom.com/wiki/Pip_Norris"
+revision: 15857405
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Episode VII The Force Awakens production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Pip Norris** worked as a mouldmaker in the propshop of the [[2015]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^TFA-1]
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2015]] | [[Star Wars - Episode VII The Force Awakens\|*Star Wars*: Episode VII *The Force Awakens*]] | Mouldmaker[^TFA-1] |
+
+## Sources
+
+- [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+
+## Notes and references
+
+[^TFA-1]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]

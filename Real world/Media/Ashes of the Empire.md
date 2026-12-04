@@ -1,0 +1,116 @@
+---
+title: "Ashes of the Empire"
+aliases:
+  - "Asmodee Star Wars Unlimited Gift Box"
+source: "https://starwars.fandom.com/wiki/Ashes_of_the_Empire"
+revision: 15752949
+archived: 2026-12-02
+categories:
+  - "[[Category - 2026 releases]]"
+  - "[[Category - Canon media]]"
+  - "[[Category - Star Wars - Unlimited]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] Ashes of the Empire
+> ![AshesoftheEmpireLogo|250](https://static.wikia.nocookie.net/starwars/images/c/c3/AshesoftheEmpireLogo.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Publication information** | |
+> | Game | *[[Star Wars - Unlimited\|Star Wars: Unlimited]]*[^SWU-1] |
+> | Publisher | [[Fantasy Flight Games]][^SWU-1] |
+> | Publication date | [[July 17]], [[2026]][^Ashes-2] |
+> | **General information** | |
+> | No. of cards | Over 260[^SWU-1] |
+> | Preceded by | *[[A Lawless Time]]* |
+> | Followed by | *[[Homeworlds]]* |
+
+***Ashes of the Empire*** (**SWH08**) is the eighth expansion to the [[Star Wars - Unlimited|*Star Wars*: Unlimited]] trading card game by [[Fantasy Flight Games]]. It was released on [[July 17]], [[2026]].[^SWU-1]
+
+## Cover gallery
+
+![Key art|185](https://static.wikia.nocookie.net/starwars/images/9/99/SWH08-AshesoftheEmpire-KeyArt.png/revision/latest/scale-to-width-down/800)
+
+Key art
+
+![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/0/0c/SWU-AshesoftheEmpire-KeyArt.png/revision/latest/scale-to-width-down/800)
+
+Key art alternate layout
+
+![Gift box set|185](https://static.wikia.nocookie.net/starwars/images/c/c1/Costco-StarWarsUnlimitedSet.png/revision/latest/scale-to-width-down/800)
+
+Gift box set
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[8D8]] - [[Gial Ackbar]] - [[Aktropaw]] - "[[The Armorer]]" - [[Ryder Azadi]] - [[Cad Bane]] - [[Barro]] - [[Kelleran Beq]] - [[Bombardier (individual)\|Bombardier]] - [[Ezra Bridger]] - [[C1-10P]] - [[Janu Coin]] - [[Poe Dameron]] - [[Bren Derlin]] - [[Din Djarin]] - [[Morgan Elsbeth]] - [[Enoch]] - [[Boba Fett]] - [[Gideon]] - [[Din Grogu]] - [[Shin Hati]] - [[Helgait]] - [[Brendol Hux]] - [[Huyang]] - [[Kanan Jarrus]] - [[Tiaan Jerjerrod]] - [[Greef Karga]] - [[Rancor keeper]] - [[Kelnacca]] - [[Obi-Wan Kenobi]] - [[Klothow]] - [[Bo-Katan Kryze]] - [[Lakesis]] - [[Lang]] - [[Crix Madine]] - [[Majordomo]] - [[Elzar Mann]] - [[Marrok]] - [[Migs Mayfeld]] - [[The Modifier]] - [[Peli Motto]] - [[Nadura]] - [[Jod Na Nawood]] - [[Neel]] - [[Barriss Offee]] - [[Leia Skywalker Organa Solo]] - [[Garazeb Orrelios]] - [[Darth Sidious\|Sheev Palpatine]] - [[Gilad Pellaeon]] - [[Penn Pershing]] - [[Qi'ra]] - [[R5-D4]] - [[Gallius Rax]] - [[Koska Reeves]] - [[Rukh]] - [[Gar Saxon]] - [[Fennec Shand]] - [[Darth Sidious]] - [[Baylan Skoll]] - [[Anakin Skywalker]] - [[Rey Skywalker]] - [[Luke Skywalker]] - [[Rae Sloane]] - [[SM-33]] - [[Han Solo]] - [[Leia Skywalker Organa Solo]] - [[Sosha Soruna]] - [[Hera Syndulla]] - [[Jacen Syndulla]] - [[Talzin]] (Mentioned only) - [[Ahsoka Tano]] - [[Carson Teva]] - [[Ninth Sister]] - [[Jabba Desilijic Tiure]] - [[Tokkat]] - [[The Twins (2)\|The Twins]] - [[Unidentified Imperial warlord 1]] - [[Unidentified Imperial warlord 3]] - [[Unidentified Imperial warlord 4]] - [[Unidentified Imperial warlord 5]] - [[Unidentified rancor keeper]] - [[Vane]] - [[Cobb Vanth]] - [[Paz Vizsla]] - [[Pre Vizsla]] - [[Wicket Wystri Warrick]] - [[Axe Woves]] - [[Sabine Wren]] - [[Ursa Wren]] |
+| --- |
+
+Droid models
+
+| - [[Architect droid]]   - [[Mark IV architect droid]] - [[Astromech droid]]   - [[C1-series astromech droid]]   - [[R5 series astromech droid]] - [[Smelter droid]]   - [[8D-series smelter droid]] |
+| --- |
+
+Events
+
+| - [[Galactic Civil War]] |
+| --- |
+
+Locations
+
+| - [[Outer Rim Territories]]   - [[Zuma sector]]     - [[Endor system]]       - [[Endor]] |
+| --- |
+
+Organizations and titles
+
+| - [[Alliance to Restore the Republic]] - [[Galactic Empire]]   - [[Emperor]]     - [[Galactic Emperor]]   - [[Imperial Army]]     - [[Stormtrooper Corps]]       - [[Scout trooper corps]]         - [[Scout trooper]]       - [[Stormtrooper]]   - [[Imperial Officer Corps]]     - [[Imperial officer]]       - [[Imperial Navy's officer corps]] |
+| --- |
+
+Sentient species
+
+| - [[Dowutin]] - [[Duros]] - [[Ewok]] - [[Human]]   - [[Alderaanian]]   - [[Corellian]]   - [[Dathomirian]]   - [[Lothalite]]   - [[Naboo]] - [[Hutt]] - [[Lasat]] - [[Mirialan]] - [[Mon Calamari]] - [[Myykian]] - [[Nikto]]   - [[Kajain'sa'Nikto]] - [[Noghri]] - [[Twi'lek]] - [[Unidentified species (Corvus)]] - [[Yoda's species]] - [[Togruta]] - [[Twi'lek]] - [[Wookiee]] - [[Zabrak]]   - [[Dathomirian]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Capital ship]]   - [[Dreadnought]]     - [[Star Dreadnought]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]         - *[[Executor]]* - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-2 Death Star II Mobile Battle Station]]         - [[Emperor's tower (2)\|Emperor's tower]]           - [[Emperor's Throne Room]] - [[Speeder bike]]   - [[74-Z speeder bike]] - [[Starfighter]]   - [[A-wing starfighter]]   - [[Heavy assault starfighter]]     - [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]] |
+| --- |
+
+Weapons and technology
+
+| - [[Armor]]   - [[Darth Vader's armor]]   - [[Mandalorian armor]]     - [[Sabine Wren's armor]]   - [[Stormtrooper armor]] - [[Blaster]]   - [[Blaster pistol]]     - [[Defender sporting blaster pistol]]       - [[Satine's Lament]]     - [[Heavy blaster pistol]]       - [[DL-44 heavy blaster pistol]]         - [[Han's heavy blaster pistol]] - [[Cybernetics]]   - [[Mechno-arm]]     - [[L-hand 980]] - [[Lightsaber]]   - [[Shin Hati's lightsaber]]   - [[Luke Skywalker's green lightsaber]]   - [[Sith lightsaber]]     - [[Dual-phase lightsaber]]       - [[Darth Vader's lightsaber]]   - [[Sabine Wren's lightsaber]] |
+| --- |
+
+Miscellanea
+
+| - [[Clothing]] - [[Forest]] - [[Super Star Destroyer]] - [[Throne]] - [[Transparisteel]] - [[Viewport]] |
+| --- |
+
+## Sources
+
+- [Star Wars: Unlimited – Ashes of the Empire First Look](https://www.youtube.com/watch?v=zYvgMP2xhLs) on the official [[Fantasy Flight Games]] [YouTube channel](https://www.youtube.com/c/FantasyFlightGames1) ([backup link](https://web.archive.org/web/20260401195852/https://www.youtube.com/watch?v=zYvgMP2xhLs))
+- [Ashes of the Empire](https://www.starwarsunlimited.com/articles/ashes-of-the-empire) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260420032916/https://www.starwarsunlimited.com/articles/ashes-of-the-empire))
+- [Star Wars: Unlimited - A Message from the Team](https://www.starwarsunlimited.com/articles/a-message-from-the-team) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260101014825/https://www.starwarsunlimited.com/articles/a-message-from-the-team))
+
+## External links
+
+- [Ashes of the Empire](https://www.starwarsunlimited.com/products/set-8-ashes-of-the-empire) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260605041124/https://www.starwarsunlimited.com/products/set-8-ashes-of-the-empire))
+
+## Notes and references
+
+[^SWU-1]: [Ashes of the Empire](https://www.starwarsunlimited.com/articles/ashes-of-the-empire) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260420032916/https://www.starwarsunlimited.com/articles/ashes-of-the-empire))
+[^Ashes-2]: [Ashes of the Empire](https://www.starwarsunlimited.com/products/set-8-ashes-of-the-empire) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20260605041124/https://www.starwarsunlimited.com/products/set-8-ashes-of-the-empire))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Ashes_of_the_Empire)

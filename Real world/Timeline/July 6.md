@@ -1,0 +1,39 @@
+---
+title: "July 6"
+aliases:
+  - "Jul 6"
+source: "https://starwars.fandom.com/wiki/July_6"
+revision: 15682826
+archived: 2026-12-02
+categories:
+  - "[[Category - Dates]]"
+kind: "Timeline"
+tags:
+  - fandom/starwars
+---
+**July 6** is the 187th day of the year (188th in leap years), with 178 days remaining.
+
+- [[1977]] – [[Bradford Young]] is born.
+- [[1985]] – [[Return of the Jedi Weekly 107|*Return of the Jedi Weekly* 107]] published.
+- [[1998]] – *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]* and *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]* published.
+- [[1999]] – *[[Hard Merchandise]]* published.
+- [[2010]] – *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* published.
+- [[2016]] – [[Han Solo 2|*Han Solo* 2]] published.
+- 2016 – [[Poe Dameron 4|*Poe Dameron* 4]] published.
+- 2016 – [[Star Wars Rebels Magazine 20|*Star Wars Rebels* Magazine 20]] published in Germany.
+- [[2017]] – "[[The Padawan Path]]" airs on YouTube.
+- [[2021]] – *[[Star Wars Legends Epic Collection - The Old Republic Vol. 4|Star Wars Legends Epic Collection: The Old Republic Vol. 4]]* published.
+- [[2022]] – [[Halcyon Legacy 4|*Halcyon Legacy* 4]] published.
+
+## External links
+
+- [July 6](https://en.wikipedia.org/wiki/July_6) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Juli_6)
+- [español](https://starwars.fandom.com/es/wiki/6_de_julio)
+- [ქართული](https://starwars.fandom.com/ka/wiki/6_%E1%83%98%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/7%E6%9C%886%E6%97%A5)
+- [suomi](https://www.jedipedia.fi/wiki/6._hein%C3%A4kuuta)
+- [Türkçe](https://starwarsturkiye.com/wiki/6_Temmuz)

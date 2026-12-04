@@ -1,0 +1,127 @@
+---
+title: "The High Republic: Mission to Disaster (audiobook)"
+aliases:
+  - "The High Republic: Mission to Disaster (audiobook)"
+source: "https://starwars.fandom.com/wiki/The_High_Republic:_Mission_to_Disaster_(audiobook)"
+revision: 15322897
+archived: 2026-12-03
+categories:
+  - "[[Category - 2022 releases]]"
+  - "[[Category - Canon media]]"
+  - "[[Category - Star Wars - The High Republic middle-grade audiobooks]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] The High Republic: Mission to Disaster
+> ![The High Republic Mission to Disaster audiobook|250](https://static.wikia.nocookie.net/starwars/images/8/82/The_High_Republic_Mission_to_Disaster_audiobook.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Author(s) | [[Justina Ireland]][^Audiobook-1] |
+> | Narrator(s) | [[Keylor Leigh]][^Audiobook-1] |
+> | Cover artist(s) | [[Petur Antonsson]][^Novel-2] |
+> | **Publication information** | |
+> | Publisher | [[Disney–Lucasfilm Press]][^Audiobook-1] |
+> | Release date | [[January 4]], [[2022]][^Ebook-audio-3] |
+> | Media type | Digital audiobook[^Audiobook-1] |
+> | Run time | 5 hours 6 minutes\<br>(306 minutes)[^Audiobook-1] |
+> | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9781368080750 |
+> | **Chronology** | |
+> | Timeline | [[230 BBY]][^Date-4] |
+> | Series | *[[Star Wars - The High Republic\|Star Wars: The High Republic]]* (Phase I) |
+> | Preceded by | [[The High Republic - Race to Crashpoint Tower (audiobook)\|*Race to Crashpoint Tower*]] |
+
+***The High Republic: Mission to Disaster*** is the unabridged audio version of the [[Canon|canon]] junior novel [[The High Republic - Mission to Disaster|of the same name]], written by [[Justina Ireland]]. It was narrated by [[Keylor Leigh]] and was released by [[Disney–Lucasfilm Press]] on [[January 4]], [[2022]].
+
+## Publisher's summary
+
+***Two hundred years before the events of*** **Star Wars: The Phantom Menace'''***, in the era of the glorious High Republic, the Jedi are the guardians of peace and justice in the galaxy!'*
+
+*The Jedi think the dreaded Nihil marauders have been all but defeated. Their leader is on the run and their numbers have dwindled. Jedi Knight Vernestra Rwoh hopes this means she will finally have time to really train her Padawan, Imri Cantaros—but reports of a Nihil attack on Port Haileap soon dash those hopes. For not only have the Nihil attacked the peaceful outpost, they have abducted Vernestra and Imri's friend, Avon Starros. The two Jedi set off for Port Haileap, determined to figure out where the Nihil have taken their friend. Meanwhile, Avon must put her smarts and skills to the ultimate test as she fights for survival among the Nihil—and uncovers a sinister plan. Can Vernestra and Imri find their friend before disaster strikes?*
+
+***The New York Times best-selling series continues.... For light and life!***[^Audiobook-1]
+
+## Plot summary
+
+## Media
+
+### Editions
+
+- ISBN 9781368080750; [[January 4]], [[2022]];[^Ebook-audio-3] [[Disney–Lucasfilm Press]]; Digital audiobook[^Audiobook-1]
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Hackrack Bep]] - [[Bobert]] (First appearance) - [[Jorinda Boffrey]] (First appearance) - [[Imri Cantaros]] - [[Chiri]] (Indirect mention only) - [[Klinith Da]] (Indirect mention only) - [[Lourna Dee]] (Mentioned only) - [[Porter Engle]] (Mentioned only) - [[Gemmy]] (First appearance) - [[Gino'le]] - [[Stellan Gios]] (Mentioned only) - [[Loden Greatstorm]] (Mentioned only) - [[Gwishi]] (Mentioned only) - [[J-6]] - [[Velko Jahen]] - [[Janex]] (Indirect mention only) - [[Kohta Jarik]] (First mentioned) - [[Sachary Jeffington]] (First appearance) - [[Sachary Jeffington's aide]] (First appearance) - [[Rodor Keen]] - [[Kemp]] (First mentioned) - [[Glenna Kip]] - [[Koko (Port Haileap)\|Koko]] (First mentioned) - [[Avar Kriss]] - [[Krylind]] (First appearance) - [[Layne]] (First mentioned) - [[Liam (Hetzal Prime)\|Liam]] (First appearance) - [[Deva Lompop]] - [[Tracer Lore]] (First appearance) - [[Marsabi]] (Mentioned only) - [[Estala Maru]] - [[Zadina Mkampa]] (First appearance) - [[Nubarron]] (Mentioned only) - [[Petri]] (First appearance) - [[Sha'nai Plouth]] (First appearance) - [[Sha'nai Plouth's father]] (First mentioned) - [[Gol Ponk]] (First appearance) - [[Nyla Quinn]] (First appearance) - [[Rascal]] (First appearance) - [[Rico]] (First appearance) - [[Marchion Ro]] (Mentioned only; in the opening crawl) - [[Royce (Nihil)\|Royce]] (First appearance) - [[Vernestra Rwoh]] - [[Mian San]] (First mentioned) - [[Mari San Tekka]] (Mentioned only) - [[Murphis Sewellis]] (First mentioned) - [[Lina Soh]] (Mentioned only) - [[Jordanna Sparkburn]] (Mentioned only) - [[Yacek Sparkburn]] (First appearance) - [[Squib (Nihil)\|Squib]] (First appearance) - [[Sskeer]] (Mentioned only) - [[Avon Sunvale\|Avon Starros]] - [[Ghirra Starros]] - [[Starstriker]] (Indirect mention only) - [[Douglas Sunvale]] (Mentioned only) - [[Talia (Togruta)\|Talia]] (First appearance) - [[Ghal Tarpfen]] (Mentioned only) - [[Theo]] (First appearance) - [[Keeve Trennis]] (Mentioned only) - [[Unidentified geologist]] (First mentioned) - Unidentified human Nihil (First appearance) - [[Unidentified human woman (Dalna)\|Unidentified human woman]] (First appearance) - Unidentified local city administrator (First mentioned) - [[Unidentified Mirialan girl]] (First appearance) - [[Unidentified Quarren Nihil]] (First appearance) - [[Unidentified Toydarian Nihil]] (First appearance) - [[Annabet Ursul]] (First mentioned) - [[Lyssa Votz]] (First appearance) - [[Weft]] (Mentioned only) - [[Honesty Weft]] - Honesty Weft's friend (First mentioned) - [[Honesty Weft's mother]] (Indirect mention only) - [[Kara Xoo]] - [[Yeet]] (First appearance) - [[Zian]] (First appearance) |
+| --- |
+
+Organisms
+
+| - [[Bantha]] (Mentioned only) - [[Boolsa]] (First appearance) - [[Cattle]] (Mentioned only) - [[Dewback]] (Mentioned only) - [[Feline]]   - [[Cat]]     - [[Tooka]] - [[Fish]] (Mentioned only)   - [[Moon fish]] (First mentioned) - [[Handsy]] (Mentioned only) - [[Lizard]]   - [[Ice gator]] (First appearance) - [[Puffball (creature)\|Puffball]] (First appearance) - [[Dog\|Pup]] (Mentioned only) - [[Ronk]] (First mentioned) - [[Snake]] (Mentioned only) - [[Snipe]] (First mentioned) - [[Trappu]] (First appearance) |
+| --- |
+
+Droid models
+
+| - [[Astromech droid]] (Mentioned only) - [[Firefighter droid\|Firefighting droid]] - [[Maintenance droid]] (Mentioned only) - [[Medical droid]] - [[Nanny droid]] (First identified as childcare droid) - [[Protocol droid]] - [[Security droid]] |
+| --- |
+
+Events
+
+| - [[Republic Era]]   - [[High Republic Era]]     - [[Attack at an outpost near Tiikae]] (First mentioned)     - [[Attack on Thelj]] (First mentioned)     - [[Dalnan evacuation]] (First identified as Dalnan evacuation)     - [[Dedication of the Starlight Beacon]] (Mentioned only)     - [[Destruction of Starlight Beacon]] (Indirectly mentioned only; in the opening crawl)     - [[Drengir crisis]] (Indirect mention only)       - [[Assault on Starlight Beacon]] (Indirect mention only)     - [[Great Hyperspace Disaster\|Great Disaster]] (Mentioned only)     - [[Kidnapping of Avon Starros]] (Mentioned only)     - [[Night of Sorrow]] (Mentioned only) (First identified as Night of Sorrow)     - [[Nihil conflict]]       - [[Attack on Dalna]] (First mentioned)       - [[Attack on Hon-Tallos]] (First mentioned)       - [[Attack on Port Haileap]] (First appearance)       - [[Battle of Grizal]] (Indirect mention only)       - [[Battle for No-Space]] (Indirect mention only)       - [[Battle at Gravity's Heart\|Mission in the Berenge Sector]] (Mentioned only)       - [[Mission to Dalna]] (First appearance)       - [[Attack on the Steady Wing\|*Steady Wing* disaster]] (Mentioned only)       - [[Wevo crisis]] (Mentioned only) (First identified as tragedy on Wevo)     - [[Republic Fair]] (Mentioned only)       - [[Valo Republic Fair]] (Mentioned only)     - [[Soikan conflict]] (Mentioned only) (First identified as Soikan civil war) |
+| --- |
+
+Locations
+
+| - [[The galaxy]]   - [[Core Worlds]] (Mentioned only)     - [[Coruscant]] (Mentioned only)       - [[Imperial Palace\|Jedi Temple]] (Mentioned only)     - [[Hosnian Prime]] (Mentioned only)   - [[Hynestia Prime\|Hynestia]] (Mentioned only)   - [[Inner Rim Territories]] (Mentioned only)     - [[Soika]] (Mentioned only)   - [[Krylind's village]] (First mentioned)   - [[Mid Rim Territories]]     - [[Kirima]]     - [[Naboo]] (Mentioned only)       - [[Lake Country]] (Mentioned only)   - [[Outer Rim Territories]]     - [[Berenge sector]] (Mentioned only)     - [[Galactic Frontier]]       - [[Hetzal Prime]] (Mentioned only)       - [[Tiikae]] (Mentioned only)       - [[Tunka sector]]         - [[Dalnan sector]]           - [[Dalnan system]] (First identified as Dalnan system)             - [[Dalna]]               - [[Bensha Fault]] (First appearance) (Appears in hologram)                 - [[Luftall River]] (First appearance) (Appears in hologram)               - [[Bragh Ocean]] (First mentioned)               - [[Dalna farm village]] (First mentioned)               - [[Dalna temple]] (First appearance) (First identified as Dalna temple)                 - [[Dalna temple archives]] (First appearance)                 - [[Dalna temple brook]] (First appearance)                 - [[Meditation garden]] (First mentioned)               - [[Hansibel Island]] (First appearance)                 - [[Hansibel Island emergency shelter]] (First mentioned)               - [[Maawat Juncture]] (First appearance) (Appears in hologram)               - [[Maawat Mountains]] (First appearance)                 - [[Nihil encampment (2)\|Nihil encampment]] (First appearance)                   - Mkampa's lab (First appearance)                 - Unidentified valley (First mentioned)               - [[Saludad]] (First appearance) (First identified as Saludad)                 - Administrator's office (First mentioned)                 - Council chambers (First appearance)                 - President's house (First appearance)                 - Security office (First appearance)                 - [[Vice president's house]] (First appearance)               - [[South meadowlands]] (First mentioned)           - [[Eiram system]]           - [[Haileap system]]             - [[Haileap]]               - [[Port Haileap]]                 - Glenna Kip's lab (First appearance)                 - [[Koko Noodle]] (First appearance) (Wreckage only)             - [[Wevo]] (Mentioned only)       - [[Valo]] (Mentioned only)     - [[Hon-Tallos]] (Mentioned only)       - [[Hon-Tallos temple]] (Mentioned only)     - [[No-Space]] (Mentioned only)       - [[Great Hall of the Nihil]] (Indirect mention only)     - [[Thelj]] (First mentioned)   - [[Unidentified outpost (Nihil)\|Unidentified outpost]] (First mentioned) |
+| --- |
+
+Organizations and titles
+
+| - [[Administrator]] - [[Aide]] - [[Ambassador]] (Mentioned only) - [[Archivist]] - [[Captain]] - [[Chandrila Star Line\|Chandrila Charter Company]] (First appearance) - [[Chef]] - [[Chief of Medical Operations]] - [[Dalnan]]   - [[Dalnan Council]] (First appearance) (Voice only)   - [[Dalnan government]] (First mentioned)   - [[Emergency corps]] (First mentioned)   - [[Protection corps]] (First appearance)   - [[Security corps]] (First mentioned) - [[Deputy]] (Mentioned only) - [[Doctor]] - [[Engineer]] - [[Envoy]] (Mentioned only) - [[Farmer]] (Mentioned only) - [[Galactic Republic]]   - Republic administration corps   - [[Republic Defense Coalition]] (Mentioned only)     - Republic Defense troop (First mentioned)   - Republic survey team (First mentioned)   - [[Senator]]   - [[Supreme Chancellor]] (Mentioned only) - [[Hutt Clan]] (Mentioned only) - Jahen clan - [[Jedi Order]]   - [[Jedi]]   - [[Jedi archivist]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]] - [[Librarian]] (Mentioned only) - [[Marshal]] - [[Technician\|Mechanic]] - [[Navigator]] (Mentioned only) - [[Nihil]]   - [[Cloud (rank)\|Cloud]] (Mentioned only)   - [[Eye of the Nihil]] (Mentioned only)   - [[Storm (rank)\|Storm]] (Mentioned only)   - [[Strike]]     - Squib's Strike (First appearance)   - [[Tempest]]     - [[Kara Xoo's Tempest]] (First identified as Kara Xoo's Tempest)   - [[Tempest Runner]] - [[Pilot]] - [[Pirate]] - [[President]] - [[Professor]] - [[Quartermaster]] (Mentioned only) - [[San Tekka clan]] (Mentioned only) - Sparkburns (First appearance) - [[Scientist]]   - [[Geologist]] (Mentioned only) - [[Chief of Security\|Security chief]] - [[Slicer]] - [[Spy]] - [[Starros Clan]] (First identified as Starros Clan) - [[Tailor]] (Mentioned only) - [[Troop]] (Mentioned only) - [[Unidentified local group]] (Indirect mention only) - [[Vice President]] |
+| --- |
+
+Sentient species
+
+| - [[Anacondan]] - [[Delphidian]] - [[Devaronian]] - [[Drengir]] (Mentioned only) - [[Gran]] - [[Human]]   - [[Genetian]] - [[Ithorian]] - [[Kage]] - [[Kel Dor]] - [[Kessurian]] - [[Meerian]] (First appearance) - [[Mirialan]] - [[Mon Calamari]] (Mentioned only) - [[Pantoran]] - [[Quarren]] - [[Shani]] - [[Siniteen]] - [[Soikan]] - [[Theelin]] - [[Togruta]] - [[Toydarian]] - [[Trandoshan]] - [[Twi'lek]] - [[Umbaran]] - [[Vodran (species)\|Vodran]] - [[Wookiee]] - [[Zygerrian]] (Mentioned only) |
+| --- |
+
+Vehicles and vessels
+
+| - [[Glider (vehicle)\|Glider]] (Mentioned only) - [[Repulsorcraft]]   - [[Speeder]]     - [[Landspeeder]]     - [[Speeder bike]] - [[Space station]]   - [[Dalnan satellite]] (First mentioned)   - [[Gravity's Heart]] (Mentioned only)   - Haileap's communications relay (First mentioned)   - [[Starlight Beacon]]     - [[Engineering (Starlight Beacon)\|Engineering]] (Mentioned only)     - [[Hub (Starlight Beacon)\|Hub]](First identified as Command center)     - [[Jedi quarter]]       - Imri Cantaros' quarters (First appearance)     - [[Marshal's office]]     - [[Republic and delegation lodging]]       - [[Hackrack Bep's quarters]] (First appearance)     - [[Starlight Beacon's library]]     - [[Starlight Beacon's medcenter]]     - [[Starlight Beacon dining facility]] - [[Starship]]   - [[Freighter\|Cargo vessel]]   - [[Cruiser]]     - [[Longbeam-class corvette\|Longbeam cruiser]] (Mentioned only)     - [[Star Cruiser]]       - [[Purrgil-class starcruiser\|*Purrgil*-class starcruiser]] (as *Purgill*-class)         - [[MPO-1400 Purgill-class star cruiser\|MPO-1400 *Purgill*-class star cruiser]]           - *[[Halcyon]]* (First appearance)             - [[Bridge (Halcyon)\|Bridge]] (First appearance)       - *[[Steady Wing]]* (Mentioned only)   - Planet jumper (First mentioned)   - *[[Poisoned Barb]]*   - [[Prison ship\|Prison hauler]] (Mentioned only)   - [[Shuttle]]     - [[T-1 shuttle (Jedi Order)\|T-1 shuttle]]       - *[[Wishful Thinking]]* (First appearance)   - [[Skiff]]   - Skipper (First appearance)   - [[Starfighter]] (Wreckage only)     - [[Jedi Vector]] (Wreckage only)   - [[Strikeship\|Strike ship]] (Mentioned only)   - [[Transport]] (Mentioned only)   - [[Unidentified Nihil hauler]] (First appearance)   - *[[Varonchagger]]* (Indirect mention only) - [[Wagon]] (First [[Canon\|canonically]] mentioned) |
+| --- |
+
+Weapons and technology
+
+| - [[Afterburner]] - [[Armor]]   - [[Helmet]] - Atmospheric mixer (First appearance) - Atmospheric shield (First appearance) - [[Barrel]] - [[Binoculars]]   - [[Electrobinoculars]]     - [[Macrobinoculars]] - [[Blaster]]   - [[Safety]] (Mentioned only) - [[Bomb]] (Mentioned only) - [[Breath mask]]   - [[Antiox breath mask]] - [[Camera]] (Mentioned only) - [[Chiller]] (First appearance) - [[Circuit board - Legends\|Circuit board]] (First appearance) - [[Comlink]] - [[Comm unit]] - [[Communications relay]] (Mentioned only) - [[Computer]] (Mentioned only)   - [[Navigation computer\|Navicomputer]] (Mentioned only) - [[Control panel]] - [[Crystal matrix]] (First appearance)   - Triple-density crystal matrix (First mentioned) - Crystal matrix analyzer (First appearance) - Crystal splicer (First appearance) - [[Cybernetics]] - [[Databank]] (Mentioned only) - [[Datapad]] - Diode (First appearance) - [[Droid]] - [[Electronic translator]]   - [[Translating vocoder]]     - [[Translator collar]] - [[Engine]]   - [[Sublight engine]] (Mentioned only) - Focuser (First mentioned) - [[Fusion matrix]] (First appearance) - [[Gravity well projector]] (Mentioned only) - [[Groundquake machine]] (First appearance) - Heddle construct (First appearance) - [[Hologame\|Holo game]]   - *[[Sky Command]]* (First appearance) - [[Hologram]] - [[Holomap]] - [[Holomessage]] - [[HoloNet]] (Mentioned only) - [[Holorecorder]] (Mentioned only) - [[Hydrospanner]] (Mentioned only) - [[Hyperdrive]] (Mentioned only)   - [[Path engine]] (Mentioned only) - [[Intercom]] - [[Life support]] (Mentioned only) - [[Lightsaber]]   - [[Imri Cantaros' second lightsaber]]   - [[Imri's lightsaber]] (Mentioned only)   - [[Lightwhip]]     - [[Vernestra Rwoh's purple-bladed lightsaber\|Vernestra Rwoh's lightsaber]]   - [[Lyssa Votz' lightsaber]] (First appearance) - [[Lock]]   - Stebbish Series Y (First appearance) - [[Lonnigan duplicating apparatus]] (First appearance) - [[Magnet]] - [[Mertigan]] (First appearance) - Navigation matrix (First mentioned) - [[Navigational beacon]] (Mentioned only) - Oscilloscope (First appearance) - [[Photoreceptor]] - [[Rebreather]] - [[Stuncuffs\|Restraints]] - [[Satellite]] (Mentioned only) - [[Sensor]] (Mentioned only) - [[Shower]] (Mentioned only) - Sublight regulator (First mentioned) - [[Sword]] (Mentioned only) - [[Tool kit]] (Mentioned only) - [[Power harpoon and tow cable\|Tow cable]] - [[Tractor beam]] (Mentioned only) |
+| --- |
+
+Miscellanea
+
+| - [[Amphibian]] - [[Atmosphere]] - [[Blanket]] - [[Entry ramp\|Boarding ramp]] - [[Braid]]   - [[Padawan braid]] - [[Brain]] (Mentioned only) - [[Bridge (starship)\|Bridge]] - [[Canteen]] - [[Capital]] - [[City]] - [[Claw]] - [[Clothing]]   - [[Bandolier]]   - [[Belt]]   - [[Boot]]   - [[Environment suit\|EVA suit]]   - [[Goggles]]   - [[Holster]]   - [[Jacket]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]]   - [[Turban]] - [[Color]] - [[Cockpit]] - [[Comet]] (Mentioned only) - [[Galactic Credit Standard\|Credit]] (Mentioned only) - [[Crystal]]   - [[Kyber crystal]]     - [[Synthetic kyber crystal]]       - [[Sunvale crystal]] (First appearance)   - [[Lystrater]] (First mentioned)   - [[Quartz]] crystal (Mentioned only)   - [[Starros crystal]] (First mentioned) - [[Cyborg]] - [[Death]] (Mentioned only) - [[Distress signal]] - [[Hangar\|Docking bay]] - [[Doll]] - [[Dream]] (Mentioned only) - [[Ear]] - Emergency shelter (First mentioned) - [[Eye]] - [[Factory]] (Mentioned only) - [[Farm]] (Mentioned only) - [[Fire]] - [[Foodstuff]]   - [[Bocha]] (First mentioned)   - [[Bread]]   - [[Cheese]]   - [[Fruit]]     - [[Berry]]       - [[Durga berry]] (First appearance)       - [[Gnostra berry]]       - Kava berry (First mentioned)   - [[Instant bun]] (First appearance)   - [[Noodle]] (Mentioned only)     - [[Spicy noodles]] (First mentioned)   - [[Pie]]     - Vegetable pie (First appearance)   - [[Ration pack]]   - [[Sandwich]]   - [[Stew]]     - [[Joppa stew]]   - [[Sweetdrink]] (First appearance)   - [[Sugar]]   - [[Vegetable]]   - [[Wine]] (Mentioned only)     - [[Gnostra berry wine]] (Mentioned only) - [[The Force]]   - [[Cosmic Force]]   - [[Force power]]     - [[Disturbance in the Force]]     - [[Force-bond]]     - [[Force jump]]     - [[Force vision]]     - [[Telekinesis]]       - [[Force push]]   - [[Force-sensitive]]   - [[Light side of the Force]] (Mentioned only)   - [[Living Force]]   - [[Meditation]] - [[Forest]] - [[Fuel]] (Mentioned only) - [[Galaxy]] - [[Garden]] - [[Gas]]   - [[Tibanna]] (Mentioned only)   - [[War cloud]] - [[Gas canister]] - [[Glass]] - [[Gravity]] - [[Gravity well]] (Mentioned only) - [[Groundquake]] - [[Hair]] - [[Headache]] - [[Heart]] (Mentioned only) - [[Hetzalian]] - Hot spring (First appearance) - [[Hyperspace]] - [[Hyperspace route]] (Mentioned only) - [[Medical bay\|Infirmary]] (Mentioned only) - [[Jedi temple]] - [[Jedi training (2)\|Jedi training]] - Kemp's theory of conservation (First mentioned) - [[Kilometer]] - [[Laboratory]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[For Light and Life]]"     - "[[Stars (phrase)\|Stars]]"   - [[Huttese]]   - [[Ithorese]]   - [[Shyriiwook]] - [[Layne's coefficient]] (First mentioned) - [[Leather]] - [[Lekku]] - [[Library]] - [[Lightsaber combat]]   - [[Lightsaber duel]]   - "[[Solah]]" - [[Magma]] - [[Map]] (Appears in hologram) - [[Marriage]] (Indirect mention only) - [[Medcenter]] - [[Metal]] - [[Meter]] - [[Montral]] - [[Moon]] - [[Mountain]] - [[Mouth]] - Murphis Sewellis's theory (First mentioned)   - Murphis Sewellis's treatise (First mentioned) - [[Near-human (2)\|Near-human]] - [[Nectar]]   - [[Hygge nectar]] (First appearance) - [[Nose]] - [[Observation deck]] - [[Ocean]] - [[Oil]] (Mentioned only)   - Joba oil (First mentioned) - [[Parent]] - [[Path]] (Mentioned only) - [[Perfume]] (First appearance) - [[Pillow]] - [[Planet]] - [[Plant]]   - [[Bush]]     - [[Gnostra bush]] (First appearance)   - [[Flower]]     - [[Lompop]] (First appearance)   - [[Grass]]   - [[Moss]]   - [[Tree]]     - [[Marblewood tree]] - [[Plasma]] - [[Plasticene]] - [[Poison]] - [[Politics]] (Mentioned only) - [[Prison]] (Mentioned only) - [[Prisoner]] - [[Radiation]] - [[Ransom]] (Mentioned only) - [[Realspace]] - [[Refresher]] (Mentioned only) - [[Refugee]] - [[Reptile]] - [[Season]] (Mentioned only)   - [[Summer]] (Mentioned only) - [[Sector]] - [[Seismic Events and Their Role in Force Confluences]] (First mentioned) - [[Slavery]] (Mentioned only) - [[Sleep]] - [[Space walk]] - [[Spacefaring]] (Mentioned only) - [[Species]] - [[Spoon]] - [[Star]] - Steelton (First appearance) - [[Stomach]] - [[Stone]] - [[Stun]] - [[Sulfur]] - [[Tandem jump]] (First mentioned) - [[Tattoo]] - [[Temperature]] - [[Terraforming]] (Mentioned only) - [[Throne]] - [[Time]]   - [[Second]]   - [[Standard century]]   - [[Standard day]]   - [[Standard decade]]   - [[Standard hour]]   - [[Standard minute]]   - [[Standard month]]   - [[Standard week]]   - [[Standard year]] - [[Tongue]] - [[Tooth]] - [[Torture]] (Mentioned only) - [[University]] (Mentioned only) - [[Toilet\|Vac tube]] (Mentioned only) - [[Viewport]] - [[Volcano]] - [[Water]] - [[Youngling]] |
+| --- |
+
+## Notes and references
+
+[^Audiobook-1]: [Mission to Disaster (eBook and Audiobook)](https://books.disney.com/book/mission-to-disaster-digital) on [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide)'s [official website](https://books.disney.com) ([backup link](https://web.archive.org/web/20220215001425/https://books.disney.com/book/mission-to-disaster-digital))
+[^Novel-2]: *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]*
+[^Ebook-audio-3]: [[Justina Ireland]] ([@justinaireland](https://twitter.com/justinaireland)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/justinaireland/status/1478377755934867462)): "Surprise! The ebook and audio book of Mission to Disaster released today because why not? For those wondering, Mission Disaster occurs BEFORE Fallen Star. No major spoilers if you read them out of order, though!" ([backup link](https://web.archive.org/web/20220104180314/https://twitter.com/justinaireland/status/1478377755934867462)) (screenshot)
+[^Date-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]* to [[230 BBY]].
+
+## External links
+
+- [Mission to Disaster (eBook and Audiobook)](https://books.disney.com/book/mission-to-disaster-digital) on [Disney Publishing Worldwide](https://en.wikipedia.org/wiki/Disney_Publishing_Worldwide)'s [official website](https://books.disney.com) ([backup link](https://web.archive.org/web/20220215001425/https://books.disney.com/book/mission-to-disaster-digital))
+- [Star Wars: The High Republic: Mission to Disaster](https://play.google.com/store/audiobooks/details/Justina_Ireland_Star_Wars_The_High_Republic_Missio?id=AQAAAEB8tEj0JM) on the [Google Play](https://en.wikipedia.org/wiki/Google_Play) [website](https://play.google.com/store) ([backup link](https://web.archive.org/web/20251124200101/https://play.google.com/store/audiobooks/details/Justina_Ireland_Star_Wars_The_High_Republic_Missio?id=AQAAAEB8tEj0JM))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/La_Haute_R%C3%A9publique_:_Mission_catastrophe_(livre_audio%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90:_%E1%83%9B%E1%83%98%E1%83%A1%E1%83%98%E1%83%90_%E1%83%99%E1%83%90%E1%83%A2%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%A4%E1%83%98%E1%83%A1%E1%83%99%E1%83%94%E1%83%9C_(%E1%83%90%E1%83%A3%E1%83%93%E1%83%98%E1%83%9D%E1%83%AC%E1%83%98%E1%83%92%E1%83%9C%E1%83%98%29)

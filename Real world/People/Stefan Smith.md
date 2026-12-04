@@ -1,0 +1,55 @@
+---
+title: "Stefan Smith"
+source: "https://starwars.fandom.com/wiki/Stefan_Smith"
+revision: 15844926
+archived: 2026-12-03
+categories:
+  - "[[Category - Star Wars - Obi-Wan Kenobi production staff]]"
+  - "[[Category - Star Wars - Skeleton Crew production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Stefan Smith** worked as a Musician on several live-action *[[Star Wars]]* television series.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2022]] | ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* — "[[Part III]]" | Musician |
+| 2022 | ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi\|Star Wars: Obi-Wan Kenobi]]* — "[[Part V]]" | Musician |
+| [[2024]] | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Way, Way Out Past the Barrier]]" | Musician |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Can't Say I Remember No At Attin]]" | Musician |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[You Have a Lot to Learn About Pirates]]" | Musician |
+| 2024 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]" | Musician |
+| [[2025]] | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]" | Musician |
+| 2025 | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]" | Musician |
+
+## Sources
+
+- ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part III]]"
+- ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part V]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Way, Way Out Past the Barrier]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Can't Say I Remember No At Attin]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[You Have a Lot to Learn About Pirates]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Zero Friends Again]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[We're Gonna Be In So Much Trouble]]"
+- ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[The Real Good Guys]]"

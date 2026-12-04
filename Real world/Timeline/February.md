@@ -1,0 +1,424 @@
+---
+title: "February"
+aliases:
+  - "Feb"
+source: "https://starwars.fandom.com/wiki/February"
+revision: 15770234
+archived: 2026-12-02
+categories:
+  - "[[Category - Dates]]"
+kind: "Timeline"
+tags:
+  - fandom/starwars
+---
+**February** is the second month of the year in the [Gregorian calendar](https://en.wikipedia.org/wiki/Gregorian_calendar). It has 28 days, 29 on leap years.
+
+## Births & deaths
+
+- **[[February 1|Feb 1]]** – [[Tony Baxter]] is born in 1947.
+- **Feb 1** – [[Gilbert Hernandez]] is born in 1957.
+- **Feb 1** – [[Meg Cabot]] is born in 1967.
+- **Feb 1** – [[Robin Sachs]] dies in 2013.
+- **Feb 1** – [[Robert Turk]] dies in 2017.
+- **[[February 2|Feb 2]]** – [[Jackie Burroughs]] is born in 1939.
+- **Feb 2** – [[Brent Spiner]] is born in 1949.
+- **Feb 2** – [[Adam Christopher]] is born in 1978.
+- **[[February 3|Feb 3]]** – [[Trisha Noble]] is born in 1944.
+- **Feb 3** – [[Jimmy Vee]] is born in 1959.
+- **Feb 3** – [[Paul Venables]] is born in 1962.
+- **Feb 3** – [[Warwick Davis]] is born in 1970.
+- **Feb 3** – [[Joe Alaskey]] dies in 2016.
+- **[[February 4|Feb 4]]** – [[Julianne Buescher]] is born in 1965.
+- **Feb 4** – [[Asif Ali]] is born in 1986.
+- **Feb 4** – [[Richard Bonehill]] dies in 2015.
+- **[[February 5|Feb 5]]** – [[Marjorie Eaton]] is born in 1901.
+- **Feb 5** – [[Robin Sachs]] is born in 1951.
+- **Feb 5** – [[Stuart Freeborn]] dies in 2013.
+- **[[February 6|Feb 6]]** – [[D.C. Douglas]] is born in 1966.
+- **Feb 6** – [[David Hayter]] is born in 1969.
+- **Feb 6** – [[Moses Ingram]] is born in 1994.
+- **Feb 6** – [[John Alvin]] dies in 2008.
+- **Feb 6** – [[Stuart Freeborn]] dies in 2013.
+- **[[February 7|Feb 7]]** – [[Kevin Schon]] is born in 1958.
+- **Feb 7** – [[Alastair Duncan]] is born in 1958.
+- **Feb 7** - [[Tait Fletcher]] is born in 1971.
+- **Feb 7** – [[Arif S. Kinchen]] is born in 1973.
+- **Feb 7** – [[Jett Lucas]] is born in 1993.
+- **[[February 8|Feb 8]]** – [[John Williams]] is born in 1932.
+- **Feb 8** – [[Nick Nolte]] is born in 1941.
+- **Feb 8** – [[Ethan Phillips]] is born in 1955.
+- **Feb 8** – [[April Stewart]] is born in 1968.
+- **Feb 8** – [[Brendan Wayne]] is born in 1972.
+- **Feb 8** – [[Seth Green]] is born in 1974.
+- **Feb 8** – [[Sharon Duncan-Brewster]] is born in 1976.
+- **Feb 8** – [[Josh Keaton]] is born in 1979.
+- **Feb 8** – [[Liam McIntyre]] is born in 1982.
+- **[[February 9|Feb 9]]** – [[Mary Jo Duffy]] is born in 1954.
+- **Feb 9** – [[Timothy Truman]] is born in 1956.
+- **Feb 9** – [[Dan Bloom]] is born in 1969.
+- **Feb 9** – [[Dylan Haggerty]] is born in 1969.
+- **Feb 9** – [[Phil Brown]] dies in 2006.
+- **Feb 9** – [[Alethea McGrath]] dies in 2016.
+- **[[February 10|Feb 10]]** – [[Laura Dern]] is born in 1967.
+- **Feb 10** – [[Steve Gerber]] dies in 2008.
+- **Feb 10** – [[Ravi Cabot-Conyers]] is born in 2011.
+- **Feb 10** – [[David Anthony Pizzuto]] dies in 2012.
+- **Feb 10** – [[Patrick Jordan]] dies in 2020.
+- **[[February 11|Feb 11]]** – [[Pat Welsh]] is born in 1915.
+- **Feb 11** – [[Lee Tockar]] is born in 1969.
+- **Feb 11** – [[William Conrad]] dies in 1994.
+- **Feb 11** – [[Brian Daley]] dies in 1996.
+- **Feb 11** – [[Tony Pope]] dies in 2004.
+- **[[February 12|Feb 12]]** – [[Terry Bisson]] is born in 1942.
+- **Feb 12** – [[Raphael Sbarge]] is born in 1964.
+- **Feb 12** – [[Dave Crossman]] is born in 1970.
+- **Feb 12** – [[Judd Winick]] is born in 1970.
+- **Feb 12** – [[Scott Menville]] is born in 1971.
+- **Feb 12** – [[Tara Strong]] is born in 1973.
+- **Feb 12** – [[Heather Doerksen]] is born in 1980.
+- **Feb 12** – [[Josef Altin]] is born in 1983.
+- **Feb 12** – [[Iko Uwais]] is born in 1983.
+- **[[February 13|Feb 13]]** – [[Caroline Blakiston]] is born in 1933.
+- **Feb 13** – [[Tom Jung]] is born in 1942.
+- **Feb 13** – [[Pernilla August]] is born in 1958.
+- **Feb 13** – [[John Whitman]] is born in 1967.
+- **Feb 13** – [[Kelly Hu]] is born in 1968.
+- **Feb 13** – [[JB Blanc]] is born in 1969.
+- **[[February 14|Feb 14]]** – [[Toby Philpott]] is born in 1946.
+- **Feb 14** – [[James Eckhouse]] is born in 1955.
+- **Feb 14** – [[Simon Pegg]] is born in 1970.
+- **Feb 14** – [[Cary Porter]] is born in 1970.
+- **Feb 14** – [[Drewe Henley]] dies in 2016.
+- **[[February 15|Feb 15]]** – [[Harvey Korman]] is born in 1927.
+- **Feb 15** – [[Jamison Jones]] is born in 1969.
+- **Feb 15** – [[Erin Rose Wage]] is born in 1984.
+- **Feb 15** – [[Zachary Gordon]] is born in 1998.
+- **Feb 15** – [[Christopher Malcolm]] dies in 2014.
+- **[[February 16|Feb 16]]** – [[Jeremy Bulloch]] is born in 1945.
+- **Feb 16** – [[Doug Chiang]] is born in 1962.
+- **[[February 17|Feb 17]]** – [[Don Scardino]] is born in 1949.
+- **Feb 17** – [[Joseph Gordon-Levitt]] is born in 1981.
+- **Feb 17** – [[Ed Sheeran]] is born in 1991.
+- **Feb 17** – [[Ray West (sound editor)|Ray West]] dies in 2016.
+- **[[February 18|Feb 18]]** – [[Pat Fraley]] is born in 1949.
+- **Feb 18** – [[Simon Emanuel]] is born in 1975.
+- **Feb 18** – [[Malcolm Tierney]] dies in 2014.
+- **[[February 19|Feb 19]]** – [[Donald F. Glut]] is born in 1944.
+- **Feb 19** – [[Jessica Tuck]] is born in 1963.
+- **Feb 19** – [[Benicio Del Toro]] is born in 1967.
+- **Feb 19** – [[Brendan Hay]] is born in 1979.
+- **Feb 19** – [[Josh Trank]] is born in 1984.
+- **Feb 19** – [[Nigel D. Findley]] dies in 1995.
+- **Feb 19** – [[George Roussos]] dies in 2000.
+- **Feb 19** – [[Chris Wiggins]] dies in 2017.
+- **[[February 20|Feb 20]]** – [[Bronson Webb]] is born in 1983.
+- **[[February 21|Feb 21]]** – [[Al Locatelli]] is born in 1939.
+- **Feb 21** – [[Anthony Daniels]] is born in 1946.
+- **Feb 21** – [[Larry Drake]] is born in 1950.
+- **Feb 21** – [[Christopher Yost]] is born in 1973.
+- **Feb 21** – [[Shauna Macdonald]] is born in 1981.
+- **[[February 22|Feb 22]]** – [[James Hong]] is born in 1929.
+- **Feb 22** – [[Barry Dennen]] is born in 1938.
+- **Feb 22** – [[Steven Speirs]] is born in 1965.
+- **Feb 22** – [[Duane Swierczynski]] is born in 1972.
+- **Feb 22** – [[Hadley Kay]] is born in 1973.
+- **[[February 23|Feb 23]]** – [[Jack Rader]] is born in 1921.
+- **Feb 23** – [[Brian Albert Thies]] is born in 1979.
+- **Feb 23** – [[Josh Gad]] is born in 1981.
+- **[[February 24|Feb 24]]** – [[Steven Melching]] is born in 1968.
+- **[[February 25|Feb 25]]** – Malcolm Tierney is born in 1938.
+- **Feb 25** – [[Roger Christian]] is born in 1944.
+- **Feb 25** – [[Rick Geary]] is born in 1946.
+- **Feb 25** – [[Alex Knoll]] is born in 1994.
+- **Feb 25** – [[Claire Davenport]] dies in 2002.
+- **[[February 26|Feb 26]]** – [[Keith Ferguson]] is born in 1972.
+- **Feb 26** – [[Veronica Ngo]] is born in 1979.
+- **Feb 26** – [[Jake Bartok]] is born in 1993.
+- **Feb 26** – [[Richard Devon]] dies in 2010.
+- **[[February 27|Feb 27]]** – [[Aaron Allston]] dies in 2014.
+- **[[February 28|Feb 28]]** – [[Don Francks]] is born in 1932.
+- **Feb 28** – [[Jim Baikie]] is born in 1940.
+- **Feb 28** – [[Lloyd Sherr]] is born in 1956.
+- **Feb 28** – [[Rajia Baroudi]] is born in 1965.
+- **Feb 28** – [[Denise Gough]] is born in 1980.
+- **Feb 28** – [[Harrison Davis]] is born in 2003.
+- **[[February 29|Feb 29]]** – [[Christopher Perkins]] is born in 1968.
+
+## Publication dates
+
+- **[[February 1|Feb 1]]** – [[Return of the Jedi Weekly 33|*Return of the Jedi Weekly* 33]] in 1984.
+- **Feb 1** – [[Classic Star Wars 7|*Classic Star Wars* 7]] in 1993.
+- **Feb 1** – [[Tales of the Jedi 5|*Tales of the Jedi* 5]] in 1994.
+- **Feb 1** – *[[Classic Star Wars 16]]* in 1994.
+- **Feb 1** – [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]] in 1996.
+- **Feb 1** – [[Tales of the Jedi – The Golden Age of the Sith 5|*Tales of the Jedi – The Golden Age of the Sith* 5]] in 1997.
+- **Feb 1** – *[[Dark Forces - Soldier for the Empire|Dark Forces: Soldier for the Empire]]* in 1997.
+- **Feb 1** – *[[The New Jedi Order - Dark Tide I - Onslaught|The New Jedi Order: Dark Tide I: Onslaught]]* in 1997.
+- **Feb 1** – [[X-Wing Rogue Squadron ½|*Star Wars: X-Wing Rogue Squadron ½*]] in 1997.
+- **Feb 1** – [[X-Wing Rogue Squadron 16|*X-Wing Rogue Squadron* 16]] in 1997.
+- **Feb 1** – [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]] in 1997.
+- **Feb 1** – *[[Star Wars Missions 6 - The Search for Grubba the Hutt|Star Wars Missions 6: The Search for Grubba the Hutt]]* in 1998.
+- **Feb 1** – *[[Star Wars Missions 18 - Rogue Squadron to the Rescue|Star Wars Missions 18: Rogue Squadron to the Rescue]]* in 1999.
+- **Feb 1** – *[[The New Jedi Order - Dark Tide I - Onslaught|The New Jedi Order: Dark Tide I: Onslaught]]* in 2000.
+- **Feb 1** – *[[Jedi Apprentice - The Uncertain Path|Jedi Apprentice: The Uncertain Path]]* in 2000.
+- **Feb 1** – *[[Episode I Adventures 6 - The Hunt for Anakin Skywalker|Episode I Adventures 6: The Hunt for Anakin Skywalker]]* and [[Episode I Adventures 6 - The Hunt for Anakin Skywalker|*Episode I Adventures Game Book 6*]] in 2000.
+- **Feb 1** – *[[Jedi Apprentice - The Evil Experiment|Jedi Apprentice: The Evil Experiment]]* in 2001.
+- **Feb 1** – *[[Jedi Apprentice - The Only Witness|Jedi Apprentice: The Only Witness]]* in 2002.
+- **Feb 1** – *[[The Last of the Jedi - Master of Deception|The Last of the Jedi: Master of Deception]]* in 2008.
+- **Feb 1** – *[[Star Wars - Dawn of the Jedi 0|Star Wars: Dawn of the Jedi 0]]* in 2012.
+- **Feb 1** – [[Star Wars (2015) 28|*Star Wars* (2015) 28]] in 2017.
+- **Feb 1** – [[Darth Maul (2017) 1|*Darth Maul* (2017) 1]] in 2017.
+- **[[February 2|Feb 2]]** – [[Return of the Jedi Weekly 85|*Return of the Jedi Weekly* 85]] in 1985.
+- **Feb 2** – *[[Ambush at Corellia]]* in 1995.
+- **Feb 2** – **[[Star Wars - The Empire Strikes Back - The Special Edition|Star Wars: The Empire Strikes Back - The Special Edition]]** in 1997
+- **Feb 2** – *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]* in 1998.
+- **Feb 2** – *[[X-Wing - Solo Command|X-Wing: Solo Command]]* in 1999.
+- **Feb 2** – *Shadows of the Empire: Evolution* trade paperback in 2000.
+- **Feb 2** – [[Obsession 3|*Obsession* 3]] in 2005.
+- **Feb 2** – *[[Death Star Battle (book)|Death Star Battle]]* in 2016.
+- **Feb 2** – [[Star Wars Insider 163|*Star Wars Insider* 163]] in 2016.
+- **Feb 2** – *[[Rolling with BB-8!]]* in 2016.
+- **[[February 3|Feb 3]]** – *[[Mara Jade – By the Emperor's Hand 6]]* in 1999.
+- **Feb 3** – [[Star Wars - X-Wing Rogue Squadron - Requiem for a Rogue (trade paperback)|*Star Wars: X-Wing Rogue Squadron: Requiem for a Rogue* trade paperback]] in 1999.
+- **Feb 3** – *[[Survivor's Quest]]* in 2000.
+- **Feb 3** – *[[Fool's Bargain]]* in 2004.
+- **Feb 3** – *[[What's The Story_|What's The Story?]]* Round 4 published in the [[Memory bank - Legends|Databank]] in 2006.
+- **Feb 3** – *[[Star Wars Adventures - Luke Skywalker and the Treasure of the Dragonsnakes|Star Wars Adventures: Luke Skywalker and the Treasure of the Dragonsnakes]]* in 2010.
+- **Feb 3** – *[[Sabine My Rebel Sketchbook]]* in 2015.
+- **Feb 3** – *[[The Secret Jedi - The Adventures of Kanan Jarrus - Rebel Leader|The Secret Jedi: The Adventures of Kanan Jarrus: Rebel Leader]]* in 2015.
+- **Feb 3** – [[Obi-Wan and Anakin 2|*Obi-Wan and Anakin* 2]] in 2016.
+- **[[February 4|Feb 4]]** – [[X-Wing Rogue Squadron 27|*X-Wing Rogue Squadron* 27]] in 1998.
+- **Feb 4** – [[The Last Command 3|*The Last Command* 3]] in 1998.
+- **Feb 4** – *[[Star Wars - Vector Volume 1|Star Wars: Vector Volume 1]]* in 2009.
+- **Feb 4** – [[Star Wars (2015) 2|*Star Wars* 2]] in 2015.
+- **Feb 4** – *[[Star Wars - Target Vader (trade paperback)|Star Wars: Target Vader (trade paperback)]]* in 2020.
+- **[[February 5|Feb 5]]** – [[Star Wars Insider 58|*Star Wars Insider* 58]] in 2002.
+- **Feb 5** – [[Empire 5|*Empire* 5]] in 2003.
+- **Feb 5** – *[[The Clone Wars - Ambush|The Clone Wars: Ambush]]* in 2009.
+- **Feb 5** – *[[The Clone Wars - Grievous Attacks!|The Clone Wars: Grievous Attacks!]]* in 2009.
+- **Feb 5** – *[[The Clone Wars - Jedi Activity Cards|The Clone Wars: Jedi Activity Cards]]* 2009.
+- **Feb 5** – *[[The Clone Wars - Bombad Jedi|The Clone Wars: Bombad Jedi]]* in 2009.
+- **Feb 5** – "[[Tinker, Tailor, Soldier, Praji]]" in 2009.
+- **Feb 5** – *[[Star Wars - The Empire Strikes Back Graphic Novel Adaptation|Star Wars: The Empire Strikes Back Graphic Novel Adaptation]]* in 2019.
+- **Feb 5** – [[Darth Vader (2020) 1|*Darth Vader* (2020) 1]] in 2020.
+- **Feb 5** – [[Star Wars Insider 195|*Star Wars Insider* 195]] in 2020.
+- **[[February 6|Feb 6]]** – [[Star Wars Weekly 102|*Star Wars Weekly* 102]] in 1980.
+- **Feb 6** – *[[Star Wars - Tales of the Jedi – Dark Lords of the Sith (trade paperback)|*Tales of the Jedi: Dark Lords of the Sith*]]* in 1996.
+- **Feb 6** – *[[X-Wing - The Bacta War|X-Wing: The Bacta War]]* in 1997.
+- **Feb 6** – [[Star Wars Insider 74|*Star Wars Insider* 74]] in 2004.
+- **Feb 6** – [[Legacy (2006) 19|*Legacy* (2006) 19]] in 2008.
+- **Feb 6** – [[Rebellion 11|*Rebellion* 11]] in 2008.
+- **Feb 6** – [[Dark Times—Fire Carrier 1|*Dark Times—Fire Carrier* 1]] in 2013.
+- **Feb 6** – [[Star Wars Insider 187|*Star Wars Insider* 187]] in 2019.
+- **Feb 6** – [[Star Wars (2015) 61|*Star Wars* (2015) 61]] in 2019.
+- **Feb 6** – [[Age of Republic - Anakin Skywalker 1|*Age of Republic - Anakin Skywalker* 1]] in 2019.
+- **[[February 7|Feb 7]]** – [[Mission to Myrkr (web enhancement)|*Mission to Myrkr*]] in 2002.
+- **Feb 7** – *[[Attack of the Clones Read-Along Storybook and CD]]* in 2017.
+- **Feb 7** – *[[Star Wars Legends Epic Collection - The Newspaper Strips Vol. 1|Star Wars Legends Epic Collection: The Newspaper Strips Vol. 1]]* in 2017.
+- **Feb 7** – [[Star Wars (2015) 43|*Star Wars* (2015) 43]] in 2018.
+- **[[February 8|Feb 8]]** – [[Star Wars Weekly 1|*Star Wars Weekly* 1]] in 1978.
+- **Feb 8** – [[Return of the Jedi Weekly 34|*Return of the Jedi Weekly* 34]] in 1984.
+- **Feb 8** – [[Empire 39|*Empire* 39]] in 2006.
+- **Feb 8** – [[Republic 83|*Republic* 83]] in 2006.
+- **Feb 8** – [[Crimson Empire III - Empire Lost 4|*Crimson Empire III: Empire Lost* 4]] in 2012.
+- **Feb 8** – [[Knights of the Old Republic - War 2|*Knights of the Old Republic: War* 2]] in 2012.
+- **Feb 8** – *[[Star Wars Omnibus - A Long Time Ago.... Volume 5|Star Wars Omnibus: A Long Time Ago.... Volume 5]]* in 2012.
+- **Feb 8** – [[Doctor Aphra (2016) 4|*Doctor Aphra* (2016) 4]] in 2017.
+- **Feb 8** – *[[Star Wars - Yoda's Puzzles|Star Wars: Yoda's Puzzles]]* in 2018.
+- **[[February 9|Feb 9]]** – [[Republic 73|*Republic* 73]] in 2005
+- **Feb 9** – *[[Star Wars - The Old Republic Volume 1 - Blood of the Empire|Star Wars: The Old Republic Volume 1: Blood of the Empire]]* in 2011.
+- **[[February 10|Feb 10]]** – [[Crimson Empire II - Council of Blood 4|*Crimson Empire II: Council of Blood* 4]] in 1999.
+- **Feb 10** – *[[Lost Tribe of the Sith - Paragon|Lost Tribe of the Sith: Paragon]]* in 2010.
+- **Feb 10** – *[[Star Wars - Legacy Volume 8 - Tatooine|Star Wars: Legacy Volume 8: Tatooine]]* in 2012.
+- **Feb 10** – *[[Star Wars - Book of Sith|Book of Sith: Secrets from the Dark Side]]* in 2012.
+- **Feb 10** – *[[A New Hope Read-Along Storybook and CD]]* in 2015.
+- **Feb 10** – [[Darth Vader (2015) 16|*Darth Vader* (2015) 16]] in 2016.
+- **[[February 11|Feb 11]]** – [[Shadows of the Empire - Evolution 1|*Shadows of the Empire: Evolution* 1]] in 1998.
+- **Feb 11** – *[[Jedi Quest - The Dangerous Games|Jedi Quest: The Dangerous Games]]* unabridged cassette in 2003.
+- **Feb 11** – *Star Wars: Republic: Rite of Passage* trade paperback in 2004.
+- **Feb 11** – [[The Clone Wars 4|*The Clone Wars* 4]] in 2009.
+- **Feb 11** – [[Darth Vader (2015) 1|*Darth Vader* 1]] in 2015.
+- **Feb 11** – *[[Star Wars - Doctor Aphra Vol. 7 — A Rogue's End|Star Wars: Doctor Aphra Vol. 7 — A Rogue's End]]* in 2020.
+- **[[February 12|Feb 12]]** – *[[A Valentine Story]]* in 2003.
+- **Feb 12** – *[[Star Wars - Legacy Book 3|Star Wars: Legacy Book 3]]* in 2014.
+- **Feb 12** – *[[Star Wars - Darth Vader (2017)|Vol. 4 — Fortress Vader]]* in 2019.
+- **Feb 12** – [[The Rise of Kylo Ren 3|*The Rise of Kylo Ren* 3]] in 2020.
+- **[[February 13|Feb 13]]** – [[Star Wars Weekly 103|*Star Wars Weekly* 103]] in 1980.
+- **Feb 13** – [[X-Wing Rogue Squadron 5|*X-Wing Rogue Squadron* 5]] in 1996.
+- **Feb 13** – [[Starfighter - Crossbones 2|*Starfighter: Crossbones* 2]] in 2002.
+- **Feb 13** – *[[The New Jedi Order - Force Heretic I - Remnant|The New Jedi Order: Force Heretic I: Remnant]]* in 2003.
+- **Feb 13** – [[Star Wars Insider 86|*Star Wars Insider* 86]] in 2006.
+- **Feb 13** – [[Star Wars (2013) 2|*Star Wars* (2013) 2]] in 2013.
+- **Feb 13** – [[Han Solo - Imperial Cadet 4|*Han Solo - Imperial Cadet* 4]] in 2019.
+- **Feb 13** – [[Age of Republic - Count Dooku 1|*Age of Republic - Count Dooku* 1]] in 2019.
+- **[[February 14|Feb 14]]** – [[Classic Star Wars - The Early Adventures 7|*Classic Star Wars: The Early Adventures* 7]] in 1995.
+- **Feb 14** – [[Tales of the Jedi – Dark Lords of the Sith 5|*Tales of the Jedi – Dark Lords of the Sith* 5]] in 1995.
+- **Feb 14** – [[Star Wars Insider 66|*Star Wars Insider* 66]] in 2003.
+- **Feb 14** – *[[Star Wars - Empire at War - Prima Official Game Guide|Star Wars: Empire at War: Prima Official Game Guide]]* in 2006.
+- **Feb 14** – [[Legacy (2006) 8|*Legacy* (2006) 8]] in 2007.
+- **Feb 14** – [[Star Wars - Rebellion Volume 1 - My Brother, My Enemy|*Star Wars: Rebellion: My Brother, My Enemy* trade paperback]] in 2007.
+- **Feb 14** – *[[Star Wars - OBI-123|Star Wars: OBI-123]]* in 2017.
+- **Feb 14** – [[Darth Vader (2017) 11|*Darth Vader* (2017) 11]] in 2018.
+- **Feb 14** – [[Poe Dameron 24|*Poe Dameron* 24]] in 2018.
+- **Feb 14** – [[Thrawn 1|*Thrawn* 1]] in 2018.
+- **[[February 15|Feb 15]]** – [[Star Wars Weekly 2|*Star Wars Weekly* 2]] in 1978.
+- **Feb 15** – [[Return of the Jedi Weekly 35|*Return of the Jedi Weekly* 35]] in 1984.
+- **Feb 15** – [[Return of the Jedi Weekly 85|*Return of the Jedi Weekly* 85]] in 1985.
+- **Feb 15** – *[[Darth Maul - Saboteur|Darth Maul: Saboteur]]* released in eBook format in 2001.
+- **Feb 15** – *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* in 2006.
+- **Feb 15** – [[Dawn of the Jedi - Force Storm 1|*Dawn of the Jedi: Force Storm* 1]] in 2012.
+- **Feb 15** – [[Poe Dameron 11|*Poe Dameron* 11]] in 2017.
+- **[[February 16|Feb 16]]** – [[Return of the Jedi Weekly 87|*Return of the Jedi Weekly* 87]] in 1985.
+- **Feb 16** – *[[The Essential Guide to Droids]]* in 1999.
+- **Feb 16** – *[[Sergio Aragonés Stomps Star Wars]]* in 2000.
+- **Feb 16** – [[Union 4|*Union* 4]] in 2000.
+- **Feb 16** – *[[Chewbacca (2000) 2|Chewbacca 2]]* in 2000.
+- **Feb 16** – [[Knight Errant 5|*Knight Errant: Aflame* 5]] in 2011.
+- **Feb 16** – *[[Star Wars - The Force Awakens - A Junior Novel|Star Wars: The Force Awakens: A Junior Novel]]* in 2016.
+- **[[February 17|Feb 17]]** – *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* in 1998.
+- **Feb 17** – [[Vader's Quest 1|*Vader's Quest* 1]] 1999.
+- **Feb 17** – [[Star Wars (1998) 3|*Star Wars* (1998) 3]] in 1999.
+- **Feb 17** – [[Knights of the Old Republic 50|*Knights of the Old Republic* 50]] in 2010.
+- **Feb 17** – [[Star Wars (2015) 16|*Star Wars* 16]] in 2016.
+- **[[February 18|Feb 18]]** – [[Dark Empire 2|*Dark Empire* 2]] in 1992.
+- **Feb 18** – [[Crimson Empire 3|*Crimson Empire* 3]] in 1998.
+- **Feb 18** – [[Republic 61|*Republic* 61]] in 2004.
+- **Feb 18** – *[[Star Wars - Epic Battles|Star Wars: Epic Battles]]* in 2008.
+- **Feb 18** – *[[Star Wars - The Story of Darth Vader (2008)|Star Wars: The Story of Darth Vader]]* in 2008.
+- **Feb 18** – [[Knights of the Old Republic 38|*Knights of the Old Republic* 38]] in 2009.
+- **Feb 19** – [[Star Wars Insider 92|*Star Wars Insider* 92]] in 2007.
+- **Feb 19** – [[Darth Vader and the Cry of Shadows 3|*Darth Vader and the Cry of Shadows* 3]] in 2014.
+- **Feb 19** – [[Dawn of the Jedi - Force War 4|*Dawn of the Jedi: Force War* 4]] in 2014.
+- **Feb 19** – *[[Star Wars Headspace]]* in 2016.
+- **[[February 20|Feb 20]]** – [[Star Wars Weekly 104|*Star Wars Weekly* 104]] in 1980.
+- **Feb 20** – *[[Jabba the Hutt - Betrayal|Jabba the Hutt: Betrayal]]* in 1996.
+- **Feb 20** – [[Star Wars (1998) 39|*Star Wars* (1998) 39]] in 2002.
+- **Feb 20** – *[[Star Wars Tales Volume 1]]* in 2002.
+- **Feb 20** – *[[The Official Star Wars Fact File 8]]* in 2002.
+- **Feb 20** – [[Dark Times 9|*Dark Times* 9]] in 2008.
+- **[[February 21|Feb 21]]** – [[Dark Empire II 3|*Dark Empire II* 3]] in 1995.
+- **Feb 21** – [[Qui-Gon and Obi-Wan - Last Stand on Ord Mantell 2|*Qui-Gon and Obi-Wan: Last Stand on Ord Mantell* 2]] in 2001.
+- **Feb 21** – *[[Star Wars - Starfighter - Prima's Official Strategy Guide|Star Wars: Starfighter: Prima's Official Strategy Guide]]* in 2001.
+- **Feb 21** – [[Star Wars Insider 86|*Star Wars Insider* 86]] in 2006.
+- **Feb 21** – *[[Aftermath - Empire's End|Aftermath: Empire's End]]* in 2017.
+- **Feb 21** – *[[Star Wars Legends Epic Collection - The Empire Vol. 3|Star Wars Legends Epic Collection: The Empire Vol. 3]]* in 2017.
+- **Feb 21** – [[Doctor Aphra (2016) 17|*Doctor Aphra* (2016) 17]] in 2018.
+- **[[February 22|Feb 22]]** – [[Knights of the Old Republic 2|*Knights of the Old Republic* 2]] in 2006.
+- **Feb 22** – *[[Star Wars - Empire Volume 5 - Allies and Adversaries|Star Wars: Empire Volume 5: Allies and Adversaries]]* in 2006.
+- **Feb 22** – [[Dark Times—Out of the Wilderness 4|*Dark Times—Out of the Wilderness* 4]] in 2012.
+- **[[February 23|Feb 23]]** – [[Star Wars (1998) 15|*Star Wars* (1998) 15]] in 2000.
+- **Feb 23** – [[Empire 29|*Empire* 29]] in 2005.
+- **Feb 23** – *[[Star Wars Tales 22]]* in 2005.
+- **Feb 23** – [[Darth Vader and the Lost Command 2|*Darth Vader and the Lost Command* 2]] in 2011.
+- **Feb 23** – [[Legacy — War 3|*Legacy—War* 3]] in 2011.
+- **Feb 23** – [[Star Wars - The Official Starships & Vehicles Collection 59|*Star Wars: The Official Starships & Vehicles Collection* 59]] and [[Star Wars - The Official Starships & Vehicles Collection 60|*60*]] in 2011.
+- **[[February 24|Feb 24]]** – [[Boba Fett - Enemy of the Empire 2|*Boba Fett: Enemy of the Empire* 2]] in 1999.
+- **Feb 24** – [[Star Wars Manga - The Empire Strikes Back 2|*Star Wars Manga: The Empire Strikes Back* 2]] in 1999.
+- **Feb 24** – [[Legacy (2006) 45|*Legacy* (2006) 45]] in 2010.
+- **Feb 24** – [[Kanan 11|*Kanan* 11]] in 2016.
+- **[[February 25|Feb 25]]** – [[Star Wars Insider 36|*Star Wars Insider* 36]] in 1998.
+- **Feb 25** – *[[Jedi Quest - The Master of Disguise|Jedi Quest: The Master of Disguise]]* abridged cassette published in 2003.
+- **Feb 25** – *[[Star Wars - Clone Wars Volume 3 - Last Stand on Jabiim|Star Wars: Clone Wars Volume 3: Last Stand on Jabiim]]* in 2004.
+- **Feb 25** – *[[Star Wars - Legacy Volume 5 - The Hidden Temple|Star Wars: Legacy Volume 5: The Hidden Temple]]* in 2009.
+- **Feb 25** – [[Legacy (2006) 33|*Legacy* (2006) 33]] in 2009.
+- **Feb 25** – [[Darth Vader (2015) 2|*Darth Vader* 2]] in 2015.
+- **[[February 26|Feb 26]]** – *[[Jedi - Mace Windu|Jedi: Mace Windu]]*in 2003.
+- **Feb 26** – [[Republic 50|*Republic* 50]] in 2003.
+- **Feb 26** – *[[Star Wars Tales Volume 3]]* in 2003.
+- **Feb 26** – *[[Legacy of the Force - Revelation|Legacy of the Force: Revelation]]* in 2008.
+- **Feb 26** – [[The Last Jedi (novel)|*The Last Jedi*]] in 2013.
+- **Feb 26** – [[Legacy (2013) 12|*Legacy* (2013) 12]] in 2014.
+- **Feb 26** – *[[Star Wars - The Saga Begins|Star Wars: The Saga Begins]]* in 2019.
+- **[[February 27|Feb 27]]** – [[Star Wars Weekly 105|*Star Wars Weekly* 105]] in 1980.
+- **Feb 27** – [[Splinter of the Mind's Eye 2|*Splinter of the Mind's Eye* 2]] in 1996.
+- **Feb 27** – [[Star Wars Insider 52|*Star Wars Insider* 52]] in 2001.
+- **Feb 27** – [[Qui-Gon and Obi-Wan - The Aurorient Express 1|*Qui-Gon and Obi-Wan: The Aurorient Express* 1]] in 2002.
+- **Feb 27** – *[[Legacy of the Force - Exile|Legacy of the Force: Exile]]* in 2007.
+- **Feb 27** – [[Legacy (2006) 20|*Legacy* (2006) 20]] in 2008.
+- **Feb 27** – [[Agent of the Empire – Hard Targets 5|*Agent of the Empire – Hard Targets* 5]] in 2013.
+- **Feb 27** – [[Dawn of the Jedi - The Prisoner of Bogan 3|*Dawn of the Jedi: The Prisoner of Bogan* 3]] in 2013.
+- **Feb 27** – [[Doctor Aphra (2016) 29|*Doctor Aphra* (2016) 29]] in 2019.
+- **[[February 28|Feb 28]]** – *[[The Truce at Bakura]]* [UK](https://en.wikipedia.org/wiki/United_Kingdom) paperback published in 1997.
+- **Feb 28** – [[Star Wars (1998) 27|*Star Wars* (1998) 27]] in 2001.
+- **Feb 28** – *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]* in 2006.
+- **Feb 28** – [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]] in 2007.
+- **Feb 28** – *[[Star Wars - Darth Vader Vol. 2|Star Wars: Darth Vader Vol. 2]]* published in 2017.
+- **Feb 28** – *[[Darth Vader - Sith Lord|Darth Vader: Sith Lord]]* in 2017.
+- **Feb 28** – [[Darth Vader (2017) 12|*Darth Vader* (2017) 12]] 2017.
+- **[[February 29|Feb 29]]** – *[[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars Episode I: The Phantom Menace* paperback]]* in 2000.
+
+## Film releases & TV airings
+
+- **Feb 1** – "[[Yoda vs Count Dooku – Size Matters Not]]," the 13th episode of *[[Star Wars Galaxy of Adventures]]* airs on YouTube in 2019.
+- **Feb 2** – "[[The Lawless]]," the 104th episode of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* airs on [[Cartoon Network]] in 2013.
+- **Feb 2** – "[[Vision of Hope]]," the 12th episode of *[[Star Wars Rebels]]* airs on [[Disney XD]] in 2015.
+- **Feb 2** – "[[Chapter 6 - From the Desert Comes a Stranger|Chapter 6: From the Desert Comes a Stranger]]," the 6th episode of *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* airs on [[Disney+]] in [[2022]].
+- **Feb 3** – "[[The Box]]," the 83rd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2016.
+- **Feb 3** – "[[Legends of the Lasat]]," the 29th episode of *Star Wars Rebels* airs on Disney XD in 2016.
+- **Feb 3** – "[[The First Order Occupation]]," the 15th episode of *[[Star Wars Resistance]]* airs on [[Disney Channel]] in 2019.
+- **Feb 4** – "[[Altar of Mortis (episode)]]," the 60th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Feb 5** – "[[Voyage of Temptation]]," the 35th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2010.
+- **Feb 6** – "[[The Hidden Enemy]]," the 16th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Feb 6** – [*Fanboys*](https://en.wikipedia.org/wiki/Fanboys_(film%29) opens in select theaters across the [United States](https://en.wikipedia.org/wiki/United_States) in 2009.
+- **Feb 8** – "[[Princess Leia – The Rescue]]," the 14th episode of *Star Wars Galaxy of Adventures* airs on YouTube in 2019.
+- **Feb 9** – "[[Sabotage (episode)|Sabotage]]," the 105th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Feb 9** – "[[Call to Action]]," the 13th episode of *Star Wars Rebels* airs on Disney XD in 2015.
+- **Feb 9** – "[[Chapter 7 - In the Name of Honor|Chapter 7: In the Name of Honor]]," the 7th episode of *The Book of Boba Fett* airs on Disney+ in 2022.
+- **Feb 10** – "[[Crisis on Naboo]]," the 84th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Feb 10** – "[[The Call]]," the 30th episode of *Star Wars Rebels* airs on Disney XD in 2016.
+- **Feb 10** – "[[The New Trooper]]," the 16th episode of *Star Wars Resistance* will air on Disney Channel in 2019.
+- **Feb 11** – "[[Ghosts of Mortis]]," the 61st episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Feb 13** – "[[Blue Shadow Virus (episode)|Blue Shadow Virus]]" and "[[Mystery of a Thousand Moons]]," the 17th and 18th episodes of *Star Wars: The Clone Wars* air on Cartoon Network in 2009.
+- **Feb 15** – "[[Stormtroopers vs. Rebels – Soldiers of the Galactic Empire]]," the 15th episode of Star Wars Galaxy of Adventures airs on YouTube in 2019.
+- **Feb 16** – "[[The Jedi Who Knew Too Much]]," the 106th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Feb 17** – "[[Homecoming]]," the 31st episode of *Star Wars Rebels* airs on Disney XD in 2016.
+- **Feb 17** – "[[The Core Problem]]," the 17th episode of *Star Wars Resistance* airs on Disney Channel in 2019.
+- **Feb 18** – "[[The Citadel (episode)|The Citadel]]," the 62nd episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2011.
+- **Feb 18** – "[[Legacy of Mandalore]]," the 53rd episode of *Star Wars Rebels* airs on Disney XD in 2017.
+- **Feb 19** – "[[Jedi Night]]" and "[[DUME]]," the 73rd and 74th episodes of *Star Wars Rebels* air on Disney XD in 2017.
+- **Feb 21** – The [[The Star Wars Trilogy Special Edition|Special Edition]] of [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]] released in theaters in 1997.
+- **Feb 21** – "[[The Bad Batch (episode)|The Bad Batch]]," the season 7 premiere and 122nd episode of *Star Wars: The Clone Wars* airs on [[Disney+]] in 2020.
+- **Feb 22** – "[[Luke Skywalker – Lightsaber Training]]," the 16th episode of Star Wars Galaxy of Adventures airs on YouTube in 2019.
+- **Feb 23** – "[[To Catch a Jedi]]," the 107th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2013.
+- **Feb 23** – "[[Rebel Resolve]]," the 14th episode of *Star Wars Rebels* airs on Disney XD in 2015.
+- **Feb 24** – "[[Massacre]]," the 85th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2012.
+- **Feb 24** – "[[The Honorable Ones]]," the 32nd episode of *Star Wars Rebels* airs on Disney XD in 2016.
+- **Feb 24** – "[[The Disappeared]]," the 18th episode of *Star Wars Resistance* airs on Disney Channel in 2019.
+- **Feb 25** – "[[Through Imperial Eyes]]," the 54th episode of *Star Wars Rebels* airs on Disney XD in 2017.
+- **Feb 25** – *Star Wars Resistance* [[Star Wars Resistance Season Two|Season Two]] added to [[Disney+]] in 2020.
+- **Feb 26** – "[[Wolves and a Door]]" and "[[A World Between Worlds]]," the 65th and 66th episodes of *Star Wars Rebels* air on Disney XD in 2018.
+- **Feb 27** – "[[Storm Over Ryloth]]," the 19th episode of *Star Wars: The Clone Wars* airs on Cartoon Network in 2009.
+- **Feb 28** – "[[A Distant Echo]]," the 123rd episode of *Star Wars: The Clone Wars* airs on Disney+ in 2020.
+
+## Video game releases
+
+- **Feb 4** – *[[Star Wars - The Old Republic - Galactic Starfighter|Star Wars: The Old Republic: Galactic Starfighter]]* released on the PC platform in 2014.
+- **Feb 8** – *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]* is released on the PC platform in 2005.
+- **Feb 13** – *[[Star Wars - Racer Revenge|Star Wars: Racer Revenge]]* is released for [Playstation 2](https://en.wikipedia.org/wiki/PlayStation_2) in 2002.
+- **Feb 16** – *[[Star Wars - Empire at War|Star Wars: Empire at War]]* is released in 2006.
+- **Feb 19** – [[Star Wars - Starfighter (video game)|*Star Wars: Starfighter*]] is released in 2000.
+- **Feb 25** – *[[Plug it in and Play - Star Wars Episode III - Revenge of the Sith|Plug it in and Play: Star Wars Episode III: Revenge of the Sith]]* in 2005.
+- **Feb 28** – *[[Star Wars - Dark Forces|Star Wars: Dark Forces]]* is released on the PC platform in 1995.
+- **Feb 28** – [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] is released on the PC platform in 1998.
+- **Feb 28** – *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* released on the PC platform in 1999.
+
+## Events concerning [[Wookieepedia]]
+
+- **Feb 19** – Jorrel Fraajic starts a new sister project of [[Wookieepedia]], the **Star Wars Merchandise Wiki** in 2007.
+- **Feb 21** – [[Wookieepedia]] hits 25,000 articles in 2006.
+
+## Other *[[Star Wars]]* events
+
+- **Feb 4** – An impersonator dressed as [[Chewbacca - Legends|Chewbacca]] arrested in front of [Grauman's Chinese Theater](https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theater) in [Hollywood](https://en.wikipedia.org/wiki/Hollywood,_Los_Angeles,_California), [California](https://en.wikipedia.org/wiki/California) for head-butting a tour guide operator in 2007.
+- **Feb 17** – A 5-year-old [Utah](https://en.wikipedia.org/wiki/Utah) boy with [congestive heart failure](https://en.wikipedia.org/wiki/congestive_heart_failure) was given a *[[Star Wars]]* party by the [Make-A-Wish Foundation](https://en.wikipedia.org/wiki/Make-A-Wish_Foundation) in 2006.
+
+---
+
+In other languages
+
+- [dansk](https://starwars.fandom.com/da/wiki/Februar)
+- [español](https://starwars.fandom.com/es/wiki/Febrero)
+- [français](https://starwars.fandom.com/fr/wiki/F%C3%A9vrier)
+- [português](https://starwars.fandom.com/pt/wiki/Fevereiro)
+- [suomi](https://www.jedipedia.fi/wiki/Helmikuu)
+- [Türkçe](https://starwarsturkiye.com/wiki/%C5%9Eubat)

@@ -1,0 +1,75 @@
+---
+title: "Star Wars: Reign of the Empire"
+aliases:
+  - "Star Wars: Reign of the Empire"
+  - "Reign of the Empire"
+source: "https://starwars.fandom.com/wiki/Star_Wars:_Reign_of_the_Empire"
+revision: 15822783
+archived: 2026-12-03
+categories:
+  - "[[Category - Canon media]]"
+  - "[[Category - Canon novel series]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] Star Wars: Reign of the Empire
+> ![ReignoftheEmpire-Title|250](https://static.wikia.nocookie.net/starwars/images/6/6b/ReignoftheEmpire-Title.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Author(s) | • [[Alexander Freed]][^Gizmodo-1]<br>• [[Rebecca Roanhorse]][^Gizmodo-1]<br>• [[Fran Wilde]][^Gizmodo-1] |
+> | **Publication information** | |
+> | Publisher | [[Random House Worlds]][^Gizmodo-1] |
+> | First book published | [[February 25]], [[2025]][^Gizmodo-1] |
+> | Last book published | [[August 10]], [[2027]][^From-the-Ashes-2] |
+> | **Chronology** | |
+> | Timeline | [[19 BBY]] to [[1 BBY]][^Years-3] |
+> | Number of books | 3[^Gizmodo-1] |
+
+> "*I'm enormously excited to be a part of this project and explore an era of* Star Wars *especially rich with the nuanced stories of 'ordinary' citizens—people living inside the machinery of the Empire, still figuring out what's happened to their government and in violent disagreement over ideas of democracy, resistance, revolution, and complicity.*"
+>
+> ―Alexander Freed
+>
+
+***Star Wars: Reign of the Empire*** is a novel trilogy which takes place between the events of [[Star Wars - Episode III Revenge of the Sith|*Episode III: Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Episode IV: A New Hope*]], and is set in the first years of the [[Galactic Empire]]'s reign, focusing on [[Mon Mothma]], [[Saw Gerrera]], and [[Bail Prestor Organa]]. The first novel, [[Reign of the Empire - The Mask of Fear|*The Mask of Fear*]], was written by [[Alexander Freed]] and published on [[February 25]], [[2025]]. The [[Reign of the Empire - Edge of the Abyss|second]] and [[Reign of the Empire - From the Ashes|third]] were written by [[Rebecca Roanhorse]] and [[Fran Wilde]] respectively and published on [[September 15]], [[2026]] and [[August 10]], [[2027]].
+
+## Novels
+
+- *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* by [[Alexander Freed]] ([[February 25]], [[2025]])[^Gizmodo-1]
+- *[[Reign of the Empire - Edge of the Abyss|Reign of the Empire: Edge of the Abyss]]* by [[Rebecca Roanhorse]] ([[September 15]], [[2026]])[^Edge-4]
+- *[[Reign of the Empire - From the Ashes|Reign of the Empire: From the Ashes]]* by [[Fran Wilde]] ([[August 10]], [[2027]])[^From-the-Ashes-2]
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Launchpad]]" — [[Star Wars Insider 229|*Star Wars Insider* 229]]
+- [Who Is Mon Mothma?](https://www.starwars.com/news/who-is-mon-mothma) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250408135152/https://www.starwars.com/news/who-is-mon-mothma))
+- [Celebrate *Star Wars* Reads This October (2025)](https://web.archive.org/web/20251026220822/https://www.starwars.com/news/star-wars-reads) on [[StarWars.com]] (recorded on October 26, 2025; content not present on [current version](https://www.starwars.com/news/star-wars-reads))
+- [*Star Wars* Year in Review 2025](https://www.starwars.com/news/star-wars-best-of-2025) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251219164433/https://www.starwars.com/news/star-wars-best-of-2025))
+- [New Star Wars Books from Random House Worlds | SDCC 2026](https://www.youtube.com/watch?v=gNYl4KZuZTQ) on the official [[Random House|Penguin Random House]] [YouTube channel](https://www.youtube.com/@PenguinRandomHouse) ([backup link](https://web.archive.org/web/20260729172942/https://www.youtube.com/watch?v=gNYl4KZuZTQ))
+- [NYCC 2026: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
+
+## Notes and references
+
+[^Gizmodo-1]: [*Star Wars'* New Book Trilogy Explores the Politics Behind the Rise of the Rebellion](https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472) by James Whitbrook on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729152141/https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472))
+[^From-the-Ashes-2]: [Star Wars: From the Ashes (Reign of the Empire)](https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261017175554/https://www.penguinrandomhouse.com/books/760658/star-wars-from-the-ashes-reign-of-the-empire-by-fran-wilde))
+[^Years-3]: [*Star Wars'* New Book Trilogy Explores the Politics Behind the Rise of the Rebellion](https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472) by James Whitbrook on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729152141/https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472)) and  [[Tom Hoeler]] ([@DarthInternous](https://twitter.com/DarthInternous)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DarthInternous/status/1817946472551186755) on [[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729153309/https://twitter.com/DarthInternous/status/1817946472551186755)) state that *Star Wars: Reign of the Empire* will take place over the years between [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which correspond to [[19 BBY]] and [[1 BBY]] respectively according to *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*.
+[^Edge-4]: [Star Wars: Edge of the Abyss](https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167) on [Penguin Books'](https://en.wikipedia.org/wiki/Penguin_Random_House) [official United Kingdom website](https://www.penguin.co.uk) ([backup link](https://web.archive.org/web/20251212200753/https://www.penguin.co.uk/books/465299/star-wars-edge-of-the-abyss-by-roanhorse-rebecca/9781804953167))
+
+## External links
+
+- [*Star Wars'* New Book Trilogy Explores the Politics Behind the Rise of the Rebellion](https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472) on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[July 29]], [[2024]]) ([backup link](https://web.archive.org/web/20240729152141/https://gizmodo.com/star-wars-reign-of-the-empire-books-alexander-freed-andor-2000480472))
+
+| ***Star Wars: Reign of the Empire*** | | |
+| --- | --- | --- |
+| *[[Reign of the Empire - The Mask of Fear\|The Mask of Fear]]  ([[Reign of the Empire - The Mask of Fear (audiobook)\|audiobook]])* | *[[Reign of the Empire - Edge of the Abyss\|Edge of the Abyss]]  ([[Reign of the Empire - Edge of the Abyss (audiobook)\|audiobook]])* | *[[Reign of the Empire - From the Ashes\|From the Ashes]]* |
+|  | | |
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Star_Wars:_Reign_of_the_Empire)
+- [français](https://starwars.fandom.com/fr/wiki/Star_Wars_:_Le_R%C3%A8gne_de_l%27Empire)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%98%E1%83%A1_%E1%83%91%E1%83%90%E1%83%A2%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%91%E1%83%90)

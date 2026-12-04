@@ -1,0 +1,19 @@
+---
+title: "For Every Action trilogy"
+source: "https://starwars.fandom.com/wiki/For_Every_Action_trilogy"
+revision: 14737021
+archived: 2026-12-02
+categories:
+  - "[[Category - Legends media]]"
+  - "[[Category - Living Force adventures]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+**For Every Action trilogy** was a **trilogy** in the [[Living Force (roleplaying campaign)|*Living Force* campaign]] that was released in [[2005]] and written by [[Rob Edwards]]. It focused on the heroes' efforts to stop [[Riboga]] the [[Hutt - Legends|Hutt]], who had just regained control of crime in the [[Cularin system - Legends|Cularin system]].
+
+## Contents
+
+- [[For Every Action - Preemptive Strike|*Preemptive Strike*]]
+- [[For Every Action - Counterstrike|*Counterstrike*]]
+- [[For Every Action - Strike III|*Strike III*]]

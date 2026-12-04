@@ -1,0 +1,38 @@
+---
+title: "Lucky McQueede"
+source: "https://starwars.fandom.com/wiki/Lucky_McQueede"
+revision: 15842575
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - The Acolyte production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Lucky McQueede** worked as a Stunt Rigger on the television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* — "[[Lost - Found\|Lost / Found]]" | Stunt Rigger |
+| 2024 | ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* — "[[Revenge - Justice\|Revenge / Justice]]" | Stunt Rigger |
+| 2024 | ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* — "[[Destiny (The Acolyte)\|Destiny]]" | Stunt Rigger |
+| 2024 | ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte\|Star Wars: The Acolyte]]* — "[[Day (episode)\|Day]]" | Stunt Rigger |
+
+## Sources
+
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Lost - Found|Lost / Found]]"
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Revenge - Justice|Revenge / Justice]]"
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Destiny (The Acolyte)|Destiny]]"
+- ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Day (episode)|Day]]"

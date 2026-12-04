@@ -1,0 +1,85 @@
+---
+title: "David Meanti"
+source: "https://starwars.fandom.com/wiki/David_Meanti"
+revision: 15842585
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Andor production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] David Meanti
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Producer[^Kassa-1] |
+
+**David Meanti** was a producer for [[Andor Season 1|the first]] and [[Andor Season 2|second seasons]] of the television series *[[Star Wars - Andor|Star Wars: Andor]]*.
+
+## Works
+
+### Filmography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2022]] | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Kassa (episode)\|Kassa]]" | Producer[^Kassa-1] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[That Would Be Me]]" | Producer[^TWBM-2] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Reckoning (episode)\|Reckoning]]" | Producer[^Reckoning-3] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Aldhani (episode)\|Aldhani]]" | Producer[^Aldhani-4] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Axe Forgets]]" | Producer[^TAF-5] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Eye]]" | Producer[^Eye-6] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Announcement]]" | Producer[^Announcement-7] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Narkina 5 (episode)\|Narkina 5]]" | Producer[^N5-8] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Nobody's Listening!]]" | Producer[^NL-9] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[One Way Out]]" | Producer[^OWO-10] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Daughter of Ferrix]]" | Producer[^DoF-11] |
+| 2022 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Rix Road (episode)\|Rix Road]]" | Producer[^RR-12] |
+| [[2025]] | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[One Year Later]]" | Producer[^OYL-13] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Sagrona Teema]]" | Producer[^ST-14] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Harvest]]" | Producer[^Harvest-15] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Ever Been to Ghorman_\|Ever Been to Ghorman?]]" | Producer[^EBTG-16] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[I Have Friends Everywhere]]" | Producer[^IHFE-17] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[What a Festive Evening]]" | Producer[^WAFE-18] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Messenger (episode)\|Messenger]]" | Producer[^Messenger-19] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Who Are You_\|Who Are You?]]" | Producer[^WAY-20] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]" | Producer[^WTTR-21] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Make It Stop]]" | Producer[^MIS-22] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Who Else Knows_\|Who Else Knows?]]" | Producer[^WEK-23] |
+| 2025 | ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" | Producer[^JKE-24] |
+
+## Sources
+
+| - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Kassa (episode)\|Kassa]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[That Would Be Me]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Reckoning (episode)\|Reckoning]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Aldhani (episode)\|Aldhani]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Axe Forgets]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[The Eye]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Announcement]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Narkina 5 (episode)\|Narkina 5]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Nobody's Listening!]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[One Way Out]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Daughter of Ferrix]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Rix Road (episode)\|Rix Road]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[One Year Later]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Sagrona Teema]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Harvest]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Ever Been to Ghorman_\|Ever Been to Ghorman?]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[I Have Friends Everywhere]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[What a Festive Evening]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Messenger (episode)\|Messenger]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Who Are You_\|Who Are You?]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Make It Stop]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Who Else Knows_\|Who Else Knows?]]" - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[[Star Wars - Andor\|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]" |
+| --- |
+
+## Notes and references
+
+[^Kassa-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Kassa (episode)|Kassa]]"
+[^TWBM-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[That Would Be Me]]"
+[^Reckoning-3]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Reckoning (episode)|Reckoning]]"
+[^Aldhani-4]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Aldhani (episode)|Aldhani]]"
+[^TAF-5]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Axe Forgets]]"
+[^Eye-6]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
+[^Announcement-7]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Announcement]]"
+[^N5-8]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Narkina 5 (episode)|Narkina 5]]"
+[^NL-9]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Nobody's Listening!]]"
+[^OWO-10]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[One Way Out]]"
+[^DoF-11]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Daughter of Ferrix]]"
+[^RR-12]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Rix Road (episode)|Rix Road]]"
+[^OYL-13]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[One Year Later]]"
+[^ST-14]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Sagrona Teema]]"
+[^Harvest-15]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Harvest]]"
+[^EBTG-16]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Ever Been to Ghorman_|Ever Been to Ghorman?]]"
+[^IHFE-17]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[I Have Friends Everywhere]]"
+[^WAFE-18]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[What a Festive Evening]]"
+[^Messenger-19]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Messenger (episode)|Messenger]]"
+[^WAY-20]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Who Are You_|Who Are You?]]"
+[^WTTR-21]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]"
+[^MIS-22]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]"
+[^WEK-23]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Who Else Knows_|Who Else Knows?]]"
+[^JKE-24]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]"
+
+## External links
+
+- [David Meanti](https://www.imdb.com/name/nm1054667) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb) ([backup link](https://web.archive.org/web/20250515082633/https://www.imdb.com/name/nm1054667))

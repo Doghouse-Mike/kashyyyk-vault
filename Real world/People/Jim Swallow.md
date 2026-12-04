@@ -1,0 +1,122 @@
+---
+title: "Jim Swallow"
+aliases:
+  - "James Swallow"
+  - "James swallow"
+source: "https://starwars.fandom.com/wiki/Jim_Swallow"
+revision: 14458215
+archived: 2026-12-02
+categories:
+  - "[[Category - Non-fiction authors]]"
+  - "[[Category - Reference work authors]]"
+  - "[[Category - Role-playing game authors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Jim Swallow** (also credited as **James Swallow**) is the *New York Times* bestselling author of several original and licenced novels, along with numerous scripts for audio drama and videogames. He has written articles for several official *Star Wars* publications, including *[[Star Wars Insider]]*, *[[Star Wars Gamer]]*, *[[The Official Star Wars Fact File]]* and *[[Star Wars - The Official Magazine|Star Wars: The Official Magazine]]*.
+
+He worked on the [[Disney Infinity 3.0]] videogame, writing the script for the *Twilight of the Republic* playset and character scripts for the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* and *[[Star Wars Rebels]]* figure sets.
+
+## Sources
+
+### Disney Infinity 3.0
+
+- Star Wars - Twilight of the Republic
+
+### Star Wars Insider
+
+- [[Star Wars Insider 75]]
+- [[Star Wars Insider 32]]
+- [[Star Wars Insider 30]]
+
+### Star Wars Gamer
+
+- [[Star Wars Gamer 9]]
+
+### The Official Star Wars Fact File
+
+- *[[The Official Star Wars Fact File 2]]*
+- *[[The Official Star Wars Fact File 4]]*
+- *[[The Official Star Wars Fact File 5]]*
+- *[[The Official Star Wars Fact File 7]]*
+- *[[The Official Star Wars Fact File 8]]*
+- *[[The Official Star Wars Fact File 11]]*
+- *[[The Official Star Wars Fact File 12]]*
+- *[[The Official Star Wars Fact File 13]]*
+- *[[The Official Star Wars Fact File 16]]*
+- *[[The Official Star Wars Fact File 18]]*
+- *[[The Official Star Wars Fact File 19]]*
+- *[[The Official Star Wars Fact File 22]]*
+- *[[The Official Star Wars Fact File 24]]*
+- *[[The Official Star Wars Fact File 25]]*
+- *[[The Official Star Wars Fact File 26]]*
+- *[[The Official Star Wars Fact File 27]]*
+- *[[The Official Star Wars Fact File 28]]*
+- *[[The Official Star Wars Fact File 30]]*
+- *[[The Official Star Wars Fact File 33]]*
+- *[[The Official Star Wars Fact File 34]]*
+- *[[The Official Star Wars Fact File 35]]*
+- *[[The Official Star Wars Fact File 36]]*
+- *[[The Official Star Wars Fact File 37]]*
+- *[[The Official Star Wars Fact File 38]]*
+- *[[The Official Star Wars Fact File 39]]*
+- *[[The Official Star Wars Fact File 40]]*
+- *[[The Official Star Wars Fact File 41]]*
+- *[[The Official Star Wars Fact File 43]]*
+- *[[The Official Star Wars Fact File 44]]*
+- *[[The Official Star Wars Fact File 45]]*
+- *[[The Official Star Wars Fact File 46]]*
+- *[[The Official Star Wars Fact File 47]]*
+- *[[The Official Star Wars Fact File 48]]*
+- *[[The Official Star Wars Fact File 49]]*
+- *[[The Official Star Wars Fact File 51]]*
+- *[[The Official Star Wars Fact File 53]]*
+- *[[The Official Star Wars Fact File 54]]*
+- *[[The Official Star Wars Fact File 55]]*
+- *[[The Official Star Wars Fact File 56]]*
+- *[[The Official Star Wars Fact File 57]]*
+- *[[The Official Star Wars Fact File 59]]*
+- *[[The Official Star Wars Fact File 60]]*
+- *[[The Official Star Wars Fact File 62]]*
+- *[[The Official Star Wars Fact File 69]]*
+- *[[The Official Star Wars Fact File 72]]*
+- *[[The Official Star Wars Fact File 74]]*
+- *[[The Official Star Wars Fact File 75]]*
+- *[[The Official Star Wars Fact File 85]]*
+- *[[The Official Star Wars Fact File 86]]*
+- *[[The Official Star Wars Fact File 89]]*
+- *[[The Official Star Wars Fact File 100]]*
+- *[[The Official Star Wars Fact File 101]]*
+- *[[The Official Star Wars Fact File 106]]*
+- *[[The Official Star Wars Fact File 108]]*
+- *[[The Official Star Wars Fact File 112]]*
+- *[[The Official Star Wars Fact File 117]]*
+- *[[The Official Star Wars Fact File 121]]*
+- *[[The Official Star Wars Fact File 129]]*
+- *[[The Official Star Wars Fact File 133]]*
+- *[[The Official Star Wars Fact File 135]]*
+- *[[The Official Star Wars Fact File 138]]*
+
+### Star Wars Magazine UK
+
+- [[Star Wars - The Official Magazine 6|Star Wars: The Official Magazine 6]]
+- [[Star Wars - The Official Magazine 7|Star Wars: The Official Magazine 7]]
+- [[Star Wars - The Official Magazine 8|Star Wars: The Official Magazine 8]]
+- [[Star Wars - The Official Magazine 9|Star Wars: The Official Magazine 9]]
+- [[Star Wars - The Official Magazine 11|Star Wars: The Official Magazine 11]]
+- [[Star Wars - The Official Magazine 12|Star Wars: The Official Magazine 12]]
+- [[Star Wars - The Official Magazine 13|Star Wars: The Official Magazine 13]]
+- [[Star Wars - The Official Magazine 14|Star Wars: The Official Magazine 14]]
+- [[Star Wars - The Official Magazine 16|Star Wars: The Official Magazine 16]]
+- [[Star Wars - The Official Magazine 20|Star Wars: The Official Magazine 20]]
+- [[Star Wars - The Official Magazine 21|Star Wars: The Official Magazine 21]]
+
+## External links
+
+- [James Swallow](https://en.wikipedia.org/wiki/James_Swallow) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Jim_Swallow)
+- [Türkçe](https://starwarsturkiye.com/wiki/Jim_Swallow)

@@ -1,0 +1,31 @@
+---
+title: "Justin Doyle"
+source: "https://starwars.fandom.com/wiki/Justin_Doyle"
+revision: 14234607
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - The Bad Batch production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Justin Doyle
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Sound editor[^Entombed-1] |
+
+**Justin Doyle** is the sound editor for [[The Bad Batch Season 2|second season]] of the animated webtelevision series *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]*.[^Entombed-1]
+
+## Sources
+
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Spoils of War]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Ruins of War]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Solitary Clone]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Faster]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Entombed]]"
+- *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Tribe]]"
+
+## Notes and references
+
+[^Entombed-1]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Entombed]]"

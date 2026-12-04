@@ -1,0 +1,37 @@
+---
+title: "LEGO Star Wars 60"
+source: "https://starwars.fandom.com/wiki/LEGO_Star_Wars_60"
+revision: 14738800
+archived: 2026-12-02
+categories:
+  - "[[Category - 2020 miscellaneous releases]]"
+  - "[[Category - LEGO Star Wars issues]]"
+  - "[[Category - Non-canon media]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] LEGO Star Wars 60
+> ![LEGO-SW-Magazine-60|250](https://static.wikia.nocookie.net/starwars/images/3/33/LEGO-SW-Magazine-60.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Publication information** | |
+> | Publisher | [[Blue Ocean Entertainment]] (Germany)[^jedi-bibliothek-1] |
+> | Release date | [[May 23]], [[2020]][^jedi-bibliothek-1] |
+> | **General information** | |
+> | Issue # | 60 |
+> | Series | [[LEGO Star Wars (magazine)\|*LEGO Star Wars*]] |
+> | Previous | [[LEGO Star Wars 59\|*LEGO Star Wars* 59]] |
+> | Next | [[LEGO Star Wars 61\|*LEGO Star Wars* 61]] |
+
+***LEGO Star Wars* 60** is an issue of the [[LEGO Star Wars (magazine)|*LEGO Star Wars*]] magazine, published on [[May 23]], [[2020]] by [[Blue Ocean Entertainment]] in Germany.[^jedi-bibliothek-1]
+
+## Contents
+
+- "[[Vader's Survival]]"
+- "[[Tractor Beam Trap]]"
+
+## Notes and references
+
+[^jedi-bibliothek-1]: [LEGO Star Wars Magazin 60](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-60) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-60))

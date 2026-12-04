@@ -1,0 +1,34 @@
+---
+title: "Yang Liang"
+source: "https://starwars.fandom.com/wiki/Yang_Liang"
+revision: 15856109
+archived: 2026-12-03
+categories:
+  - "[[Category - Star Wars Outlaws production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Yang Liang
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Development tester[^Outlaws-1] |
+
+**Yang Liang** worked as a development tester for Online Services in Canada on the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*.[^Outlaws-1]
+
+## Works
+
+### Gameography
+
+| Year | Title | Contribution(s) |
+| --- | --- | --- |
+| [[2024]] | *[[Star Wars Outlaws]]* | Development Tester[^Outlaws-1] |
+
+## Sources
+
+- *[[Star Wars Outlaws]]*
+
+## Notes and references
+
+[^Outlaws-1]: *[[Star Wars Outlaws]]*

@@ -1,0 +1,159 @@
+---
+title: "Star Wars: The Ultimate Digital Collection"
+aliases:
+  - "Star Wars: The Ultimate Digital Collection"
+source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Ultimate_Digital_Collection"
+revision: 15458448
+archived: 2026-12-03
+categories:
+  - "[[Category - 2016 releases]]"
+  - "[[Category - Soundtrack collections]]"
+kind: "Media"
+tags:
+  - fandom/starwars
+---
+> [!infobox|media] Star Wars: The Ultimate Digital Collection
+> ![Ultimate Digital Collection|250](https://static.wikia.nocookie.net/starwars/images/e/e7/Ultimate_Digital_Collection.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Attribution information** | |
+> | Composer(s) | [[John Williams]] |
+> | Conductor(s) | John Williams |
+> | **Publication information** | |
+> | Publisher | [[Sony]] Classical |
+> | Release date | [[January 8]], [[2016]][^SW-1][^sony-2][^3] |
+> | Media type | Digital set[^sony-2] |
+> | Run time | 407 minutes |
+> | Tracks | 89 |
+
+***Star Wars: The Ultimate Digital Collection*** is a digital set release of the first six [[Star Wars|*Star Wars*]] [[Musical score|original soundtracks]]. [[Sony]] Classical announced the set on [[September 25]], [[2015]], and it was released on [[January 8]], [[2016]].
+
+## Contents
+
+**From *[[Star Wars - Episode I The Phantom Menace|Star Wars: Episode I The Phantom Menace]]***
+
+- "[[Star Wars Main Title]] and The Arrival at [[Naboo]]"
+- "[[Duel of the Fates]]"
+- "[[Anakin's Theme]]"
+- "[[The Adventures of Jar Jar|Jar Jar's Introduction]] and The Swim to [[Otoh Gunga]]"
+- "The [[Sith]] [[Scimitar|Spacecraft]] and The [[Droid]] Battle"
+- "The Trip to the Naboo Temple and The Audience with [[Rugor Nass|Boss Nass]]"
+- "The Arrival at [[Tatooine]] and [[The Flag Parade]]"
+- "He Is the [[Chosen One]]"
+- "[[Anakin Skywalker|Anakin]] Defeats [[Sebulba]]"
+- "Passage Through the Planet Core"
+- "[[Watto]]'s Deal and Kids at Play"
+- "[[Quarsh Panaka|Panaka]] and The [[Queen]]'s [[Naboo Royal Handmaidens|Protectors]]"
+- "[[Padmé Amidala Naberrie|Queen Amidala]] and The [[Theed Royal Palace|Naboo Palace]]"
+- "The Droid [[Invasion of Naboo|Invasion]] and The Appearance of [[Darth]] [[Maul]]"
+- "[[Qui-Gon Jinn|Qui-Gon's]] Noble End"
+- "The [[Jedi High Council|High Council]] Meeting and [[Funeral Theme|Qui-Gon's Funeral]]"
+- "[[Augara Jowil|Augie's]] Great Municipal Band and End Credits"
+
+**From *[[Star Wars - Episode II Attack of the Clones|Star Wars: Episode II Attack of the Clones]]***
+
+- "Star Wars Main Title and Ambush on [[Coruscant]]"
+- "[[Across the Stars (2)|Across the Stars]] (Love Theme From *Star Wars: Episode II*)"
+- "[[Zam Wesell|Zam]] the [[Assassin]] and The Chase Through Coruscant"
+- "[[Yoda]] and the [[Youngling|Younglings]]"
+- "Departing Coruscant"
+- "Anakin and Padmé"
+- "[[Jango's Escape]]"
+- "[[The Meadow Picnic]]"
+- "[[Bounty hunter|Bounty Hunter's]] Pursuit"
+- "Return to Tatooine"
+- "The [[Tusken Raider|Tusken]] Camp and The Homestead"
+- "Love Pledge and [[The Arena]]"
+- "Confrontation with [[Count]] [[Dooku]] and Finale"
+
+**From *[[Star Wars - Episode III Revenge of the Sith|Star Wars: Episode III Revenge of the Sith]]***
+
+- "Star Wars and The Revenge of the Sith"
+- "Anakin's [[Dream]]"
+- "[[Battle of the Heroes]]"
+- "[[Anakin's Betrayal]]"
+- "[[General Grievous's theme|General Grievous]]"
+- "[[Darth Sidious|Palpatine's]] Teachings"
+- "Grievous and the Droids"
+- "[[Padmé's Ruminations]]"
+- "[[Duel on Mustafar|Anakin vs. Obi-Wan]]"
+- "[[Anakin's Dark Deeds]]"
+- "Enter [[Lord]] Vader"
+- "The Immolation Scene"
+- "Grievous Speaks to Lord Sidious"
+- "The Birth of the [[Twin|Twins]] and [[Padmé's Destiny]] - Medley"
+- "A New Hope and End Credits"
+
+**From *[[Star Wars - Episode IV A New Hope|Star Wars: Episode IV A New Hope]]***
+
+- "Main Title"
+- "Imperial Attack"
+- "[[Princess Leia's Theme]]"
+- "The [[Desert]] and the Robot Auction"
+- "Ben's Death and [[TIE - ln space superiority starfighter|TIE Fighter]] Attack"
+- "[[Jawa Sandcrawler|The Little People Work]]"
+- "Rescue of the Princess"
+- "Inner City"
+- "[[Mad About Me|Cantina Band]]"
+- "The Land of the Sandpeople"
+- "[[MSE-6 series repair droid|Mouse Robot]] and Blasting Off"
+- "The Return Home"
+- "The Walls Converge"
+- "The [[Prince|Princess]] Appears"
+- "The Last Battle"
+- "[[The Throne Room]] and End Title"
+
+**From *[[Star Wars - Episode V The Empire Strikes Back|Star Wars: Episode V The Empire Strikes Back]]***
+
+- "Star Wars (Main Theme)"
+- "[[Yoda's Theme]]"
+- "The [[Jedi training (2)|Training]] of a [[Jedi Knight]]"
+- "The Heroics of [[Luke Skywalker|Luke]] and [[Han Solo|Han]]"
+- "[[The Imperial March]] (Darth Vader's Theme)"
+- "Departure of [[Boba Fett]]"
+- "[[Han Solo and the Princess]]"
+- "[[Hyperspace]]"
+- "The [[Battle of Hoth|Battle]] in the [[Water|Snow]]"
+- "[[The Asteroid Field]]"
+- "The [[Cloud City|City in the Clouds]]"
+- "[[Alliance to Restore the Republic|Rebels]] at Bay"
+- "Yoda and [[The Force|the Force]]"
+- "The [[Lightsaber duel|Duel]]"
+- "[[The Magic Tree]]"
+- "[[Landonis Balthazar Calrissian's motif|Lando's Palace]]"
+- "[[Finale (music)|Finale]]"
+
+**From *[[Star Wars - Episode VI Return of the Jedi|Star Wars: Episode VI Return of the Jedi]]***
+
+- "Main Title (The Story Continues)"
+- "[[Trap motif|Into the Trap]]"
+- "[[Luke and Leia]]"
+- "[[Parade of the Ewoks]]"
+- "Han Solo Returns (At the Court of [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]])"
+- "[[Lapti Nek]] (Jabba's Palace Band)"
+- "[[The Forest Battle]]"
+- "Rebel Briefing"
+- "[[The Emperor's Theme|The Emperor]]"
+- "The Return of the Jedi"
+- "[[Ewok Celebration]] and Finale"
+
+## Sources
+
+- [Sony Classical to Release Ultimate Editions of Original *Star Wars* Soundtracks](https://web.archive.org/web/20191230232827/https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks) is obsolete)
+
+## Notes and references
+
+[^SW-1]: [Sony Classical to Release Ultimate Editions of Original *Star Wars* Soundtracks](https://web.archive.org/web/20191230232827/https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks) is obsolete)
+[^sony-2]: [STAR WARS: THE ULTIMATE VINYL, CD AND DIGITAL BOX SET | THE FORCE AWAKENS SOUNDTRACK OUT TODAY](http://www.masterworksmusic.com/star-wars-ultimate-vinyl-cd-digital-box-set-force-awakens-soundtrack-today) on [www.masterworksmusic.com](http://www.masterworksmusic.com) ([backup link](https://web.archive.org/web/20151231020135/http://www.masterworksmusic.com/star-wars-ultimate-vinyl-cd-digital-box-set-force-awakens-soundtrack-today))
+[^3]: [Star Wars™ - The Ultimate Editions Of The Original Film Soundtracks](https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-music-entertainment/2015/star-wars-the-ultimate-editions-of-the-original-film-soundtracks.html) on Sony Music Masterworks ([[September 28]], [[2015]]) ([backup link](https://web.archive.org/web/20230814185222/https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-music-entertainment/2015/star-wars-the-ultimate-editions-of-the-original-film-soundtracks.html))
+
+## External links
+
+- [*Star Wars* music](https://en.wikipedia.org/wiki/Star_Wars_music) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+- [STAR WARS: THE ULTIMATE VINYL, CD AND DIGITAL BOX SET | THE FORCE AWAKENS SOUNDTRACK OUT TODAY](http://www.masterworksmusic.com/star-wars-ultimate-vinyl-cd-digital-box-set-force-awakens-soundtrack-today) on [www.masterworksmusic.com](http://www.masterworksmusic.com) ([backup link](https://web.archive.org/web/20151231020135/http://www.masterworksmusic.com/star-wars-ultimate-vinyl-cd-digital-box-set-force-awakens-soundtrack-today))
+- [Star Wars™ - The Ultimate Editions Of The Original Film Soundtracks](https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-music-entertainment/2015/star-wars-the-ultimate-editions-of-the-original-film-soundtracks.html) on Sony Music Masterworks ([[September 28]], [[2015]]) ([backup link](https://web.archive.org/web/20230814185222/https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-music-entertainment/2015/star-wars-the-ultimate-editions-of-the-original-film-soundtracks.html))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%AA%E1%83%98%E1%83%A4%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A5%E1%83%AA%E1%83%98%E1%83%90)

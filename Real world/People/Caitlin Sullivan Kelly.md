@@ -1,0 +1,56 @@
+---
+title: "Caitlin Sullivan Kelly"
+source: "https://starwars.fandom.com/wiki/Caitlin_Sullivan_Kelly"
+revision: 15676054
+archived: 2026-12-02
+categories:
+  - "[[Category - Game screenwriters]]"
+  - "[[Category - Short story authors]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+> [!infobox|person] Caitlin Sullivan Kelly
+> ![CaitlinSullivanKelly|250](https://static.wikia.nocookie.net/starwars/images/8/8b/CaitlinSullivanKelly.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Career** | |
+> | Occupation | Lead Writer[^7-8-1] |
+> | Companies | • [[BioWare]] Austin<br>• [[Broadsword Online Games]][^7-8-1] |
+
+**Caitlin Sullivan Kelly** is a Lead Writer[^2] at *[[Broadsword Online Games]]*, working on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. She is the author of the *[[Quite A Story To Tell]], [[Intelligence Report - Historical Analysis of Manaan|Intelligence Report: Historical Analysis of Manaan]],* and *[[All That's Left]]* short stories. She is a former Senior Quality Analyst.[^3]
+
+## Works
+
+### Gameography
+
+- *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
+- *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
+- *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
+- *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+
+### Bibliography
+
+- *[[Quite A Story To Tell]]*
+- *[[Intelligence Report - Historical Analysis of Manaan|Intelligence Report: Historical Analysis of Manaan]]*
+- *[[All That's Left]]*
+- *[[Last Road to Khar Shian]]*
+
+## Sources
+
+| - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Happy 8-Year Anniversary from *Star Wars*: The Old Republic](https://www.swtor.com/info/news/article/20191220) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200320093943/https://www.swtor.com/info/news/article/20191220)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Behind the Scenes of the Feast of Prosperity](https://www.swtor.com/info/news/article/20201103-0) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20201113231759/https://www.swtor.com/info/news/article/20201103-0)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     ["Quite A Story To Tell" Short Story](https://www.swtor.com/info/news/article/20210413) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20210413195519/https://www.swtor.com/info/news/article/20210413)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Behind the Scenes of "Secrets of the Enclave" Flashpoint, Part 2: Story](https://www.swtor.com/info/news/article/20210520) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20210521224919/https://www.swtor.com/info/news/article/20210520)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Intelligence Report: Historical Analysis of Manaan](https://www.swtor.com/info/news/article/20210730) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20210730194024/https://www.swtor.com/info/news/article/20210730)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update – *Star Wars*: The Old Republic](https://www.swtor.com/info/news/article/20220718) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220718172232/https://www.swtor.com/info/news/article/20220718)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.1 "Digging Deeper" Livestream Recap](https://www.swtor.com/info/news/article/20220729-0) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220729222231/https://www.swtor.com/info/news/article/20220729-0)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     ["All That's Left" Short Story](https://www.swtor.com/info/news/article/20220804) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220804191231/https://www.swtor.com/info/news/article/20220804)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.2 "Showdown on Ruhnuk" Livestream Recap](https://www.swtor.com/info/news/article/20221111) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20221111175339/https://www.swtor.com/info/news/article/20221111)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.3 "Old Wounds" Livestream recap](https://www.swtor.com/info/news/article/20230503) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20230503202109/https://www.swtor.com/info/news/article/20230503)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.4 "Chains in the Dark" Livestream recap](https://www.swtor.com/info/news/article/20231019) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20231019231013/https://www.swtor.com/info/news/article/20231019)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.4.1 "Building a Foundation" Livestream recap](https://www.swtor.com/info/news/article/20240213) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20240215004246/https://www.swtor.com/info/news/article/20240213)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Date Night Companion Missions debuting with Game Update 7.4.1!](https://www.swtor.com/info/news/article/20240312-1) on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20240312140727/https://www.swtor.com/info/news/article/20240312-1)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.6 Livestream VOD](https://www.youtube.com/watch?v=wilyuGT1V-g) on the official *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* [YouTube channel](https://www.youtube.com/user/swtheoldrepublic) ([backup link](https://web.archive.org/web/20241105105618/https://www.youtube.com/watch?v=wilyuGT1V-g)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Game Update 7.8 Livestream VOD](https://www.youtube.com/watch?v=pK_VdKxuPso) on the official *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* [YouTube channel](https://www.youtube.com/user/swtheoldrepublic) ([backup link](https://web.archive.org/web/20251119232015/https://www.youtube.com/watch?v=pK_VdKxuPso)) - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [Interview with Samantha Béart (voice of Darth Nul)](https://www.youtube.com/watch?v=I6Jx8aX99ss) on the official *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* [YouTube channel](https://www.youtube.com/user/swtheoldrepublic) ([backup link](https://web.archive.org/web/20251222220920/https://www.youtube.com/watch?v=I6Jx8aX99ss)) |
+| --- |
+
+## Notes and references
+
+[^7-8-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 7.8 Livestream VOD](https://www.youtube.com/watch?v=pK_VdKxuPso) on the official *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* [YouTube channel](https://www.youtube.com/user/swtheoldrepublic) ([backup link](https://web.archive.org/web/20251119232015/https://www.youtube.com/watch?v=pK_VdKxuPso))
+[^2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update – *Star Wars*: The Old Republic](https://www.swtor.com/info/news/article/20220718) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220718172232/https://www.swtor.com/info/news/article/20220718))
+[^3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Happy 8-Year Anniversary from *Star Wars*: The Old Republic](https://www.swtor.com/info/news/article/20191220) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200320093943/https://www.swtor.com/info/news/article/20191220))
+
+## External links
+
+- Caitlin Sullivan Kelly ([@akacaitlin](https://www.facebook.com/akacaitlin)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) (**[backup link](https://web.archive.org/web/20250407150551/https://www.facebook.com/akacaitlin)**)
+- Caitlin Sullivan Kelly ([@akacaitlin](https://twitter.com/akacaitlin)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) (**[backup link](https://web.archive.org/web/20241202191607/https://twitter.com/akacaitlin)**)
+- [Caitlin Sullivan Kelly](https://www.imdb.com/name/nm11238477) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)

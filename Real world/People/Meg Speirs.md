@@ -1,0 +1,16 @@
+---
+title: "Meg Speirs"
+source: "https://starwars.fandom.com/wiki/Meg_Speirs"
+revision: 14391317
+archived: 2026-12-02
+categories:
+  - "[[Category - Star Wars - Episode I The Phantom Menace production staff]]"
+kind: "People"
+tags:
+  - fandom/starwars
+---
+**Meg Speirs** worked as a Make-Up Artist on the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]].
+
+## Filmography
+
+- [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
